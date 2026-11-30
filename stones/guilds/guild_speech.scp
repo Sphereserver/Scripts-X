@@ -17,7 +17,7 @@ IF (<ARGN1> != <DEF.TALKMODE_GUILD>)
     RETURN 0 // Not my problem
 ENDIF
 
-gc <args>
-RETURN 1
+// Source-X handles guild chat natively.
+RETURN 0
 
 [EOF]
