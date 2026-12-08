@@ -695,6 +695,7 @@ LOGL_CRIT  = 02 // critical. might not continue.
 LOGL_ERROR = 03 // non-fatal errors. can continue.
 LOGL_WARN  = 04 // strange.
 LOGL_EVENT = 05 // Misc major events.
+LOGL_DEPRECATED	= 6 // Deprecations, use different approach.
 LOGL_QTY   = 0F // first 4 bits = binary 1111 = dec 15 = hex 0xF
 
 // --log Flags

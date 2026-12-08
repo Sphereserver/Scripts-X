@@ -270,8 +270,8 @@ SKILLREQ=MAGERY 100.0
 DURATION=2*60.0,4*60.0
 
 [SPELL 1022]
-// Enchant a weapon or armor.
-// Effect of all enchanted weapons is tied to EFFECT here !
+// Enchant a weapon or armor. Effect of all enchanted weapons / armors is tied to `EFFECT` here! If you want raw value
+// of <morey> as bonus, use `EFFECT=0,1000`.
 DEFNAME=s_Enchant
 NAME=Enchantment
 FLAGS=SPELLFLAG_TARG_OBJ | SPELLFLAG_FX_TARG | SPELLFLAG_GOOD | SPELLFLAG_PLAYERONLY
@@ -306,8 +306,5 @@ DEFNAME=s_Liquor
 NAME=Liquor Spell
 FLAGS=SPELLFLAG_HARM|SPELLFLAG_TICK
 RUNE_ITEM=I_BOTTLE_LIQUOR_4
-
-
-//Spells can be defined up to 1055.
 
 [EOF]
