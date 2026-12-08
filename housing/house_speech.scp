@@ -112,7 +112,7 @@ ON=Ban Person*
 	if !(<ref1.isowner <src>> || <ref1.GetCoownerPos <src>> >= 0 || <ref1.GetFriendPos <src>> >= 0 || <src.isgm>)
 		return 0
 	else
-		src.targetf f_house_add_list ban
+		src.targetf f_house_add_list 3
 		src.message @,,1 Select player to ban
 		return 1
 	endif
@@ -140,7 +140,7 @@ ON=Remove trashcan*
 	else
 		if (<ref1.tag0.trashcan>)
 			try uid.<ref1.tag0.trashcan>.remove 
-			ref1.tag.trashcan
+			ref1.tag.trashcan=
 		else
 			sysmessage @32,,1 You have no trashcan to remove.
 		endif

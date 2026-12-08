@@ -504,7 +504,7 @@ if (!<src.isgm>)
                             local.maint=<MULDIV <dlocal.value>,<dlocal.rate>,100>
                         else
                             local.rate=<eval <ddef.hs_estate_rate>*<dlocal.overage>>
-                            local.rate <eval <local.rate>+def.hs_property_tax>>
+                            local.rate=<eval <local.rate>+<ddef.hs_property_tax>>
                             local.maint=<MULDIV <dlocal.value>,<dlocal.rate>,100>
                         endif
                     endif
@@ -605,7 +605,7 @@ ON=0 88
                 src.sysmessage @,,1 You should recode any doors you do not wish the general public to be able to open.
             else
                 housetype=<def.house_private>
-                ref1.resendtooltip
+                resendtooltip
                 if <def.hs_wipe_switch_lists>
                     if <bans>
                         delban -1
@@ -674,7 +674,7 @@ ON=0 88
                 endif
             endif
     elif (<argn>==31) // add 25% storage
-            local.value=<QVAL (<value>)? <eval (<value>/8)>:<eval (<tag0.value>8)>>
+            local.value=<QVAL (<value>)? <eval (<value>/8)>:<eval (<tag0.value>/8)>>
             f_house_hs_buy_storage <local.value>
             return 1
     elif (<argn>==32) //add 50% storage
@@ -800,7 +800,7 @@ ON=0 88
                                     local.maintenance=<MULDIV <dlocal.value>,<dlocal.rate>,100>
                                 else
                                     local.rate=<eval <ddef.hs_estate_rate>*<dlocal.overage>>
-                                    local.rate <eval <local.rate>+def.hs_property_tax>>
+                                    local.rate=<eval <local.rate>+<ddef.hs_property_tax>>
                                     local.maintenance=<MULDIV <dlocal.value>,<dlocal.rate>,100>
                                 endif
                             endif
@@ -854,7 +854,7 @@ ON=0 88
         return 1
     elif (<argn>==87) //exempt
         tag0.decay_exempt = 1 
-        link.attr &~ 02 
+        link.attr &= ~02
     elif (<argn>==88) //normal
         tag.decay_exempt=
         link.attr |= 02
@@ -1094,109 +1094,41 @@ dhtmlgump <eval <local.x>+98> <eval <local.y>+3> 180 20 0 0 <def.bfont_hs_text1>
 [DIALOG d_house_forsale button]
 on=1
 local.total=<tag0.price>
-if !(<src.isgm>)
-    if <src.houses>
-            if (<src.houses> < <serv.MaxHousesAccount>)
-                if (<src.gold> >= <dlocal.total>) 
-                    src.gold -= <dlocal.total>
-                    ref2=<owner>
-                    if (strmatch(*Britannic Realtors*, <ref2.name>))
-                        owner <src>
-                        ref2.remove
-                        if <def.hs_can_decay>
-                            link.timer=60*60*24*<def.hs_can_decay>
-                        endif
-                    else
-                        if (ref2.isplayer)
-                            owner <src>
-                            if <src.houses>
-                            ref2.gold += <dlocal.total>
-                            if <ref2.isonline>
-                                ref2.sysmessage @,,1 Your house has been sold, <dlocal.total> gp has been deposited in your bank box.
-                                ref2.sysmessage @,,1 The number of houses you own is now <ref2.houses>.
-                            endif
-                        endif
-                    endif
-                    src.sysmessage @,,1 You are now the owner of this property.
-                    src.sysmessage @,,1 This house is currently set to public (shop setting).
-                    src.sysmessage @,,1 Do not forget to change the settings to your preferences.
-                    src.sysmessage @,,1 The number of houses you own is now <src.houses>.
-                    region.tag0.forsale=
-                    tag0.price=
-                    link.resendtooltip
-                else
-                    src.sysmessage @32,,1 You do not have the funds to purchase this property.
-                    return 1
-                endif
-            else
-                src.sysmessage @32,,1 You already own the maximum number of houses permitable.
-                return 1
-            endif 
-        else
-            if (<src.gold> >= <dlocal.total>) 
-                src.gold -= <dlocal.total>
-                ref2=<owner>
-                if (strmatch(*Britannic Realtors*, <ref2.name>))
-                    owner <src>
-                    ref2.remove
-                    if <def.hs_can_decay>
-                        link.timer=60*60*24*<def.hs_can_decay>
-                    endif
-                else
-                    if (ref2.isplayer)
-                        owner <src>
-                        ref2.gold += <dlocal.total>
-                        if <ref2.isonline>
-                            ref2.sysmessage @,,1 Your house has been sold, <dlocal.total> gp has been deposited in your bank box.
-                            ref2.sysmessage @,,1 The number of houses you own is now <ref2.houses>.
-                        endif
-                    endif
-                endif
-                src.sysmessage @,,1 You are now the owner of this property.
-                src.sysmessage @,,1 This house is currently set to public (shop setting).
-                src.sysmessage @,,1 Do not forget to change the settings to your preferences.
-                src.sysmessage @,,1 The number of houses you own is now <src.houses>.
-                region.tag0.forsale=
-                tag0.price=
-                link.resendtooltip
-            else
-                src.sysmessage @32,,1 You do not have the funds to purchase this property.
-                return 1
-            endif
-        endif
-    else
-        if (<src.gold> >= <dlocal.total>) 
-            src.gold -= <dlocal.total>
-            ref2=<owner>
-            if (strmatch(*Britannic Realtors*, <ref2.name>))
-                owner <src>
-                ref2.remove
-                if <def.hs_can_decay>
-                    link.timer=60*60*24*<def.hs_can_decay>
-                endif
-            else
-                if (ref2.isplayer)
-                    owner <src>
-                ref2.gold +=<dlocal.total>
-                if <ref2.isonline>
-                    ref2.sysmessage @,,1 Your house has been sold, <dlocal.total> gp has been deposited in your bank box.
-                    ref2.sysmessage @,,1 The number of houses you own is now <ref2.houses>.
-                endif
-                endif
-            endif
-            src.sysmessage @,,1 You are now the owner of this property.
-            src.sysmessage @,,1 This house is currently set to public (shop setting).
-            src.sysmessage @,,1 Do not forget to change the settings to your preferences.
-            src.sysmessage @,,1 The number of houses you own is now <src.houses>.
-            region.tag0.forsale=
-            tag0.price=
-            link.resendtooltip
-        else
-            src.sysmessage @32,,1 You do not have the funds to purchase this property.
-            return 1
-        endif
-    endif
+if (!<src.isgm>) && (<src.houses>) && (<src.houses> >= <serv.MaxHousesAccount>)
+    src.sysmessage @32,,1 You already own the maximum number of houses permitable.
+    return 1
 endif
+if (<src.gold> < <dlocal.total>)
+    src.sysmessage @32,,1 You do not have the funds to purchase this property.
+    return 1
+endif
+ref2=<owner>
+if (strmatch(*Britannic Realtors*, <ref2.name>))
+    src.gold -= <dlocal.total>
+    owner <src>
+    ref2.remove
+    if <def.hs_can_decay>
+        link.timer=60*60*24*<def.hs_can_decay>
+    endif
+elif (<ref2.isplayer>)
+    src.gold -= <dlocal.total>
+    owner <src>
+    ref2.gold += <dlocal.total>
+    if <ref2.isonline>
+        ref2.sysmessage @,,1 Your house has been sold, <dlocal.total> gp has been deposited in your bank box.
+        ref2.sysmessage @,,1 The number of houses you own is now <ref2.houses>.
+    endif
+else
+    src.sysmessage @32,,1 This property cannot be bought.
+    return 1
+endif
+src.sysmessage @,,1 You are now the owner of this property.
+src.sysmessage @,,1 This house is currently set to public (shop setting).
+src.sysmessage @,,1 Do not forget to change the settings to your preferences.
+src.sysmessage @,,1 The number of houses you own is now <src.houses>.
+region.tag0.forsale=
+tag0.price=
+link.resendtooltip
 
 
 [DIALOG d_house_visitor]

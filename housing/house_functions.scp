@@ -181,7 +181,7 @@ if <ref2.isplayer>
 		ref1.dialog d_house_menu
 		return 1
 	elseif <argn> == 1
-		if <ref1.Coowners> <= <ddef.hs_max_co_owners>
+		if <ref1.Coowners> < <ddef.hs_max_co_owners>
 			ref2.events=+e_house_count_block
 			ref1.AddCoowner=<ref2>
 			src.sysmessage @52,,1 <ref2.name> has been added as a Co-Owner for this property.
@@ -196,7 +196,7 @@ if <ref2.isplayer>
 			return 1
 		endif
 	elseif <argn> == 2
-		if <ref1.Friends> <= <ddef.hs_max_friends>
+		if <ref1.Friends> < <ddef.hs_max_friends>
 			ref2.events=+e_house_count_block
 			ref1.AddFriend=<ref2>
 			src.sysmessage @52,,1 <ref2.name> has been added as a Friend for this property.
@@ -265,7 +265,7 @@ endif
 if (<src.gold> >= <dlocal.value>)
 	src.gold -= <dlocal.value>
 	tag0.boughtstorage += <dlocal.value>
-	if (<dlocal.value>==<QVAL (<value>)? <eval (<value>/8)>:<eval (<tag0.value>8)>>)
+	if (<dlocal.value>==<QVAL (<value>)? <eval (<value>/8)>:<eval (<tag0.value>/8)>>)
 		local.storage=25
 	elif (<dlocal.value>==<QVAL (<value>)? <eval <value>/4>:<eval <tag0.value>/4>>)
 		local.storage=50
@@ -324,7 +324,7 @@ ref1=<region.uid>
 if !(<ref1.IsOwner <uid>> || (<ref1.GetCoownerPos <uid>> >= 0) || (<ref1.GetFriendPos <uid>> >= 0) || <IsGM>) // Double check to prevent players to get the target on their house and use it on another.
     return 1
 endif
-if (<ref1.GetSecuredContainerPos <argo>> = 0) && ((<ref1.IsOwner <uid>>) || (<IsGM>))
+if (<ref1.GetSecuredContainerPos <argo>> >= 0) && ((<ref1.IsOwner <uid>>) || (<IsGM>))
 	ref1.release <argo>
 	argo.tag.access=
 	argo.message @,,2 501718	// No longer secure!
@@ -334,7 +334,7 @@ elif (<argo.isitem> && <argo.region.uid>==<ref1>)
 		return 1
 	endif
 	ref1.unlockitem <argo>
-	tag.lockedby=
+	argo.tag.lockedby=
 	argo.message @,,2 501726	// No longer locked down!
 endif
 if (<argo.tag0.decay>)
@@ -433,97 +433,38 @@ if (<argo.type>==t_stone_guild) && (<argo.region.uid>==<src.region.uid>)
 	src.sysmessage @,,1 Don't forget to set your door codes if areas are/need to be restricted.
 endif
 
-[FUNCTION f_house_moven]
+[FUNCTION f_house_move_item]
+// Moves the targeted item ARGV[0] by ARGV[1] (x) and ARGV[2] (y) tiles, inside the house SRC is standing in.
+// Shared by f_house_moven, f_house_moves, f_house_movee and f_house_movew.
 ref1=<src.region.uid>
-if (<argo.uid>==<src.uid>) || (<argo.isplayer>) 
-	src.sysmessage @32,,1 You cannot move that.
-	return 1
-elif (<argo.link>==<ref1>)
+ref8=<argv[0]>
+if (<ref8.uid>==<src.uid>) || (<ref8.isplayer>) || (<ref8.link>==<ref1>)
 	src.sysmessage @32,,1 You cannot move that.
 	return 1
 endif
-if (<argo.topobj.ischar>)
+if (<ref8.topobj.ischar>)
 	src.sysmessage @32,,1 That would be hillarious... but I am afraid we can't allow it.
 	return 1
 endif
-ref8=<argo>
 if (<ref8.region.uid> == <src.region.uid>)
-	ref8.move 0,-1,0
+	ref8.move <argv[1]>,<argv[2]>,0
 	ref8.update
-	return 1
 else
 	src.sysmessage @32,,1 You cannot move this any further.
-	return 1
 endif
+return 1
+
+[FUNCTION f_house_moven]
+return <f_house_move_item <argo.uid>,0,-1>
 
 [FUNCTION f_house_moves]
-ref1=<src.region.uid>
-if (<argo.uid>==<src.uid>) || (<argo.isplayer>) 
-	src.sysmessage @32,,1 You cannot move that.
-	return 1
-elif (<argo.link>==<ref1>)
-	src.sysmessage @32,,1 You cannot move that.
-	return 1
-endif
-if (<argo.topobj.ischar>)
-	src.sysmessage @32,,1 That would be hillarious... but I am afraid we can't allow it.
-	return 1
-endif
-ref8=<argo>
-if (<ref8.region.uid> == <src.region.uid>)
-	ref8.move 0,1,0
-	ref8.update
-	return 1
-else
-	src.sysmessage @32,,1 You cannot move this any further.
-	return 1
-endif
+return <f_house_move_item <argo.uid>,0,1>
 
 [FUNCTION f_house_movee]
-ref1=<src.region.uid>
-if (<argo.uid>==<src.uid>) || (<argo.isplayer>) 
-	src.sysmessage @32,,1 You cannot move that.
-	return 1
-elif (<argo.link>==<ref1>)
-	src.sysmessage @32,,1 You cannot move that.
-	return 1
-endif
-if (<argo.topobj.ischar>)
-	src.sysmessage @32,,1 That would be hillarious... but I am afraid we can't allow it.
-	return 1
-endif
-ref8=<argo>
-if (<ref8.region.uid> == <src.region.uid>)
-	ref8.move 1,0,0
-	ref8.update
-	return 1
-else
-	src.sysmessage @32,,1 You cannot move this any further.
-	return 1
-endif
+return <f_house_move_item <argo.uid>,1,0>
 
 [FUNCTION f_house_movew]
-ref1=<src.region.uid>
-if (<argo.uid>==<src.uid>) || (<argo.isplayer>) 
-	src.sysmessage @32,,1 You cannot move that.
-	return 1
-elif (<argo.link>==<ref1>)
-	src.sysmessage @32,,1 You cannot move that.
-	return 1
-endif
-if (<argo.topobj.ischar>)
-	src.sysmessage @32,,1 That would be hillarious... but I am afraid we can't allow it.
-	return 1
-endif
-ref8=<argo>
-if (<ref8.region.uid> == <src.region.uid>)
-	ref8.move -1,0,0
-	ref8.update
-	return 1
-else
-	src.sysmessage @32,,1 You cannot move this any further.
-	return 1
-endif
+return <f_house_move_item <argo.uid>,-1,0>
 
 [FUNCTION f_house_flip] // unused function?
 ref1=<src.region.uid>
@@ -636,7 +577,7 @@ forchars <eval (((<argv[2]>+<argv[3]>)/2)+2)>
 	endif
 endfor
 if (<eval <value>+<increasedstorage>> < <serv.multidef.m_foundation_<local.xy>.value>)
-	local.extra=<serv.multidef.m_foundation_<local.xy>.value>-<eval (<value>+<tag0.boughtstorage>)>>
+	local.extra=<eval <serv.multidef.m_foundation_<local.xy>.value>-(<value>+<tag0.boughtstorage>)>
 	if (<ref2.gold> >= <dlocal.extra>) 
 		ref2.gold -= <dlocal.extra>
 		ref2.sysmessage @,,1 <dlocal.extra> gp has been deducted from your bank for this conversion.
