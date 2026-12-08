@@ -533,7 +533,7 @@ ON=@ItemDClick
 if (<act.defname>==<def.vendor_deed_id>)
 	ref1=<region.uid>
 	if !<def.house_list_vendors>
-		if <ref1.isowner <uid>> || (<src.isgm)
+		if <ref1.isowner <uid>> || (<src.isgm>)
 			if <ref1.housetype>==house_private
 				src.sysmessage @32,,1 You must set your building to public before you can place vendors here.
 				return 1
@@ -551,7 +551,7 @@ if (<act.defname>==<def.vendor_deed_id>)
 			return 1
 		endif
 	else
-		if (<ref1.isowner <src>>) || (<ref1.getcoownerpos <src>> >= 0) || (<ref1.getfriendpos <src>> >= 0) || (<src.isgm)
+		if (<ref1.isowner <src>>) || (<ref1.getcoownerpos <src>> >= 0) || (<ref1.getfriendpos <src>> >= 0) || (<src.isgm>)
 			if <ref1.housetype>==house_private
 				src.sysmessage @32,,1 You must set your building to public before you can place vendors here.
 				return 1
