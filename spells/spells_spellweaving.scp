@@ -183,7 +183,7 @@ ON=@Select
      SYSMESSAGE <DEFMSG.spell_try_nomana>
     ELSE
      MANA -= <SERV.SPELL.s_reaper_form.MANAUSE>
-     FINDID.<SERV.SPELL.s_reaper_form.RUNE_ITEM>.REMOVE
+     FINDID.<HVAL <SERV.SPELL.s_reaper_form.RUNE_ITEM>>.REMOVE
     ENDIF
     return 1
    ENDIF

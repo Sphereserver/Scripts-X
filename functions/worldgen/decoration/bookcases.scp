@@ -31,7 +31,7 @@ endfor
 
 
 [function f_populate_book_writing]
-dorand 44
+dorand 45
   new.more1=b_sphere
   new.more1=b_hitchhiker
   new.more1=b_tennyson

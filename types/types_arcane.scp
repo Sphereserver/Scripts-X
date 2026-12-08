@@ -87,15 +87,21 @@ ON=@CLIENTTOOLTIP
 	addcliloc 1061837,<dTAG0.ArcaneCharges>,24
    RETURN 0
 ON=@Equip
+   // ArcaneItemsWorn counts every arcane item worn (@UnEquip always decreases it)
+   IF (<SRC.TAG0.ArcaneItemsWorn> < 0)
+      SRC.TAG.ArcaneItemsWorn=0
+   ENDIF
+   SRC.TAG0.ArcaneItemsWorn += 1
    IF (<TAG0.ArcaneCharges> > 0)
       SRC.EVENTS +e_arcane_player_effect
-      SRC.TAG0.ArcaneItemsWorn += 1
       SRC.SOUND=0fd
       SRC.EFFECT=3,i_fx_bless_effect,6,16,0
    ENDIF
 ON=@UnEquip
-   SRC.TAG0.ArcaneItemsWorn -= 1 
-   IF (<SRC.TAG0.ArcaneItemsWorn>==0)
+   IF (<SRC.TAG0.ArcaneItemsWorn> > 0)
+      SRC.TAG0.ArcaneItemsWorn -= 1
+   ENDIF
+   IF (<SRC.TAG0.ArcaneItemsWorn> <= 0) && (<SRC.ISEVENT.e_arcane_player_effect>)
       SRC.EVENTS -e_arcane_player_effect
       SRC.SOUND=0fd
       SRC.TAG.ArcaneItemsWorn=
@@ -110,7 +116,6 @@ ON=@SpellSelect
          REF1=<FINDLAYER(layer_shoes).UID>
          REF2=<FINDLAYER(layer_gloves).UID>
          REF3=<FINDLAYER(layer_cape).UID>
-         SERV.LOG name=<REF3.NAME> charges=<REF3.TAG0.ArcaneCharges> event=<REF3.ISTEVENT.ei_arcane_clothing>
          REF4=<FINDLAYER(layer_robe).UID>
          IF (<REF1.ISTEVENT.ei_arcane_clothing>) && (<REF1.TAG0.ArcaneCharges>)
             SYSMESSAGE You cannot cast this spell ... but the Arcane Boots uses a charge to help you!

@@ -132,7 +132,7 @@ ON=@Select
      SYSMESSAGE <DEFMSG.spell_try_nomana>
     ELSE
      MANA -= <SERV.SPELL.s_horrific_beast.MANAUSE>
-     FINDID.<SERV.SPELL.s_horrific_beast.RUNE_ITEM>.REMOVE
+     FINDID.<HVAL <SERV.SPELL.s_horrific_beast.RUNE_ITEM>>.REMOVE
     ENDIF
     return 1
    ENDIF
@@ -161,7 +161,7 @@ ON=@Select
      SYSMESSAGE <DEFMSG.spell_try_nomana>
     ELSE
      MANA -= <SERV.SPELL.s_lich_form.MANAUSE>
-     FINDID.<SERV.SPELL.s_lich_form.RUNE_ITEM>.REMOVE
+     FINDID.<HVAL <SERV.SPELL.s_lich_form.RUNE_ITEM>>.REMOVE
     ENDIF
     return 1
    ENDIF
@@ -234,7 +234,7 @@ if (<src.act>==<uid>)
 	damage=<dlocal.damage>,<src>,dam_magic,0,0,0,100,0	// Poison damage
 	if (<src.Poisoning> > 600)	// Necromancers having more than 60.0 skill points in Poisoning skill have a 3% to 9% chance (scales with poison skill) to poison their target.
 		local.chances = <eval 3 + <muldiv <src.poisoning>/10,3,60>>	// with 60 points you have a base of 3% to poison target, each 10 points until 120 represents another 1% chance
-		if (<local.chances> < <r100>)	// If caster got enough chances
+		if (<r100> <= <dlocal.chances>)	// If caster got enough chances
 			Poison <src.Poisoning>	// poison me 
 		endif
 	endif
@@ -320,7 +320,7 @@ ON=@Select
      SYSMESSAGE <DEFMSG.spell_try_nomana>
     ELSE
      MANA -= <SERV.SPELL.s_vampiric_embrace.MANAUSE>
-     FINDID.<SERV.SPELL.s_vampiric_embrace.RUNE_ITEM>.REMOVE
+     FINDID.<HVAL <SERV.SPELL.s_vampiric_embrace.RUNE_ITEM>>.REMOVE
     ENDIF
     return 1
    ENDIF
@@ -369,7 +369,7 @@ if (!<IsChar>)
 	return 1
 endif
 if (<karma> > 1000)	// There's no much information on what is considered 'good', so we use Karma at base.
-	argn2 *=<argn2>/4	// There's no information about damage bonuses, so +25% damage for 'good' characters.
+	argn2 += <eval <argn2>/4>	// There's no information about damage bonuses, so +25% damage for 'good' characters.
 endif
 
 [SPELL 116]
@@ -396,7 +396,7 @@ ON=@Select
      SYSMESSAGE <DEFMSG.spell_try_nomana>
     ELSE
      MANA -= <SERV.SPELL.s_wraith_form.MANAUSE>
-     FINDID.<SERV.SPELL.s_wraith_form.RUNE_ITEM>.REMOVE
+     FINDID.<HVAL <SERV.SPELL.s_wraith_form.RUNE_ITEM>>.REMOVE
     ENDIF
     return 1
    ENDIF
