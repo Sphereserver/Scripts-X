@@ -1017,7 +1017,7 @@ ON=@NPCAcceptItem
 				SAY I accept.
 				SAY I will take it, then.
 			ENDDO
-		ELSE
+		ELIF ( <SRC.FAME.ANONYMOUS> )
 			DORAND 5
 				SAY Tis very generous of thee.
 				SAY Tis generous of thee.

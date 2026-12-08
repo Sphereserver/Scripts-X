@@ -85,7 +85,7 @@ ENDIF
 RETURN 0
 
 [FUNCTION ISEMPTYLINK]
-IF !(<LINK>) || (<LINK> == <DEF.link_invalid>) || (<LINK> <= 0) || (STRMATCH('0','<LINK>)) || (STRMATCH('','<LINK>')) || (<ISEMPTY <LINK>>) || (<LINK.ISVALID>)
+IF !(<LINK.ISVALID>)
 	RETURN 1
 ENDIF
 RETURN 0

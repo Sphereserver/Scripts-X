@@ -83,15 +83,16 @@ Wounding		|	Harm
 
 
 [function f_magic_preaos_getlevel]
-if <morey> < <def.attr_magic_level_1>
+// Branches are checked in order, so each one already knows MOREY is not below the previous level
+if (<morey> < <def.attr_magic_level_1>)
 	return 0
-elif ((<morey> >= <def.attr_magic_level_1>) && <morey> < <def.attr_magic_level_2>))
+elif (<morey> < <def.attr_magic_level_2>)
 	return 1
-elif ((<morey> >= <def.attr_magic_level_2>) && <morey> < <def.attr_magic_level_3>))
+elif (<morey> < <def.attr_magic_level_3>)
 	return 2
-elif ((<morey> >= <def.attr_magic_level_3>) && <morey> < <def.attr_magic_level_4>))
+elif (<morey> < <def.attr_magic_level_4>)
 	return 3
-elif ((<morey> >= <def.attr_magic_level_4>) && <morey> < <def.attr_magic_level_5>))
+elif (<morey> < <def.attr_magic_level_5>)
 	return 4
 endif
 return 5

@@ -412,7 +412,7 @@ CATEGORY=Civilized
 SUBSECTION=Fighters
 DESCRIPTION=Fighter (human male)
 ON=@Create
-   DORAND 4
+   DORAND 5
       TITLE=sword fighter
       TITLE=shield fighter
       TITLE=fighter

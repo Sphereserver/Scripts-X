@@ -2307,7 +2307,7 @@ ON=@GetHit
             IF (<REF11.HITS> > <REF11.MAXHITS>)
                REF11.HITS=<REF11.MAXHITS>
             ENDIF
-            SRC.SYSMESSAGE @color_text,,1 The evil aura of the succubus drains life from you
+            SYSMESSAGE @color_text,,1 The evil aura of the succubus drains life from you
          ENDIF
       ENDFOR
    ENDIF
