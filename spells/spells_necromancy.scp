@@ -229,8 +229,9 @@ ON=@Effect
 if (<IsItem>)
 	return 1
 endif
+// Each target runs its own @Effect, so the base damage is computed here for the area targets too
+local.damage=<eval <r36,40> + ((300 + (<src.SpiritSpeak> * 9)) / 1000)>
 if (<src.act>==<uid>)
-	local.damage=<eval <r36,40> + ((300 + (<src.SpiritSpeak> * 9)) / 1000)>
 	damage=<dlocal.damage>,<src>,dam_magic,0,0,0,100,0	// Poison damage
 	if (<src.Poisoning> > 600)	// Necromancers having more than 60.0 skill points in Poisoning skill have a 3% to 9% chance (scales with poison skill) to poison their target.
 		local.chances = <eval 3 + <muldiv <src.poisoning>/10,3,60>>	// with 60 points you have a base of 3% to poison target, each 10 points until 120 represents another 1% chance
