@@ -55,7 +55,7 @@ DUPEITEM=014ed
 DEFNAME=i_tattered_wall_map
 NAME=tattered wall map
 FLIP=1
-RESOURCES=50 i_map_blank, 1 i_unabridged_atlas_eodon, 10 i_ttm_l1, 5 i_ttm_l3, 3 i_ttm_l4, 1 i_ttm_l5 
+RESOURCES=50 i_map_blank, 1 i_unabridged_atlas_eodon, 10 i_ttm_l1, 5 i_ttm_l3, 3 i_ttm_l4, 1 i_ttm_l5
 SKILLMAKE=Cartography 90.0, t_cartography
 CATEGORY=Items by Professions
 SUBSECTION=Cartographer
@@ -73,7 +73,7 @@ NAME=wall map of eodon
 TYPE=t_sign_gump
 TDATA2=0c34f
 FLIP=1
-RESOURCES=50 i_map_blank, 1 i_unabridged_atlas_eodon, 10 i_ttm_l1, 5 i_ttm_l3, 3 i_ttm_l4, 1 i_ttm_l5 
+RESOURCES=50 i_map_blank, 1 i_unabridged_atlas_eodon, 10 i_ttm_l1, 5 i_ttm_l3, 3 i_ttm_l4, 1 i_ttm_l5
 SKILLMAKE=Cartography 65.0, t_cartography
 CATEGORY=Items by Professions
 SUBSECTION=Cartographer
@@ -163,19 +163,19 @@ DESCRIPTION=Cartography Table (South)(Off)
 ON=@ContextMenuRequest
    SRC.AddContextEntry 101,1155742	//Toggle: On/Off
 ON=@ContextMenuSelect
-   IF (<ARGN>==101)
-      IF (<DISPID>==i_cartography_table)
+   IF (<ARGN> == 101)
+      IF (<DISPID> == i_cartography_table)
          DISPID=0a833
          // SOUND=
          MESSAGE @,,2 1157075 // *You switch on the apparatus*
-      ELIF (<DISPID>==0a848)
+      ELIF (<DISPID> == 0a848)
          DISPID=0a83d
          // SOUND=
          MESSAGE @,,2 1157075 // *You switch on the apparatus*
-      ELIF (<DISPID>==0a833)
+      ELIF (<DISPID> == 0a833)
          DISPID=0a847
          MESSAGE @,,2 1157074 // *You switch off the apparatus*
-      ELIF (<DISPID>==0a83d)
+      ELIF (<DISPID> == 0a83d)
          DISPID=0a848
          MESSAGE @,,2 1157074 // *You switch off the apparatus*
       ENDIF

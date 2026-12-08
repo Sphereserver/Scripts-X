@@ -292,7 +292,7 @@ ON=@Click
    SRC.SYSMESSAGE Double click to paint your skin to a random color.
    RETURN 1
 ON=@DClick
-   IF (<SRC.RESTEST 1 i_bodypaint>) && (<SRC.COLOR>==<SRC.OSKIN>)
+   IF (<SRC.RESTEST 1 i_bodypaint>) && (<SRC.COLOR> == <SRC.OSKIN>)
       //pull up color picker here... or make random with colors_all
       //SRC.OSKIN=<COLOR> uncomment this to make change permenant
       SRC.COLOR=colors_all
@@ -300,7 +300,7 @@ ON=@DClick
       NEW.EQUIP
       REMOVE
       RETURN 1
-   ELSEIF (<SRC.COLOR>!=<SRC.OSKIN>)
+   ELSEIF (<SRC.COLOR> != <SRC.OSKIN>)
       SRC.SYSMESSAGE You are already covered with paint.
       RETURN 1
    ELSE
@@ -351,7 +351,7 @@ else
 	timer=180
 endif
 
-[itemdef i_solen_hive_teleporter]    //used for traversing the solen hives 
+[itemdef i_solen_hive_teleporter]    //used for traversing the solen hives
 id=01772
 name=Solen Hive Hole
 type=t_sign_gump

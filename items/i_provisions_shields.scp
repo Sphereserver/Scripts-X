@@ -178,7 +178,7 @@ ON=@Create
    HITPOINTS={128 154}
    RESPHYSICAL=1
 //ON=@EquipTest
-//   IF (<SRC.ISGM>) || (<SRC.MEMORYFINDTYPE.memory_guild.link.align>==2)
+//   IF (<SRC.ISGM>) || (<SRC.MEMORYFINDTYPE.memory_guild.link.align> == 2)
 //      RETURN 0
 //   ENDIF
 //   SRC.SOUND=snd_spell_lightning
@@ -186,7 +186,7 @@ ON=@Create
 //   SRC.DAMAGE=<src.hits>/2 <DEF.dam_physical>
 //   RETURN 1
 //ON=@Damage
-//   IF (<CONT.MEMORYFINDTYPE.memory_guild.link.align>==2)
+//   IF (<CONT.MEMORYFINDTYPE.memory_guild.link.align> == 2)
 //      RETURN 0
 //   ELSE
 //   CONT.SOUND=snd_spell_lightning
@@ -215,7 +215,7 @@ ON=@Create
    HITPOINTS={128 154}
    RESPHYSICAL=1
 //ON=@EquipTest
-//   IF (<src.isgm>) || (<src.memoryfindtype.memory_guild.link.align>==1)
+//   IF (<src.isgm>) || (<src.memoryfindtype.memory_guild.link.align> == 1)
 //      RETURN 0
 //   ENDIF
 //   SRC.SOUND=snd_SPELL_LIGHTNING
@@ -223,7 +223,7 @@ ON=@Create
 //   SRC.DAMAGE=<src.hits>/2 <DEF.dam_physical>
 //   RETURN 1
 //ON=@DAMAGE
-//   IF (<CONT.MEMORYFINDTYPE.MEMORY_GUILD.LINK.ALIGN>==1)
+//   IF (<CONT.MEMORYFINDTYPE.MEMORY_GUILD.LINK.ALIGN> == 1)
 //      RETURN 0
 //   ELSE
 //   CONT.SOUND=snd_spell_lightning

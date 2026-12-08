@@ -169,7 +169,7 @@ ref1=<args>
 for 1 <ref1.dtag0.telepads>
 args=<def.tpad<strsub 1 0 <ref1.baseid>>_<dlocal._for>>
 ref2=<ref1.comp.<argv[0]>>
-if <ref2.type>==t_telepad
+if <ref2.type> == t_telepad
     ref2.type=t_hs_telepad
     ref2.morex=<eval <ref1.p.x>+<argv[1]>>
     ref2.morey=<eval <ref1.p.y>+<argv[2]>>
@@ -190,7 +190,7 @@ endfor
 
 [FUNCTION f_hs_telepad]
 ref1=<args>
-if <ref1>==<src.ctag.telepad> && (<ref1.p.x>==<src.p.x> && <ref1.p.y>==<src.p.y> && <ref1.p.z>==<src.p.z>)
+if <ref1> == <src.ctag.telepad> && (<ref1.p.x> == <src.p.x> && <ref1.p.y> == <src.p.y> && <ref1.p.z> == <src.p.z>)
     src.go <ref1.morep>
     if !<src.isevent.e_house_player_events>
         src.events +e_house_player_events

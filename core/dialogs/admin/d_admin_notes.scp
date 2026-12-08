@@ -217,7 +217,7 @@ Src.Dialog d_SphereAdmin_PlayerNotes <Eval 1+((<Account.Tag0.NumNotes>-1)/4)>
 Local.Note=<ArgV[0]>
 Local.OldObj=<Obj>
 Obj=<CTag.noteFor>
-If (<Local.Note>==<Obj.Account.Tag.NumNotes>)
+If (<Local.Note> == <Obj.Account.Tag.NumNotes>)
    TrySrv Obj.Account.Tag.Note_<Eval <Local.Note>>
    TrySrv Obj.Account.Tag.Note_<Eval <Local.Note>>_By
    TrySrv Obj.Account.Tag.Note_<Eval <Local.Note>>_Time

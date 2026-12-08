@@ -12,7 +12,7 @@ RETURN 1
 [TYPEDEF ei_equipitem_tooltip]
 // Add this type to EventsItem sphere.ini setting if you want to override the default tooltip generation.
 ON=@ClientToolTip
-//IF ((<DISPID>!=<BASEID>) || (<DISPIDDEC>>16381))
+//IF ((<DISPID> != <BASEID>) || (<DISPIDDEC>>16381))
 //   ADDCLILOC 1042971,<NAME>
 //ELSE
 //   ADDCLILOC <EVAL 1020000+<DISPIDDEC>>
@@ -21,7 +21,7 @@ ADDCLILOC 1042971,<NAME>
 IF !(<ATTR> & <def.attr_identified>)
 	ADDCLILOC 1041522,<def.BFONT_RED>,#1038000,<def.BFONT_WHITE>
 ENDIF
-IF (<TYPE>==<resdef.t_wand>)
+IF (<TYPE> == <resdef.t_wand>)
 	IF (<MOREX> > 0) && (<MOREX> <= 64)
 		LOCAL.SpellCliloc=<EVAL 3002010+<MOREX>>
 		ADDCLILOC <dLOCAL.SpellCliloc>,<dMORE2>
@@ -94,15 +94,15 @@ IF (<HasComponentProps <DEF.CompProps_ItemWeapon>>)
 			ADDCLILOC <EVAL 1044059 + <dTAG.OVERRIDE_SKILL>>
 		ENDIF
 	ELSE
-		IF (<SKILL>==42)//Swordsmanship
+		IF (<SKILL> == 42)//Swordsmanship
 			ADDCLILOC 1061172 // skill required: swordsmanship
-		ELIF (<SKILL>==41)//Macefighting
+		ELIF (<SKILL> == 41)//Macefighting
 			ADDCLILOC 1061173 // skill required: mace fighting
-		ELIF (<SKILL>==42)//Fencing
+		ELIF (<SKILL> == 42)//Fencing
 			ADDCLILOC 1061174 // skill required: fencing
-		ELIF (<SKILL>==31)//Archery
+		ELIF (<SKILL> == 31)//Archery
 			ADDCLILOC 1061175 // skill required: archery
-		ELIF (<SKILL>==57)//Throwing
+		ELIF (<SKILL> == 57)//Throwing
 			ADDCLILOC 1112075 // skill required: throwing
 		ENDIF
 	ENDIF
@@ -167,7 +167,7 @@ ELSE
 	ADDCLILOC 1060658,<DEFMSG.tooltip_tag_armor>,<AR>
 ENDIF
 
-IF (<DEFNAME>==<resdef.i_belt_ninja_leather>)
+IF (<DEFNAME> == <resdef.i_belt_ninja_leather>)
 	ADDCLILOC 1060584,<dTAG0.ShurikenCount>
 ENDIF
 

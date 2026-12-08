@@ -12,14 +12,14 @@ VERSION=X1
 // arcane items has a charge.  An Arcane Gem can also be used to recharge
 // items that are already arcane.
 ON=@DClick
-   IF (<SRC.TARG.TOPOBJ.UID>!=<SRC.UID>)
+   IF (<SRC.TARG.TOPOBJ.UID> != <SRC.UID>)
       SRC.SYSMESSAGE @021 The arcane gem must be in your posession to use.
    ELSE
       TARGET Select the item you wish to enchant.
    ENDIF
    RETURN 1
 ON=@TargOn_Item
-   IF (<SRC.TARG.TOPOBJ.UID>!=<SRC.UID>)
+   IF (<SRC.TARG.TOPOBJ.UID> != <SRC.UID>)
       SRC.SYSMESSAGE @021 The clothing you wish to enchant must be in your backpack.
       RETURN 1
    ENDIF
@@ -42,16 +42,16 @@ ON=@TargOn_Item
       RETURN 1
    ENDIF
 
-   IF (<SRC.TARG.DEFNAME>==i_robe)
+   IF (<SRC.TARG.DEFNAME> == i_robe)
       SRC.TARG.ID=i_robe_arcane
       LOCAL.ConversionSuccess=1
-   ELSEIF (<SRC.TARG.DEFNAME>==i_cape)
+   ELSEIF (<SRC.TARG.DEFNAME> == i_cape)
       SRC.TARG.ID=i_cape_arcane
       LOCAL.ConversionSuccess=1
-   ELSEIF (<SRC.TARG.DEFNAME>==i_boots_thigh)
+   ELSEIF (<SRC.TARG.DEFNAME> == i_boots_thigh)
       SRC.TARG.ID=i_boots_thigh_arcane
       LOCAL.ConversionSuccess=1
-   ELSEIF (<SRC.TARG.ID>==i_leather_gloves)
+   ELSEIF (<SRC.TARG.ID> == i_leather_gloves)
       SRC.TARG.ID=i_leather_gloves_arcane
       LOCAL.ConversionSuccess=1
    ELSE

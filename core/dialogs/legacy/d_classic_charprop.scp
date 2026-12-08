@@ -183,39 +183,39 @@ ON=17
 ON=18
 	IF ((<ACTION> >= SKILL_ANATOMY) && (<ACTION> <= SKILL_THROWING))	//1~57
 	 SRC.MESSAGE @50 <DEFMSG.skillact_using> skill <SERV.SKILL.<EVAL <ACTION> & 0ff>.KEY>
-	ELIF (<ACTION>==064)	//100
+	ELIF (<ACTION> == 064)	//100
 	 SRC.MESSAGE @50 <DEFMSG.skillact_following>
-	ELIF (<ACTION>==065)	//101
+	ELIF (<ACTION> == 065)	//101
 	 SRC.MESSAGE @50 <DEFMSG.skillact_staying>
-	ELIF (<ACTION>==066)	//102
+	ELIF (<ACTION> == 066)	//102
 	 SRC.MESSAGE @50 <DEFMSG.skillact_goingto>
-	ELIF (<ACTION>==067)	//103
+	ELIF (<ACTION> == 067)	//103
 	 SRC.MESSAGE @50 <DEFMSG.skillact_wandering>
-	ELIF (<ACTION>==068)	//104
+	ELIF (<ACTION> == 068)	//104
 	 SRC.MESSAGE @50 <DEFMSG.skillact_looking>
-	ELIF (<ACTION>==069)	//105
+	ELIF (<ACTION> == 069)	//105
 	 SRC.MESSAGE @50 <DEFMSG.skillact_fleeing>
-	ELIF (<ACTION>==06a)	//106
+	ELIF (<ACTION> == 06a)	//106
 	 SRC.MESSAGE @50 <DEFMSG.skillact_talking>
-	ELIF (<ACTION>==06b)	//107
+	ELIF (<ACTION> == 06b)	//107
 	 SRC.MESSAGE @50 <DEFMSG.skillact_talkfollow>
-	ELIF (<ACTION>==06c)	//108
+	ELIF (<ACTION> == 06c)	//108
 	 SRC.MESSAGE @50 <DEFMSG.skillact_guarding>
-	ELIF (<ACTION>==06d)	//109
+	ELIF (<ACTION> == 06d)	//109
 	 SRC.MESSAGE @50 <DEFMSG.skillact_goinghome>
-	ELIF (<ACTION>==06e)	//110
+	ELIF (<ACTION> == 06e)	//110
 	 SRC.MESSAGE @50 <DEFMSG.skillact_breathing>
-	ELIF (<ACTION>==06f)	//111
+	ELIF (<ACTION> == 06f)	//111
 	 SRC.MESSAGE @50 <DEFMSG.skillact_ridden>
-	ELIF (<ACTION>==070)	//112
+	ELIF (<ACTION> == 070)	//112
 	 SRC.MESSAGE @50 <DEFMSG.skillact_throwing>
-	ELIF (<ACTION>==071)	//113
+	ELIF (<ACTION> == 071)	//113
 	 SRC.MESSAGE @50 <DEFMSG.skillact_training>
-	ELIF (<ACTION>==072)	//114
+	ELIF (<ACTION> == 072)	//114
 	 SRC.MESSAGE @50 <DEFMSG.skillact_napping>
-	ELIF (<ACTION>==073)	//115
+	ELIF (<ACTION> == 073)	//115
 	 SRC.MESSAGE @50 <DEFMSG.skillact_searchingfood>
-	ELIF (<ACTION>==074)	//116
+	ELIF (<ACTION> == 074)	//116
 	 SRC.MESSAGE @50 <DEFMSG.skillact_runningto>
 	ELSE
 	 SRC.MESSAGE @50 <DEFMSG.skillact_idling>
@@ -896,4 +896,3 @@ ON=51
 	TRYP 4 INPDLG=ALLSKILLS 5
 
 [EOF]
-	

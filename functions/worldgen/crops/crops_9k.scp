@@ -1,6 +1,6 @@
 [function f_worldgen_create_crops9k]
 foritems 9999
-  if (<type>==t_crops)
+  if (<type> == t_crops)
     remove
   endif
 endfor
@@ -36929,7 +36929,7 @@ new.attr=010
 new.type=t_crops
 new.p=3751,2715,41
 foritems 9999
-  if (<type>==t_crops)
+  if (<type> == t_crops)
     timer={16000 17000}
   endif
 endfor

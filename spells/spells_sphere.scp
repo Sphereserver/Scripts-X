@@ -33,7 +33,6 @@ MANAUSE=4
 SKILLREQ=MAGERY 1.0
 INTERRUPT=100.0,100.0
 
-
 [SPELL 1000]
 DEFNAME=s_summon_undead
 NAME=Summon Undead
@@ -67,7 +66,7 @@ EFFECT=0
 LAYER=layer_spell_summon
 DURATION=2*60.0,3*60.0
 MANAUSE=15
-// NOTE: This spell, in past testings, when used on a player corpse, would cause the loss of all players effects upon decay. I suggest code that when used on a player corpse and the player is in the area that it ressurects the player, retains the items, but leaves him controlled by the caster for the duration of the spell, like a pet  :)
+// NOTE: This spell, in past testings, when used on a player corpse, would cause the loss of all players effects upon decay. I suggest code that when used on a player corpse and the player is in the area that it ressurects the player, retains the items, but leaves him controlled by the caster for the duration of the spell, like a pet.
 SKILLREQ=MAGERY 30.0, NECROMANCY 40.0
 INTERRUPT=100.0,100.0
 
@@ -90,7 +89,7 @@ SKILLREQ=MAGERY 30.0, NECROMANCY 40.0
 INTERRUPT=100.0,100.0
 
 [SPELL 1003]
-//Adds a light halo around the character
+// Adds a light halo around the character.
 DEFNAME=s_light
 NAME=Light
 SOUND=snd_SPELL_LIGHT
@@ -270,8 +269,7 @@ SKILLREQ=MAGERY 100.0
 DURATION=2*60.0,4*60.0
 
 [SPELL 1022]
-// Enchant a weapon or armor. Effect of all enchanted weapons / armors is tied to `EFFECT` here! If you want raw value
-// of <morey> as bonus, use `EFFECT=0,1000`.
+// Enchant a weapon or armor. Effect of all enchanted weapons / armors is tied to `EFFECT` here! If you want raw value of <morey> as bonus, use `EFFECT=0,1000`.
 DEFNAME=s_Enchant
 NAME=Enchantment
 FLAGS=SPELLFLAG_TARG_OBJ | SPELLFLAG_FX_TARG | SPELLFLAG_GOOD | SPELLFLAG_PLAYERONLY
@@ -281,21 +279,20 @@ SKILLREQ=MAGERY 200.0
 EFFECT=1,9
 
 [SPELL 1023]
-//
 DEFNAME=s_Forget
 NAME=Forget
 FLAGS=SPELLFLAG_HARM| SPELLFLAG_PLAYERONLY
 RUNE_ITEM=i_RUNE_ALCHEM_3
 
 [SPELL 1024]
-//This Alchool effect is never used, only S_Liquor is actually used by Sphere.
+// This Alcohol effect is never used, only S_Liquor is actually used by Sphere.
 DEFNAME=s_Ale
 NAME=Ale Spell
 FLAGS=SPELLFLAG_HARM|SPELLFLAG_TICK
 RUNE_ITEM=I_BOTTLE_LIQUOR_4
 
 [SPELL 1025]
-//This Alchool effect is never used, only S_Liquor is actually used by Sphere.
+// This Alcohol effect is never used, only S_Liquor is actually used by Sphere.
 DEFNAME=s_Wine
 NAME=Wine Spell
 FLAGS=SPELLFLAG_HARM|SPELLFLAG_TICK

@@ -136,7 +136,7 @@ ON=@TargOn_Item
    IF (<SRC.ACTION> != -1 )
       SRC.SYSMESSAGE You can't use this yet!
       RETURN 1
-   ELIF (<src.targ.baseid>==i_bottle_empty)
+   ELIF (<src.targ.baseid> == i_bottle_empty)
       IF (0 >= <MOREX>)
          SRC.SYSMESSAGE You can't use this on a empty keg!
          RETURN 1
@@ -153,7 +153,7 @@ ON=@TargOn_Item
       NEW.TIMER=-1
       NEW.BOUNCE
       MOREX -= 1
-      IF (<MOREX>==0)
+      IF (<MOREX> == 0)
          NAME=     //set original name
          MORE1=0   //clear potion id
          MORE2=0   //clear makeskillvalue
@@ -165,15 +165,15 @@ ON=@TargOn_Item
    ELIF (<SRC.TARG.TYPE> != t_potion)
       SRC.SYSMESSAGE Thats not a potion!
       RETURN 1
-   ELIF (<MORE1>) && (<SRC.TARG.BASEID>!=<MORE1>)
+   ELIF (<MORE1>) && (<SRC.TARG.BASEID> != <MORE1>)
       SRC.SYSMESSAGE You cannot mix potion types!
       RETURN 1
    ELIF (<MOREX> > 99) //max 100 potion
       SRC.SYSMESSAGE The keg is full!
       RETURN 1
-   ELIF (<MOREX>==0)
+   ELIF (<MOREX> == 0)
       MORE1=<SRC.TARG.BASEID> // store potion baseid i_potion_xxx
-   ELIF (<MORE1>!=<SRC.TARG.BASEID>)
+   ELIF (<MORE1> != <SRC.TARG.BASEID>)
       SRC.SYSMESSAGE You can't fill up the keg with this potions!
       RETURN 1
    ENDIF

@@ -7,9 +7,9 @@ VERSION=X1
 [dialog d_Guild_Master_Warfare_DeclareWar]
 5,25
 local.tosearch=<args>
-If (<type>!=t_stone_guild)
+If (<type> != t_stone_guild)
   return 1
-elif (<masteruid>!=<src.uid>)&&(!<src.isgm>)
+elif (<masteruid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
 
@@ -56,7 +56,7 @@ For num 0 <eval <local.guildlist_count>-1>
   If (<local.currentguilduid> <= 0)
     dhtmlgump 55 <eval (35 + ((<local.num> % 11) * 30))> 300 35 0 0 (unnamed)
   else
-    dhtmlgump 55 <eval (35 + ((<local.num> % 11) * 30))> 300 35 0 0 <uid.<local.currentguilduid>.Name> <qval (strlen(<uid.<local.currentguilduid>.abbrev>))&&(<DEF0.GUILDCONFIG_GUILDLIST_SHOWABBREV>) ? [<uid.<local.currentguilduid>.abbrev>]:>
+    dhtmlgump 55 <eval (35 + ((<local.num> % 11) * 30))> 300 35 0 0 <uid.<local.currentguilduid>.Name> <qval (strlen(<uid.<local.currentguilduid>.abbrev>)) && (<DEF0.GUILDCONFIG_GUILDLIST_SHOWABBREV>) ? [<uid.<local.currentguilduid>.abbrev>]:>
   endif
 
 endfor
@@ -72,20 +72,20 @@ ON=0 1
 
   local.war_guildlist=<src.ctag.dialog_guildmasterwarfaredclarewar_guildlist>
   src.ctag.dialog_guildmasterwarfaredclarewar_guildlist=
-  
-  If (<masteruid>!=<src.uid>)&&(!<src.isgm>)
+
+  If (<masteruid> != <src.uid>) && (!<src.isgm>)
     return 1
   endif
-  
-  If (<argn1>==0)
+
+  If (<argn1> == 0)
     sdialog d_Guild_Master_Warfare,0
-  elif (<argn1>==1)
+  elif (<argn1> == 1)
     CALL f_guildsys_listsplit <local.war_guildlist>
-  
+
     If (!<local.guildlist_count>)
       return 1
     endif
-    
+
     local.num=<ARGCHKID>-10
     If ((<local.num> < 0) || (<local.num> > <local.guildlist_count>))
       return 1
@@ -96,8 +96,8 @@ ON=0 1
     If (!<local.selectedguild>)
       return 1
     endif
-    
-    If (<uid.<local.selectedguild>.type>!=T_STONE_GUILD)
+
+    If (<uid.<local.selectedguild>.type> != T_STONE_GUILD)
       return 1
     endif
 

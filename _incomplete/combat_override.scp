@@ -14,16 +14,16 @@ src.f_combat_gethit=<local.dam>,<argn2>
 if (<src.IsItem>)						// This should not happen, but I cannot hit items.
 	return -1
 endif
-if !(<src> || <src>==<uid> )			// I cannot hit the 'air' or myself.
+if !(<src> || <src> == <uid> )			// I cannot hit the 'air' or myself.
 	return -1
 endif
 // I cannot damage if I'm dead, stoned, freezed or sleeping, same if the target is dead, invul o stoned or has less than 1 hit point (this last should not happen ... just a safecheck).
 serv.log combat_hit <name>
-if ( (<flags>&statf_dead) || (<flags>&statf_stone) || (<flags>&statf_freeze) || (<flags>&statf_sleeping) || (<src.flags>&statf_dead) || (<src.flags>&statf_invul) || (<src.flags>&statf_stone ) || <src.hits> < 1  ) 
+if ( (<flags>&statf_dead) || (<flags>&statf_stone) || (<flags>&statf_freeze) || (<flags>&statf_sleeping) || (<src.flags>&statf_dead) || (<src.flags>&statf_invul) || (<src.flags>&statf_stone ) || <src.hits> < 1  )
 	return -1
 endif
 if (<region.safe> || <src.region.safe>)								// I cannot hit if my region is safe or the target is on a safe region...
-	return -1 
+	return -1
 endif
 if (<region.nopvp> || <src.region.nopvp>)							// ... same for nopvp regions.
 	if ((<memoryfindtype.memory_ipet.link.isplayer> || <isplayer>) && (<src.memoryfindtype.memory_ipet.link.isplayer> || <src.isplayer>) )
@@ -32,20 +32,20 @@ if (<region.nopvp> || <src.region.nopvp>)							// ... same for nopvp regions.
 endif
 local.dist=<src.distance>											// Storing the distance between me and my target.
 if (<local.dist>> 31)												// if Distance > Radar view distance.
-	if (<serv.CombatFlags>&0200 || <Swing>!=SWING_SWINGING)			// 0200 = COMBAT_STAYINRANGE.
+	if (<serv.CombatFlags>&0200 || <Swing> != SWING_SWINGING)			// 0200 = COMBAT_STAYINRANGE.
 		return -1													// If Combat_StayInRange is not set and our swing state != preparing. Stop.
 	endif
 endif
 if (!<serv.CombatFlags>&040 && <region.flags>&region_flag_ship)		// 040 = AllowHitFromShip. If not Combat_AllowHitFromShip and my region is a ship.
-	if (<region.uid>!=<src.region.uid>)								// and target's region is not mine ( hence i'm hitting outside the ship)...
+	if (<region.uid> != <src.region.uid>)								// and target's region is not mine ( hence i'm hitting outside the ship)...
 		sysmessage <defmsg.COMBAT_OUTSIDESHIP>						// Stop.
 		return -1
 	endif
 endif
 if (<CanSee <src>>)													// If I can see my target.
 																	// And my target is being ridden (should not happen) or ! CanSeeLos (Ignoring windows if i'm shooting).
-	if ( (<src.brain> && <src.flags>&statf_ridden) || !<CanSeeLosFlag <src>,<qval ( <Action>==archery || <action>==throwing )? LOS_NB_WINDOWS : 0>>)
-		if ( !<serv.CombatFlags>&0200 || <Swing>!=SWING_SWINGING)	// I'm going to stop (unless i'm preparing to hit and Combat_StayInRange is not set).
+	if ( (<src.brain> && <src.flags>&statf_ridden) || !<CanSeeLosFlag <src>,<qval ( <Action> == archery || <action> == throwing )? LOS_NB_WINDOWS : 0>>)
+		if ( !<serv.CombatFlags>&0200 || <Swing> != SWING_SWINGING)	// I'm going to stop (unless i'm preparing to hit and Combat_StayInRange is not set).
 			argn1 SWING_READY
 			return 1
 		endif
@@ -53,21 +53,21 @@ if (<CanSee <src>>)													// If I can see my target.
 		return 1
 	endif
 else
-	if ( !<serv.CombatFlags>&0200 || <Swing>!=SWING_SWINGING)		// same here but without LOS check.
+	if ( !<serv.CombatFlags>&0200 || <Swing> != SWING_SWINGING)		// same here but without LOS check.
 		argn1 SWING_READY
 		return 1
 	endif
 	argn1 SWING_EQUIPPING
 	return 1
 endif
-if ( (<brain>==brain_guard) && (<src.flags>&statf_conjured) )				// I'm a Guard, don't waste my time with stupid summons!!!
+if ( (<brain> == brain_guard) && (<src.flags>&statf_conjured) )				// I'm a Guard, don't waste my time with stupid summons!!!
 	src.remove
 	argn1 SWING_EQUIPPING
 	return 1
 endif
 if ( (<serv.CombatFlags>&02) && <isplayer>)							// 02 = COMBAT_FACECOMBAT. If I must face in combat and I'm a player (so NPCS doesn't have to face).
 	local.dir=<dir <src>>
-	if ( <local.dir> != <dir> && <local.dir> != (<dir>-1) && <local.dir> !=(<dir>+1) )	// Check if I'm looking to the target or dir = dir +1 || dir -1 ( Vision angle ).
+	if ( <local.dir> != <dir> && <local.dir> != (<dir>-1) && <local.dir> != (<dir>+1) )	// Check if I'm looking to the target or dir = dir +1 || dir -1 ( Vision angle ).
 		argn1 SWING_READY
 		return 1
 	endif
@@ -76,12 +76,12 @@ argn2=dam_physical													// Creating argn2: dam_flags
 if (<weapon>)
 	if (<weapon.tag0.override.damagetype>)							// IF my weapon has special dmg flags ...
 		argn2 = <weapon.tag.override.damagetype>					// I use them.
-	elseif ( <weapon.type>==t_weapon_sword || <weapon.type>==t_weapon_axe || <weapon.type>==t_weapon_throwing )
+	elseif ( <weapon.type> == t_weapon_sword || <weapon.type> == t_weapon_axe || <weapon.type> == t_weapon_throwing )
 		argn2 |=dam_slash											// Setting flag for these weapons
-	elseif ( <weapon.type>==t_weapon_fence || <weapon.type>==t_weapon_bow || <weapon.type>==t_weapon_xbow )
+	elseif ( <weapon.type> == t_weapon_fence || <weapon.type> == t_weapon_bow || <weapon.type> == t_weapon_xbow )
 		argn2 |=dam_pierce											// Same here
 	endif
-	
+
 	if (<IsSkillRanged <action>>)									// If my action is a ranged one ( Archery or Throwing ).
 		local.mindist=<qval <weapon.rangel> ? <weapon.rangel> : -1 >	// Storing the min possible distance.
 		local.maxdist=<qval <weapon.rangeh> ? <weapon.rangeh> : -1 >	// Storing the max possible distance.
@@ -91,25 +91,25 @@ if (<weapon>)
 		if (<local.maxdist> < 1 )										// Same for max distance.
 			local.maxdist = <serv.ArcheryMaxDist>
 		endif
-		
+
 		if ( <local.dist> > <local.maxdist )							// If my target is far than my weapon's max distance...
-					
-			if ( !<serv.CombatFlags>&0200 || <Swing>!=SWING_SWINGING)	// and I'm not preparing to hit or not Combat_StayInRange
+
+			if ( !<serv.CombatFlags>&0200 || <Swing> != SWING_SWINGING)	// and I'm not preparing to hit or not Combat_StayInRange
 				argn1 SWING_READY
 				return 1
 			endif
 			argn1 SWING_EQUIPPING
 			return 1
 		endif
-		
+
 		if (<flags>&statf_hasshield)									// This should never happen, just a safecheck.
 			sysmessage=<defmsg.ITEMUSE_BOW_SHIELD>
 			action=0
 			argn1 -1
 			return 1
 		endif
-		
-		if ( <local.dist> < <local.mindist> )				
+
+		if ( <local.dist> < <local.mindist> )
 			sysmessage=<defmsg.COMBAT_ARCH_TOOCLOSE>					// I am so close to shoot a hit, stop.
 			anim=9
 			argn1 SWING_EQUIPPING
@@ -132,7 +132,7 @@ if (<weapon>)
 					return -1
 				// else															// Uncommenting these 2 lines will make npcs stop using ranged skills if they don't have ammo.
 					// return -1
-				endif			
+				endif
 			endif
 		endif
 		if ( <argn1> == SWING_READY )
@@ -153,7 +153,7 @@ if (<weapon>)
 				return -1
 			endif
 			local.time = <argn1>
-			
+
 			argn1 = SWING_SWINGING
 			tag.fight_moved=0
 			if (<serv.CombatFlags>&04)	//Combat_PreHit
@@ -166,7 +166,7 @@ if (<weapon>)
 			endif
 			return 1
 		endif
-		
+
 		//BEGIN HIT
 		local.color=<qval <weapon.ammoanimhue> ? <weapon.ammoanimhue> : <ref200.color> >	// I use color stored in weapon, if any, or the ammo one.
 		local.anim=<qval <weapon.ammoanim> ? <weapon.ammoanim> : <weapon.tdata4> >			// I use the animation of weapon.AmmoAnim or the default in TDATA4.
@@ -183,7 +183,7 @@ if (<weapon>)
 		argn1 SWING_EQUIPPING
 		return 0
 	else	// Not ranged skill
-		if ( <serv.CombatFlags>&04 && <Swing>==SWING_READY )
+		if ( <serv.CombatFlags>&04 && <Swing> == SWING_READY )
 			local.diff = <tag0.lasthit> - <serv.time>
 			if (<local.diff> > 0)
 				local.diff = <qval <local.diff> > 50 ? 50 : <local.diff> >
@@ -195,7 +195,7 @@ if (<weapon>)
 		local.mindist = <weapon.rangel>
 		local.maxdist = <max <range>,<weapon.rangeh>>
 		if ( <local.dist> < <local.mindist> || <local.dist> > <local.maxdist> )
-			if ( !<serv.CombatFlags>&0200 || <swing>!=SWING_SWINGING )
+			if ( !<serv.CombatFlags>&0200 || <swing> != SWING_SWINGING )
 				argn1 SWING_READY
 				return 1
 			endif
@@ -216,11 +216,11 @@ if (<weapon>)
 			local.time = <GetWeaponSwingTimer>
 			argn1=<local.time>
 			FullTrigger @HitTry	// I force the trigger and using call will make sure that code is stopped if there's a return  in the trigger.
-			if (<local.return>==1)
+			if (<local.return> == 1)
 				return -1
 			endif
 			local.time = <argn1>
-			
+
 			swing = SWING_SWINGING
 			tag.fight_moved=0
 			if (<serv.CombatFlags>&04)	//Combat_PreHit
@@ -250,13 +250,13 @@ if (<weapon>)
 		local.sound_miss = <qval <weapon.tag0.override.sound_miss> ? <weapon.tag.override.sound_miss> : 0 >
 		argo = <weapon>
 		FullTrigger @HitMiss
-		if (<local.return>==1)
+		if (<local.return> == 1)
 			return -1
 		endif
 	endif
 	if ( <ActDiff> < 0 )	// Calling it again in case the trigger had change it.
 		if ( <IsSkillRanged <action> > )
-			local.sound = <qval <local.sound> ? <local.sound> : <qval <r0,1>==1 ? 0233 : 0238 > >
+			local.sound = <qval <local.sound> ? <local.sound> : <qval <r0,1> == 1 ? 0233 : 0238 > >
 			sound = <local.sound>
 			if ( <local.arrow> )
 				ref10=<local.arrow>
@@ -285,7 +285,7 @@ if (<weapon>)
 		src.action -1
 		src.sysmessage=<defmsg.HEALING_INTERRUPT>
 	endif
-	
+
 	local.dam=<CalcDamage 0>
 	local.swing=<argn1>
 	argn1=<action>
@@ -294,7 +294,7 @@ if (<weapon>)
 	argn1=<local.dam>
 	fulltrigger @Hit
 	argn2 |=DAM_FIXED	// Damage has been properly set, no need of default checks so DAM_FIXED make Sphere skip internal checks.
-	if (<local.return>==1)
+	if (<local.return> == 1)
 		return -1
 	endif
 	if ( <local.arrow> && <r2> ) // Small chance for the arrow to be placed in backpack instead of the ground
@@ -332,7 +332,7 @@ if ( <weapon> )
 		return <qval <local.waittime> > 5 ?5:<dlocal.waittime>>
 	endif
 endif
-if (<brain>==brain_guard)
+if (<brain> == brain_guard)
 	return 1
 endif
 // Base speed is just your DEX range=40 to 0
@@ -391,7 +391,7 @@ elseif ( (<region.nopvp>) && ((<src.IsPlayer>) || (<src.memoryfindtype.memory_ip
 elseif (<flags>&statf_dead)
 	return 1
 endif
-	
+
 local.dam=<argn1>
 if (<serv.CombatFlags>&00008)	// Combat_Use_Resistance
 	if (<argn2>&dam_physical)
@@ -418,7 +418,7 @@ if (<serv.CombatFlags>&00008)	// Combat_Use_Resistance
 	if (<argn2>&dam_fire)
 	//if (<serv.chardef.<baseid>.can>&mt_fire_immune)	// Old check, can is also stored in dynamic characters, not only chardef.
 		if ( <can>&mt_fire_immune )
-			if !( <argn2>& DAM_PHYSICAL || <argn2>& DAM_PIERCE || <argn2>& DAM_SLASH || <argn2>& DAM_POISON || <argn2>& DAM_ENERGY || <argn2>& DAM_COLD )		// if the damage type is fire only 
+			if !( <argn2>& DAM_PHYSICAL || <argn2>& DAM_PIERCE || <argn2>& DAM_SLASH || <argn2>& DAM_POISON || <argn2>& DAM_ENERGY || <argn2>& DAM_COLD )		// if the damage type is fire only
 				return 1	// no dmg
 			endif
 			// local.dmg /=2 	// this is the default code
@@ -428,21 +428,21 @@ if (<serv.CombatFlags>&00008)	// Combat_Use_Resistance
 			local.tempfire ++
 		endif
 	endif
-	if (<local.damcount>==7)	// if all damages are present, bonus dmg.
+	if (<local.damcount> == 7)	// if all damages are present, bonus dmg.
 		local.damcount ++
 	endif
-	
+
 	local.temppoison *= <argn> / <local.damcount>
 	local.tempfire *= <argn> / <local.damcount>
 	local.tempcold *= <argn> / <local.damcount>
 	local.tempenergy *= <argn> / <local.damcount>
-	
+
 	if ( (<local.temppoison>+<local.tempfire>+<local.tempcold>+<local.tempenergy>) < <local.dam> )
 		local.dam -= (<local.temppoison>+<local.tempfire>+<local.tempcold>+<local.tempenergy>)
 	else
 		local.dam = 0
 	endif
-	
+
 	local.fire +=<local.tempfire>
 	local.cold +=<local.tempcold>
 	local.energy +=<local.tempenergy>
@@ -456,39 +456,39 @@ local.poison -= <muldiv <local.poison>,<respoison>,100>
 if (<local.dam> < 0 && <local.fire> < 0 && <local.cold> < 0 && <local.energy>< 0 && <local.poison>< 0 )
 	return 1
 endif
-if ( <src.Weapon> && <serv.CombatFlags>&00080 && (<argn2>&DAM_PHYSICAL || <argn2>&DAM_PIERCE || <argn2>&DAM_SLASH))		// COMBAT_OSIDAMAGEMOD  
+if ( <src.Weapon> && <serv.CombatFlags>&00080 && (<argn2>&DAM_PHYSICAL || <argn2>&DAM_PIERCE || <argn2>&DAM_SLASH))		// COMBAT_OSIDAMAGEMOD
 	local.mod = 0
-	local.modtemp = 0 
+	local.modtemp = 0
 	// Begin bonus section
-	if ( <src.weapon.type>==t_weapon_axe || <weapon.type>==t_weapon_sword )
+	if ( <src.weapon.type> == t_weapon_axe || <weapon.type> == t_weapon_sword )
 		local.modtemp = <src.lumberjacking>/50
 		if (<src.lumberjacking> > 100.0)
 			local.modtemp +=10
 		endif
 	endif
 	local.mod +=<local.modtemp>
-	
+
 	local.modtemp=<src.tactics>/16
 	if (<src.tactics>> 100.0)
 		local.modtemp +=6
 	endif
 	local.mod +=<local.modtemp>
-	
+
 	local.modtemp=<src.anatomy>/16
 	if (<src.anatomy>> 100.0)
 		local.modtemp +=5
 	endif
 	local.mod += <local.modtemp>
-	
+
 	local.modtemp=<src.str>/3
 	if (<src.str> > 100 )
 		local.modtemp += 5
 	endif
 	local.mod += <local.modtemp>
-	
+
 	local.dam += <local.dam> * (<local.mod>/100)	// local.dam += <local.dam> * current bonus /100
 	// End bonus section
-endif 
+endif
 
 local.dam =  <local.dam> + <local.fire> + <local.energy> + <local.cold> + <local.poison>
 
@@ -507,11 +507,11 @@ if ( <argn2>&dam_physical || <argn2>&dam_pierce || <argn2>&dam_slash)
 		flags &= ~statf_hidden
 	endif
 	if ( (<flags>&statf_reactive) && !(<argn2>&dam_god) )
-		if !( (<src> == <uid>) || (<src.brain>==brain_guard) || (<distance> > 2) )	// We shouldn't reflect dmg to ourselves or guards or targets with distance > 2
+		if !( (<src> == <uid>) || (<src.brain> == brain_guard) || (<distance> > 2) )	// We shouldn't reflect dmg to ourselves or guards or targets with distance > 2
 			local.effect=<f_value_getlinear <magery>,100.0,<serv.spell.s_reactive_armor.effect>>	// We asume max magery skill = 100.0
 		endif
 		local.effect=<medium <0,<local.effect>,(<local.dam>-1)>
-		
+
 		// make sure the reflected damage is between 0 and local.Dam-1 or else
 		// 2 reactive armour users could get caught in an infinite loop of
 		// reflecting damage
@@ -526,7 +526,7 @@ if ( <argn2>&dam_physical || <argn2>&dam_pierce || <argn2>&dam_slash)
 		if !(<argn2>&dam_general)
 			local.armor=<r<max (<armor>+<modar>),0>>
 			local.dmg=<OnTakeDmg <local.dam>,<src>,<argn2>>		// fixme iDmg = OnTakeDamageHitPoint( iDmg, pSrc, uType );
-			if (<serv.MagicFlags>&04)	// MAGICF_IGNOREAR 
+			if (<serv.MagicFlags>&04)	// MAGICF_IGNOREAR
 				local.armor = 0
 			else
 				local.armor /=2
@@ -579,7 +579,7 @@ endif
 local.dam=<argv0>
 if ( ( <flags>&STATF_HASSHIELD ) && ( ( <argv2>&DAM_PHYSICAL ) || ( <argv2>&DAM_PIERCE ) || ( <argv2>&DAM_SLASH ) ) && !( ( <argv2>&DAM_GOD ) || ( <argv2>&DAM_ENERGY ) ) )
 	ref1=<findlayer.2>
-	if ( <ref1.type>==t_shield && <SkillUseQuick Parrying,<r<qval <src>!=<uid>? <src.tactics>/10:100>>> )
+	if ( <ref1.type> == t_shield && <SkillUseQuick Parrying,<r<qval <src> != <uid>? <src.tactics>/10:100>>> )
 		local.def=<r<ref1.Armor_GetDefense>/2>
 		local.hitscur=<ref1.hits>
 		ref1.damage=<min <local.dam>,<local.def>>,<argv1>,<argv2>
@@ -601,7 +601,7 @@ local.HitPrefChance = <qval <src.tag0.HitPreference_Chance>?<src.tag.HitPreferen
 local.HitPrefPenalty = <qval <src.tag0.HitPreference_Penalty>?<src.tag0.HitPreference_Penalty>:30>	// Percent
 local.HitPrefBonus	= <qval <src.tag0.HitPreference_Bonus>?<src.tag0.HitPreference_Bonus>:30>	// Percent
 
-if ( ( <serv.CombatFlags>&02000 ) && ( <local.HitPref>!=0 ) && ( ( <argv2>&DAM_PHYSICAL ) || ( <argv2>&DAM_PIERCE ) || ( <argv2>&DAM_SLASH ) ) && !( ( <argv2>&DAM_GOD ) || ( <argv2>&DAM_ENERGY ) ) )
+if ( ( <serv.CombatFlags>&02000 ) && ( <local.HitPref> != 0 ) && ( ( <argv2>&DAM_PHYSICAL ) || ( <argv2>&DAM_PIERCE ) || ( <argv2>&DAM_SLASH ) ) && !( ( <argv2>&DAM_GOD ) || ( <argv2>&DAM_ENERGY ) ) )
 	if (<r1100> < <local.HitPrefChance> )
 		while ( <local.HitPref> > 7 )	// Here the default body parts are used, if you are planing to extend it ... place a check for bodies, ie: if body == dragon, must be higher than 7 and lower than 14?
 			local.HitPref -= 7			// We lower it until we get a useable value.
@@ -635,7 +635,7 @@ if ( ( ( <argv2>&DAM_PHYSICAL ) || ( <argv2>&DAM_PIERCE ) || ( <argv2>&DAM_SLASH
 			local.tMsg=combat_hit_legs
 			local.tMsg=combat_hit_feet
 		enddo
-		if ( <argv0> > 10 && ( <local.hitarea>==ARMOR_HEAD || <local.hitarea>==ARMOR_CHEST ) )
+		if ( <argv0> > 10 && ( <local.hitarea> == ARMOR_HEAD || <local.hitarea> == ARMOR_CHEST ) )
 			local.rMsg +=3
 		endif
 		local.selfmsg=<local.tMsg><dlocal.rMsg>o
@@ -675,7 +675,7 @@ endfor
 local.dam -=<r<local.maxcoverage>>
 
 return <dlocal.dam>
-[DEFNAME body_parts]		
+[DEFNAME body_parts]
 // These are the current hit parts.
 ARMOR_HEAD 			= 0
 ARMOR_NECK 			= 1
@@ -700,10 +700,10 @@ ARMOR_FEET			= 7
 // BODYPART_TRUNK		=16	// Reaper.
 // BODYPART_PSEUDOPOD	=17	// Slime
 // BODYPART_ABDOMEN	=18	// Spider or insect. asusme throax and chest are the same.
-	
+
 
 [function Armor_GetCoverageZone]
-if ( <argn>==ARMOR_BACK )
+if ( <argn> == ARMOR_BACK )
 	return <max <Armor_GetCoverageLayer LAYER_SHIRT,<argn>>,<Armor_GetCoverageLayer LAYER_CHEST,<argn>>,<Armor_GetCoverageLayer LAYER_TUNIC,<argn>>,<Armor_GetCoverageLayer LAYER_CAPE,<argn>>,<Armor_GetCoverageLayer LAYER_ROBE,<argn>>>
 elseif ( <args> == ARMOR_FEET )
 	return <max <Armor_GetCoverageLayer LAYER_SHOES,<argn>>,<Armor_GetCoverageLayer LAYER_LEGS,<argn>>>
@@ -724,21 +724,21 @@ return 0
 
 [function Armor_IsCoverageZone]
 if ( <args> == ARMOR_BACK )
-	return <eval ( (<layer>==LAYER_SHIRT) || (<layer>==LAYER_CHEST) || (<layer>==LAYER_TUNIC) || (<layer>==LAYER_CAPE) || (<layer>==LAYER_ROBE))>
+	return <eval ( (<layer> == LAYER_SHIRT) || (<layer> == LAYER_CHEST) || (<layer> == LAYER_TUNIC) || (<layer> == LAYER_CAPE) || (<layer> == LAYER_ROBE))>
 elseif ( <args> == ARMOR_FEET )
-	return <eval (<layer>==LAYER_SHOES || <layer>==LAYER_LEGS )>
+	return <eval (<layer> == LAYER_SHOES || <layer> == LAYER_LEGS )>
 elseif ( <args> == ARMOR_LEGS )
-	return <eval (<layer>==LAYER_PANTS || <layer>==LAYER_SKIRT || <layer>==LAYER_HALF_APRON || <layer>==LAYER_ROBE || <layer>==LAYER_LEGS)>
+	return <eval (<layer> == LAYER_PANTS || <layer> == LAYER_SKIRT || <layer> == LAYER_HALF_APRON || <layer> == LAYER_ROBE || <layer> == LAYER_LEGS)>
 elseif ( <args> == ARMOR_CHEST )
-	return <eval (<layer>==LAYER_SHIRT || <layer>==LAYER_CHEST || <layer>==LAYER_TUNIC || <layer>==LAYER_ROBE )>
+	return <eval (<layer> == LAYER_SHIRT || <layer> == LAYER_CHEST || <layer> == LAYER_TUNIC || <layer> == LAYER_ROBE )>
 elseif ( <args> == ARMOR_NECK )
-	return <eval (<layer>==LAYER_COLLAR )>
+	return <eval (<layer> == LAYER_COLLAR )>
 elseif ( <args> == ARMOR_ARMS )
-	return <eval (<layer>==LAYER_ARMS || <layer>==LAYER_ROBE || <layer>==LAYER_CAPE )>
+	return <eval (<layer> == LAYER_ARMS || <layer> == LAYER_ROBE || <layer> == LAYER_CAPE )>
 elseif ( <args> == ARMOR_HANDS )
-	return <eval (<layer>==LAYER_GLOVES )>
+	return <eval (<layer> == LAYER_GLOVES )>
 elseif ( <args> == ARMOR_HEAD )
-	return <eval (<layer>==LAYER_HELM )>
+	return <eval (<layer> == LAYER_HELM )>
 endif
 return 0
 
@@ -748,21 +748,21 @@ return <eval <findlayer.<argv0>.armor> +<findlayer.<argv0>.modar>>
 
 // Here we have the % of armor coverage for each body zone
 [function Armor_GetCoveragePercent]
-if ( <argn>==ARMOR_BACK )
+if ( <argn> == ARMOR_BACK )
 	return <ddef.coverage_layer_back>
-elseif ( <argn>==ARMOR_HEAD )
+elseif ( <argn> == ARMOR_HEAD )
 	return <ddef.coverage_layer_head>
-elseif ( <argn>==ARMOR_NECK )
+elseif ( <argn> == ARMOR_NECK )
 	return <ddef.coverage_layer_collar>
-elseif ( <argn>==ARMOR_CHEST )
+elseif ( <argn> == ARMOR_CHEST )
 	return <ddef.coverage_layer_chest>
-elseif ( <argn>==ARMOR_ARMS )
+elseif ( <argn> == ARMOR_ARMS )
 	return <ddef.coverage_layer_arms>
-elseif ( <argn>==ARMOR_HANDS )
+elseif ( <argn> == ARMOR_HANDS )
 	return <ddef.coverage_layer_gloves>
-elseif ( <argn>==ARMOR_LEGS )
+elseif ( <argn> == ARMOR_LEGS )
 	return <ddef.coverage_layer_legs>
-elseif ( <argn>==ARMOR_FEET )
+elseif ( <argn> == ARMOR_FEET )
 	return <ddef.coverage_layer_feet>
 endif
 
@@ -793,9 +793,9 @@ endif
 return <dlocal.val>
 
 [function medium]
-return <qval <argv0>><argv1> ? <argv0> : <qval <argv2>< <argv1> ? <argv2> : <argv1>>>
+return <qval <argv0> > <argv1> ? <argv0> : <qval <argv2>< <argv1> ? <argv2> : <argv1>>>
 
-	
+
 [function f_value_getlinear]
 // arg0 = actual value
 // arg1 = max posible value
@@ -874,7 +874,7 @@ return <dlocal.ret>
 local.ret=<dam.lo> + <modar>
 local.ret += <qval <argn1> == 1 ? <r<dam.hi>> : <dam.hi> >
 local.ret = <muldiv <local.ret>,<GetRepairPercent>,100>
-if ( <attr>&attr_magic && !<type>==t_wand )
+if ( <attr>&attr_magic && !<type> == t_wand )
 	local.ret += <f_Value_GetLinear <more2>,<serv.skillclass.0.magery>,<serv.spell.s_enchant.effect>>
 endif
 if ( <local.ret> < 0 )
@@ -900,7 +900,7 @@ return <local.flags>
 if !(<def0.<args>>)
 	return 0
 endif
-return <qval <args>==archery ? 1 : <qval <args>==throwing ? 1 : 0>>
+return <qval <args> == archery ? 1 : <qval <args> == throwing ? 1 : 0>>
 
 
 

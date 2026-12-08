@@ -19,7 +19,7 @@ elif (<argo.isItem>)
 elif (!<argo.isPlayer>)
   sysmessage @038a You may only recruit players into the guild.
   return 1
-elif (<ref1.Distance <argo>>><def.STONECONFIG_MISC_RECRUIT_MAXDISTANCE>)
+elif (<ref1.Distance <argo>> > <def.STONECONFIG_MISC_RECRUIT_MAXDISTANCE>)
   sysmessage @038a <argo.name> is too far away to be recruited.
   return 1
 elif (<argo.flags>&<def.statf_dead>)
@@ -77,7 +77,7 @@ endif
 if (!<ref2.isevent.<def.GUILDCONFIG_CHAREVENT_NAME>>)
   ref2.events +<def.GUILDCONFIG_CHAREVENT_NAME>
 endif
-  
+
 if (!<ref2.isdspeech.<def.GUILDCFGSPEECH_NAME>>)
   ref2.dspeech +<def.GUILDCFGSPEECH_NAME>
 endif
@@ -115,7 +115,7 @@ RETURN <f_stonesys_isabbrevused <args>>
 local.myguild=<argv[0]>
 local.otherguild=<argv[1]>
 
-If ((<uid.<local.myguild>.type>!=t_stone_guild) || (<uid.<local.otherguild>.type>!=t_stone_guild))
+If ((<uid.<local.myguild>.type> != t_stone_guild) || (<uid.<local.otherguild>.type> != t_stone_guild))
   return 0
 endif
 
@@ -131,7 +131,7 @@ return 0
 local.myguild=<argv[0]>
 local.otherguild=<argv[1]>
 
-If ((<uid.<local.myguild>.type>!=t_stone_guild) || (<uid.<local.otherguild>.type>!=t_stone_guild))
+If ((<uid.<local.myguild>.type> != t_stone_guild) || (<uid.<local.otherguild>.type> != t_stone_guild))
   return 0
 endif
 
@@ -140,7 +140,7 @@ If (<uid.<local.myguild>.masteruid>)
   local.myguild_count += 1
 endif
 
-If (<local.myguild_count>==0)
+If (<local.myguild_count> == 0)
   return 0
 endif
 
@@ -149,12 +149,12 @@ If (<uid.<local.otherguild>.masteruid>)
   local.otherguild_count += 1
 endif
 
-If (<local.otherguild_count>==0)
+If (<local.otherguild_count> == 0)
   return 0
 endif
 
 // Order cannot declare war.
-If ((<uid.<local.myguild>.align>==1) && (<uid.<local.myguild>.align>==<uid.<local.otherguild>.align>))
+If ((<uid.<local.myguild>.align> == 1) && (<uid.<local.myguild>.align> == <uid.<local.otherguild>.align>))
   return 0
 endif
 
@@ -178,7 +178,7 @@ If (<def0.GUILDCONFIG_ALLOW_ALLGUILD_SEARCH>)
 endif
 
 while (<local.search_uid>)
-  If (<local.currentuid>!=<local.search_uid>)
+  If (<local.currentuid> != <local.search_uid>)
     If (<local.allguilds>)
       If (!<local.returndata>)
         local.returndata=<local.search_uid>
@@ -195,7 +195,7 @@ while (<local.search_uid>)
       local.search_found += 1
     endif
   endif
-  
+
   local.search_num += 1
   local.search_uid=<serv.guildstones.<local.search_num>.uid>
   If (<def0.GUILDCONFIG_MAX_NSEARCH_RES>)
@@ -226,7 +226,7 @@ endif
 local.firstuid=<argv[0]>
 local.seconduid=<argv[1]>
 
-If ((<uid.<local.firstuid>.type>!=t_stone_guild) || (<uid.<local.seconduid>.type>!=t_stone_guild))
+If ((<uid.<local.firstuid>.type> != t_stone_guild) || (<uid.<local.seconduid>.type> != t_stone_guild))
   return 0
 endif
 
@@ -252,7 +252,7 @@ return 1
 local.firstuid=<argv[0]>
 local.seconduid=<argv[1]>
 
-If ((<uid.<local.firstuid>.type>!=t_stone_guild) || (<uid.<local.seconduid>.type>!=t_stone_guild))
+If ((<uid.<local.firstuid>.type> != t_stone_guild) || (<uid.<local.seconduid>.type> != t_stone_guild))
   return 0
 endif
 

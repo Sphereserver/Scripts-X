@@ -103,7 +103,7 @@ ON=@DClick
    TARGET
    RETURN 1
 ON=@TargOn_Item
-   IF (<ARGO.TOPOBJ>==<SRC>)
+   IF (<ARGO.TOPOBJ> == <SRC>)
       IF (<ARGO.ATTR> & attr_magic)
          ARGO.COLOR=<COLOR>
          SOUND snd_z_end_carpntry
@@ -160,7 +160,7 @@ ON=@DClick
    TARGET
    RETURN 1
 ON=@TargOn_Item
-   IF (<ARGO.TOPOBJ>==<SRC>)
+   IF (<ARGO.TOPOBJ> == <SRC>)
       IF (<ARGO.ATTR> & attr_magic)
          ARGO.COLOR=<COLOR>
          SOUND snd_z_end_carpntry

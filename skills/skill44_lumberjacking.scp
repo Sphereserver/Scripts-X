@@ -29,11 +29,11 @@ ON=@PreStart
 
 ON=@Success
 	SRC.WEAPON.USESCUR --
-	IF (<SRC.WEAPON.USESCUR>==0)
+	IF (<SRC.WEAPON.USESCUR> == 0)
 		SRC.WEAPON.DESTROY 1
 	ENDIF
 
-	
+
 ON=@Fail
 	SRC.SYSMESSAGE You hack at the tree for a while, but fail to produce any useable wood.
 

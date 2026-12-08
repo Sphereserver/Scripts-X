@@ -997,7 +997,7 @@ CATEGORY=Provisions - Food
 SUBSECTION=Meat
 DESCRIPTION=Ribs (Raw)
 ON=@TargOn_Item
-   IF (<SRC.TARG.TYPE>!=t_fire) && (<SRC.TARG.TYPE>!=t_campfire)
+   IF (<SRC.TARG.TYPE> != t_fire) && (<SRC.TARG.TYPE> != t_campfire)
       SRC.SYSMESSAGELOC color_text,500690//"You can't cook on that."
       RETURN 1
    ENDIF

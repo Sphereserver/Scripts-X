@@ -45,7 +45,7 @@ IF ( !<GUILD> )
     RETURN 1
 ENDIF
 
-if ((<guild.memberfromuid.<uid>.priv>==<def0.STONEPRIV_MEMBER>)||(<guild.masteruid>==<uid>))
+if ((<guild.memberfromuid.<uid>.priv> == <def0.STONEPRIV_MEMBER>) || (<guild.masteruid> == <uid>))
     // Something like that...
     trysrc <uid> guild.sdialog d_Guild_Main,0
 endif

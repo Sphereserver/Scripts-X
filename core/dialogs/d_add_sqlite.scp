@@ -66,7 +66,7 @@ for 0 <eval <serv.deflist.chardef.count>-1>
 endfor
 LDB.EXECUTE COMMIT
 serv.log Database rebuilt in <eval <serv.rticks>-<local.hour>> seconds.
-	
+
 ldb.close
 return 1
 
@@ -142,7 +142,7 @@ if !(<isempty <ctag.add_show>>)
 	gumppictiled 10 32 780 5 5058   // 1 grey separators - start here
 	gumppictiled 230 37 5 400 5058   // 1
 	gumppictiled 510 37 5 400 5058   // 2
-	gumppictiled 10 32 510 5 5058   // 4 
+	gumppictiled 10 32 510 5 5058   // 4
 	gumppictiled 10 432 780 5 5058   // 5
 	gumppictiled 120 432 5 150 5058   // 5
 	checkertrans 10 10 780 567   // transparency layer
@@ -152,7 +152,7 @@ elseif !(<isempty <ctag.add_sub>>)		//Dynamic gump, more info = more gump, no mo
 	gumppictiled 10 32 780 5 5058   // 1 grey separators - start here
 	gumppictiled 230 37 5 400 5058   // 1
 	gumppictiled 510 37 5 400 5058   // 2
-	gumppictiled 10 32 510 5 5058   // 4 
+	gumppictiled 10 32 510 5 5058   // 4
 	checkertrans 10 10 780 417   // transparency layer
 elseif !(<isempty <ctag.add_cat>>)
 	resizepic 0 0 9200 530 437   // background/border
@@ -168,12 +168,12 @@ else
 endif
 
 [function f_Add_generate_topbar]
-if (STRMATCH("<def.AddDLG_DB_Table_Item>","<ctag.add_mode>")==1)
+if (STRMATCH("<def.AddDLG_DB_Table_Item>","<ctag.add_mode>") == 1)
 	local.header = Items
 else
 	local.header = Npcs
 endif
-dtext 40 10 0480 <local.header> 
+dtext 40 10 0480 <local.header>
 button 10 10 4014 4045 1 0 3		//Change between items/npcs
 dtext 170 10 0480 Search
 button 140 10 4011 4012 1 0 10		//Change between items/npcs
@@ -210,7 +210,7 @@ for 0 13
 		if (<eval STRLEN(<local.text>)>>28)
 			local.text=<strsub 0 28 <local.text>>
 		endif
-		if (!<isempty <ctag.add_cat>> && (<ctag0.add_cat>==<local.num>))
+		if (!<isempty <ctag.add_cat>> && (<ctag0.add_cat> == <local.num>))
 			dtext <dlocal.cx> <dlocal.cy> 0380 <local.text>
 		else
 			dtext <dlocal.cx> <dlocal.cy> 0480 <local.text>
@@ -250,7 +250,7 @@ IF !(<isempty <ctag.add_cat>>)
 			if (<eval STRLEN(<local.text>)>>38)
 				local.text=<strsub 0 38 <local.text>>
 			endif
-			if (!<isempty <ctag.add_sub>> && (<ctag0.add_sub>==<local.num>))
+			if (!<isempty <ctag.add_sub>> && (<ctag0.add_sub> == <local.num>))
 				dtext <dlocal.sx> <dlocal.sy> 0380 <local.text>
 			else
 				dtext <dlocal.sx> <dlocal.sy> 0480 <local.text>
@@ -262,7 +262,7 @@ IF !(<isempty <ctag.add_cat>>)
 	if <LDB.Row.Numrows>
 		IF (<LDB.Row.Numrows> > <eval <local.index>+13>)
 			button 480 400 4005 4007 1 0 6
-			dtext 410 400 0480 Next Page	
+			dtext 410 400 0480 Next Page
 		endif
 	endif
 	if (<ctag0.add_cat_page>> 0)
@@ -288,7 +288,7 @@ IF !(<isempty <ctag.add_sub>>)
 		local.desc=<ldb.row.<dlocal.num>.description>
 		local.rowid=<ldb.row.<dlocal.num>.rowid>
 		if (<dlocal.num>< <ldb.row.numrows>)
-			if (!<isempty <ctag.add_show>> && (<ctag0.add_show>==<local.rowid>))
+			if (!<isempty <ctag.add_show>> && (<ctag0.add_show> == <local.rowid>))
 				dtext <dlocal.dx> <dlocal.dy> 0380 <local.desc>
 			else
 				dtext <dlocal.dx> <dlocal.dy> 0480 <local.desc>
@@ -302,7 +302,7 @@ IF !(<isempty <ctag.add_sub>>)
 		IF (<ldb.row.numrows> > <eval <local.index>+14>)
 			button 760 400 4005 4007 1 0 8
 			dtext 690 400 0480 Next Page
-		endif				
+		endif
 	endif
 	if (<ctag0.add_sub_page>)
 		button 515 400 4014 4045 1 0 9
@@ -345,7 +345,7 @@ IF !(<isempty <ctag.add_show>>)
 		dtext 126 440 0480 ID: <LOCAL.id>
 		dtext 126 460 0480 Name: <serv.chardef.<LOCAL.id>.name>
 		dtext 126 480 0480 //Tevents: <serv.chardef.<LOCAL.id>.tevents>
-		dtext 126 500 0480 
+		dtext 126 500 0480
 		local.y=440
 		tilepic 30 440 <serv.chardef.<LOCAL.id>.icon>
 		button 126 554 4005 4007 1 0 <eval 100000+<ctag.add_show>>
@@ -480,11 +480,11 @@ dialog d_Add
 ON=100000 199999  //Add item
 LDB.query "SELECT id FROM <ctag.add_mode> WHERE rowid = '<eval <argn>-100000>'"
 local.id=<ldb.row.0.id>
-if (STRMATCH("<def.AddDLG_DB_Table_Item>","<ctag.add_mode>")==1)
+if (STRMATCH("<def.AddDLG_DB_Table_Item>","<ctag.add_mode>") == 1)
 	if (<serv.itemdef.<local.id>.id>)
 		add <local.id>
 	endif
-elseif (STRMATCH("<def.AddDLG_DB_Table_Char>","<ctag.add_mode>")==1)
+elseif (STRMATCH("<def.AddDLG_DB_Table_Char>","<ctag.add_mode>" == 1)
 	if (<serv.chardef.<local.id>>)
 		addnpc <local.id>
 	endif

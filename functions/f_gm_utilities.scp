@@ -99,7 +99,7 @@ sysmessage @026 All NPCs killed
 
 [function f_remove_all_corpses]
 foritems 9999
-  if (<type>==t_corpse)
+  if (<type> == t_corpse)
     timer=1
   endif
 endfor

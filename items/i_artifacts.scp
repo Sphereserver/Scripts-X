@@ -1149,7 +1149,7 @@ ON=@TargOn_Item
       SRC.SYSMESSAGELOC color_text,1112594//"You cannot place gorgon lenses on this."
       RETURN 1
    ENDIF
-   IF (<ARGO.CONT>!=<SRC.FINDLAYER.layer_pack.UID>)
+   IF (<ARGO.CONT> != <SRC.FINDLAYER.layer_pack.UID>)
       SRC.SYSMESSAGELOC color_text,1061005//"The item must be in your backpack to enhance it."
       RETURN 1
    ENDIF

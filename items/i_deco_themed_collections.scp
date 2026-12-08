@@ -964,7 +964,7 @@ CATEGORY=Decor Collection
 SUBSECTION=Artisan Festival
 DESCRIPTION=Sculpture, Hand
 ON=@DClick
-   dispid=<qval <dispid>==i_sculpture_wood_hand?0a253:i_sculpture_wood_hand>
+   dispid=<qval <dispid> == i_sculpture_wood_hand?0a253:i_sculpture_wood_hand>
    update
    return 1
 
@@ -990,7 +990,7 @@ CATEGORY=Decor Collection
 SUBSECTION=Artisan Festival
 DESCRIPTION=Sculpture, Hearth
 ON=@DClick
-   dispid=<qval <dispid>==i_sculpture_wood_hearth?0a258:i_sculpture_wood_hearth>
+   dispid=<qval <dispid> == i_sculpture_wood_hearth?0a258:i_sculpture_wood_hearth>
    update
    return 1
 
@@ -1016,7 +1016,7 @@ CATEGORY=Decor Collection
 SUBSECTION=Artisan Festival
 DESCRIPTION=Sculpture, Evan Scales
 ON=@DClick
-   dispid=<qval <dispid>==i_sculpture_wood_scales?0a25d:i_sculpture_wood_scales>
+   dispid=<qval <dispid> == i_sculpture_wood_scales?0a25d:i_sculpture_wood_scales>
    update
    return 1
 
@@ -1042,7 +1042,7 @@ CATEGORY=Decor Collection
 SUBSECTION=Artisan Festival
 DESCRIPTION=Sculpture, Broken Shield
 ON=@DClick
-   dispid=<qval <dispid>==i_sculpture_wood_broken_shield?0a262:i_sculpture_wood_broken_shield>
+   dispid=<qval <dispid> == i_sculpture_wood_broken_shield?0a262:i_sculpture_wood_broken_shield>
    update
    return 1
 

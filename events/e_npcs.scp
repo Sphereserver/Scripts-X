@@ -9,7 +9,7 @@ ExtendedAI=1
 
 
 [FUNCTION f_addExtendedAIEvent]
-if (<def.ExtendedAI>==1)
+if (<def.ExtendedAI> == 1)
     events +<args>
 endif
 
@@ -172,7 +172,7 @@ endif
 
 [EVENTS e_extendedAI_plageBeast_eatCorpse]
 ON=@ItemStep
-IF (<ACT.TYPE>==t_corpse)
+IF (<ACT.TYPE> == t_corpse)
     IF !(<ACT.TAG0.PLAGUEEATEN>)
         MAXHITS += 200
         HITS += 200

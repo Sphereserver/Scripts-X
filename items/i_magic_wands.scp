@@ -99,7 +99,7 @@ ON=@Create
 	ATTR=attr_magic
 	MORE2=20
 ON=@DClick
-	IF (<MOREY>==0)
+	IF (<MOREY> == 0)
 		MOREY=50.0	// mark the wand as "primed"
 		MORE2=20	   // init number of charges
 	ENDIF
@@ -144,7 +144,7 @@ ON=@Create
    ATTR=attr_magic
    MORE2={5 15}
 ON=@DClick
-   IF (<MORE2>==0)
+   IF (<MORE2> == 0)
       SRC.SYSMESSAGE It seems to be out of charges.
    ELSE
       MORE2 -= 1

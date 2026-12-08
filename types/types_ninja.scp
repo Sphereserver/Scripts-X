@@ -32,7 +32,7 @@ ShurikenDelayTime   50 // 50 is about 5 seconds...
 
 [TYPEDEF t_ninja_shuriken]
 ON=@DClick
-   IF (<TOPOBJ.UID>!=<SRC>)
+   IF (<TOPOBJ.UID> != <SRC>)
       SRC.SYSMESSAGELOC color_text,1115941//"You must be carrying this item to use it."
       RETURN 1
    ENDIF
@@ -53,7 +53,7 @@ ON=@DClick
    IF !(<SRC.FINDID.i_belt_ninja_leather.TAG0.ShurikenCount>)
       SRC.SYSMESSAGELOC color_text,1063297//"You have no shuriken in your ninja belt!"
    ENDIF
-   IF (<DEFNAME>==i_belt_ninja_leather)
+   IF (<DEFNAME> == i_belt_ninja_leather)
       IF (<TAG0.ShurikenCount>)
          TARGET 1113280//"Which target do you wish to throw this at?"
       ENDIF
@@ -99,7 +99,7 @@ ON=@TargOn_Char
 
 ON=@DropOn_Self
    SERV.LOG Does this trigger work? name=<NAME> src=<SRC.NAME>
-   IF (<ARGO.DEFNAME>!=i_shuriken)
+   IF (<ARGO.DEFNAME> != i_shuriken)
       SRC.SYSMESSAGELOC color_text,1063301//"You can only place shuriken in a ninja belt."
       RETURN 1
    ENDIF
@@ -109,25 +109,25 @@ ON=@DropOn_Self
    ENDIF
 
 ON=@ClientToolTip
-   IF (<DEFNAME>==i_belt_ninja_leather)
+   IF (<DEFNAME> == i_belt_ninja_leather)
       addcliloc 1060584,<dTAG0.ShurikenCount>
    ENDIF
    RETURN 0
 
 ON=@ContextMenuRequest
-   IF (<DEFNAME>==i_belt_ninja_leather)
+   IF (<DEFNAME> == i_belt_ninja_leather)
       SRC.ADDCONTEXTENTRY 300,6222//"Load Ninja Belt"
       SRC.ADDCONTEXTENTRY 400,6223//"UnLoad Ninja Belt"
       SRC.ADDCONTEXTENTRY 500,391//"Help"
    ENDIF
 
 ON=@ContextMenuSelect
-   IF (<ARGN>==300)
+   IF (<ARGN> == 300)
       LOCAL.ItemsAdded=0
       LOCAL.OldObj=<OBJ>
       OBJ=<UID>
       FORCONT <SRC.FINDLAYER.layer_pack.UID> 0//Only search the top level of the backpack
-         IF (<DEFNAME>==i_shuriken)
+         IF (<DEFNAME> == i_shuriken)
             IF (<OBJ.TAG0.ShurikenCount> < <DEF.ShurikenLoadLimit>)
                OBJ.TAG0.ShurikenCount ++
                LOCAL.ItemsAdded ++
@@ -147,12 +147,12 @@ ON=@ContextMenuSelect
          SRC.SYSMESSAGELOC color_text,1063302//"You cannot add any more shuriken."
       ENDIF
    ENDIF
-   IF (<ARGN>==400)
+   IF (<ARGN> == 400)
       SERV.NEWITEM i_shuriken,1,<SRC>
       TAG0.ShurikenCount --
       RESENDTOOLTIP
    ENDIF
-   IF (<ARGN>==500)
+   IF (<ARGN> == 500)
       SRC.SYSMESSAGELOC color_text,1115941//"You must be carrying this item to use it."
       SRC.SYSMESSAGELOC color_text,1070785//"Double click this item each time you wish to throw a shuriken."
       SRC.SYSMESSAGELOC color_text,1063299//"You must have a free hand to throw shuriken."

@@ -696,7 +696,7 @@ CATEGORY=Vice vs Virtue
 SUBSECTION=Sculptures
 DESCRIPTION=Vice - Hythloth
 ON=@DClick
-   DISPID=<QVAL (<DISPID>==i_sculpture_vice_hythloth)? 0a061 : i_sculpture_vice_hythloth>
+   DISPID=<QVAL (<DISPID> == i_sculpture_vice_hythloth)? 0a061 : i_sculpture_vice_hythloth>
    UPDATE
    return 1
 
@@ -719,7 +719,7 @@ CATEGORY=Vice vs Virtue
 SUBSECTION=Sculptures
 DESCRIPTION=Virtue - Honor
 ON=@DClick
-   DISPID=<QVAL (<DISPID>==i_sculpture_virtue_honor)? 0a066 : i_sculpture_virtue_honor>
+   DISPID=<QVAL (<DISPID> == i_sculpture_virtue_honor)? 0a066 : i_sculpture_virtue_honor>
    UPDATE
    return 1
 
@@ -742,7 +742,7 @@ CATEGORY=Vice vs Virtue
 SUBSECTION=Sculptures
 DESCRIPTION=Vice - Destard
 ON=@DClick
-   DISPID=<QVAL (<DISPID>==i_sculpture_vice_destard)? 0a06b : i_sculpture_vice_destard>
+   DISPID=<QVAL (<DISPID> == i_sculpture_vice_destard)? 0a06b : i_sculpture_vice_destard>
    UPDATE
    return 1
 
@@ -765,7 +765,7 @@ CATEGORY=Vice vs Virtue
 SUBSECTION=Sculptures
 DESCRIPTION=Virtue - Sacrifice
 ON=@DClick
-   DISPID=<QVAL (<DISPID>==i_sculpture_virtue_sacrifice)? 0a070 : i_sculpture_virtue_sacrifice>
+   DISPID=<QVAL (<DISPID> == i_sculpture_virtue_sacrifice)? 0a070 : i_sculpture_virtue_sacrifice>
    UPDATE
    return 1
 

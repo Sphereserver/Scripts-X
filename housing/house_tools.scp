@@ -20,22 +20,22 @@ SDIALOG d_house_placement_tool
 return 1
 
 
-[ITEMDEF i_trashcan] 
-NAME=trashcan 
-ID=i_barrel_open 
-TYPE=t_container 
+[ITEMDEF i_trashcan]
+NAME=trashcan
+ID=i_barrel_open
+TYPE=t_container
 
 //FIXME: better axis categorization?
 CATEGORY=Special Items
 SUBSECTION=Unequippable
 DESCRIPTION=Trashcan
 
-ON=@CREATE 
-COLOR=0835 
+ON=@CREATE
+COLOR=0835
 
 ON=@Dropon_Self
 src.sound=011e
-argo.remove 
+argo.remove
 return 1
 
 
@@ -50,11 +50,11 @@ if (<TAG0.MODE>)
 endif
 
 ON=@Click
-if (<TAG0.MODE>==1)
+if (<TAG0.MODE> == 1)
 	MESSAGE (turn)
-elif (<TAG0.MODE>==2)
+elif (<TAG0.MODE> == 2)
 	MESSAGE (up)
-elif (<TAG0.MODE>==3)
+elif (<TAG0.MODE> == 3)
 	MESSAGE (down)
 endif
 
@@ -101,24 +101,24 @@ else
 		return 1
 	elif !(<ref1.owner> == <src>)
 		SRC.SYSMESSAGE @32,,1 That must be in your house.
-		return 1		
+		return 1
 	else
 		TAG.House=
-		if (<TAG0.Mode>==1)
+		if (<TAG0.Mode> == 1)
 			if !(<ARGO.FLIP>)
 				SRC.SYSMESSAGE @32,,1 You can not flip it!
 			else
 				ARGO.FLIP
 			endif
 			return 1
-		elif (<TAG0.MODE>==2)
+		elif (<TAG0.MODE> == 2)
 			if (<eval <argo.p.z>-<ARGO.tag.startedz>> >= 15)
 				SRC.SYSMESSAGE @32,,1 This item can not go upper!
 			else
 				ARGO.NUDGEUP
 			endif
 			return 1
-		elif (<TAG0.MODE>==3)
+		elif (<TAG0.MODE> == 3)
 			if (<eval <argo.p.z>-<ARGO.tag.startedz>> <= 0)
 				SRC.SYSMESSAGE @32,,1 This item can not go lower!
 			else

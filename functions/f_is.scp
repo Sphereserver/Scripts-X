@@ -5,19 +5,19 @@
 VERSION=X1
 
 [FUNCTION f_isHuman]
-IF (<BODY>==c_man) || (<BODY>==c_woman) || (<BODY>==c_ghost_man) || (<BODY>==c_ghost_female)
+IF (<BODY> == c_man) || (<BODY> == c_woman) || (<BODY> == c_ghost_man) || (<BODY> == c_ghost_female)
 	RETURN 1
 ENDIF
 RETURN 0
 
 [FUNCTION f_isElf]
-IF (<BODY>==c_elf_male) || (<BODY>==c_elf_female) || (<BODY>==c_elf_ghost_man) || (<BODY>==c_elf_ghost_female)
+IF (<BODY> == c_elf_male) || (<BODY> == c_elf_female) || (<BODY> == c_elf_ghost_man) || (<BODY> == c_elf_ghost_female)
 	RETURN 1
 ENDIF
 RETURN 0
 
 [FUNCTION f_isGargoyle]
-IF (<BODY>==c_gargoyle_male) || (<BODY>==c_gargoyle_female) || (<BODY>==c_gargoyle_ghost_male) || (<BODY>==c_gargoyle_ghost_female)
+IF (<BODY> == c_gargoyle_male) || (<BODY> == c_gargoyle_female) || (<BODY> == c_gargoyle_ghost_male) || (<BODY> == c_gargoyle_ghost_female)
 	RETURN 1
 ENDIF
 RETURN 0
@@ -37,14 +37,14 @@ ENDIF
 RETURN 0
 
 [FUNCTION f_isUndead]
-IF (<ISEVENT.e_undead>) || (<ISTEVENT.e_undead>) // || (<NPC>==brain_undead)
+IF (<ISEVENT.e_undead>) || (<ISTEVENT.e_undead>) // || (<NPC> == brain_undead)
 	RETURN 1
 ENDIF
 RETURN 0
 
 [function f_isContainer] // same ISCONT	R Returns 1 if the object is a container.
 if <isitem>
-	if ((<type>==t_container) || (<type>==t_container_locked))
+	if ((<type> == t_container) || (<type> == t_container_locked))
 		return 1
 	endif
 endif
@@ -65,7 +65,7 @@ RETURN 0
 
 [FUNCTION ISMONSTERS]
 IF (<ISCHAR>)
-	IF (<NPC>==brain_dragon) || (<NPC>==brain_monster) || (<NPC>==brain_berserk)
+	IF (<NPC> == brain_dragon) || (<NPC> == brain_monster) || (<NPC> == brain_berserk)
 		RETURN 1
 	ENDIF
 ENDIF
@@ -111,7 +111,7 @@ ENDIF
 RETURN 0
 
 [FUNCTION ISSTATTOTAL]
-RETURN <EVAL <STR>+<DEX>+<INT>> 
+RETURN <EVAL <STR>+<DEX>+<INT>>
 // or
 //RETURN <SKILLCLASS.STATSUM>
 

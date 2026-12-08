@@ -15,10 +15,10 @@ local.p=<p>
 for 0 5
   p=1,1,1,<local._for>
   foritems 9999
-    if (<type>==t_door)
+    if (<type> == t_door)
       ref1=<uid>
       foritems 0 //remove_duplicate_doors
-        if (<type>==t_door) && (<uid> != <ref1.uid>) && (<z>==<ref1.z>)
+        if (<type> == t_door) && (<uid> != <ref1.uid>) && (<z> == <ref1.z>)
           ref2=<uid>
           if <ref2.uid> > <ref1.uid> //uid of the one placed latest will be a higher number
             ref2.remove
@@ -26,7 +26,7 @@ for 0 5
         endif
       endfor
       foritems 1 // bind double door
-        if (<type>==t_door) && (<uid> != <ref1>)  && (<z>==<ref1.z>)
+        if (<type> == t_door) && (<uid> != <ref1>)  && (<z> == <ref1.z>)
           ref2=<uid>
           ref1.link=<ref2>
         endif
@@ -76,7 +76,7 @@ update
 for 0 5
   p=1,1,1,<dlocal._for>
   foritems 10000
-    if (<type>==t_sign_gump)
+    if (<type> == t_sign_gump)
       remove
     endif
   endfor
@@ -93,7 +93,7 @@ update
 for 0 5
   p=1,1,1,<dlocal._for>
   foritems 10000
-    if (<type>==t_door) || (<type>==t_door_locked)
+    if (<type> == t_door) || (<type> == t_door_locked)
       remove
     endif
   endfor

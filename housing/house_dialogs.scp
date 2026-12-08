@@ -12,7 +12,7 @@ f_house_dialog 0,0,420,280
 dhtmlgump 10 11 400 24 0 0 <def.bfont_hs_red><def.center>!!! WARNING !!!
 dhtmlgump 10 37 404 200 1 1 You are about to place a new house.  Placing this house will <def.bfont_hs_title>condemn<def.bfont_black> any and all of your other houses that you may have.<DEF.BR><DEF.BR>In addition, you will not be able to place another house or have one transferred to you for one (1) real-life week.<DEF.BR><DEF.BR>Once you accept these terms, these effects cannot be reversed.  Re-deeding or transferring your new house will <def.bfont_hs_title>not<def.bfont_black> uncondemn your other house(s) nor will the one week timer be removed.<DEF.BR><DEF.BR>If you are absolutely certain you wish to proceed, click the button next to OKAY below.  If you do not wish to trade for this house, click CANCEL.
 button 110 247 4005 4007 1 0 0
-dhtmlgump 143 250 100 20 0 0 <def.bfont_hs_text1>CANCEL 
+dhtmlgump 143 250 100 20 0 0 <def.bfont_hs_text1>CANCEL
 button 240 247 4005 4007 1 0 1
 dhtmlgump 273 250 100 20 0 0 <def.bfont_hs_text1>OKAY
 
@@ -41,7 +41,7 @@ IF (<LINK.TAG0.PLACEMENT> == i_gold)
 ENDIF
 if <def.hs_can_decay> && !<src.isgm>
     attr=02|010
-    timer=60*60*24*<def.hs_can_decay>    
+    timer=60*60*24*<def.hs_can_decay>
 else
     timer =-1
     attr=010
@@ -52,7 +52,7 @@ link.tag.lasttransfer=<serv.rtime>
 REGION.EVENTS=+r_house_system
 
 
-//Begin main menu        
+//Begin main menu
 [DIALOG d_house_menu]
 100,100
 page 0
@@ -60,12 +60,12 @@ resizepic 0 0 5054 399 455
 gumppictiled 150 8 240 102 2624                //top box
 checkertrans 150 8 240 102                     //top box
 gumppictiled 7 116 383 283 2624                //middle box
-checkertrans 7 116 383 283                     //middle box        
+checkertrans 7 116 383 283                     //middle box
 gumppictiled 7 406 383 41 2624                 //bottom box
 checkertrans 7 406 383 41                      //bottom box
 gumppic 7 8 100                                //brass sign gump
 dhtmlgump 25 38 106 60 0 0 <def.center><def.h3><def.bfont_size7><link.name>
-if <housetype>==<def.house_guild>
+if <housetype> == <def.house_guild>
     dhtmlgump 25 22 106 20 0 0 <def.center><def.h3>[<uid.<tag0.is_guild>.abbrev>]
 endif
 button 150 8 4005 4007 0 1 0
@@ -79,13 +79,13 @@ dhtmlgump 190 71 100 20 0 0 <def.bfont_hs_text1>CUSTOMIZE
 button 150 88 4005 4007 0 5 0
 dhtmlgump 190 91 100 20 0 0 <def.bfont_hs_text1>OWNERSHIP
 if (<isowner <src>>) || (<GetCoownerPos <src>> >= 0) || (<GetFriendPos <src>> >= 0) || (<src.isgm>)
-    button 7 405 4005 4007 1 0 <QVAL (<housetype>==<def.house_private>)? 14:15>
-    dhtmlgump 44 408 100 20 0 0 <def.bfont_hs_text1><QVAL (<housetype>==<def.house_private>)?Grant Access:Banish>
-    button 7 425 4005 4007 1 0 <QVAL (<housetype>==<def.house_private>)? 12:13>
-    dhtmlgump 44 428 100 20 0 0 <def.bfont_hs_text1><QVAL (<housetype>==<def.house_private>)?Revoke Access:Lift a Ban>
+    button 7 405 4005 4007 1 0 <QVAL (<housetype> == <def.house_private>)? 14:15>
+    dhtmlgump 44 408 100 20 0 0 <def.bfont_hs_text1><QVAL (<housetype> == <def.house_private>)?Grant Access:Banish>
+    button 7 425 4005 4007 1 0 <QVAL (<housetype> == <def.house_private>)? 12:13>
+    dhtmlgump 44 428 100 20 0 0 <def.bfont_hs_text1><QVAL (<housetype> == <def.house_private>)?Revoke Access:Lift a Ban>
 else
-    dhtmlgump 44 408 100 20 0 0 <def.bfont_hs_gray><QVAL (<housetype>==<def.house_private>)?Grant Access:Banish>
-    dhtmlgump 44 428 100 20 0 0 <def.bfont_hs_gray><QVAL (<housetype>==<def.house_private>)?Revoke Access:Lift a Ban>
+    dhtmlgump 44 408 100 20 0 0 <def.bfont_hs_gray><QVAL (<housetype> == <def.house_private>)?Grant Access:Banish>
+    dhtmlgump 44 428 100 20 0 0 <def.bfont_hs_gray><QVAL (<housetype> == <def.house_private>)?Revoke Access:Lift a Ban>
 endif
 button 250 425 4005 4007 1 0 29
 dhtmlgump 287 428 100 20 0 0 <def.bfont_hs_text1>Eject Person
@@ -94,13 +94,13 @@ page 1
 button 150 8 4006 4006 0 1 0
 dhtmlgump 190 11 100 20 0 0 <def.bfont_hs_title>INFORMATION
 dhtmlgump 20 130 120 20 0 0 <def.bfont_hs_title>Owned By
-dhtmlgump 120 130 120 20 0 0 <def.bfont_hs_text1><owner.name> 
-if (<housetype>==<def.house_guild>)
+dhtmlgump 120 130 120 20 0 0 <def.bfont_hs_text1><owner.name>
+if (<housetype> == <def.house_guild>)
     dhtmlgump 20 150 240 20 0 0 <def.bfont_hs_title>This house is designated as the [<uid.<tag0.is_guild>.abbrev>] guild house.
 endif
 dhtmlgump 20 170 220 20 0 0 <QVAL (<tag0.demolition>)?<def.bfont_hs_red>This house is improperly placed.:<def.bfont_hs_title>This house is properly placed.>
-dhtmlgump 20 190 220 20 0 0 <def.bfont_hs_title>This house is of <QVAL (<type>==t_multi_custom)? custom:prebuilt> design.
-dhtmlgump 20 210 220 20 0 0 <def.bfont_hs_title>This house is <QVAL (<housetype>==<def.house_private>)? private property.:open to the public.>
+dhtmlgump 20 190 220 20 0 0 <def.bfont_hs_title>This house is of <QVAL (<type> == t_multi_custom)? custom:prebuilt> design.
+dhtmlgump 20 210 220 20 0 0 <def.bfont_hs_title>This house is <QVAL (<housetype> == <def.house_private>)? private property.:open to the public.>
 if <tag0.forsale>
     dhtmlgump 20 250 220 20 0 0 <def.bfont_hs_red>This house is currently for sale for <def.bfont_hs_text2><dtag0.price> gp
 endif
@@ -113,7 +113,7 @@ if <def.hs_can_decay> && <def.hs_property_tax>
     endif
 endif
 if <def.hs_can_decay>
-    if (<dtag0.decay_exempt>==1)
+    if (<dtag0.decay_exempt> == 1)
         dhtmlgump 20 270 360 20 0 0 <def.bfont_hs_title>This house has been made exempt from decay.
     else
         if !<def.hs_property_tax>
@@ -165,7 +165,7 @@ else
 endif
 if (<isowner <src>>) || (<GetCoownerPos <src>> >= 0) || (<src.isgm>)
     button 7 240 4005 4007 1 0 11
-    dhtmlgump 44 243 120 20 0 0 <def.bfont_hs_text1>View House Friends 
+    dhtmlgump 44 243 120 20 0 0 <def.bfont_hs_text1>View House Friends
     button 7 260 4005 4007 1 0 19
     dhtmlgump 44 263 120 20 0 0 <def.bfont_hs_text1>Add a Friend
     button 7 280 4005 4007 0 18 0
@@ -173,8 +173,8 @@ if (<isowner <src>>) || (<GetCoownerPos <src>> >= 0) || (<src.isgm>)
     button 7 300 4005 4007 1 0 20
     dhtmlgump 44 303 120 20 0 0 <def.bfont_hs_text1>Clear Friends List
 else
-    dhtmlgump 44 263 120 20 0 0 <def.bfont_hs_gray>Add a Friend 
-    dhtmlgump 44 243 120 20 0 0 <def.bfont_hs_gray>View House Friends 
+    dhtmlgump 44 263 120 20 0 0 <def.bfont_hs_gray>Add a Friend
+    dhtmlgump 44 243 120 20 0 0 <def.bfont_hs_gray>View House Friends
     dhtmlgump 44 283 120 20 0 0 <def.bfont_hs_gray>Remove a Friend
     dhtmlgump 44 303 120 20 0 0 <def.bfont_hs_gray>Clear Friends List
 endif
@@ -184,7 +184,7 @@ if <housetype> == <def.house_private>
     if (<isowner <src>>) || (<GetCoownerPos <src>> >= 0) || (<GetFriendPos <src>> >= 0) || (<src.isgm>)
         button 7 360 4005 4007 1 0 21
         dhtmlgump 44 363 120 20 0 0 <def.bfont_hs_text1>Clear Access List
-    else    
+    else
         dhtmlgump 44 363 120 20 0 0 <def.bfont_hs_gray>Clear Access List
     endif
 else
@@ -198,7 +198,7 @@ else
     endif
 endif
 if (<isowner <src>>) || (<src.isgm>)
-    dhtmlgump 237 183 180 20 0 0 <def.bfont_hs_text1><QVAL (<housetype>==<def.house_guild>)? Remove Guild Declaration:Declare Guildhouse>
+    dhtmlgump 237 183 180 20 0 0 <def.bfont_hs_text1><QVAL (<housetype> == <def.house_guild>)? Remove Guild Declaration:Declare Guildhouse>
     button 200 180 4005 4007 1 0 50
     button 200 140 4005 4007 1 0 23  //private-public
     button 200 200 4005 4007 1 0 26
@@ -207,7 +207,7 @@ if (<isowner <src>>) || (<src.isgm>)
     dhtmlgump 237 143 180 20 0 0 <def.bfont_hs_text1>Change to <QVAL (<housetype> == <def.house_private>)? Public:Private>
     // dhtmlgump 237 143 180 20 0 0 <def.bfont_hs_title>Change to <QVAL !(<housetype> == <def.house_private>)? Public:Private>
 else
-    dhtmlgump 237 183 180 20 0 0 <def.bfont_hs_gray><QVAL (<housetype>==<def.house_guild>)?Remove Guild Declaration:Declare Guildhouse>
+    dhtmlgump 237 183 180 20 0 0 <def.bfont_hs_gray><QVAL (<housetype> == <def.house_guild>)?Remove Guild Declaration:Declare Guildhouse>
     dhtmlgump 237 223 120 20 0 0 <def.bfont_hs_gray>Recode Doors
     dhtmlgump 237 253 180 20 0 0 <def.bfont_hs_gray>Change to <QVAL (<housetype> == <def.house_private>)?Public:Private>
 endif
@@ -255,12 +255,12 @@ button 150 68 4006 4006 0 4 0
 dhtmlgump 190 71 100 20 0 0 <def.bfont_hs_title>CUSTOMIZE
 
 if (<isowner <src>>) || (<src.isgm>)
-    if (<type>==t_multi_custom)
+    if (<type> == t_multi_custom)
         dhtmlgump 44 143 240 20 0 0 <def.bfont_hs_gray>Convert into Customizable House
         button 7 160 4005 4007 1 0 35
         dhtmlgump 44 163 240 20 0 0 <def.bfont_hs_text1>Customize This House
     else
-        if (<baseid>==m_small_stone_keep) || (<baseid>==m_castle) || (<baseid>==m_two_story_wood_and_plaster_house) || (<baseid>=m_two_story_stone_and_plaster_house) || (<eval <id>> >= 5246)
+        if (<baseid> == m_small_stone_keep) || (<baseid> == m_castle) || (<baseid> == m_two_story_wood_and_plaster_house) || (<baseid> == m_two_story_stone_and_plaster_house) || (<eval <id>> >= 5246)
             dhtmlgump 44 143 240 20 0 0 <def.bfont_hs_gray>Convert Into Customizable House
             dhtmlgump 44 163 240 20 0 0 <def.bfont_hs_gray>Customize This House
         else
@@ -270,7 +270,7 @@ if (<isowner <src>>) || (<src.isgm>)
             else
                 dhtmlgump 44 143 240 20 0 0 <def.bfont_hs_gray>Convert Into Customizable House
             endif
-            dhtmlgump 44 163 240 20 0 0 <def.bfont_hs_gray>Customize This House    
+            dhtmlgump 44 163 240 20 0 0 <def.bfont_hs_gray>Customize This House
         endif
     endif
 
@@ -292,14 +292,14 @@ if (<isowner <src>>) || (<src.isgm>)
         dhtmlgump 44 243 180 20 0 0 <def.bfont_hs_text1>Change House Sign Color
     endif
 
-    if (<type>==t_multi_custom)
+    if (<type> == t_multi_custom)
         button 7 260 4005 4007 0 12 0
     endif
-    if (<type>==t_multi_custom)
+    if (<type> == t_multi_custom)
         button 7 280 4005 4007 1 0 36
     endif
-    dhtmlgump 44 263 160 20 0 0 <QVAL (<type>==t_multi_custom)?<def.bfont_hs_text1>Change House Sign Hanger:<def.bfont_hs_gray>Change House Sign Hanger>
-    dhtmlgump 44 283 120 20 0 0 <QVAL (<type>==t_multi_custom)?<def.bfont_hs_text1>Change Signpost:<def.bfont_hs_gray>Change Signpost>
+    dhtmlgump 44 263 160 20 0 0 <QVAL (<type> == t_multi_custom)?<def.bfont_hs_text1>Change House Sign Hanger:<def.bfont_hs_gray>Change House Sign Hanger>
+    dhtmlgump 44 283 120 20 0 0 <QVAL (<type> == t_multi_custom)?<def.bfont_hs_text1>Change Signpost:<def.bfont_hs_gray>Change Signpost>
 else
     dhtmlgump 44 143 180 20 0 0 <def.bfont_hs_gray>Convert Into Customizable House
     dhtmlgump 44 163 180 20 0 0 <def.bfont_hs_gray>Customize This House
@@ -343,8 +343,8 @@ else
 endif
 if (<src.isgm>)
     dhtmlgump 88 240 220 20 0 0 <def.bfont_hs_title><def.bfont_size7><def.center>Administrative Options
-    button 7 270 4005 4007 1 0 <QVAL <eval <tag0.decay_exempt>==1>? 88:87>
-    dhtmlgump 44 273 260 20 0 0 <def.bfont_hs_text1><QVAL <eval <tag0.decay_exempt>==1>?Allow decay on this property:Make this property exempt from decay>
+    button 7 270 4005 4007 1 0 <QVAL <eval <tag0.decay_exempt> == 1>? 88:87>
+    dhtmlgump 44 273 260 20 0 0 <def.bfont_hs_text1><QVAL <eval <tag0.decay_exempt> == 1>?Allow decay on this property:Make this property exempt from decay>
     if !(<tag0.demolition>)
         dhtmlgump 46 304 318 20 0 0 <def.bfont_hs_text3><def.center>Schedule this property for demolition
         dhtmlgump 46 320 318 20 0 0 <def.bfont_hs_text3><def.center>Number of days until demolition (between 7 & 30)
@@ -352,12 +352,12 @@ if (<src.isgm>)
         dtextentrylimited 200 353 32 20 55 1 2 7
         dhtmlgump 230 353 120 20 0 0 <def.bfont_hs_text1>days
     endif
-    dhtmlgump 44 353 220 20 0 0 <def.bfont_hs_text1><QVAL (<tag0.demolition>)? Cancel scheduled demolition:Demolish this propery in> 
+    dhtmlgump 44 353 220 20 0 0 <def.bfont_hs_text1><QVAL (<tag0.demolition>)? Cancel scheduled demolition:Demolish this propery in>
     button 7 350 4023 4025 1 0 75
 endif
 
 page 6
-if (<housetype>== <def.house_private>)
+if (<housetype> == <def.house_private>)
     f_house_render_list Access,1
 else
     f_house_render_list Ban,1
@@ -391,30 +391,30 @@ if !<IncreasedStorage>
     button 94 360 4023 4025 1 0 34
     dhtmlgump 130 363 180 20 0 0 <def.bfont_hs_text3>Add <def.bfont_hs_text2>100<def.bfont_hs_text3>% for <def.bfont_hs_text2><QVAL (<value>)? <eval <value>/2>:<eval <link.tag0.value>/2>><def.bfont_hs_text3> gp
 else
-    dhtmlgump 130 363 120 20 0 0 <def.bfont_hs_text3>Add <def.bfont_hs_text2>100<def.bfont_hs_text3>% 
+    dhtmlgump 130 363 120 20 0 0 <def.bfont_hs_text3>Add <def.bfont_hs_text2>100<def.bfont_hs_text3>%
 endif
 if (<IncreasedStorage> < 26)
     button 94 340 4023 4025 1 0 33
     dhtmlgump 130 343 180 20 0 0 <def.bfont_hs_text3>Add <def.bfont_hs_text2>75<def.bfont_hs_text3>% for <def.bfont_hs_text2><QVAL (<value>)? <eval ((<value>/8)*3)>:<eval ((<link.tag0.value>/8)*3)>><def.bfont_hs_text3> gp
 else
-    dhtmlgump 130 343 120 20 0 0 <def.bfont_hs_text3>Add <def.bfont_hs_text2>75<def.bfont_hs_text3>% 
+    dhtmlgump 130 343 120 20 0 0 <def.bfont_hs_text3>Add <def.bfont_hs_text2>75<def.bfont_hs_text3>%
 endif
 if (<IncreasedStorage> < 51)
     button 94 320 4023 4025 1 0 32
     dhtmlgump 130 323 180 20 0 0 <def.bfont_hs_text3>Add <def.bfont_hs_text2>50<def.bfont_hs_text3>% for <def.bfont_hs_text2><QVAL (<value>)? <eval <value>/4>:<eval <link.tag0.value>/4>><def.bfont_hs_text3> gp
 else
-    dhtmlgump 130 323 120 20 0 0 <def.bfont_hs_text3>Add <def.bfont_hs_text2>50<def.bfont_hs_text3>% 
+    dhtmlgump 130 323 120 20 0 0 <def.bfont_hs_text3>Add <def.bfont_hs_text2>50<def.bfont_hs_text3>%
 endif
-if (<IncreasedStorage> < 76)    
+if (<IncreasedStorage> < 76)
     button 94 300 4023 4025 1 0 31
     dhtmlgump 130 303 180 20 0 0 <def.bfont_hs_text3>Add <def.bfont_hs_text2>25<def.bfont_hs_text3>% for <def.bfont_hs_text2><QVAL (<value>)? <eval (<value>/8)>:<eval (<link.tag0.value>/8)>><def.bfont_hs_text3> gp
 else
-    dhtmlgump 130 303 120 20 0 0 <def.bfont_hs_text3>Add <def.bfont_hs_text2>25<def.bfont_hs_text3>% 
+    dhtmlgump 130 303 120 20 0 0 <def.bfont_hs_text3>Add <def.bfont_hs_text2>25<def.bfont_hs_text3>%
 endif
 
 page 12
 local.number <link.dispid>
-if (<eval <fval <local.number>/2>*2>==<local.number>)
+if (<eval <fval <local.number>/2>*2> == <local.number>)
     button 30 180 4005 4007 1 0 12968
     tilepic 70 180 2968
     button 150 180 4005 4007 1 0 12970
@@ -466,12 +466,12 @@ page 16
 //Property tax
 ref2=<owner>
 if !(strmatch(*Britannic Realtors*,<link.name>))
-    if <src.houses>  
+    if <src.houses>
         dhtmlgump 310 130 120 20 0 0 <def.bfont_hs_text3><def.bfont_size7>Houses <def.bfont_hs_text2><src.houses>
     endif
 endif
 if (!<src.isgm>)
-    if (<tag0.decay_exempt>==1)
+    if (<tag0.decay_exempt> == 1)
         dhtmlgump 20 180 180 20 0 0 <def.bfont_hs_text3>This property has been made exempt from decay.
         dhtmlgump 20 200 180 20 0 0 <def.bfont_hs_text3>As such you have no Property Tax to pay.
         dhtmlgump 20 220 180 20 0 0 <def.bfont_hs_text3>This exemption is reflected on the main page of this menu.
@@ -485,7 +485,7 @@ if (!<src.isgm>)
                 if (<src.houses> > <ddef.hs_estate_tax>)
                     dhtmlgump 100 210 240 20 0 0 <def.bfont_hs_red>Estate Tax applies for <def.bfont_hs_text2><eval <src.houses>-<ddef.hs_estate_tax>><def.bfont_hs_red> house(s)
                     dhtmlgump 180 280 240 20 0 0 <def.bfont_hs_red>PLUS
-                    if (<ddef.hs_estate_calc>==1)
+                    if (<ddef.hs_estate_calc> == 1)
                         dhtmlgump 24 300 350 20 0 0 <def.bfont_hs_text3><def.center>Additional <def.bfont_hs_text2><qval <region.region.tag0.maintenance_override>?<region.region.dtag0.maintenance_override>:<ddef.hs_estate_rate>><def.bfont_hs_text3>% of house value (flat rate)
                         if <region.region.tag0.maintenance_override>
                             local.rate=<eval <region.region.dtag0.maintenance_override>*2>
@@ -494,7 +494,7 @@ if (!<src.isgm>)
                             local.rate=<eval <ddef.hs_property_tax>+<ddef.hs_estate_rate>>
                             local.maint=<MULDIV <dlocal.value>,<dlocal.rate>,100>
                         endif
-                    elif (<ddef.hs_estate_calc>==2)
+                    elif (<ddef.hs_estate_calc> == 2)
                         dhtmlgump 24 300 350 20 0 0 <def.bfont_hs_text3><def.center>Additional <def.bfont_hs_text2><qval <region.region.tag0.maintenance_override>?<region.region.dtag0.maintenance_override>:<ddef.hs_estate_rate>><def.bfont_hs_text3>% house value
                         dhtmlgump 24 320 350 20 0 0 <def.bfont_hs_text3><def.center>for each house over standard allowance (<def.bfont_hs_text2><eval <src.houses> - <ddef.hs_estate_tax>><def.bfont_hs_text3>)
                         local.overage= <eval <src.houses>-<ddef.hs_estate_tax>>
@@ -527,9 +527,9 @@ if (!<src.isgm>)
         local.maintpay = <eval (<dlocal.maintenance>*<dlocal.days>)>
         dhtmlgump 24 160 350 20 0 0 <def.bfont_hs_text3><def.center>Reset your house's decay timer to <def.bfont_hs_text2><ddef.hs_can_decay><def.bfont_hs_text3> days
         dhtmlgump 24 180 350 20 0 0 <def.bfont_hs_text3><def.center>Property Tax may be paid whenever any is due.
-        dhtmlgump 24 240 350 20 0 0 <def.bfont_hs_text3><def.center>The price of your Property Tax per <def.bfont_hs_text2><ddef.hs_can_decay><def.bfont_hs_text3> days 
+        dhtmlgump 24 240 350 20 0 0 <def.bfont_hs_text3><def.center>The price of your Property Tax per <def.bfont_hs_text2><ddef.hs_can_decay><def.bfont_hs_text3> days
         dhtmlgump 24 260 350 20 0 0 <def.bfont_hs_text3><def.center>is <def.bfont_hs_text2><qval <region.region.tag0.maintenance_override>? <region.region.dtag0.maintenance_override>:<ddef.hs_property_tax>><def.bfont_hs_text3>% of <qval <region.region.tag0.maintenance_override>? house value [<region.region.name> rate]:House Value (<def.bfont_hs_text2><dlocal.maint><def.bfont_hs_text3>).>
-            
+
         if <eval <local.daysleft> < (<def.hs_can_decay>-1)>
             if <def.hs_can_decay> && <def.hs_property_tax>
                 button 90 340 4005 4007 1 0 85
@@ -554,46 +554,46 @@ f_house_render_list Friend,1
 
 [DIALOG d_house_menu button]
 ON=0 88
-    if (<argn>==6)
+    if (<argn> == 6)
             src.ctag0.list=access
-            sdialog d_house_menu 6 
-    elif (<argn>==9)
+            sdialog d_house_menu 6
+    elif (<argn> == 9)
             src.ctag0.list=coowner
             sdialog d_house_menu 7
-    elif (<argn>==11)
+    elif (<argn> == 11)
             src.ctag0.list=friend
-            sdialog d_house_menu 8 
-    elif (<argn>==12)
+            sdialog d_house_menu 8
+    elif (<argn> == 12)
             src.ctag.list=access
-            sdialog d_house_menu 6 
-    elif (<argn>==13)
+            sdialog d_house_menu 6
+    elif (<argn> == 13)
             src.ctag0.list=ban
-            sdialog d_house_menu 6 
-    elif (<argn>==14) //grant access
+            sdialog d_house_menu 6
+    elif (<argn> == 14) //grant access
             targetf f_house_add_list 4
-    elif (<argn>==15)//ban
+    elif (<argn> == 15)//ban
             targetf f_house_add_list 3
-    elif (<argn>==16) //remove coowner
+    elif (<argn> == 16) //remove coowner
             src.ctag0.list=coowner
             sdialog d_house_menu 17
-    elif (<argn>==17) //add coowner
+    elif (<argn> == 17) //add coowner
             targetf f_house_add_list 1
-    elif (<argn>==18) //clear coowner
+    elif (<argn> == 18) //clear coowner
             src.ctag0.list=coowner
-            sdialog d_house_list_clear 
-    elif (<argn>==19) //add friend
+            sdialog d_house_list_clear
+    elif (<argn> == 19) //add friend
             targetf f_house_add_list 2
-    elif (<argn>==20) //clear friend
+    elif (<argn> == 20) //clear friend
             src.ctag0.list=friend
-            sdialog d_house_list_clear 
-    elif (<argn>==21) //clear access
+            sdialog d_house_list_clear
+    elif (<argn> == 21) //clear access
             src.ctag0.list=access
-            sdialog d_house_list_clear 
-    elif (<argn>==22) //clear bans
+            sdialog d_house_list_clear
+    elif (<argn> == 22) //clear bans
             src.ctag0.list=ban
-            sdialog d_house_list_clear 
-    elif (<argn>==23) //private/public toggle
-            if (<housetype>==<def.house_private>)
+            sdialog d_house_list_clear
+    elif (<argn> == 23) //private/public toggle
+            if (<housetype> == <def.house_private>)
                 housetype=<def.house_public>
                 resendtooltip
                 if <def.hs_wipe_switch_lists>
@@ -613,14 +613,14 @@ ON=0 88
                 endif
                 src.sysmessage @,,1 This propery is now private & may only be accessed by co-owners/friends & those on the access list
             endif
-            sdialog d_house_menu 
-    elif (<argn>==24)//rename house
+            sdialog d_house_menu
+    elif (<argn> == 24)//rename house
             dialog d_house_rename
-    //elif (<argn>==25) // -------------------------- reserved change sign page
-    elif (<argn>==26)//recode doors
+    //elif (<argn> == 25) // -------------------------- reserved change sign page
+    elif (<argn> == 26)//recode doors
             src.targetf f_d_house_secure
             return 1
-    elif (<argn>==27)//transfer ownership
+    elif (<argn> == 27)//transfer ownership
             if (<tag0.demolition>)
                 src.sysmessage @32,,1 This house is scheduled for demolition and cannot be traded.
                 return 1
@@ -628,20 +628,20 @@ ON=0 88
             SRC.TARGETF f_house_transfer <UID>
             src.sysmessage @,,1 To whom do you wish to transfer full ownership of this property?
             return 1
-    elif (<argn>==28)//demolish
+    elif (<argn> == 28)//demolish
             sdialog d_house_demolish
             return 1
-    elif (<argn>==29)// eject
+    elif (<argn> == 29)// eject
             targetf f_house_eject
             return 1
-     elif (<argn>==30)// price/take off market
+     elif (<argn> == 30)// price/take off market
             if (<tag0.demolition>)
                 src.sysmessage @32,,1 This house is scheduled for demolition and cannot be sold.
                 return 1
             endif
             if (<region.tag0.forsale>)
                 region.tag0.forsale=
-                tag0.price=    
+                tag0.price=
                 src.sysmessage @,,1 You have taken this house off the market
                 src.sysmessage @,,1 Don't forget to reset the house settings to your preferences.
                 resendtooltip
@@ -662,7 +662,7 @@ ON=0 88
                         delban -1
                         src.sysmessage @,,1 Your house is now on the market for <dtag0.price> gp
                         if (<def.hs_can_decay>)
-                            tag0.decay_exempt=    
+                            tag0.decay_exempt=
                             link.attr |= 02
                         endif
                         resendtooltip
@@ -673,23 +673,23 @@ ON=0 88
                     endif
                 endif
             endif
-    elif (<argn>==31) // add 25% storage
+    elif (<argn> == 31) // add 25% storage
             local.value=<QVAL (<value>)? <eval (<value>/8)>:<eval (<tag0.value>/8)>>
             f_house_hs_buy_storage <local.value>
             return 1
-    elif (<argn>==32) //add 50% storage
+    elif (<argn> == 32) //add 50% storage
             local.value=<QVAL (<value>)? <eval <value>/4>:<eval <tag0.value>/4>>
             f_house_hs_buy_storage <local.value>
             return 1
-    elif (<argn>==33) // add 75% storage
+    elif (<argn> == 33) // add 75% storage
             local.value=<QVAL (<value>)? <eval ((<value>/8)*3)>:<eval ((<tag0.value>/8)*3)>>
             f_house_hs_buy_storage <local.value>
             return 1
-    elif (<argn>==34) //add 100% storage
+    elif (<argn> == 34) //add 100% storage
             local.value=<QVAL (<value>)? <eval <value>/2>:<eval <tag0.value>/2>>
             f_house_hs_buy_storage <local.value>
             return 1
-    elif (<argn>==35) //custom builder
+    elif (<argn> == 35) //custom builder
             if (<tag0.demolition>)
                 src.sysmessage @32,,1 This house is scheduled for demolition and cannot be customized.
                 return 1
@@ -703,32 +703,32 @@ ON=0 88
                 src.events +e_house_customize
             endif
             customize
-            return 1 
-    elif (<argn>==36) //sign post menu
+            return 1
+    elif (<argn> == 36) //sign post menu
             link.dialog d_house_sign_post
             return 1
-    elif (<argn>==50) //guild declaration FIX ME
-            if (<housetype>==<def.house_guild>)
+    elif (<argn> == 50) //guild declaration FIX ME
+            if (<housetype> == <def.house_guild>)
                 ref1.tag0.is_guild=
                 resendtooltip
                 src.sysmessage @,,1 This building is no longer a guildhouse.
                 return 1
             else
-                src.targetf f_house_declare_guild    
-                src.sysmessage @,,1 Target your guildstone 
+                src.targetf f_house_declare_guild
+                src.sysmessage @,,1 Target your guildstone
                 return 1
             endif
-    elif (<argn>==53)// convert
+    elif (<argn> == 53)// convert
             if (<tag0.demolition>)
                 src.sysmessage @32,,1 This house is scheduled for demolition and cannot be converted.
                 return 1
             endif
             f_house_swap
-    //elif (<argn>==54)      //  ------------------------------------ unused
-    elif (<argn>==55) //admin, value and market
+    //elif (<argn> == 54)      //  ------------------------------------ unused
+    elif (<argn> == 55) //admin, value and market
             dialog d_house_static_pricing
             return 1
-    elif (<argn>==57) // relocate moving crate
+    elif (<argn> == 57) // relocate moving crate
         if <MovingCrate>
             ref1 = <MovingCrate>
             ref1.p = <src.p>
@@ -736,11 +736,11 @@ ON=0 88
             src.update
             src.events +e_moving_crate
         endif
-    elif (<argn>==58) //change foundation style
-            
-    elif (<argn>==59) //create/remove hanger
+    elif (<argn> == 58) //change foundation style
 
-    elif (<argn>==75) //schedule demolition GM only
+    elif (<argn> == 59) //create/remove hanger
+
+    elif (<argn> == 75) //schedule demolition GM only
             if !(<tag0.demolition>)
                 if (<region.tag0.forsale>)
                     region.tag.forsale=
@@ -774,17 +774,17 @@ ON=0 88
             endif
     // 83 = sign colorizer
     // 84 = property tax
-    elif (<argn>==85)
+    elif (<argn> == 85)
 
             local.daysleft <eval (((<link.timer>/60)/60)/24)>
             local.days <eval (<ddef.hs_can_decay>-<dlocal.daysleft>)>
             local.value <eval (<tag0.value>+<value>+<tag0.boughtstorage>+<tag0.construction>)>
             ref2=<owner>
-            if !<src.isgm> 
+            if !<src.isgm>
                 if <def.hs_estate_tax>
                     if <ref2.houses>
                         if (<ref2.houses> > <ddef.hs_estate_tax>)
-                            if (<ddef.hs_estate_calc>==1)
+                            if (<ddef.hs_estate_calc> == 1)
                                 if <region.region.tag0.maintenance_override>
                                     local.rate=<eval <region.region.dtag0.maintenance_override>*2>
                                     local.maintenance=<MULDIV <dlocal.value>,<dlocal.rate>,100>
@@ -792,7 +792,7 @@ ON=0 88
                                     local.rate=<eval <ddef.hs_property_tax>+<ddef.hs_estate_rate>>
                                     local.maintenance=<MULDIV <dlocal.value>,<dlocal.rate>,100>
                                 endif
-                            elif (<ddef.hs_estate_calc>==2)
+                            elif (<ddef.hs_estate_calc> == 2)
                                 local.overage= <eval <ref2.houses>-<ddef.hs_estate_tax>>
                                 if <region.region.tag0.maintenance_override>
                                     local.rate=<eval <region.region.dtag0.maintenance_override>*<dlocal.overage>>
@@ -828,9 +828,9 @@ ON=0 88
                 local.maintenance= <eval <local.maintenance>/30>
                 local.maintpay = <eval (<dlocal.maintenance>*<dlocal.days>)>
                 if (<eval (((<link.timer>/60)/60)/24)> < <ddef.hs_can_decay>)
-                    if (<src.gold> >= <dlocal.maintpay>) 
+                    if (<src.gold> >= <dlocal.maintpay>)
                         src.gold -= <dlocal.maintpay>
-                        link.timer += <eval ((((<dlocal.days>-1)*60)*60)*24)>    
+                        link.timer += <eval ((((<dlocal.days>-1)*60)*60)*24)>
                         src.sysmessage @,,1 <dlocal.maintpay>gp has been paid to cover <dlocal.days> days.
                         src.sysmessage @,,1 Your property tax is now paid for the next <ddef.hs_can_decay> days.
                     else
@@ -840,22 +840,22 @@ ON=0 88
                 else
                     src.sysmessage @32,,1 You cannot pay more property tax yet
                     return 1
-                endif    
+                endif
             else
                 link.timer=<eval (((<ddef.hs_can_decay>*24) *60) *60)>
                 ref1=<owner>
                 serv.log <src.name> used staff refresh override on a house owned by <ref1.name> (account: <ref1.account.name>)
                 src.sysmessage @,,1 Property refreshed.
             endif
-        
-    elif (<argn>==86)
+
+    elif (<argn> == 86)
         link.color=00
         dialog d_house_menu 15
         return 1
-    elif (<argn>==87) //exempt
-        tag0.decay_exempt = 1 
+    elif (<argn> == 87) //exempt
+        tag0.decay_exempt = 1
         link.attr &= ~02
-    elif (<argn>==88) //normal
+    elif (<argn> == 88) //normal
         tag.decay_exempt=
         link.attr |= 02
         link.timer=60*60*24*<def.hs_can_decay>
@@ -865,14 +865,14 @@ ON=100 299 // rmv person from (x) list
     local.list <src.ctag0.list>
     local.button <eval <argn>-100>
     if <<local.list><qval (strmatch(*access*,<local.list>))?es:s>>
-        if (<<local.list>.<dlocal.button>.uid>==<src.uid>)
+        if (<<local.list>.<dlocal.button>.uid> == <src.uid>)
             ref1=<src>
             src.sysmessage @,,1 You have removed yourself from the <local.list> list.
         else
             ref1=<<local.list>.<dlocal.button>.uid>
             src.sysmessage @,,1 <<local.list>.<dlocal.button>.name> has been removed from the <src.ctag0.list> list.
         endif
-        if (<housetype>==<def.house_private> && <ref1.region.uid>==<region.uid>)
+        if (<housetype> == <def.house_private> && <ref1.region.uid> == <region.uid>)
             ref1.go <link.p>
             ref1.sysmessage @32,,1 This is private property, you no longer have permission to enter.
         endif
@@ -915,7 +915,7 @@ gumppictiled 4 160 221 42 <eval <def.dialog_hs_bg>+4>
 checkertrans 4 160 221 42
 
 dhtmlgump 10 10 210 20 0 0 <def.bfont_hs_red><def.center>!!! WARNING !!!
-resizepic 13 32 3000 203 64 
+resizepic 13 32 3000 203 64
 dhtmlgump 10 36 210 20 0 0 <def.center>You are about to demolish
 dhtmlgump 10 51 210 20 0 0 <def.center>this property.
 dhtmlgump 10 70 210 20 0 0 <def.center>Do you wish to proceed?
@@ -931,7 +931,7 @@ dhtmlgump 42 111 240 20 0 0 <def.bfont_hs_text1>Demolish & Destroy Contents
 dhtmlgump 42 131 240 20 0 0 <def.bfont_size1><def.bfont_hs_text3>Refund <def.bfont_hs_text2><dlocal.total><def.bfont_hs_text3> gp
 
 // Redeed
-if (<def.hs_redeed_fee> && (<type>==t_multi)) // (<type>==t_multi_custom) ||
+if (<def.hs_redeed_fee> && (<type> == t_multi)) // || (<type> == t_multi_custom)
     if !<src.isgm>
         local.total=<eval <value>+<tag0.boughtstorage>+<tag0.construction>>
         local.refund=<eval <tag0.boughtstorage>+<tag0.construction>>
@@ -945,14 +945,14 @@ if (<def.hs_redeed_fee> && (<type>==t_multi)) // (<type>==t_multi_custom) ||
         endif
     else
         dhtmlgump 42 184 180 20 0 0 <def.bfont_hs_text2>FREE FOR GM
-    endif    
-    dhtmlgump 42 164 180 20 0 0 <def.bfont_hs_text1>Redeed & Bank Contents    
+    endif
+    dhtmlgump 42 164 180 20 0 0 <def.bfont_hs_text1>Redeed & Bank Contents
     button 6 170 4005 4007 1 0 2
-elif (<type>==t_multi)
+elif (<type> == t_multi)
     button 6 170 4005 4007 1 0 2
     dhtmlgump 42 164 180 20 0 0 <def.bfont_hs_text1>Redeed & Bank Contents
     local.refund=<eval <tag0.boughtstorage>+<tag0.construction>>
-    dhtmlgump 42 184 180 20 0 0 <qval (0 < <dlocal.refund>)?<def.bfont_size1><def.bfont_hs_text3>Refund <def.bfont_hs_text2><dlocal.refund><def.bfont_hs_text3> gp:> 
+    dhtmlgump 42 184 180 20 0 0 <qval (0 < <dlocal.refund>)?<def.bfont_size1><def.bfont_hs_text3>Refund <def.bfont_hs_text2><dlocal.refund><def.bfont_hs_text3> gp:>
 else
     dhtmlgump 42 164 180 20 0 0 <def.bfont_hs_gray>Redeed & Bank Contents
 endif
@@ -967,7 +967,7 @@ ON=0
 
 ON=1 // demolish
     ref1=<region.uid>
-    if (<housetype>==<def.house_guild>)
+    if (<housetype> == <def.house_guild>)
         src.sysmessage @32,,1 This house is a guild house.
         src.sysmessage @,,1 You must remove the guild declaration and move the guildstone before you can demolish the building.
         src.dialogclose d_house_menu
@@ -996,14 +996,14 @@ ON=1 // demolish
 
 ON=2
     ref1=<region.uid>
-    if (<housetype>==<def.house_guild>)
+    if (<housetype> == <def.house_guild>)
         src.sysmessage @32,,1 This house is a guild house.
         src.sysmessage @,,1 You must remove the guild declaration and move the guildstone before you can redeed the building.
         src.dialogclose d_house_menu
         dialog d_house_menu 5
         return 1
     endif
-    if (<type>==t_multi_custom)
+    if (<type> == t_multi_custom)
         local.total=<eval <value>+<tag0.boughtstorage>+<tag0.construction>>
         src.sysmessage @,,1 You spent <dlocal.total>gp for upgrades on this property.
         if <def.hs_redeed_fee>
@@ -1014,7 +1014,7 @@ ON=2
         src.gold += <dlocal.total>
         remove
         src.sysmessage @,,1 You have been refunded <dlocal.total> gp.
-    elif (<type>==t_multi)
+    elif (<type> == t_multi)
         local.total=<eval <value>+<tag0.boughtstorage>>
         local.redeedfee <muldiv <dlocal.total>,<ddef.hs_redeed_fee>,100>
         local.refund = <dtag0.boughtstorage>
@@ -1040,7 +1040,7 @@ ON=2
             src.gold += <dlocal.refund>
             src.sysmessage @,,1 You have been refunded <dlocal.refund> gp for this property.
         endif
-        if <ddef.hs_redeed_crate>==1
+        if <ddef.hs_redeed_crate> == 1
             src.f_house_box <ref1>
         endif
         redeed
@@ -1071,7 +1071,7 @@ local.y += 20
 dhtmlgump <local.x> <local.y> 180 20 0 0 <def.bfont_hs_text3>House Value
 dhtmlgump <eval <local.x>+148> <local.y> 180 20 0 0 <def.bfont_hs_text2><eval <value>+<tag0.boughtstorage>+<tag0.construction>><def.bfont_hs_text2> gp
 local.y += 20
-dhtmlgump <local.x> <local.y> 180 20 0 0 <def.bfont_hs_text3>Maximum Lockdowns  
+dhtmlgump <local.x> <local.y> 180 20 0 0 <def.bfont_hs_text3>Maximum Lockdowns
 dhtmlgump <eval <local.x>+148> <local.y> 180 20 0 0 <def.bfont_hs_text1><QVAL (<def.hs_hs_secure_locks_limit>)?<maxlockdowns>:Unlimited>
 local.y += 20
 dhtmlgump <local.x> <local.y> 180 20 0 0 <def.bfont_hs_text3>Maximum Storage
@@ -1133,9 +1133,9 @@ link.resendtooltip
 
 [DIALOG d_house_visitor]
 100,100
-gumppic  27 27 100 
+gumppic  27 27 100
 dhtmlgump 45 58 106 60 0 0 <def.center><def.h3><def.bfont_size7><name>
-if <housetype>==<def.house_guild>
+if <housetype> == <def.house_guild>
     dhtmlgump 45 42 106 20 0 0 <def.center><def.bfont_dpurple>[<uid.<tag0.is_guild>.abbrev>]
 endif
 
@@ -1202,16 +1202,16 @@ ON=0
     return 1
 
 ON=1 4
-    if (<argn>==1)//co-owner
+    if (<argn> == 1)//co-owner
         delcoowner -1
         src.sysmessage @,,1 Coowner list has been cleared
-    elif (<argn>==2)//friend
+    elif (<argn> == 2)//friend
         delfriend -1
         src.sysmessage @,,1 Friend list has been cleared
-    elif (<argn>==3)//access
+    elif (<argn> == 3)//access
         delaccess -1
         src.sysmessage @,,1 Access list has been cleared
-    elif (<argn>==4)//bans
+    elif (<argn> == 4)//bans
         delban -1
         src.sysmessage @,,1 Ban list has been cleared
     endif
@@ -1223,7 +1223,7 @@ ON=1 4
 100,100
 page 0
 f_house_dialog 0,0,510,621
-dhtmlgump 110 10 300 20 0 0 <def.bfont_hs_title><def.bfont_size7><def.center>Sign Post  
+dhtmlgump 110 10 300 20 0 0 <def.bfont_hs_title><def.bfont_size7><def.center>Sign Post
 local.x=20
 local.y=50
 for 1 28
@@ -1248,7 +1248,7 @@ ON=0
 ON=1 1000
     ref1=<src.region.uid>
     foritems 2
-        if (<baseid>==i_wall_darkwood) && (<link>==<ref1>)
+        if (<baseid> == i_wall_darkwood) && (<link> == <ref1>)
             ref1=<uid>
             ref1.dispid=<argn>
             ref1.update
@@ -1268,18 +1268,18 @@ checkertrans 4 30 190 5
 dhtmlgump 14 10 176 20 0 0 <def.center><def.bfont_hs_text1><name> Access
 dhtmlgump 14 41 46 20 0 0 <def.bfont_hs_text1>Owner:
 dhtmlgump 60 41 130 20 0 0 <def.bfont_hs_text2><uid.<link.owner>.name>
-dhtmlgump 47 73 180 20 0 0 <qval (<tag0.access>==<def.house_access_owner>)?<def.bfont_hs_text2>:<def.bfont_hs_text1>>Owner Only
-dhtmlgump 47 93 180 20 0 0 <qval (<tag0.access>==<def.house_access_coowner>)?<def.bfont_hs_text2>:<def.bfont_hs_text1>>Co-owners
-dhtmlgump 47 113 180 20 0 0 <qval (<tag0.access>==<def.house_access_friend>)?<def.bfont_hs_text2>:<def.bfont_hs_text1>>Friends
-dhtmlgump 47 133 180 20 0 0 <qval (<link.housetype>==<def.house_guild>)?<qval (<tag0.access>==<def.house_access_guild>)?<def.bfont_hs_text2>:<def.bfont_hs_text1>>Guild Members:<def.bfont_hs_gray>Guild members>
-dhtmlgump 47 153 180 20 0 0 <qval (<tag0.access>==<def.house_access_all>)?<def.bfont_hs_text2>:<def.bfont_hs_text1>>Anyone
-button 9 70 <qval (<tag0.access>==<def.house_access_owner>)? 4006 4006 0 0:4005 4007 1 0> 1
-button 9 90 <qval (<tag0.access>==<def.house_access_coowner>)? 4006 4006 0 0:4005 4007 1 0> 2
-button 9 110 <qval (<tag0.access>==<def.house_access_friend>)? 4006 4006 0 0:4005 4007 1 0> 3
-if <ref1.housetype>==<def.house_guild>
-    button 9 130 <qval (<tag0.access>==<def.house_access_guild>)? 4006 4006 0 0:4005 4007 1 0> 4
+dhtmlgump 47 73 180 20 0 0 <qval (<tag0.access> == <def.house_access_owner>)?<def.bfont_hs_text2>:<def.bfont_hs_text1>>Owner Only
+dhtmlgump 47 93 180 20 0 0 <qval (<tag0.access> == <def.house_access_coowner>)?<def.bfont_hs_text2>:<def.bfont_hs_text1>>Co-owners
+dhtmlgump 47 113 180 20 0 0 <qval (<tag0.access> == <def.house_access_friend>)?<def.bfont_hs_text2>:<def.bfont_hs_text1>>Friends
+dhtmlgump 47 133 180 20 0 0 <qval (<link.housetype> == <def.house_guild>)?<qval (<tag0.access> == <def.house_access_guild>)?<def.bfont_hs_text2>:<def.bfont_hs_text1>>Guild Members:<def.bfont_hs_gray>Guild members>
+dhtmlgump 47 153 180 20 0 0 <qval (<tag0.access> == <def.house_access_all>)?<def.bfont_hs_text2>:<def.bfont_hs_text1>>Anyone
+button 9 70 <qval (<tag0.access> == <def.house_access_owner>)? 4006 4006 0 0:4005 4007 1 0> 1
+button 9 90 <qval (<tag0.access> == <def.house_access_coowner>)? 4006 4006 0 0:4005 4007 1 0> 2
+button 9 110 <qval (<tag0.access> == <def.house_access_friend>)? 4006 4006 0 0:4005 4007 1 0> 3
+if <ref1.housetype> == <def.house_guild>
+    button 9 130 <qval (<tag0.access> == <def.house_access_guild>)? 4006 4006 0 0:4005 4007 1 0> 4
 endif
-button 9 150 <qval (<tag0.access>==<def.house_access_all>)? 4006 4006 0 0:4005 4007 1 0> 5
+button 9 150 <qval (<tag0.access> == <def.house_access_all>)? 4006 4006 0 0:4005 4007 1 0> 5
 
 
 [DIALOG d_house_secure button]
@@ -1288,28 +1288,28 @@ ON=0
     // sysmessage @,,2 1061281 // Access level unchanged.
 
 ON=1 5
-    if (<argn>==1)//owner only
+    if (<argn> == 1)//owner only
         tag.access <def.house_access_owner>
         resendtooltip 1
         src.sysmessage @,,1 Only the Owner & Co-owners may now open this <name>.
         return 1
-    elif (<argn>==2)//co-owner only
+    elif (<argn> == 2)//co-owner only
         tag.access <def.house_access_coowner>
         resendtooltip 1
         src.sysmessage @,,1 Only the Owner & Co-owners may now open this <name>.
         // src.sdialog d_house_secure
         return 1
-    elif (<argn>==3)//friend only
+    elif (<argn> == 3)//friend only
         tag.access <def.house_access_friend>
         resendtooltip 1
         src.sysmessage @,,1 Only the Owner, Co-owners & Friends of the house may now open this <name>.
         return 1
-    elif (<argn>==4)//door guild only
+    elif (<argn> == 4)//door guild only
         tag.access <def.house_access_guild>
         resendtooltip 1
         src.sysmessage @,,1 Only guild members may now open this <name>.
         return 1
-    elif (<argn>==5)//door reset
+    elif (<argn> == 5)//door reset
         tag.access <def.house_access_all>
         resendtooltip 1
         src.sysmessage @,,1 Everyone can open <name> now.
@@ -1363,8 +1363,8 @@ endif
 100,100
 page 0
 f_house_dialog 0,123,280,160
-dhtmlgump 20 132 240 20 0 0 <def.bfont_hs_title><def.bfont_size7><def.center>Static Building Pricing 
-dhtmlgump 20 154 240 20 0 0 <def.bfont_hs_text3><def.center>Building footprint <def.bfont_dyellow><link.tag0.footprint> 
+dhtmlgump 20 132 240 20 0 0 <def.bfont_hs_title><def.bfont_size7><def.center>Static Building Pricing
+dhtmlgump 20 154 240 20 0 0 <def.bfont_hs_text3><def.center>Building footprint <def.bfont_dyellow><link.tag0.footprint>
 gumppic 70 178 2501
 dtextentrylimited 100 179 100 20 90 0 10
 dhtmlgump 20 204 240 20 0 0 <def.bfont_hs_text3><def.center>Enter this property's value

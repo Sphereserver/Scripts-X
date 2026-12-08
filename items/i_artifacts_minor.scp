@@ -645,13 +645,13 @@ ON=@Create
    ATTR=attr_magic|attr_identified
 ON=@DClick
    IF (<CONT>)
-      IF (<TOPOBJ.UID>==<SRC>)
+      IF (<TOPOBJ.UID> == <SRC>)
          IF !(<SRC.FINDID.i_fire_horn_TIMER>)
             IF (<SRC.RESTEST 4 i_reag_sulfur_ash>)
                IF (<SRC.MUSICIANSHIP> >= 52.6)
                   SRC.CONSUME 4 i_reag_sulfur_ash
                   FORCHARS <EVAL (<SRC.Musicianship> / 100) + (<SRC.Provocation> / 100)>
-                     IF (<UID>!=<SRC>)
+                     IF (<UID> != <SRC>)
                         IF (<CANSEELOS>)
                            LOCAL.DIV=<QVAL (<ISPLAYER>) ? 110:80>
                            DAMAGE <EVAL ((<SRC.Musicianship> / <LOCAL.DIV>) + (<SRC.Provocation> / <LOCAL.DIV>) + (<SRC.Peacemaking> / <LOCAL.DIV>) + (<SRC.Enticement> / <LOCAL.DIV>)) - 5> <DEF.dam_fire> <SRC>

@@ -140,7 +140,7 @@ local.oldobj=<obj>
 page 0 // Basic layout
 resizepic 0 0 2620 650 397 // Background
 gumppictiled 5 5 640 385 2604
-gumppictiled 5 5 640 25 2624 
+gumppictiled 5 5 640 25 2624
 gumppictiled 5 370 640 22 2624
 gumppictiled 5 35 640 330 2624
 checkertrans 5 5 640 387
@@ -177,7 +177,7 @@ for x <eval ((<ctag0.admin_page> - 1) * 15) + 1> <eval (<ctag0.admin_page> * 15)
       local.hue=0480
    endif
    button 10 <local.y> 4005 4006 1 0 <eval (1000 + <local.x>)>
-   dtext 45 <local.y> <local.hue> <QVAL <OBJ.ACCOUNT.PLEVEL>==0?(-):<QVAL <OBJ.ACCOUNT.PLEVEL>==1?:(+)>> <obj.account>
+   dtext 45 <local.y> <local.hue> <QVAL <OBJ.ACCOUNT.PLEVEL> == 0?(-):<QVAL <OBJ.ACCOUNT.PLEVEL> == 1?:(+)>> <obj.account>
    dtext 170 <local.y> <local.hue> <QVAL <OBJ.FINDID.i_rune_incognito.UID> ? <OBJ.FINDID.i_rune_incognito.NAME> : <obj.name>>
    // Hide IP address to people of lower or equal privilege, if desired
    if ((<obj.uid> != <uid>) && (<account.plevel> <= <obj.account.plevel>) && (<def0.admin_hideips>) && (<account.plevel> != 7))
@@ -223,7 +223,7 @@ src.dialogclose d_sphereplayertweak
 page 0 // Basic layout
 resizepic 0 0 2620 650 397 // Background
 gumppictiled 5 5 640 385 2604
-gumppictiled 5 5 640 25 2624 
+gumppictiled 5 5 640 25 2624
 gumppictiled 5 35 140 355 2624
 gumppictiled 150 35 495 355 2624
 checkertrans 5 5 640 387
@@ -407,7 +407,7 @@ src.dialogclose d_sphereplayernotes
 page 0 // Basic layout
 resizepic 0 0 2620 650 397 // Background
 gumppictiled 5 5 640 385 2604
-gumppictiled 5 5 640 25 2624 
+gumppictiled 5 5 640 25 2624
 gumppictiled 5 35 140 355 2624
 gumppictiled 150 35 495 330 2624
 gumppictiled 150 370 495 20 2624
@@ -487,7 +487,7 @@ on=11 500
 local.note=<argv[0]>
 local.oldobj=<obj>
 obj=<ctag.notefor>
-IF (<LOCAL.NOTE>==<OBJ.ACCOUNT.TAG.NUMNOTES>)//if it was the last note no need to sort
+IF (<LOCAL.NOTE> == <OBJ.ACCOUNT.TAG.NUMNOTES>)//if it was the last note no need to sort
    TRYSRV OBJ.ACCOUNT.TAG.NOTE_<EVAL <LOCAL.NOTE>>
    TRYSRV OBJ.ACCOUNT.TAG.NOTE_<EVAL <LOCAL.NOTE>>_BY
    TRYSRV OBJ.ACCOUNT.TAG.NOTE_<EVAL <LOCAL.NOTE>>_TIME

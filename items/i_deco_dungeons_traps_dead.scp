@@ -1932,20 +1932,20 @@ SUBSECTION=Decorative Armor Trap
 DESCRIPTION=Decorative Armor
 DUPELIST=0151c
 ON=@DClick
-   IF (<DISPID>==i_trap_decorative_armor)
+   IF (<DISPID> == i_trap_decorative_armor)
       ID=01509
    ENDIF
-   IF (<DISPID>==0151c)
+   IF (<DISPID> == 0151c)
       ID=0151d
    ENDIF
    SFX snd_weapons_gilotin1
    UPDATE
    RETURN 1
 ON=@Step
-   IF (<DISPID>==i_trap_decorative_armor)
+   IF (<DISPID> == i_trap_decorative_armor)
       ID=01509
    ENDIF
-   IF (<DISPID>==0151c)
+   IF (<DISPID> == 0151c)
       ID=0151d
    ENDIF
    SRC.SAY Ouch!
@@ -1964,10 +1964,10 @@ SUBSECTION=Decorative Armor Trap
 DESCRIPTION=Decorative Armor
 DUPELIST=0151d
 ON=@DClick
-   IF (<DISPID>==i_trap_decorative_armor_downpike)
+   IF (<DISPID> == i_trap_decorative_armor_downpike)
       ID=01508
    ENDIF
-   IF (<DISPID>==0151d)
+   IF (<DISPID> == 0151d)
       ID=0151c
    ENDIF
    UPDATEX
@@ -1983,20 +1983,20 @@ SUBSECTION=Decorative Armor Trap
 DESCRIPTION=Decorative Armor 2
 DUPELIST=0151a
 ON=@DClick
-   IF (<DISPID>==i_trap_decorative_armor2)
+   IF (<DISPID> == i_trap_decorative_armor2)
       ID=01513
    ENDIF
-   IF (<DISPID>==0151a)
+   IF (<DISPID> == 0151a)
       ID=0151b
    ENDIF
    SFX snd_weapons_gilotin1
    UPDATEX
    RETURN 1
 ON=@Step
-   IF (<DISPID>==i_trap_decorative_armor2)
+   IF (<DISPID> == i_trap_decorative_armor2)
       ID=01513
    ENDIF
-   IF (<DISPID>==0151a)
+   IF (<DISPID> == 0151a)
       ID=0151b
    ENDIF
    SRC.SAY Ouch!
@@ -2015,10 +2015,10 @@ SUBSECTION=Decorative Armor Trap
 DESCRIPTION=Decorative Armor 2
 DUPELIST=0151b
 ON=@DClick
-   IF (<DISPID>==i_trap_decorative_armor2_downpike)
+   IF (<DISPID> == i_trap_decorative_armor2_downpike)
       ID=01512
    ENDIF
-   IF (<DISPID>==0151b)
+   IF (<DISPID> == 0151b)
       ID=0151a
    ENDIF
    UPDATEX

@@ -29,17 +29,17 @@ SUBSECTION=Necromancy
 DESCRIPTION=Familiar, Dark Wolf
 ON=@Create
    NPC=brain_animal
-   
+
    FAME={500 999}
    KARMA={-800 -999}
-   
+
    STR={95 105}
    MAXHITS={55 65}
    DEX={85 95}
    MAXSTAM={85 95}
    INT={85 95}
    MAXMANA={25 35}
-   
+
    TACTICS={45.0 55.0}
    WRESTLING={85.0 90.0}
    RESPHYSICAL={0 10}
@@ -78,25 +78,25 @@ DESCRIPTION=Dark Guardian
 
 ON=@Create
    NPC=brain_monster
-   
+
     BLOODCOLOR=colors_green
-   
+
    FAME={3000 3499}
    KARMA={-3000 -3499}
-   
+
    STR={126 150}
    MAXHITS={153 179}
    DEX={101 120}
    MAXSTAM={101 120}
    INT={201 235}
    MAXMANA={201 235}
-   
+
    RESPHYSICAL={0 10}
    RESCOLD={30 40}
    RESENERGY={40 50}
    RESFIRE={20 45}
    RESPOISON={20 45}
-   
+
    ARCHERY={50.0 70.0}
    EVALUATINGINTEL={40.0 50.0}
    FENCING={50.0 70.0}
@@ -108,7 +108,7 @@ ON=@Create
    SWORDSMANSHIP={50.0 70.0}
    TACTICS={50.0 70.0}
    WRESTLING={50.0 70.0}
-   
+
 ON=@CreateLoot
    ITEM=loot_dark_guardian
    ITEM=loot_ai_hard
@@ -142,21 +142,21 @@ DESCRIPTION=Elemental, Crystal
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=6500
     KARMA=-6500
-    
+
     STR={136, 160}
     DEX={51, 65}
     INT={86, 110}
     MAXHITS=150
-    
+
     RESPHYSICAL={50, 60}
     RESFIRE={40, 50}
     RESCOLD={40, 50}
     RESPOISON=100
     RESENERGY={55, 70}
-    
+
     EVALUATINGINTEL={70.1, 75.0}
     MAGERY={70.1, 75.0}
     MEDITATION={65.1, 75.0}
@@ -200,14 +200,14 @@ DESCRIPTION=Treefellow
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME={100 3000}
     KARMA={-5000 -6999}
-    
+
     STR={271 335}
     INT={160 220}
     DEX={71 95}
-    
+
     MAGICRESISTANCE={90.0 100.0}
     TACTICS={80.0 90.0}
     WRESTLING=100.0
@@ -245,18 +245,18 @@ DESCRIPTION=Skittering Hopper
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME=300
-    
+
     STR={41, 65}
     DEX={91, 115}
     INT={26, 50}
     MAXHITS={31, 45}
-    
+
     RESPHYSICAL={5, 10}
     RESCOLD={10, 20}
     RESENERGY={5, 10}
-    
+
     MAGICRESISTANCE={30.1, 45.0}
     TACTICS={45.1, 70.0}
     WRESTLING={40.1, 60.0}
@@ -294,18 +294,18 @@ DESCRIPTION=Devourer of Souls
 ON=@Create
     FAME=9500
     KARMA=-9500
-    
+
     STR={801, 950}
     DEX={126, 175}
     INT={201, 250}
     MAXHITS=650
-    
+
     RESPHYSICAL={45, 55}
     RESFIRE={25, 35}
     RESCOLD={15, 25}
     RESPOISON={60, 70}
     RESENERGY={40, 50}
-    
+
     NECROMANCY={90.1, 100.0}
     SPIRITSPEAK={90.1, 100.0}
     EVALUATINGINTEL={90.1, 100.0}
@@ -355,7 +355,7 @@ ON=@Create
     DEX={51, 75}
     INT={46, 70}
     MAXHITS={106, 120}
-    
+
     RESPHYSICAL={50, 60}
     RESFIRE={25, 35}
     RESCOLD={15, 25}
@@ -468,9 +468,9 @@ ON=@Create
       NAME=Vladeer
       NAME=Xtul
    ENDDO
-   
+
    NPC=brain_monster
-   
+
    FAME={1500 1999}
    KARMA={-1500 -1999}
    STR={185 195}
@@ -479,13 +479,13 @@ ON=@Create
    MAXSTAM={140 180}
    INT={185 195}
    MAXMANA={185 195}
-   
+
    RESPHYSICAL={0 5}
    RESCOLD={70 80}
    RESENERGY=100
    RESFIRE={55 65}
    RESPOISON={55 65}
-   
+
    MAGICRESISTANCE={95.0 105.0}
    POISONING={155.0 165.0}
    TACTICS={95.0 105.0}
@@ -494,7 +494,7 @@ ON=@Create
 ON=@Createloot
    ITEM=loot_impaler
    ITEM=loot_ai_hard
-   
+
 ON=@Hit
    //Bleed Attack
    IF (<MANA> >= 25) && !(<SRC.FINDID.i_bleed_timer>)
@@ -510,7 +510,7 @@ ON=@Hit
       SERV.NEWITEM=i_blockheal_timer
       SRC.EQUIP <NEW>
    ENDIF
-   
+
 [CHARDEF 0133]
 DEFNAME=c_gibberling
 NAME=Gibberling
@@ -538,21 +538,21 @@ DESCRIPTION=Gibberling
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=1500
     KARMA=-1500
-    
+
     STR={141, 165}
     DEX={101, 125}
     INT={56, 80}
     MAXHITS={85, 99}
-    
+
     RESPHYSICAL={45, 55}
     RESFIRE={25, 35}
     RESCOLD={25, 35}
     RESPOISON={10, 20}
     RESENERGY={30, 40}
-    
+
     MAGICRESISTANCE={45.1, 70.0}
     TACTICS={67.6, 92.5}
     WRESTLING={60.1, 80.0}
@@ -592,21 +592,21 @@ DESCRIPTION=Bone Daemon
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=20000
     KARMA=-20000
-    
+
     STR=1000
     DEX={151, 175}
     INT={171, 220}
     MAXHITS=3600
-    
+
     RESPHYSICAL=75
     RESFIRE=60
     RESCOLD=90
     RESPOISON=100
     RESENERGY=60
-    
+
     DETECTINGHIDDEN={80.0}
     EVALUATINGINTEL={77.6, 87.5}
     MAGERY={77.6, 87.5}
@@ -620,7 +620,7 @@ ON=@CreateLoot
    //4000 - 5000 Gold. Magic Items
 ON=@GetHit
    //Spawn Creatures Attack
-   IF (RAND(10)==1)
+   IF (RAND(10) == 1)
       DORAND 12
          SRC.NEWNPC c_lich
          SRC.NEWNPC c_spectre
@@ -672,21 +672,21 @@ DESCRIPTION=Patchwork Skeleton
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=500
     KARMA=-500
-    
+
     STR={96, 120}
     DEX={71, 95}
     INT={16, 40}
     MAXHITS={58, 72}
-    
+
     RESPHYSICAL={55, 65}
     RESFIRE={50, 60}
     RESCOLD={70, 80}
     RESPOISON=100
     RESENERGY={40, 50}
-    
+
     MAGICRESISTANCE={70.1, 95.0}
     TACTICS={55.1, 80.0}
     WRESTLING={50.1, 70.0}
@@ -722,21 +722,21 @@ DESCRIPTION=Wailing Banshee
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=1500
     KARMA=-1500
-    
+
     STR={126, 150}
     DEX={76, 100}
     INT={86, 110}
     MAXHITS={76, 90}
-    
+
     RESPHYSICAL={50, 60}
     RESFIRE={25, 30}
     RESCOLD={70, 80}
     RESPOISON={30, 40}
     RESENERGY={40, 50}
-    
+
     MAGICRESISTANCE={70.1, 95.0}
     TACTICS={45.1, 70.0}
     WRESTLING={50.1, 70.0}
@@ -799,20 +799,20 @@ ON=@Create
    FAME={2500 2999}
    KARMA={-2500 -2999}
    BLOODCOLOR=colors_black
-   
+
    STR={245 255}
    MAXHITS={1995 2005}
    DEX={95 105}
    MAXSTAM={150 185}
    INT={95 105}
    MAXMANA={150 185}
-   
+
    RESPHYSICAL={0 5}
    RESCOLD={70 80}
    RESENERGY={50 60}
    RESFIRE={60 70}
    RESPOISON={70 80}
-   
+
    ANATOMY={85.0 95.0}
    ARCHERY={95.0 105.0}
    DETECTINGHIDDEN={95.0 105.0}
@@ -860,21 +860,21 @@ DESCRIPTION=Abyssmal Horror
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=26000
     KARMA=-26000
-    
+
     STR={401, 420}
     DEX={81, 90}
     INT={401, 420}
     MAXHITS=6000
-    
+
     RESPHYSICAL={30, 35}
     RESFIRE=100
     RESCOLD={50, 55}
     RESPOISON={60, 65}
     RESENERGY={77, 80}
-    
+
     EVALUATINGINTEL={200.0}
     MAGERY={112.6, 117.5}
     MEDITATION={200.0}
@@ -939,20 +939,20 @@ ON=@Create
    NPC=brain_monster
    FAME={4000 4499}
    KARMA={-4000 -4499}
-   
+
    STR={301 330}
    MAXHITS={3995 4005}
    DEX={101 110}
    MAXSTAM={101 110}
    INT={301 330}
    MAXMANA={301 330}
-   
+
    RESPHYSICAL={0 5}
    RESCOLD=100
    RESENERGY={70 80}
    RESFIRE={55 65}
    RESPOISON={80 95}
-   
+
    ANATOMY={65.0 75.0}
    ARCHERY={90.0 91.0}
    EVALUATINGINTEL={118.0 120.0}
@@ -967,7 +967,7 @@ ON=@Create
    SWORDSMANSHIP={90.0 91.0}
    TACTICS={95.0 105.0}
    WRESTLING={90.0 91.0}
-   
+
 ON=@Createloot
    ITEM=loot_darknight_creeper
    ITEM=loot_ai_hard
@@ -979,7 +979,7 @@ ON=@Hit
       NEW.LINK=<UID>
       SRC.EQUIP <NEW>
    ENDIF
-   
+
 [CHARDEF 013a]
 DEFNAME=c_ravager
 NAME=Ravager
@@ -1021,7 +1021,7 @@ ON=@Create
     RESCOLD={60, 70}
     RESPOISON={30, 40}
     RESENERGY={20, 30}
-    
+
     MAGICRESISTANCE={50.1, 75.0}
     TACTICS={75.1, 100.0}
     WRESTLING={70.1, 90.0}
@@ -1059,24 +1059,24 @@ DESCRIPTION=Flesh Renderer
 
 ON=@Create
    NPC=brain_monster
-   
+
    FAME={2000 2499}
    KARMA={-2000 -2499}
    BLOODCOLOR=colors_black
-   
+
    STR={401 460}
    MAXHITS={4495 4505}
    DEX={201 210}
    MAXSTAM={201 210}
    INT={221 260}
    MAXMANA={221 260}
-   
+
    RESPHYSICAL={0 10}
    RESCOLD={50 60}
    RESENERGY={70 80}
    RESFIRE={50 60}
    RESPOISON=100
-   
+
    MAGICRESISTANCE={155.0 160.0}
    POISONING={95.0 105.0}
    TACTICS={95.0 105.0}
@@ -1084,7 +1084,7 @@ ON=@Create
 
 ON=@Createloot
    ITEM=loot_flesh_renderer
-   
+
 ON=@Hit
    //Dismount Attack
    IF (<MANA> >= 20) && (<SRC.FLAGS> & statf_onhorse)
@@ -1127,20 +1127,20 @@ DESCRIPTION=Wanderer of the Void
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME={100 3000}
     KARMA={-5000 -6999}
-    
+
     STR={111 211}
     MAXHITS={350 450}
     INT={300 400}
     DEX={101 125}
-    
+
     MAGICRESISTANCE={60.0 65.0}
     TACTICS=70.0
     WRESTLING=70.0
     MAGERY=700
-    
+
     ITEMNEWBIE=i_spellbook
     ADDCIRCLE 6,1
 
@@ -1177,20 +1177,20 @@ DESCRIPTION=Vampire Bat
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME={100 3000}
     KARMA={-5000 -6999}
-    
+
     STR={55 66}
     INT={26 55}
     DEX={91 115}
-    
+
     MAGICRESISTANCE={40.0 60.0}
     TACTICS={40.0 60.0}
     WRESTLING={50.0 65.0}
 
     HITLEECHLIFE=66
-    
+
 ON=@CreateLoot
     ITEM=i_gold,{90 120}
 
@@ -1222,15 +1222,15 @@ DESCRIPTION=Mound of Maggots
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME={100 3000}
     KARMA={-5000 -6999}
-    
+
     STR={61 81}
     MAXHITS={110 150}
     INT={50 80}
     DEX={51 95}
-    
+
     MAGICRESISTANCE={40.0 50.0}
     TACTICS={50.0 60.0}
     WRESTLING={40.0 60.0}
@@ -1269,21 +1269,21 @@ DESCRIPTION=Moloch
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=7500
     KARMA=-7500
-    
+
     STR={331, 360}
     DEX={66, 85}
     INT={41, 65}
     MAXHITS={171, 200}
-    
+
     RESPHYSICAL={60, 70}
     RESFIRE={60, 70}
     RESCOLD={40, 50}
     RESPOISON={20, 30}
     RESENERGY={20, 30}
-    
+
     MAGICRESISTANCE={65.1, 75.0}
     TACTICS={75.1, 90.0}
     WRESTLING={70.1, 90.0}

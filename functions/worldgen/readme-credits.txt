@@ -6,7 +6,7 @@ Thanks to AmonVangrell for inspiring me to make this
 ****************INSTALL INSRUCTIONS****************
 ***************************************************
 
-1- Go into the woldgen/spawns/ folder and select the correct spawner_defs.scp if you are not using X Pack. EX: uncomment the ".56*" extension. 
+1- Go into the woldgen/spawns/ folder and select the correct spawner_defs.scp if you are not using X Pack. EX: uncomment the ".56*" extension.
 You will need to select one of these or make a custom spawner def that matches up with your chardefs
 
 
@@ -40,7 +40,7 @@ MaxSectorComplexity=2048		//1024
 
 4- In game add i_world_decorator and i_world_spawner
 
-5- dclick the items then you can spawn and decorate your world. 
+5- dclick the items then you can spawn and decorate your world.
 
 6-About Magicia, you should verify and manually use the function on this file: spawn_magincia.scp
 
@@ -78,7 +78,7 @@ VERSION 2.0.a
 -shop signs will now bear the name of the room_def they are adjacent to
 
 VERSION 3.0.0
--updated how we check to see if the spawner is a item or char spawner "if (<resourcetype <argv[<dlocal._for>]>>==<def.res_chardef>)"
+-updated how we check to see if the spawner is a item or char spawner "if (<resourcetype <argv[<dlocal._for>]>> == <def.res_chardef>)"
 
 VERSION 3.0.a
 -Updated sign generator

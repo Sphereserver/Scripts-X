@@ -303,13 +303,13 @@ ON=@CreateLoot
 ON=@Hit
    LOCAL.Counter=RAND(20)
    //Critical hit
-   IF ( (<MANA> >= 10) && (RAND(5)==0) )
+   IF ( (<MANA> >= 10) && (RAND(5) == 0) )
       EMOTE critical hit <SRC.NAME>
       SRC.DAMAGE <R25,35> <DEF.dam_physical>
       MANA -= 10
    ENDIF
    //Cursed blow
-   IF ( (<MANA> >= 10) && (RAND(5)==0) && !(<SRC.f_IsCursed>) )
+   IF ( (<MANA> >= 10) && (RAND(5) == 0) && !(<SRC.f_IsCursed>) )
       SRC.SPELLEFFECT s_curse,100.0,1,<UID>
       SRC.EFFECT 3,i_fx_curse,1,16,0,044
       SRC.SOUND snd_spell_curse
@@ -317,7 +317,7 @@ ON=@Hit
    ENDIF
 ON=@GetHit
    //Teleport ranged attackers closer
-   IF ( (<DISTANCE> > 2) && (RAND(5)==0) )
+   IF ( (<DISTANCE> > 2) && (RAND(5) == 0) )
       SRC.GO <P>
    ENDIF
 
@@ -373,12 +373,12 @@ ON=@CreateLoot
 ON=@Hit
    LOCAL.Counter=RAND(20)
    //Critical Hit Attack vs pets
-   IF (<SRC.FLAGS>&statf_pet) || (RAND(10)==1)
+   IF (<SRC.FLAGS>&statf_pet) || (RAND(10) == 1)
       SRC.DAMAGE <R50,100> <DEF.dam_physical> <UID>
       EMOTE critical hit <SRC.NAME>
    ENDIF
    //Stat Reduction Attack
-   IF (RAND(10)==1)
+   IF (RAND(10) == 1)
       SRC.SPELLEFFECT s_curse,<MAGERY>,1,<UID>
    ENDIF
 ON=@GetHit
@@ -440,7 +440,7 @@ ON=@CreateLoot
    ITEM=loot_lady_melisande
 ON=@GetHit
    //Putrid Nausea Aura Attack
-   IF (RAND(3)==0)
+   IF (RAND(3) == 0)
       REF11=<UID>
       FORCHARS 3
          IF (<ISPLAYER>) || (<FLAGS>&statf_pet)
@@ -611,7 +611,7 @@ ON=@CreateLoot
    ITEM=loot_shimmering_effusion
 ON=@GetHit
    //Spawn Creatures Attack
-   IF (RAND(10)==0)
+   IF (RAND(10) == 0)
       DORAND 4
          SRC.NEWNPC c_fetid_essence
          SRC.NEWNPC c_corporeal_blume
@@ -628,7 +628,7 @@ ON=@GetHit
       SRC.UPDATE
    ENDIF
    //Energy Aura Attack
-   IF (RAND(3)==0)
+   IF (RAND(3) == 0)
       REF11=<UID>
       FORCHARS 3
          IF (<ISPLAYER>) || (<FLAGS>&statf_pet)

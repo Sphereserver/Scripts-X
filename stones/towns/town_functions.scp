@@ -18,7 +18,7 @@ elif (<argo.isItem>)
 elif (!<argo.isPlayer>)
   sysmessage @038a You may only recruit players into the town.
   return 1
-elif (<ref1.Distance <argo>>><def.STONECONFIG_MISC_RECRUIT_MAXDISTANCE>)
+elif (<ref1.Distance <argo>> > <def.STONECONFIG_MISC_RECRUIT_MAXDISTANCE>)
   sysmessage @038a <argo.name> is too far away to be recruited.
   return 1
 elif (<argo.flags>&<def.statf_dead>)
@@ -76,7 +76,7 @@ endif
 if (!<ref2.isevent.<def.TOWNSCONFIG_CHAREVENT_NAME>>)
   ref2.events +<def.TOWNSCONFIG_CHAREVENT_NAME>
 endif
-  
+
 if (!<ref2.isdspeech.<def.TOWNSCFGSPEECH_NAME>>)
 	ref2.dspeech +<def.TOWNSCFGSPEECH_NAME>
 endif
@@ -113,7 +113,7 @@ RETURN <f_stonesys_isabbrevused <args>>
 local.mytown=<argv[0]>
 local.othertown=<argv[1]>
 
-If ((<uid.<local.mytown>.type>!=t_stone_town) || (<uid.<local.othertown>.type>!=t_stone_town))
+If ((<uid.<local.mytown>.type> != t_stone_town) || (<uid.<local.othertown>.type> != t_stone_town))
   return 0
 endif
 
@@ -128,7 +128,7 @@ return 0
 local.mytown=<argv[0]>
 local.othertown=<argv[1]>
 
-If ((<uid.<local.mytown>.type>!=t_stone_town) || (<uid.<local.othertown>.type>!=t_stone_town))
+If ((<uid.<local.mytown>.type> != t_stone_town) || (<uid.<local.othertown>.type> != t_stone_town))
   return 0
 endif
 
@@ -137,7 +137,7 @@ If (<uid.<local.mytown>.masteruid>)
   local.mytown_count += 1
 endif
 
-If (<local.mytown_count>==0)
+If (<local.mytown_count> == 0)
   return 0
 endif
 
@@ -146,12 +146,12 @@ If (<uid.<local.othertown>.masteruid>)
   local.othertown_count += 1
 endif
 
-If (<local.othertown_count>==0)
+If (<local.othertown_count> == 0)
   return 0
 endif
 
 // Order cannot declare war.
-If ((<uid.<local.mytown>.align>==1) && (<uid.<local.mytown>.align>==<uid.<local.othertown>.align>))
+If ((<uid.<local.mytown>.align> == 1) && (<uid.<local.mytown>.align> == <uid.<local.othertown>.align>))
   return 0
 endif
 
@@ -175,7 +175,7 @@ If (<def0.TOWNSCONFIG_ALLOW_ALLTOWN_SEARCH>)
 endif
 
 while (<local.search_uid>)
-  If (<local.currentuid>!=<local.search_uid>)
+  If (<local.currentuid> != <local.search_uid>)
     If (<local.alltowns>)
       If (!<local.returndata>)
         local.returndata=<local.search_uid>
@@ -192,7 +192,7 @@ while (<local.search_uid>)
       local.search_found += 1
     endif
   endif
-  
+
   local.search_num += 1
   local.search_uid=<serv.townstones.<local.search_num>.uid>
   If (<def0.TOWNSCONFIG_MAX_NSEARCH_RES>)
@@ -223,7 +223,7 @@ endif
 local.firstuid=<argv[0]>
 local.seconduid=<argv[1]>
 
-If ((<uid.<local.firstuid>.type>!=t_stone_town) || (<uid.<local.seconduid>.type>!=t_stone_town))
+If ((<uid.<local.firstuid>.type> != t_stone_town) || (<uid.<local.seconduid>.type> != t_stone_town))
   return 0
 endif
 
@@ -249,7 +249,7 @@ return 1
 local.firstuid=<argv[0]>
 local.seconduid=<argv[1]>
 
-If ((<uid.<local.firstuid>.type>!=t_stone_town) || (<uid.<local.seconduid>.type>!=t_stone_town))
+If ((<uid.<local.firstuid>.type> != t_stone_town) || (<uid.<local.seconduid>.type> != t_stone_town))
   return 0
 endif
 

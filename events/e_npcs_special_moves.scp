@@ -90,7 +90,7 @@ ON=@Step
 [EVENTS e_bleed_attack]
 ON=@Hit
    //Bleed attack
-   IF (<MANA> >= 25)&&(RAND(10)==1)
+   IF (<MANA> >= 25) && (RAND(10) == 1)
       MANA -= 25
       SERV.NEWITEM=i_bleed_timer
       NEW.LINK=<UID>

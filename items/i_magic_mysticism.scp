@@ -323,7 +323,7 @@ ON=@DropOn_Char
 ON=@DropOn_Ground
    REMOVE
 ON=@DropOn_Item
-   IF (<ARGO>!=<SRC.FINDLAYER(21).UID>)
+   IF (<ARGO> != <SRC.FINDLAYER(21).UID>)
       RETURN 1
    ENDIF
 
@@ -341,7 +341,7 @@ ON=@DropOn_Char
 ON=@DropOn_Ground
    REMOVE
 ON=@DropOn_Item
-   IF (<ARGO>!=<SRC.FINDLAYER(21).UID>)
+   IF (<ARGO> != <SRC.FINDLAYER(21).UID>)
       RETURN 1
    ENDIF
 

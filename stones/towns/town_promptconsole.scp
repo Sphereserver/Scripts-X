@@ -14,7 +14,7 @@ local.townLENGTH=<eval StrLen(<local.townname>)>
 local.town=<ctag0.town_prompthandler_townuid>
 ctag.town_prompthandler_townuid=
 
-if ( <local.town>==0)
+if ( <local.town> == 0)
   return 1
 endif
 if ( <uid.<local.town>.type> != T_STONE_TOWN )
@@ -23,7 +23,7 @@ endif
 
 local.oldobj=<obj.uid>
 obj=<local.town>
-If (<obj.masteruid>!=<uid>)&&(!<isgm>)
+If (<obj.masteruid> != <uid>) && (!<isgm>)
   obj=<local.oldobj>
   return 1
 endif
@@ -102,7 +102,7 @@ local.thisuid=<ctag0.town_prompthandler_thisuid>
 ctag.town_prompthandler_townuid=
 ctag.town_prompthandler_thisuid=
 
-If (<local.town>==0)
+If (<local.town> == 0)
   return 1
 elif (<uid.<local.town>.type> != T_STONE_town)
   return 1
@@ -110,7 +110,7 @@ endif
 
 local.oldobj=<obj.uid>
 obj=<local.town>
-if (<obj.masteruid>!=<uid>)&&(!<isgm>)
+if (<obj.masteruid> != <uid>) && (!<isgm>)
   obj=<local.oldobj>
   return 1
 endif
@@ -140,9 +140,9 @@ local.townLENGTH=<eval StrLen(<local.towntext>)>
 local.town=<ctag0.town_prompthandler_townuid>
 ctag.town_prompthandler_townuid=
 
-If (<local.town>== 0)
+If (<local.town> == 0)
   return 1
-elif (<uid.<local.town>.type>!=T_STONE_TOWN )
+elif (<uid.<local.town>.type> != T_STONE_TOWN )
   return 1
 endif
 

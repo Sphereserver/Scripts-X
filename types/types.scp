@@ -9,7 +9,7 @@ ON=@ContextMenuRequest
 SRC.AddContextEntry 101,3006195,<QVAL (<SRC.FLAGS> & statf_dead)? 0:1>	//Resurrect
 
 ON=@ContextMenuSelect
-IF (<ARGN>==101) && (<SRC.FLAGS> & statf_dead)
+IF (<ARGN> == 101) && (<SRC.FLAGS> & statf_dead)
  SRC.RESURRECT
 ENDIF
 
@@ -84,7 +84,7 @@ ON=@DClick
    RETURN 1
 ON=@TargOn_Item
    IF (!STRCMPI(i_cake_tiered,<ARGO.DEFNAME>))
-      IF (<ARGO.TOPOBJ>!=<SRC>)
+      IF (<ARGO.TOPOBJ> != <SRC>)
          SRC.SYSMESSAGELOC color_text,1042001//"That must be in your backpack for you to use it."
          RETURN 1
       ENDIF
@@ -112,7 +112,7 @@ ON=@ClientToolTip
 ON=@ContextMenuRequest
    SRC.AddContextEntry 101,5089//"Type"
 ON=@ContextMenuSelect
-   IF (<TOPOBJ.UID>!=<SRC>)// && !(<SRC.ISGM>)
+   IF (<TOPOBJ.UID> != <SRC>)// && !(<SRC.ISGM>)
       SRC.SYSMESSAGELOC color_text,1042001//"That must be in your backpack for you to use it."
       RETURN 1
    ENDIF
@@ -126,7 +126,7 @@ ON=@ContextMenuSelect
    RESENDTOOLTIP
    RETURN 1
 ON=@DClick
-   IF (<TOPOBJ.UID>!=<SRC>)// && !(<SRC.ISGM>)
+   IF (<TOPOBJ.UID> != <SRC>)// && !(<SRC.ISGM>)
       SRC.SYSMESSAGELOC color_text,1042001//"That must be in your backpack for you to use it."
       RETURN 1
    ENDIF
@@ -134,7 +134,7 @@ ON=@DClick
    TARGET
    RETURN 1
 ON=@TargOn_Item
-   IF (<SRC.TARG.TOPOBJ.UID>!=<SRC>)// && !(<SRC.ISGM>)
+   IF (<SRC.TARG.TOPOBJ.UID> != <SRC>)// && !(<SRC.ISGM>)
       SRC.SYSMESSAGELOC color_text,1042001//"That must be in your backpack for you to use it."
       RETURN 1
    ENDIF
@@ -173,7 +173,7 @@ ON=@TargOn_Item
 //    ENDFOR
 // ON=@DropOn_Self
 //    //Only allow aquarium items and fish
-//    IF (<ARGO.TYPE>!=t_aquarium_item) && (<ARGO.TYPE>!=t_fish)
+//    IF (<ARGO.TYPE> != t_aquarium_item) && (<ARGO.TYPE> != t_fish)
 //       RETURN 1
 //    ENDIF
 ON=@DClick
@@ -261,33 +261,33 @@ ENDIF
 
 [TYPEDEF t_mounted_pixie]
 ON=@DClick
-   IF (<DEFNAME>==i_mounted_pixie_1)//dark green girlie voice
+   IF (<DEFNAME> == i_mounted_pixie_1)//dark green girlie voice
       DORAND 4
          SRC.SOUND 0555//"ouch, OUCH, Owieeeee"
          SRC.SOUND 0556//"Pleaseeeeee"
          SRC.SOUND 0557//"Help meeee"
          SRC.SOUND 0558//"Let me downn"
       ENDDO
-   ELIF (<DEFNAME>==i_mounted_pixie_2)//orange male voice
+   ELIF (<DEFNAME> == i_mounted_pixie_2)//orange male voice
       DORAND 4
          SRC.SOUND 0559//"Oh man, come on! I am beggin you!"
          SRC.SOUND 055a//"Lemme out!"
          SRC.SOUND 055b//"Ph-phleasseeee!"
          SRC.SOUND 055c//"Help me!"
       ENDDO
-   ELIF (<DEFNAME>==i_mounted_pixie_3)//blue
+   ELIF (<DEFNAME> == i_mounted_pixie_3)//blue
       DORAND 3
          SRC.SOUND 055d//"Let me down!"
          SRC.SOUND 055e//"Phhleeaseeeeee!"
          SRC.SOUND 055f//"Halp meee!"
       ENDDO
-   ELIF (<DEFNAME>==i_mounted_pixie_4)//light green
+   ELIF (<DEFNAME> == i_mounted_pixie_4)//light green
       DORAND 3
          SRC.SOUND 0560//"Help meeeeee!"
          SRC.SOUND 0561//"Let me down!"
          SRC.SOUND 0562//"Phhleeaseeeeee!"
       ENDDO
-   ELIF (<DEFNAME>==i_mounted_pixie_5)//pink
+   ELIF (<DEFNAME> == i_mounted_pixie_5)//pink
       DORAND 3
          SRC.SOUND 0563//"Let me down"
          SRC.SOUND 0564//"Pleaseeee"
@@ -315,7 +315,7 @@ ON=@Dropon_Self
         update
     endif
 ON=@PickUp_Self
-    if <rescount>==1 // && <dispid>!=<dupeitem>
+    if <rescount> == 1 // && <dispid> != <dupeitem>
         dispid=<dupeitem>
         update
     endif
@@ -328,12 +328,12 @@ message <serv.itemdef.<dispid>.name>
 return 1
 
 on=@dclick //Activate the decay if chest is unlock
-if (<type>==t_container)
+if (<type> == t_container)
    timer=180
 endif
 
 on=@spelleffect
-if (<argn1>==23) && ((<type>==t_container_locked) || (<isevent.t_container_locked>))
+if (<argn1> == 23) && ((<type> == t_container_locked) || (<isevent.t_container_locked>))
   src.sysmessage You can not unlock this with that spell.
   return 1
 endif
@@ -351,20 +351,20 @@ endif
 //LINK - uid of the player who trapped the container
 
 on=@dclick
-if (<type>!=t_container_locked) 	//don't fire if the container is locked and doesnt open
-  if (<src.distance <uid>> > 2) && (<src.action>==skill_magery) && (<src.actarg1>==21)	//using telekenisis
+if (<type> != t_container_locked) 	//don't fire if the container is locked and doesnt open
+  if (<src.distance <uid>> > 2) && (<src.action> == skill_magery) && (<src.actarg1> == 21)	//using telekenisis
     local.telekinesis=1
   endif
   args=<morep>
-  if (<morex>==1)	//dart trap
+  if (<morex> == 1)	//dart trap
     src.damage <qval <local.telekinesis>?0:<morey>> dam_physical <link>
     src.effect 3,i_xbolt,6,15,1,0
     src.sound 548
-  elseif (<morex>==2)	//poison trap
+  elseif (<morex> == 2)	//poison trap
     src.damage <qval <local.telekinesis>?0:<morey>> dam_poison <link>
     src.effect 3,i_trap_gas,6,25,1,0
     src.sound 560
-  elseif (<morex>==3)		//explosion trap
+  elseif (<morex> == 3)		//explosion trap
     src.damage <qval <local.telekinesis>?0:<morey>> dam_fire <link>
     src.effect 3,i_fx_explode,6,15,1,0
     src.sound 283
@@ -390,16 +390,16 @@ ON=@ClientToolTip
    ENDIF
    addcliloc 1071250,<dTAG0.StablesUsed>,<dTAG0.StablesMax>//"~/~ stable stalls used."
 ON=@ContextMenuRequest
-   IF (<TAG0.StableOwner>==<SRC>)
+   IF (<TAG0.StableOwner> == <SRC>)
       SRC.AddContextEntry 101,3006126//"Stable Pet"//1112556//"Stable a chicken"
       SRC.AddContextEntry 102,3006181//"Summon your pet"//1112557//"Claim a chicken"
    ENDIF
 ON=@ContextMenuSelect
-   IF (<TAG0.StableOwner>!=<SRC>)
+   IF (<TAG0.StableOwner> != <SRC>)
       SRC.SYSMESSAGELOC color_text,1113204//"The chickens stabled in this coop belong to someone else!"
       RETURN 1
    ENDIF
-   IF (<ARGN>==101)
+   IF (<ARGN> == 101)
       IF (<dTAG0.StablesUsed> >= <dTAG0.StablesMax>)
          SRC.SYSMESSAGELOC color_text,1114325//"There is no more room in your chicken coop!"
          RETURN 1
@@ -407,7 +407,7 @@ ON=@ContextMenuSelect
       //1112559//"Which chicken do you wish to stable?"
       //1112558//"You may only stable chickens in the chicken coop"
    ENDIF
-   IF (<ARGN>==102)
+   IF (<ARGN> == 102)
       //1080048//"Select a pet to retrieve from the stable:"
    ENDIF
 

@@ -7,9 +7,9 @@ VERSION=X1
 [dialog d_Town_Master_Warfare_DeclareWar]
 5,25
 local.tosearch=<args>
-If (<type>!=t_stone_town)
+If (<type> != t_stone_town)
   return 1
-elif (<masteruid>!=<src.uid>)&&(!<src.isgm>)
+elif (<masteruid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
 
@@ -56,7 +56,7 @@ For num 0 <eval <local.townlist_count>-1>
   If (<local.currenttownuid> <= 0)
     dhtmlgump 55 <eval (35 + ((<local.num> % 11) * 30))> 300 35 0 0 (unnamed)
   else
-    dhtmlgump 55 <eval (35 + ((<local.num> % 11) * 30))> 300 35 0 0 <uid.<local.currenttownuid>.Name> <qval (strlen(<uid.<local.currenttownuid>.abbrev>))&&(<DEF0.TOWNSCONFIG_TOWNSLIST_SHOWABBREV>) ? [<uid.<local.currenttownuid>.abbrev>]:>
+    dhtmlgump 55 <eval (35 + ((<local.num> % 11) * 30))> 300 35 0 0 <uid.<local.currenttownuid>.Name> <qval (strlen(<uid.<local.currenttownuid>.abbrev>)) && (<DEF0.TOWNSCONFIG_TOWNSLIST_SHOWABBREV>) ? [<uid.<local.currenttownuid>.abbrev>]:>
   endif
 
 endfor
@@ -72,20 +72,20 @@ ON=0 1
 
   local.war_townlist=<src.ctag.dialog_townmasterwarfaredclarewar_townlist>
   src.ctag.dialog_townmasterwarfaredclarewar_townlist=
-  
-  If (<masteruid>!=<src.uid>)&&(!<src.isgm>)
+
+  If (<masteruid> != <src.uid>) && (!<src.isgm>)
     return 1
   endif
-  
-  If (<argn1>==0)
+
+  If (<argn1> == 0)
     sdialog d_Town_Master_Warfare,0
-  elif (<argn1>==1)
+  elif (<argn1> == 1)
     CALL f_townsys_listsplit <local.war_townlist>
-  
+
     If (!<local.townlist_count>)
       return 1
     endif
-    
+
     local.num=<ARGCHKID>-10
     If ((<local.num> < 0) || (<local.num> > <local.townlist_count>))
       return 1
@@ -96,8 +96,8 @@ ON=0 1
     If (!<local.selectedtown>)
       return 1
     endif
-    
-    If (<uid.<local.selectedtown>.type>!=T_STONE_TOWN)
+
+    If (<uid.<local.selectedtown>.type> != T_STONE_TOWN)
       return 1
     endif
 

@@ -28,14 +28,14 @@ SERV.NEWITEM i_gold
 NEW.P <STREAT <STREAT <ARGS>>>
 NEW.REMOVEFROMVIEW
 REF1=<NEW.REGION.UID>
-IF <REF1.ISVALID> && (<REF1.DISPID>==<STRARG <ARGS>>)
+IF <REF1.ISVALID> && (<REF1.DISPID> == <STRARG <ARGS>>)
  REF1.TAG.PLACEMENT=<STRARG <STREAT <ARGS>>>
 ENDIF
 NEW.REMOVE
 
 [function f_house_timer_activate]
 foritems 7168
-	if (<type>==t_multi) || (<type>==t_multi_custom)
+	if (<type> == t_multi) || (<type> == t_multi_custom)
 		ref1 <region.link>
 		ref1.timer=60*60*24*<def.hs_can_decay>
 	endif
@@ -43,29 +43,29 @@ endfor
 
 [function f_house_can_access]
 ref1 = <region.uid>
-if (<tag0.access>==<def.house_access_all> || <src.IsGM>)
+if (<tag0.access> == <def.house_access_all> || <src.IsGM>)
     return 1
 endif
 local.AccessLevel = <ref1.f_house_get_priv <src>>
-if (<tag0.access>==<def.house_access_friend>)
+if (<tag0.access> == <def.house_access_friend>)
     if (<local.AccessLevel> <= <def.house_access_friend>)
         return 1
     endif
-elseif (<tag0.access>==<def.house_access_coowner>)
+elseif (<tag0.access> == <def.house_access_coowner>)
     if (<local.AccessLevel> <= <def.house_access_coowner>)
         return 1
     endif
-elseif (<tag0.access>==<def.house_access_owner>)
+elseif (<tag0.access> == <def.house_access_owner>)
     if (<local.AccessLevel> == <def.house_access_owner>)
         return 1
     endif
-elseif (<tag0.access>==<def.house_access_guild>)
+elseif (<tag0.access> == <def.house_access_guild>)
     if ((<local.AccessLevel> == <def.house_access_guild>))
         return 1
     endif
 endif
 return 0
- 
+
 [function f_house_get_priv]
 if (<IsOwner <src>>)
     return <def.house_access_owner>
@@ -76,7 +76,7 @@ elseif (<getFriendpos <src>> >= 0)
 elseif (<owner.guild>)
     if (<owner.guild> == <src.guild>)
         local.priv=<src.guild.memberfromuid.<src>.priv>
-        if ((<local.priv>==1) || (<local.priv>==2)) // 1 = member, 2 = master
+        if ((<local.priv> == 1) || (<local.priv> == 2)) // 1 = member, 2 = master
             return <def.house_access_guild>
         endif
     endif
@@ -99,7 +99,7 @@ local.y=170
 if <<local.list><qval (strmatch(*access*,<local.list>))?es:s>>
 	for  0 <eval <<local.list><qval (strmatch(*access*,<local.list>))?es:s>>-1>
 	if ((<isowner <src>>) || (<get<local.list>pos <src>> >= 0) || (<src.isgm>)) && ((strmatch(*coowner*,<local.list>)) || (strmatch(*friend*,<local.list>)))
-		if (<<local.list>.<local._for>>==<src.uid>) || (<isowner <src>>) || (<src.isgm>)
+		if (<<local.list>.<local._for>> == <src.uid>) || (<isowner <src>>) || (<src.isgm>)
 			dhtmlgump <eval <local.x>+36> <eval <local.y>+3> 120 20 0 0 <local.fontcolor><<local.list>.<local._for>.name>
 			if <argv[1]>
 				button <local.x> <local.y> 4017 4018 1 0 <eval (100+<local._for>)>
@@ -107,7 +107,7 @@ if <<local.list><qval (strmatch(*access*,<local.list>))?es:s>>
 		else
 			dhtmlgump <eval <local.x>+36> <eval <local.y>+3> 120 20 0 0 <local.fontcolor><<local.list>.<local._for>.name>
 		endif
-	elif ((<isowner <src>>) || (<GetCoownerPos <src>> >= 0) || (<src.isgm>)) && ((strmatch(*friend*,<local.list>)) || (strmatch(*access*,<local.list>)) ||(strmatch(*ban*,<local.list>)))
+	elif ((<isowner <src>>) || (<GetCoownerPos <src>> >= 0) || (<src.isgm>)) && ((strmatch(*friend*,<local.list>)) || (strmatch(*access*,<local.list>)) || (strmatch(*ban*,<local.list>)))
 		dhtmlgump <eval <local.x>+36> <eval <local.y>+3> 120 20 0 0 <local.fontcolor><<local.list>.<local._for>.name>
 		if <argv[1]>
 			button <local.x> <local.y> 4017 4018 1 0 <eval (100+<local._for>)>
@@ -143,7 +143,7 @@ for 1 112
 	if (<dlocal.sign> == 3087)
 		local.sign = 3139
 	elif (<dlocal.sign> > 3140)
-		return 
+		return
 	endif
 endfor
 
@@ -151,7 +151,7 @@ endfor
 ref1= <region.uid>
 ref2 = <argo>
 if <ref2.isplayer>
-	if (<ref2>==<src>)
+	if (<ref2> == <src>)
 		src.sysmessage @32,,1 You cannot add yourself to the <local.list> list.
 		ref1.dialog d_house_menu
 		return 1
@@ -219,7 +219,7 @@ if <ref2.isplayer>
 			ref1.dialog d_house_menu
 			return 1
 		else
-			src.sysmessage @32,,1 Your Ban list is full. 
+			src.sysmessage @32,,1 Your Ban list is full.
 			src.sysmessage @32,,1 Remove someone from the list and try again.
 			ref1.dialog d_house_menu
 			return 1
@@ -232,7 +232,7 @@ if <ref2.isplayer>
 			ref1.dialog d_house_menu
 			return 1
 		else
-			src.sysmessage @32,,1 Your Access list is full. 
+			src.sysmessage @32,,1 Your Access list is full.
 			src.sysmessage @32,,1 Remove someone from the list and try again.
 			ref1.dialog d_house_menu
 			return 1
@@ -243,7 +243,7 @@ endif
 [FUNCTION f_house_open]
 args = <multiregion>
 foritems <eval (<argv[2]>+<argv[3]>)>
-	if (<type>==t_door) || (<type>==t_door_locked) || (<type>==t_telepad)
+	if (<type> == t_door) || (<type> == t_door_locked) || (<type> == t_telepad)
 		ref1=<uid>
 		if <ref1.tag0.access>
 			ref1.tag.access=
@@ -265,15 +265,15 @@ endif
 if (<src.gold> >= <dlocal.value>)
 	src.gold -= <dlocal.value>
 	tag0.boughtstorage += <dlocal.value>
-	if (<dlocal.value>==<QVAL (<value>)? <eval (<value>/8)>:<eval (<tag0.value>/8)>>)
+	if (<dlocal.value> == <QVAL (<value>)? <eval (<value>/8)>:<eval (<tag0.value>/8)>>)
 		local.storage=25
-	elif (<dlocal.value>==<QVAL (<value>)? <eval <value>/4>:<eval <tag0.value>/4>>)
+	elif (<dlocal.value> == <QVAL (<value>)? <eval <value>/4>:<eval <tag0.value>/4>>)
 		local.storage=50
-	elif (<dlocal.value>==<QVAL (<value>)? <eval ((<value>/8)*3)>:<eval ((<tag0.value>/8)*3)>>)
+	elif (<dlocal.value> == <QVAL (<value>)? <eval ((<value>/8)*3)>:<eval ((<tag0.value>/8)*3)>>)
 		local.storage=75
 	else
 		local.storage=100
-	endif 
+	endif
 	IncreasedStorage += <dlocal.storage>
 	src.sysmessage @,,1 <dlocal.value> gp has been deducted from your bank to pay for this upgrade.
 else
@@ -293,7 +293,7 @@ if <def.hs_hs_secure_locks_limit>
 		return 1
 	endif
 endif
-if (<argo.isitem> && <argo.region.uid>==<ref1>)
+if (<argo.isitem> && <argo.region.uid> == <ref1>)
 	if <argo.isevent.ei_house_lockdown>
 		argo.message @,,2 501719	// This is already locked down!
 		return 1
@@ -318,7 +318,7 @@ if (<argo.isitem> && <argo.region.uid>==<ref1>)
 	endif
 	argo.resendtooltip 1,0
 endif
- 
+
 [function f_house_item_unlock]
 ref1=<region.uid>
 if !(<ref1.IsOwner <uid>> || (<ref1.GetCoownerPos <uid>> >= 0) || (<ref1.GetFriendPos <uid>> >= 0) || <IsGM>) // Double check to prevent players to get the target on their house and use it on another.
@@ -328,7 +328,7 @@ if (<ref1.GetSecuredContainerPos <argo>> >= 0) && ((<ref1.IsOwner <uid>>) || (<I
 	ref1.release <argo>
 	argo.tag.access=
 	argo.message @,,2 501718	// No longer secure!
-elif (<argo.isitem> && <argo.region.uid>==<ref1>)
+elif (<argo.isitem> && <argo.region.uid> == <ref1>)
 	if (<ref1.GetFriendPos <uid>> >= 0) && (<argo.tag0.lockedby> != <uid>)
 		sysmessage @32,,1 Friends can only unlock items if they are locked them.
 		return 1
@@ -359,7 +359,7 @@ endif
 if !<argo>
 	return 1
 endif
-if (<argo.isitem> && <argo.region.uid>==<ref1>)
+if (<argo.isitem> && <argo.region.uid> == <ref1>)
 	if (<argo.f_isContainer>)
 		ref1.secure <argo>
 		argo.tag.access = 1
@@ -379,7 +379,7 @@ endif
 [function f_d_house_secure]
 ref1=<argo.region.uid>
 if <src> == <ref1.owner>
-	if (<argo.type>==t_door) || (<argo.type>==t_door_locked) || (<argo.type>==t_telepad)
+	if (<argo.type> == t_door) || (<argo.type> == t_door_locked) || (<argo.type> == t_telepad)
 		if <argo.isevent.ei_house_door> || <argo.isevent.ei_house_telepad>
 			dialogclose d_house_secure
 			argo.sdialog d_house_secure
@@ -404,10 +404,10 @@ ref2=<argo.region.uid>
 if !<argo.isplayer>
 	src.sysmessage @32,,1 Invalid Target.
 	return 1
-elif <argo>==<src>
+elif <argo> == <src>
 	src.sysmessage @32,,1 You cannot eject yourself from this property.
 	return 1
-elif <ref1>!=<ref2>
+elif <ref1> != <ref2>
 	src.sysmessage @32,,1 That person is not in your house.
 	return 1
 elif (<argo.IsOwner <uid>> || (<argo.GetCoownerPos <uid>> >= 0) || (<argo.GetFriendPos <uid>> >= 0) || <argo.IsGM>)
@@ -422,11 +422,11 @@ if (<argo.ischar>) || (<argo.topobj.ischar>)
 	src.sysmessage @32,,1 That is not allowed
 	return 1
 endif
-if (<argo.type>!=t_stone_guild)	
+if (<argo.type> != t_stone_guild)
 	src.sysmessage @32,,1 That is not allowed
 	return 1
 endif
-if (<argo.type>==t_stone_guild) && (<argo.region.uid>==<src.region.uid>)
+if (<argo.type> == t_stone_guild) && (<argo.region.uid> == <src.region.uid>)
 	ref1.tag.is_guild=<argo.uid>
 	ref1.resendtooltip
 	src.sysmessage @,,1 All <uid.<argo.uid>.name> guild members now have access to this building.
@@ -438,7 +438,7 @@ endif
 // Shared by f_house_moven, f_house_moves, f_house_movee and f_house_movew.
 ref1=<src.region.uid>
 ref8=<argv[0]>
-if (<ref8.uid>==<src.uid>) || (<ref8.isplayer>) || (<ref8.link>==<ref1>)
+if (<ref8.uid> == <src.uid>) || (<ref8.isplayer>) || (<ref8.link> == <ref1>)
 	src.sysmessage @32,,1 You cannot move that.
 	return 1
 endif
@@ -468,10 +468,10 @@ return <f_house_move_item <argo.uid>,-1,0>
 
 [FUNCTION f_house_flip] // unused function?
 ref1=<src.region.uid>
-if (<argo.uid>==<src.uid>) || (<argo.isplayer>) 
+if (<argo.uid> == <src.uid>) || (<argo.isplayer>)
 	src.sysmessage @32,,1 You cannot flip that.
 	return 1
-elif (<argo.link>==<ref1>)
+elif (<argo.link> == <ref1>)
 	src.sysmessage @32,,1 You cannot flip that.
 	return 1
 endif
@@ -485,12 +485,12 @@ return 1
 
 [function f_house_visitor_count]
 ref1 = <region.uid>
-if <ref1.isvalid> && !(<ref1.isowner <uid>> || <isgm>)	// <ref1.GetCoownerPos <uid>> >= 0 || <ref1.GetFriendPos <uid>> >= 0 
+if <ref1.isvalid> && !(<ref1.isowner <uid>> || <isgm>)	// <ref1.GetCoownerPos <uid>> >= 0 || <ref1.GetFriendPos <uid>> >= 0
 	uid.<ref1.link>.more2 += 1
 endif
 
 [FUNCTION f_house_transfer]
-if !<argo.isplayer> || <argo>==<src>
+if !<argo.isplayer> || <argo> == <src>
 	src.sysmessage @,,1 Invalid Target.
 	return 1
 endif
@@ -522,7 +522,7 @@ src.trysrc <argo> f_TradeWindow <NEW>
 REF1=<uid>
 REF2=<src>
 REF3=<ARGS>
-if (<REF1>==<REF2>) || !((<REF1.ISPLAYER>) && (<REF2.ISPLAYER>))
+if (<REF1> == <REF2>) || !((<REF1.ISPLAYER>) && (<REF2.ISPLAYER>))
 	return 1
 endif
 for 2
@@ -549,15 +549,15 @@ return <ARGS>
 
 [FUNCTION f_house_swap]
 ref2=<owner>
-if (<baseid>==m_tower)
+if (<baseid> == m_tower)
 	local.xy=16x14
 else
 	args = <multiregion>
-	local.left=<argv[0]> 
+	local.left=<argv[0]>
 	local.top=<argv[1]>
-	local.right=<argv[2]> 
+	local.right=<argv[2]>
 	local.bottom= <argv[3]>
-	local.x <eval (<local.bottom> - <local.top>) + 1> 
+	local.x <eval (<local.bottom> - <local.top>) + 1>
 	local.y <eval (<local.right> - <local.left>) + 1>
     local.x /= 2
     local.y /= 2
@@ -568,7 +568,7 @@ else
 	local.xy <dlocal.x>x<dlocal.y>
 endif
 forchars <eval (((<argv[2]>+<argv[3]>)/2)+2)>
-	if (<region.uid>==<uid>)
+	if (<region.uid> == <uid>)
 		if (strmatch(<obody>,<def.vendor_body_male>)) || (strmatch(<obody>,<def.vendor_body_female>))
 			src.sysmessage @32,,1 Warning! There are vendors in the building.
 			src.sysmessage @32,,1 To continue, remove them and select convert again.
@@ -578,7 +578,7 @@ forchars <eval (((<argv[2]>+<argv[3]>)/2)+2)>
 endfor
 if (<eval <value>+<increasedstorage>> < <serv.multidef.m_foundation_<local.xy>.value>)
 	local.extra=<eval <serv.multidef.m_foundation_<local.xy>.value>-(<value>+<tag0.boughtstorage>)>
-	if (<ref2.gold> >= <dlocal.extra>) 
+	if (<ref2.gold> >= <dlocal.extra>)
 		ref2.gold -= <dlocal.extra>
 		ref2.sysmessage @,,1 <dlocal.extra> gp has been deducted from your bank for this conversion.
 		local.p=<p>
@@ -617,7 +617,7 @@ endif
 
 [FUNCTION f_house_isInside]
 ref1 = <region.uid>
-if ((<ref1.TYPE>==t_multi) || (<ref1.TYPE>==t_multi_custom))
+if ((<ref1.TYPE> == t_multi) || (<ref1.TYPE> == t_multi_custom))
 	return 1
 endif
 return 0
@@ -805,7 +805,7 @@ endif
 
 
 // args = <multiregion>
-// foritems 
+// foritems
 
 [FUNCTION f_house_box]	// src.f_house_box <region.uid>
 ref1=<args>
@@ -818,7 +818,7 @@ if <ref1.isowner <uid>> || <isgm>
 	new.contp=<local.x>,30
 	ref2=<new>
 	foritems <local.m>
-	if <region.uid>==<ref1> && <isempty <tag.multicomponent>> && !(<type>=t_multi || <type>=t_multi_custom)
+	if <region.uid> == <ref1> && <isempty <tag.multicomponent>> && !(<type>=t_multi || <type>=t_multi_custom)
 		if <isevent.ei_house_secure>
 			ref1.release <uid>
 			tag.access=
@@ -837,7 +837,7 @@ if <ref1.isowner <uid>> || <isgm>
 			attr |= attr_decay
 		endif
 		if <attr> & 010
-			if <type>==t_stone_guild
+			if <type> == t_stone_guild
 				p=<ref1.p>
 			else
 				if !<isempty <tag.deed>>  // custom house addons
@@ -864,7 +864,7 @@ args=<ref1.multiregion>
 local.m=<eval (<argv[2]>+<argv[3]>)>
 if <ref1.isowner <uid>> || <isgm>
 	foritems <local.m>
-	if <region.uid>==<ref1> && <isempty <tag.multicomponent>> && !(<type>=t_multi || <type>=t_multi_custom)
+	if <region.uid> == <ref1> && <isempty <tag.multicomponent>> && !(<type>=t_multi || <type>=t_multi_custom)
 		if <isevent.ei_house_secure>
 			ref1.release <uid> // in case function is used without removing house, to not mess counters
 		endif

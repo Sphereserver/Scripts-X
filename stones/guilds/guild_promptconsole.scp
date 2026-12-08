@@ -15,7 +15,7 @@ local.guildLENGTH=<eval StrLen(<local.guildname>)>
 local.guild=<ctag0.guild_prompthandler_guilduid>
 ctag.guild_prompthandler_guilduid=
 
-if ( <local.guild>==0)
+if ( <local.guild> == 0)
   return 1
 endif
 if ( <uid.<local.guild>.type> != T_STONE_GUILD )
@@ -24,7 +24,7 @@ endif
 
 local.oldobj=<obj.uid>
 obj=<local.guild>
-If (<obj.masteruid>!=<uid>)&&(!<isgm>)
+If (<obj.masteruid> != <uid>) && (!<isgm>)
   obj=<local.oldobj>
   return 1
 endif
@@ -103,7 +103,7 @@ local.thisuid=<ctag0.guild_prompthandler_thisuid>
 ctag.guild_prompthandler_guilduid=
 ctag.guild_prompthandler_thisuid=
 
-If (<local.guild>==0)
+If (<local.guild> == 0)
   return 1
 elif (<uid.<local.guild>.type> != T_STONE_GUILD)
   return 1
@@ -111,7 +111,7 @@ endif
 
 local.oldobj=<obj.uid>
 obj=<local.guild>
-if (<obj.masteruid>!=<uid>)&&(!<isgm>)
+if (<obj.masteruid> != <uid>) && (!<isgm>)
   obj=<local.oldobj>
   return 1
 endif
@@ -141,9 +141,9 @@ local.guildLENGTH=<eval StrLen(<local.guildtext>)>
 local.guild=<ctag0.guild_prompthandler_guilduid>
 ctag.guild_prompthandler_guilduid=
 
-If (<local.guild>== 0)
+If (<local.guild> == 0)
   return 1
-elif (<uid.<local.guild>.type>!=T_STONE_GUILD )
+elif (<uid.<local.guild>.type> != T_STONE_GUILD )
   return 1
 endif
 

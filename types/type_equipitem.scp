@@ -272,7 +272,7 @@ HitHarm               - Values: positive ONLY
 HitLightning          - Values: positive ONLY
 HitMagicArrow         - Values: positive ONLY
 MageWeapon       - Values: MUST be one or zero
-TAG.SlayerGroup - 
+TAG.SlayerGroup -
 
  SPECIAL values maximum of up to two of the following list (comma separated):
 
@@ -427,7 +427,7 @@ IF (<HasComponentProps <def.CompProps_ItemWeapon>>)
 ENDIF
 IF (<HasComponentProps <def.CompProps_ItemEquippable>>)
 	// IF (<NightSight>)
-		// IF (<SRC.NightSight>==0)
+		// IF (<SRC.NightSight> == 0)
 			// SRC.NIGHTSIGHT 1
 			// FIXME: remove nightsight spell effect first?
 			// FIXME: Add nightsight buff icon?
@@ -629,7 +629,7 @@ IF (<HasComponentProps <def.CompProps_ItemEquippable>>)
 	ENDIF
 	// IF (<NightSight>)
 		// SRC.TAG.NightSight -= 1
-		// IF (<SRC.TAG.NightSight>==0)
+		// IF (<SRC.TAG.NightSight> == 0)
 			// SRC.TAG.NightSight
 			// SRC.NIGHTSIGHT 0
 		// ENDIF
@@ -639,13 +639,13 @@ IF (<HasComponentProps <def.CompProps_ItemEquippable>>)
 	// ENDIF
 	// IF (<IncreaseDefChance>)
 		// SRC.IncreaseDefChance -= <IncreaseDefChance>
-		// IF (<SRC.IncreaseDefChance>==0)
+		// IF (<SRC.IncreaseDefChance> == 0)
 			// SRC.SYSMESSAGELOC <def.color_text>,1062321//"Your defense chance has returned to normal."
 		// ENDIF
 	// ENDIF
 	// IF (<IncreaseHitChance>)
 		// SRC.IncreaseHitChance -= <IncreaseHitChance>
-		// IF (<SRC.IncreaseHitChance>==0)
+		// IF (<SRC.IncreaseHitChance> == 0)
 			// SRC.SYSMESSAGELOC <def.color_text>,1062320//"Your attack chance has returned to normal."
 		// ENDIF
 	// ENDIF
@@ -773,7 +773,7 @@ ON=@Damage
 // 1080035//"Your ~ is destroyed by the attack."
 
 //   SERV.LOG "<NAME> has <dMORE1L> of <dMORE1H> hitpoints and might take <ARGN1> damage of type <HVAL <ARGN2>> from <SRC.NAME>"
-IF (<SelfRepair>) && (<MORE1L> < <MORE1H>) 
+IF (<SelfRepair>) && (<MORE1L> < <MORE1H>)
 	IF (<SelfRepair> > <DEF.MaxSelfRepair>)
 		LOCAL.Chance=<DEF.MaxSelfRepair>
 	ELSE

@@ -23,10 +23,10 @@ ENDFOR
 ON=1 8
 IF !(<SRC.CANSEELOS <UID>>)
  return 1
-ELIF !((<SRC.f_ishuman>) && !(<SRC.f_isfemale>)) && !((<ARGN>==1) || (<ARGN>==3) || (<ARGN>==4))
+ELIF !((<SRC.f_ishuman>) && !(<SRC.f_isfemale>)) && !((<ARGN> == 1) || (<ARGN> == 3) || (<ARGN> == 4))
  return 1
 ENDIF
-SRC.CTAG.Hairstylist.Dye.Palette=<QVAL ((<ARGN>==4) || (<ARGN>==7) || (<ARGN>==8))? "Bright" : "Normal">
+SRC.CTAG.Hairstylist.Dye.Palette=<QVAL ((<ARGN> == 4) || (<ARGN> == 7) || (<ARGN> == 8))? "Bright" : "Normal">
 ARGS=<DEF.HairStylist.Menu.<ARGN>>
 SRC.CTAG.Hairstylist.Price=<ARGV[1]>
 SRC.CTAG.Hairstylist.Dye.Hair=<ARGV[3]>

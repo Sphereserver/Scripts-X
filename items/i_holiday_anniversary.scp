@@ -740,13 +740,13 @@ DESCRIPTION=Bar Sign
 DUPELIST=09a10
 ON=@DClick
    //Toggle animation
-   IF (<DISPID>==i_sign_bar)
+   IF (<DISPID> == i_sign_bar)
     DISPID=i_sign_bar_anim
-   ELIF (<DISPID>==i_sign_bar_anim)
+   ELIF (<DISPID> == i_sign_bar_anim)
     DISPID=i_sign_bar
-   ELIF (<DISPID>==i_sign_bar2)
+   ELIF (<DISPID> == i_sign_bar2)
     DISPID=i_sign_bar2_anim
-   ELIF (<DISPID>==i_sign_bar2_anim)
+   ELIF (<DISPID> == i_sign_bar2_anim)
     DISPID=i_sign_bar2
    ENDIF
    UPDATE
@@ -769,13 +769,13 @@ NAME=bar
 DUPEITEM=09a0c
 ON=@DClick
    //Toggle animation
-   IF (<DISPID>==i_sign_bar)
+   IF (<DISPID> == i_sign_bar)
     DISPID=i_sign_bar_anim
-   ELIF (<DISPID>==i_sign_bar_anim)
+   ELIF (<DISPID> == i_sign_bar_anim)
     DISPID=i_sign_bar
-   ELIF (<DISPID>==i_sign_bar2)
+   ELIF (<DISPID> == i_sign_bar2)
     DISPID=i_sign_bar2_anim
-   ELIF (<DISPID>==i_sign_bar2_anim)
+   ELIF (<DISPID> == i_sign_bar2_anim)
     DISPID=i_sign_bar2
    ENDIF
    UPDATE

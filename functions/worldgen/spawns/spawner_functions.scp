@@ -23,19 +23,19 @@ for 0 5
     endif
 /////end of validation
 
-    if (<resourcetype <argv[<dlocal._for>]>>==<def.res_chardef>)	//check for if it's an npc or an item
+    if (<resourcetype <argv[<dlocal._for>]>> == <def.res_chardef>)	//check for if it's an npc or an item
       local.type=t_spawn_char
-    elseif (<resourcetype <argv[<dlocal._for>]>>==<def.res_itemdef>)	//<serv.itemdef.<argv<dlocal._for>>>
+    elseif (<resourcetype <argv[<dlocal._for>]>> == <def.res_itemdef>)	//<serv.itemdef.<argv<dlocal._for>>>
       local.type=t_spawn_item
     endif
 
     serv.newitem i_worldgem_bit
     new.type=<local.type>					//<qval <serv.chardef.<argv<dlocal._for>>>?t_spawn_char:t_spawn_item>
-    if (<new.type>==t_spawn_char)
+    if (<new.type> == t_spawn_char)
       new.events=+t_custom_spawner_char
     else
       new.events=+t_custom_spawner_item		//this will apply for items/multis
-      new.attr=090    
+      new.attr=090
     endif
     if (<local.spawn_array>)
       new.tag.spawn_array=<local.spawn_array>
@@ -46,7 +46,7 @@ for 0 5
     new.p=<argv[6]>,<argv[7]>,<argv[8]>,<dvar0.spawner_facet>	//<argv[9]>	//p
     new.morep=<argv[10]>,<argv[11]>,<argv[12]>				//morep
     new.amount=<argv[<eval 15 + <local._for>>]>				//amount
-    new.update	
+    new.update
     new.timer=<R<argv[10]>,<argv[11]>>
   endif
   local.spawn_array=
@@ -66,7 +66,7 @@ endfor
 
 [function f_remove_all_spawns]
 forinstances i_worldgem_bit
-  if (<type>==t_spawn_char) || (<type>==t_spawn_item)
+  if (<type> == t_spawn_char) || (<type> == t_spawn_item)
     remove
   endif
 endfor
