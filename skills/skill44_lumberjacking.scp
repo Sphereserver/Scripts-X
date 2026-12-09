@@ -22,31 +22,31 @@ VALUES=1,10,50
 RANGE=2
 
 ON=@PreStart
-	IF (<SRC.WEAPON.USESCUR>< 1)
-		SRC.SYSMESSAGE The tool is out of charges.
-		return 1
-	ENDIF
+    IF (<SRC.WEAPON.USESCUR>< 1)
+        SRC.SYSMESSAGE The tool is out of charges.
+        return 1
+    ENDIF
 
 ON=@Success
-	SRC.WEAPON.USESCUR --
-	IF (<SRC.WEAPON.USESCUR> == 0)
-		SRC.WEAPON.DESTROY 1
-	ENDIF
+    SRC.WEAPON.USESCUR --
+    IF (<SRC.WEAPON.USESCUR> == 0)
+        SRC.WEAPON.DESTROY 1
+    ENDIF
 
 
 ON=@Fail
-	SRC.SYSMESSAGE You hack at the tree for a while, but fail to produce any useable wood.
+    SRC.SYSMESSAGE You hack at the tree for a while, but fail to produce any useable wood.
 
 ON=@Abort
-	SRC.SYSMESSAGE You decide not to chop wood for now.
+    SRC.SYSMESSAGE You decide not to chop wood for now.
 
 ON=@Stroke
-	IF ( <SERV.EXPERIMENTAL>&00002000)		// EF_DamageTools
-		IF (<SRC.WEAPON.HITS> > 0)
-			SRC.WEAPON.DAMAGE <eval <maxhits>*2>,DAM_PHYSICAL,<SRC>
-		ELSE
-			SRC.WEAPON.DESTROY 1
-		ENDIF
-	ENDIF
+    IF ( <SERV.EXPERIMENTAL>&00002000)        // EF_DamageTools
+        IF (<SRC.WEAPON.HITS> > 0)
+            SRC.WEAPON.DAMAGE <eval <maxhits>*2>,DAM_PHYSICAL,<SRC>
+        ELSE
+            SRC.WEAPON.DESTROY 1
+        ENDIF
+    ENDIF
 
 [EOF]

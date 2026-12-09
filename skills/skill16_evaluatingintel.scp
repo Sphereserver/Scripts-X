@@ -20,9 +20,9 @@ BONUS_STATS=50
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You cannot seem to judge the creature correctly.
+    SRC.SYSMESSAGE You cannot seem to judge the creature correctly.
 
 ON=@Abort
-	SRC.SYSMESSAGE You fail to inspect the creature completely.
+    SRC.SYSMESSAGE You fail to inspect the creature completely.
 
 [EOF]

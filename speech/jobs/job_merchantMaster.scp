@@ -18,9 +18,9 @@ SAY=I am a GuildMaster Merchant, meaning I instruct in the ways of the service t
 ON=Bye
 ON=Goodbye
 ON=Farewell
-	SAY=Goodbye.
-	BYE
-	return 1
+    SAY=Goodbye.
+    BYE
+    return 1
 ON=deaf
 ON=hearing
 SAY=I apologize. We occasionally feature loud bards for entertainment. I fear I am quite deaf!

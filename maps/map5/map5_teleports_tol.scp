@@ -90,9 +90,9 @@ VERSION=X1
 575,2464,0,5=542,2471,0,5=tp_KotlCityTimeRoom_KotlCity2
 576,2463,0,5=542,2471,0,5=tp_KotlCityTimeRoom_KotlCity3
 576,2464,0,5=542,2471,0,5=tp_KotlCityTimeRoom_KotlCity4
-//632,2432,-20,5=543,2308,0,5=tp_KotlCityTimeRoom_KotlCityCenter	//add i_moongate_new (color=079e) here
+//632,2432,-20,5=543,2308,0,5=tp_KotlCityTimeRoom_KotlCityCenter    //add i_moongate_new (color=079e) here
 
-856,2783,5,5=4445,3695,16,1=tp_DryadQueensHome_FireIsland	//add i_fx_sparkle here
+856,2783,5,5=4445,3695,16,1=tp_DryadQueensHome_FireIsland    //add i_fx_sparkle here
 
 //The only way to reach Kotl Antechamber is clicking on an skull (item 09a1d) located here on this P
 //after complete an quest, so there's no teleport here, this line is just for documentation purposes

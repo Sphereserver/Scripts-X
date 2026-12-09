@@ -6,150 +6,150 @@ VERSION=X1
 
 // Purpose: Britannia Jhelom City Script
 // Notes:  This is used for general information pertaining to all Britannian
-//			residents of Jhelom
+//            residents of Jhelom
 // Current Keyword List:
-//	britain, capital, trinsic, okllo, ocllo, jhelom, nujelm, nujel'm, moonglow,
-//	cove, skara brae, minoc, vesper, buccaneer's den, buccaneers den,
-//	buccaneers' den, magincia, yew, wind, serpent's hold, serpents hold,
-//	serpents' hold, lord british, ruler,  king, virtue, avatar, shrine, horse,
-//	ranch, blacksmith, fighters guild, fighter's guild, fighters' guild,
-//	scorpions tail, scorpion's tail, scorpions' tail, town hall, armorer,
-//	armourer, armor, armour, guard, guardhouse, guard house, guard tower, baker,
-//	bakery, dueling pit, duel, pit, shipwright, ship wright, mapmaker,
-//	cartographer, map, fish, jeweler, jewler, gem, emerald, sapphire, ruby,
-//	rubies, citrine, amethyst, tourmaline, amber, diamond, gold, silver,
-//	thieves guild, warehouse, fisher's guild, fishers guild, fishers' guild,
-//	mage, theater, theatre, tailor, clothes, clothier, weapon, sword, axe, mace,
-//	hammer, healer, healing, tavern, ale, drinking, drink, provision, supplies,
-//	carpenter, tinker, inn, sleep, farmer, food, dock, library, cemetery, grave,
+//    britain, capital, trinsic, okllo, ocllo, jhelom, nujelm, nujel'm, moonglow,
+//    cove, skara brae, minoc, vesper, buccaneer's den, buccaneers den,
+//    buccaneers' den, magincia, yew, wind, serpent's hold, serpents hold,
+//    serpents' hold, lord british, ruler,  king, virtue, avatar, shrine, horse,
+//    ranch, blacksmith, fighters guild, fighter's guild, fighters' guild,
+//    scorpions tail, scorpion's tail, scorpions' tail, town hall, armorer,
+//    armourer, armor, armour, guard, guardhouse, guard house, guard tower, baker,
+//    bakery, dueling pit, duel, pit, shipwright, ship wright, mapmaker,
+//    cartographer, map, fish, jeweler, jewler, gem, emerald, sapphire, ruby,
+//    rubies, citrine, amethyst, tourmaline, amber, diamond, gold, silver,
+//    thieves guild, warehouse, fisher's guild, fishers guild, fishers' guild,
+//    mage, theater, theatre, tailor, clothes, clothier, weapon, sword, axe, mace,
+//    hammer, healer, healing, tavern, ale, drinking, drink, provision, supplies,
+//    carpenter, tinker, inn, sleep, farmer, food, dock, library, cemetery, grave,
 //
 [SPEECH town_Jhelom]
 
 ON=*horse*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 8
-			SAY There are no finer horses in the realm than those bred in Jhelom.
-			SAY Thou shouldst find a ranch and view our magnificent herds.
-			SAY We raise only Valorian steeds in Jhelom. There are none better for stamina or courage.
-			SAY If thou wanteth a fine steed, there are no mounts more intelligent than our fine Valorian horses.
-			SAY Our stables and pastures are to be found on the northern-most island.
-			SAY We do not have grand farmland, no, but the grass is fine for raising horses.
-			SAY Thou shouldst step over to our ranch. The viewing of horseflesh is free.
-			SAY 'Twould be a bad thing were thou to leave Jhelom without first visiting the ranch.
-		ENDDO
-	ELSE
-		DORAND 6
-			SAY We raise good horses.
-			SAY Our horses got stamina and courage.
-			SAY I don't know why they call 'em Valorian horses when we raise them in Jhelom. They should be Jhelomian horses.
-			SAY Our stables and pastures are north on the island.
-			SAY We don't got grand farmland, no, but any idiot can grow grass for horses.
-			SAY New folk like to go look at the ranches.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 8
+            SAY There are no finer horses in the realm than those bred in Jhelom.
+            SAY Thou shouldst find a ranch and view our magnificent herds.
+            SAY We raise only Valorian steeds in Jhelom. There are none better for stamina or courage.
+            SAY If thou wanteth a fine steed, there are no mounts more intelligent than our fine Valorian horses.
+            SAY Our stables and pastures are to be found on the northern-most island.
+            SAY We do not have grand farmland, no, but the grass is fine for raising horses.
+            SAY Thou shouldst step over to our ranch. The viewing of horseflesh is free.
+            SAY 'Twould be a bad thing were thou to leave Jhelom without first visiting the ranch.
+        ENDDO
+    ELSE
+        DORAND 6
+            SAY We raise good horses.
+            SAY Our horses got stamina and courage.
+            SAY I don't know why they call 'em Valorian horses when we raise them in Jhelom. They should be Jhelomian horses.
+            SAY Our stables and pastures are north on the island.
+            SAY We don't got grand farmland, no, but any idiot can grow grass for horses.
+            SAY New folk like to go look at the ranches.
+        ENDDO
+    ENDIF
 ON=*ranch*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY Ranches are on the north-most island.
-			SAY Ranches are where horses are sold. They are on the southern end of the island to the north and west of the main island.
-			SAY The ranches are on the north-most island of Jhelom.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY Ranches are on the north-most island.
-			SAY Ranches are where horses are sold. They're on the southern end of the island to the north and west of the main island.
-			SAY The ranches are on the north-most island of Jhelom.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY Ranches are on the north-most island.
+            SAY Ranches are where horses are sold. They are on the southern end of the island to the north and west of the main island.
+            SAY The ranches are on the north-most island of Jhelom.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY Ranches are on the north-most island.
+            SAY Ranches are where horses are sold. They're on the southern end of the island to the north and west of the main island.
+            SAY The ranches are on the north-most island of Jhelom.
+        ENDDO
+    ENDIF
 ON=*blacksmith*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 4
-			SAY We do have blacksmith shops, one north of the city, just west of Town Hall, and another to the south, near the southern docks.
-			SAY We have at least two blacksmiths working here. One's north of the dueling pits. One's south. Another used to work near the stables on the northern island, but I misremember whether he is still there.
-			SAY If it is a blacksmith thou'rt needing, head to the northern edge of the town, neither too far east nor west.
-			SAY My favorite blacksmith can be found just north of the southern fighters' guild.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY One blacksmith is north of the city, and another is to the south.
-			SAY We got at least two blacksmiths workin' here.
-			SAY The blacksmith is at the northern edge of the town, not too far east nor west.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 4
+            SAY We do have blacksmith shops, one north of the city, just west of Town Hall, and another to the south, near the southern docks.
+            SAY We have at least two blacksmiths working here. One's north of the dueling pits. One's south. Another used to work near the stables on the northern island, but I misremember whether he is still there.
+            SAY If it is a blacksmith thou'rt needing, head to the northern edge of the town, neither too far east nor west.
+            SAY My favorite blacksmith can be found just north of the southern fighters' guild.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY One blacksmith is north of the city, and another is to the south.
+            SAY We got at least two blacksmiths workin' here.
+            SAY The blacksmith is at the northern edge of the town, not too far east nor west.
+        ENDDO
+    ENDIF
 ON=*fighters guild*
 ON=*fighter's guild*
 ON=*fighters' guild*
 ON=*scorpions tail*
 ON=*scorpion's tail*
 ON=*scorpions' tail*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 5
-			SAY Thou hast a choice. There is one north and west, and one south and east.
-			SAY Indeed, the Fighters' Guild is in Jhelom. In fact, there are two. One is at the northern edge of the town, just west of the blacksmith. One is the farthest building south.
-			SAY If it is a Fighters' Guild thou'rt lookin' for, one is just north and west of the Dueling Pit.
-			SAY If it is a Fighters' Guild thou'rt lookin' for, one is just east of the main town's southern gate.
-			SAY The Fighters' Guild? Ah, thou'lt be meaning the Scorpion's Tail. 'Tis two doors west of the Town Hall, at the north edge of town.
-		ENDDO
-	ELSE
-		DORAND 5
-			SAY There's one northwest, and one southeast.
-			SAY There're two fighter's guilds in Jhelom.
-			SAY If it's a Fighters' Guild thou'rt lookin' for, one's just northwest of the Dueling Pit.
-			SAY If it's a Fighters' Guild thou'rt lookin' for, one's just east of the main town's southern gate.
-			SAY Scorpion's Tail is two doors west of the Town Hall.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 5
+            SAY Thou hast a choice. There is one north and west, and one south and east.
+            SAY Indeed, the Fighters' Guild is in Jhelom. In fact, there are two. One is at the northern edge of the town, just west of the blacksmith. One is the farthest building south.
+            SAY If it is a Fighters' Guild thou'rt lookin' for, one is just north and west of the Dueling Pit.
+            SAY If it is a Fighters' Guild thou'rt lookin' for, one is just east of the main town's southern gate.
+            SAY The Fighters' Guild? Ah, thou'lt be meaning the Scorpion's Tail. 'Tis two doors west of the Town Hall, at the north edge of town.
+        ENDDO
+    ELSE
+        DORAND 5
+            SAY There's one northwest, and one southeast.
+            SAY There're two fighter's guilds in Jhelom.
+            SAY If it's a Fighters' Guild thou'rt lookin' for, one's just northwest of the Dueling Pit.
+            SAY If it's a Fighters' Guild thou'rt lookin' for, one's just east of the main town's southern gate.
+            SAY Scorpion's Tail is two doors west of the Town Hall.
+        ENDDO
+    ENDIF
 ON=*town hall*
 ON=*city hall*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY Thou'rt lookin' for the town hall? 'Tis to the north of the town.
-			SAY Town Hall? Find the Dueling Pits, near the center of town, then head a few paces north and east.
-			SAY Thou'rt not in any trouble, I hope, to be lookin' for the Town Hall? 'Tis just inside the gates to the east docks.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY Town Hall is up north of the town.
-			SAY Town Hall? Near the Dueling Pits.
-			SAY I think 'tis inside the gates goin' to the east docks.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY Thou'rt lookin' for the town hall? 'Tis to the north of the town.
+            SAY Town Hall? Find the Dueling Pits, near the center of town, then head a few paces north and east.
+            SAY Thou'rt not in any trouble, I hope, to be lookin' for the Town Hall? 'Tis just inside the gates to the east docks.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY Town Hall is up north of the town.
+            SAY Town Hall? Near the Dueling Pits.
+            SAY I think 'tis inside the gates goin' to the east docks.
+        ENDDO
+    ENDIF
 ON=*armorer*
 ON=*armourer*
 ON=*armor*
 ON=*armour*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 7
-			SAY Armorers? We have two. One north and east, one south and east.
-			SAY Sure, every fighter is interested in armor. My favorite is the nearest building to the eastern gate. There's another, too, at the south end of town.
-			SAY There are two buildings in the north-east corner of town. An armourer is one of 'em.
-			SAY Next to the southernmost blacksmith is a good place to purchase armor.
-			SAY An armourer? Thou'lt need to go to the Dueling Pits, then head east and north a bit.
-			SAY Look into the store just south of the carpenter for armor.
-			SAY The armourer is east of Town Hall. Not much else is.
-		ENDDO
-	ELSE
-		DORAND 4
-			SAY Armorers? One northeast, one southeast.
-			SAY My favorite one's near the eastern gate. There's another one at the south end of town.
-			SAY There're two buildings in the north-east corner of town. An armourer is one of 'em.
-			SAY Next to the southernmost blacksmith is an armorer.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 7
+            SAY Armorers? We have two. One north and east, one south and east.
+            SAY Sure, every fighter is interested in armor. My favorite is the nearest building to the eastern gate. There's another, too, at the south end of town.
+            SAY There are two buildings in the north-east corner of town. An armourer is one of 'em.
+            SAY Next to the southernmost blacksmith is a good place to purchase armor.
+            SAY An armourer? Thou'lt need to go to the Dueling Pits, then head east and north a bit.
+            SAY Look into the store just south of the carpenter for armor.
+            SAY The armourer is east of Town Hall. Not much else is.
+        ENDDO
+    ELSE
+        DORAND 4
+            SAY Armorers? One northeast, one southeast.
+            SAY My favorite one's near the eastern gate. There's another one at the south end of town.
+            SAY There're two buildings in the north-east corner of town. An armourer is one of 'em.
+            SAY Next to the southernmost blacksmith is an armorer.
+        ENDDO
+    ENDIF
 ON=*guard*
 ON=*guardhouse*
 ON=*guard house*
 ON=*guard tower*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY There is a guards' tower  near the Warrior's Stead inn, a few paces east and north.
-			SAY Guards can be found near the library. If thou knowest the Thieve's Guild resides nearby, you'll see the sense to it.
-			SAY The guard tower is south of the Dueling Pit, on the far side of the library.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY There's a guards' tower  near the Warrior's Stead inn, a few paces east and north.
-			SAY Guards can be found near the library.
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY There is a guards' tower  near the Warrior's Stead inn, a few paces east and north.
+            SAY Guards can be found near the library. If thou knowest the Thieve's Guild resides nearby, you'll see the sense to it.
+            SAY The guard tower is south of the Dueling Pit, on the far side of the library.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY There's a guards' tower  near the Warrior's Stead inn, a few paces east and north.
+    		SAY Guards can be found near the library.
 			SAY The guard tower is south of the Dueling Pit.
 		ENDDO
 	ENDIF

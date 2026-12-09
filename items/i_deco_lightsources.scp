@@ -1243,7 +1243,7 @@ CATEGORY=Decoration - Lightsources
 SUBSECTION=Miscellaneous
 DESCRIPTION=Pixie Lights (S)(unlit)
 ON=@Create
-	MOREZ=210
+    MOREZ=210
 
 [ITEMDEF 0a91e]
 // Pixie Lights South (lit)
@@ -1280,7 +1280,7 @@ CATEGORY=Decoration - Lightsources
 SUBSECTION=Miscellaneous
 DESCRIPTION=Pixie Lights (E)(unlit)
 ON=@Create
-	MOREZ=230
+    MOREZ=230
 
 [ITEMDEF 0a923]
 // Pixie Lights East (lit)

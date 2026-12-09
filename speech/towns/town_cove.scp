@@ -13,89 +13,89 @@ VERSION=X1
 
 ON=*orcs*
 ON=*orc*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY I hate them damned orcs. They come from the fort down south.
-				SAY Who knows why orcs do what they do? They are monsters.
-				SAY I got caught by the orcs once. Took the healer two days just to mend my head.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY I hate them damned orcs. They come from the fort down south.
-				SAY Who knows why orcs do what they do? They are monsters.
-				SAY I got caught by the orcs once. Took the healer two days just to mend my head.
-			ENDDO
-		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY The orcs are bolder here than they dare elsewhere. They come from the fort to the south.
-				SAY We can never tell when a raid will come from the orcs' fort. Sometimes it is in the day, sometimes it is by moonlight.
-				SAY When caught in the open, villagers are powerless against the orcs. We certainly dare not attack the fort to the south.
-			ENDDO
-		ELSE
-			DORAND  3
-				SAY The orcs are bolder here than they dare elsewhere. They come from the fort to the south.
-				SAY We can never tell when a raid will come from the orcs' fort. Sometimes it is in the day, sometimes it is by moonlight.
-				SAY When caught in the open, villagers are powerless against the orcs. We certainly dare not attack the fort to the south.
-			ENDDO
-		ENDIF
-	ELSE
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY The orcs are bolder here than they dare elsewhere. They come from the fort to the south.
-			  	SAY We can never tell when a raid will come from the orcs' fort. Sometimes it is in the day, sometimes it is by moonlight.
-				SAY When caught in the open, villagers are powerless against the orcs. We certainly dare not attack the fort to the south.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY The orcs are bolder here than they dare elsewhere. They come from the fort to the south.
-		   		SAY We can never tell when a raid will come from the orcs' fort. Sometimes it is in the day, sometimes it is by moonlight.
-				SAY When caught in the open, villagers are powerless against the orcs. We certainly dare not attack the fort to the south.
-			ENDDO
-		ENDIF
-	ENDIF
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY I hate them damned orcs. They come from the fort down south.
+                SAY Who knows why orcs do what they do? They are monsters.
+                SAY I got caught by the orcs once. Took the healer two days just to mend my head.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY I hate them damned orcs. They come from the fort down south.
+                SAY Who knows why orcs do what they do? They are monsters.
+                SAY I got caught by the orcs once. Took the healer two days just to mend my head.
+            ENDDO
+        ENDIF
+    ELIF ( <SRC.KARMA.NEUTRAL> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY The orcs are bolder here than they dare elsewhere. They come from the fort to the south.
+                SAY We can never tell when a raid will come from the orcs' fort. Sometimes it is in the day, sometimes it is by moonlight.
+                SAY When caught in the open, villagers are powerless against the orcs. We certainly dare not attack the fort to the south.
+            ENDDO
+        ELSE
+            DORAND  3
+                SAY The orcs are bolder here than they dare elsewhere. They come from the fort to the south.
+                SAY We can never tell when a raid will come from the orcs' fort. Sometimes it is in the day, sometimes it is by moonlight.
+                SAY When caught in the open, villagers are powerless against the orcs. We certainly dare not attack the fort to the south.
+            ENDDO
+        ENDIF
+    ELSE
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY The orcs are bolder here than they dare elsewhere. They come from the fort to the south.
+                  SAY We can never tell when a raid will come from the orcs' fort. Sometimes it is in the day, sometimes it is by moonlight.
+                SAY When caught in the open, villagers are powerless against the orcs. We certainly dare not attack the fort to the south.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY The orcs are bolder here than they dare elsewhere. They come from the fort to the south.
+                   SAY We can never tell when a raid will come from the orcs' fort. Sometimes it is in the day, sometimes it is by moonlight.
+                SAY When caught in the open, villagers are powerless against the orcs. We certainly dare not attack the fort to the south.
+            ENDDO
+        ENDIF
+    ENDIF
 ON=*forts*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY The orcs got a fort down south of here.
-				SAY The orcs live in their fort to the south.
-				SAY The orc fort is to the south, across the little strip of land.
-			ENDDO
-		ELSE
-			DORAND  3
-				SAY The orcs got a fort down south of here.
-				SAY The orcs live in their fort to the south.
-				SAY The orc fort is to the south, across the little strip of land.
-			ENDDO
-		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND  3
-				SAY The orcs have a fortress not too far from here, to the south.
-				SAY The orcs live safe in their fortress to the south, and when they set out, we have no warning.
-				SAY The orc fort? 'Tis to the south, across yon little strip of land.
-			ENDDO
-		ELSE
-			DORAND  3
-				SAY The orcs have a fortress not too far from here, to the south.
-				SAY The orcs live safe in their fortress to the south, and when they set out, we have no warning.
-				SAY The orc fort? 'Tis to the south, across yon little strip of land.
-			ENDDO
-		ENDIF
-	ELSE
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY The orcs have a fortress not too far from here, to the south.
-				SAY The orcs live safe in their fortress to the south, and when they set out, we have no warning.
-				SAY The orc fort? 'Tis to the south, across yon little strip of land.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY The orcs have a fortress not too far from here, to the south.
-				SAY The orcs live safe in their fortress to the south, and when they set out, we have no warning.
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY The orcs got a fort down south of here.
+                SAY The orcs live in their fort to the south.
+                SAY The orc fort is to the south, across the little strip of land.
+            ENDDO
+        ELSE
+            DORAND  3
+                SAY The orcs got a fort down south of here.
+                SAY The orcs live in their fort to the south.
+                SAY The orc fort is to the south, across the little strip of land.
+            ENDDO
+        ENDIF
+    ELIF ( <SRC.KARMA.NEUTRAL> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND  3
+                SAY The orcs have a fortress not too far from here, to the south.
+                SAY The orcs live safe in their fortress to the south, and when they set out, we have no warning.
+                SAY The orc fort? 'Tis to the south, across yon little strip of land.
+            ENDDO
+        ELSE
+            DORAND  3
+                SAY The orcs have a fortress not too far from here, to the south.
+                SAY The orcs live safe in their fortress to the south, and when they set out, we have no warning.
+                SAY The orc fort? 'Tis to the south, across yon little strip of land.
+            ENDDO
+        ENDIF
+    ELSE
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY The orcs have a fortress not too far from here, to the south.
+                SAY The orcs live safe in their fortress to the south, and when they set out, we have no warning.
+                SAY The orc fort? 'Tis to the south, across yon little strip of land.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY The orcs have a fortress not too far from here, to the south.
+        		SAY The orcs live safe in their fortress to the south, and when they set out, we have no warning.
 				SAY The orc fort? 'Tis to the south, across yon little strip of land.
 			ENDDO
 		ENDIF

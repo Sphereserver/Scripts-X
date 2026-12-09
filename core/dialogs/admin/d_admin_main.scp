@@ -524,15 +524,15 @@ DText 40 405 0c1 <Def.d_admin_<Src.CTag0.AccountLang>_Save_Skills>
 
 dorigin 160 16
 For x 0 57
-	if (<Local.x> == 20)
-		dorigin 324 16
-	Elif (<Local.x> == 40)
-		dorigin 488 16
-	Endif
-	DText +0 *23 0480 <serv.skill.<Local.x>.key>
-	gumppictiled +94 +0 58 21 87
-	Checkertrans +96 +2 54 17
-	DTextenTrylimited +102 +0 40 15 0480 <dLocal.x> 100 <fval <<serv.skill.<dLocal.x>.key>>>
+    if (<Local.x> == 20)
+        dorigin 324 16
+    Elif (<Local.x> == 40)
+        dorigin 488 16
+    Endif
+    DText +0 *23 0480 <serv.skill.<Local.x>.key>
+    gumppictiled +94 +0 58 21 87
+    Checkertrans +96 +2 54 17
+    DTextenTrylimited +102 +0 40 15 0480 <dLocal.x> 100 <fval <<serv.skill.<dLocal.x>.key>>>
 Endfor
 
 Page 5
@@ -787,8 +787,8 @@ On=52
 
 On=600, 699
    Events -<f_GetEvents <Eval <ArgN>+-600>,<Events>>
-	Dialog d_SphereAdmin_PlayerTweak 6
-	Src.Sysmessage @tcolor_Orange <Def.d_admin_<Src.CTag0.AccountLang>_Events_Sys> <Name> <Def.d_admin_<Src.CTag0.AccountLang>_Updated_Sys>
+    Dialog d_SphereAdmin_PlayerTweak 6
+    Src.Sysmessage @tcolor_Orange <Def.d_admin_<Src.CTag0.AccountLang>_Events_Sys> <Name> <Def.d_admin_<Src.CTag0.AccountLang>_Updated_Sys>
 
 [FUNCTION f_GetEvents]
 Return <ArgV[<Eval <ArgV[0]>+1>]>

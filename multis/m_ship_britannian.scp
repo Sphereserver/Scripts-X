@@ -9,7 +9,7 @@ VERSION=X1
 [MULTIDEF 040]
 DEFNAME=m_britannian_ship_n
 NAME=Britannian Ship
-NAMELOC=1150100	//Britannian Ship
+NAMELOC=1150100    //Britannian Ship
 TYPE=t_ship
 VALUE=250000
 HEIGHT=18
@@ -58,7 +58,7 @@ COMPONENT=05c3b,0,16
 [MULTIDEF 041]
 DEFNAME=m_britannian_ship_e
 NAME=Britannian Ship
-NAMELOC=1150100	//Britannian Ship
+NAMELOC=1150100    //Britannian Ship
 TYPE=t_ship
 VALUE=250000
 HEIGHT=18
@@ -107,7 +107,7 @@ COMPONENT=05c05,-16,0
 [MULTIDEF 042]
 DEFNAME=m_britannian_ship_s
 NAME=Britannian Ship
-NAMELOC=1150100	//Britannian Ship
+NAMELOC=1150100    //Britannian Ship
 TYPE=t_ship
 VALUE=250000
 HEIGHT=18
@@ -156,7 +156,7 @@ COMPONENT=05c71,0,-16
 [MULTIDEF 043]
 DEFNAME=m_britannian_ship_w
 NAME=Britannian Ship
-NAMELOC=1150100	//Britannian Ship
+NAMELOC=1150100    //Britannian Ship
 TYPE=t_ship
 VALUE=250000
 HEIGHT=18
@@ -205,7 +205,7 @@ COMPONENT=05ca7,16,0
 [MULTIDEF 044]
 DEFNAME=m_britannian_ship_damaged_n
 NAME=Britannian Ship
-NAMELOC=1150100	//Britannian Ship
+NAMELOC=1150100    //Britannian Ship
 TYPE=t_ship
 VALUE=250000
 HEIGHT=18
@@ -254,7 +254,7 @@ COMPONENT=0623b,0,16
 [MULTIDEF 045]
 DEFNAME=m_britannian_ship_damaged_e
 NAME=Britannian Ship
-NAMELOC=1150100	//Britannian Ship
+NAMELOC=1150100    //Britannian Ship
 TYPE=t_ship
 VALUE=250000
 HEIGHT=18
@@ -303,7 +303,7 @@ COMPONENT=06205,-16,0
 [MULTIDEF 046]
 DEFNAME=m_britannian_ship_damaged_s
 NAME=Britannian Ship
-NAMELOC=1150100	//Britannian Ship
+NAMELOC=1150100    //Britannian Ship
 TYPE=t_ship
 VALUE=250000
 HEIGHT=18
@@ -352,7 +352,7 @@ COMPONENT=06271,0,-16
 [MULTIDEF 047]
 DEFNAME=m_britannian_ship_damaged_w
 NAME=Britannian Ship
-NAMELOC=1150100	//Britannian Ship
+NAMELOC=1150100    //Britannian Ship
 TYPE=t_ship
 VALUE=250000
 HEIGHT=18

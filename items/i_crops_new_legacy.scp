@@ -83,7 +83,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Ginger 2(ripe)
 ON=@Create
-	morex={1 2}
+    morex={1 2}
 
 [ITEMDEF 0a872]
 DEFNAME=i_fruit_ginger
@@ -120,7 +120,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Grape Vine 2(ripe)
 ON=@Create
-	morex={3 5}
+    morex={3 5}
 
 [ITEMDEF i_crop_green_bean_1]
 DEFNAME=i_crop_green_bean_1
@@ -154,7 +154,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Green Bean 3(ripe)
 ON=@Create
-	morex={2 5}
+    morex={2 5}
 
 [ITEMDEF 0a877]
 DEFNAME=i_fruit_green_bean
@@ -191,7 +191,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Kale 2(ripe)
 ON=@Create
-	morex={2 4}
+    morex={2 4}
 
 [ITEMDEF 0a87a]
 DEFNAME=i_fruit_kale
@@ -239,7 +239,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Onions 3(ripe)
 ON=@Create
-	morex=6
+    morex=6
 
 [ITEMDEF 0a87d]
 DEFNAME=i_fruit_onion_2
@@ -311,7 +311,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Parsnip 3(ripe)
 ON=@Create
-	morex=6
+    morex=6
 
 [ITEMDEF 0a882]
 DEFNAME=i_fruit_parsnip
@@ -348,7 +348,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Potato 2(ripe)
 ON=@Create
-	morex={2 4}
+    morex={2 4}
 
 [ITEMDEF 0a885]
 DEFNAME=i_fruit_potato_2
@@ -385,7 +385,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Rhubarb 2(ripe)
 ON=@Create
-	morex={2 4}
+    morex={2 4}
 
 [ITEMDEF 0a888]
 DEFNAME=i_fruit_rhubarb
@@ -422,7 +422,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Strawberry 2(ripe)
 ON=@Create
-	morex={2 4}
+    morex={2 4}
 
 [ITEMDEF 0a88b]
 DEFNAME=i_fruit_strawberry
@@ -503,7 +503,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Turnip 2(ripe)
 ON=@Create
-	morex=6
+    morex=6
 
 [ITEMDEF 0a891]
 DEFNAME=i_crop_banana_tree_1
@@ -526,7 +526,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Banana Tree 3(ripe)
 on=@Create
-	morex={4 6}
+    morex={4 6}
 
 [ITEMDEF 0a893]
 DEFNAME=i_crop_blueberry_1
@@ -549,7 +549,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Blueberry 2(ripe)
 ON=@Create
-	morex=6
+    morex=6
 
 [ITEMDEF 0a895]
 DEFNAME=i_fruit_blueberry
@@ -586,7 +586,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Canteloupe 2(ripe)
 ON=@Create
-	morex={4 6}
+    morex={4 6}
 
 [ITEMDEF 0a898]
 DEFNAME=i_crop_cocoa_tree_1
@@ -609,7 +609,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Cocoa Tree 2(ripe)
 ON=@Create
-	morex={4 7}
+    morex={4 7}
 
 [ITEMDEF 0a89a]
 DEFNAME=i_fruit_cocoa
@@ -657,7 +657,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Corn 3(ripe)
 ON=@Create
-	morex={3 5}
+    morex={3 5}
 
 [ITEMDEF 0a89d]
 DEFNAME=i_crop_cucumber_1
@@ -680,7 +680,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Cucumber 2(ripe)
 ON=@Create
-	morex={3 4}
+    morex={3 4}
 
 [ITEMDEF 0a89f]
 DEFNAME=i_fruit_cucumber
@@ -728,7 +728,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Hot Pepper 3(ripe)
 ON=@Create
-	morex={3 4}
+    morex={3 4}
 
 [ITEMDEF 0a8a2]
 DEFNAME=i_fruit_hot_pepper
@@ -809,7 +809,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Lemon Tree 2(ripe)
 ON=@Create
-	morex={3 5}
+    morex={3 5}
 
 [ITEMDEF i_crop_lettuce_1]
 DEFNAME=i_crop_lettuce_1
@@ -864,7 +864,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Lime Tree 2(ripe)
 ON=@Create
-	morex={3 5}
+    morex={3 5}
 
 [ITEMDEF 0a8ac]
 DEFNAME=i_crop_mango_tree_1
@@ -887,7 +887,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Mango Tree 2(ripe)
 ON=@Create
-	morex={4 7}
+    morex={4 7}
 
 [ITEMDEF 0a8ae]
 DEFNAME=i_fruit_mango
@@ -948,7 +948,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Peach Tree 2(ripe)
 ON=@Create
-	morex={4 6}
+    morex={4 6}
 
 [ITEMDEF 0a8b3]
 DEFNAME=i_crop_radish_1
@@ -971,7 +971,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Radish 2(ripe)
 ON=@Create
-	morex={4 6}
+    morex={4 6}
 
 [ITEMDEF 0a8b5]
 DEFNAME=i_fruit_radish
@@ -1008,7 +1008,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Starfruit Tree 2(ripe)
 ON=@Create
-	morex={4 7}
+    morex={4 7}
 
 [ITEMDEF 0a8b8]
 DEFNAME=i_fruit_starfruit
@@ -1045,7 +1045,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Sweet Potato 2(ripe)
 ON=@Create
-	morex={2 4}
+    morex={2 4}
 
 [ITEMDEF 0a8bb]
 DEFNAME=i_fruit_sweet_potato_2
@@ -1093,7 +1093,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Tomato2 3(ripe)
 ON=@Create
-	morex={2 4}
+    morex={2 4}
 
 [ITEMDEF 0a8be]
 DEFNAME=i_fruit_tomato_2
@@ -1130,7 +1130,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Watermelon 2(ripe)
 ON=@Create
-	morex=3
+    morex=3
 
 [ITEMDEF 0a8c1]
 DEFNAME=i_crop_apple_tree_1
@@ -1153,7 +1153,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Apple Tree 2(ripe)
 ON=@Create
-	morex={4 7}
+    morex={4 7}
 
 [ITEMDEF 0a8c3]
 DEFNAME=i_crop_artichoke_1
@@ -1176,7 +1176,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Artichoke 2(ripe)
 ON=@Create
-	morex=2
+    morex=2
 
 [ITEMDEF 0a8c5]
 DEFNAME=i_fruit_artichoke
@@ -1213,7 +1213,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Beets 2(ripe)
 ON=@Create
-	morex=6
+    morex=6
 
 [ITEMDEF 0a8c8]
 DEFNAME=i_fruit_beets
@@ -1291,7 +1291,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Cranberries 2(ripe)
 ON=@Create
-	morex=6
+    morex=6
 
 [ITEMDEF 0a8ce]
 DEFNAME=i_fruit_cranberries
@@ -1328,7 +1328,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Eggplant 2(ripe)
 ON=@Create
-	morex=6
+    morex=6
 
 [ITEMDEF 0a8d1]
 DEFNAME=i_fruit_eggplant
@@ -1365,7 +1365,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Ginseng 2(ripe)
 ON=@Create
-	morex={3 5}
+    morex={3 5}
 
 [ITEMDEF 0a8d4]
 DEFNAME=i_crop_gourds_1
@@ -1388,7 +1388,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Gourds 2(ripe)
 ON=@Create
-	morex=4
+    morex=4
 
 [ITEMDEF 0a8d6]
 DEFNAME=i_crop_marigolds_1
@@ -1465,7 +1465,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Pear Tree 2(ripe)
 ON=@Create
-	morex={4 6}
+    morex={4 6}
 
 [ITEMDEF 0a8dd]
 DEFNAME=i_crop_pumpkin_1
@@ -1488,7 +1488,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Pumpkins 2(ripe)
 ON=@Create
-	morex={4 5}
+    morex={4 5}
 
 [ITEMDEF 0a8df]
 DEFNAME=i_crop_asparagus_1
@@ -1511,7 +1511,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Asparagus 2(ripe)
 ON=@Create
-	morex=6
+    morex=6
 
 [ITEMDEF 0a8e1]
 DEFNAME=i_fruit_asparagus
@@ -1548,7 +1548,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Frostberries 2(ripe)
 ON=@Create
-	morex=6
+    morex=6
 
 [ITEMDEF 0a8e4]
 DEFNAME=i_fruit_frostberries
@@ -1596,7 +1596,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Garlic 3(ripe)
 ON=@Create
-	morex=6
+    morex=6
 
 [ITEMDEF 0a8e7]
 DEFNAME=i_crop_hops_1
@@ -1640,7 +1640,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Mandrake 2(ripe)
 ON=@Create
-	morex={3 5}
+    morex={3 5}
 
 [ITEMDEF 0a8eb]
 DEFNAME=i_crop_orchids4
@@ -1687,7 +1687,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Peas 2(ripe)
 ON=@Create
-	morex={2 5}
+    morex={2 5}
 
 [ITEMDEF 0a8ef]
 DEFNAME=i_fruit_peas_2
@@ -1836,7 +1836,7 @@ CATEGORY=Vegetation
 SUBSECTION=Crops
 DESCRIPTION=Nightshade 2(ripe)
 ON=@Create
-	morex={4 6}
+    morex={4 6}
 
 [ITEMDEF 0a8fb]
 DEFNAME=i_crop_white_truffles

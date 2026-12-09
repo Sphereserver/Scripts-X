@@ -7,7 +7,7 @@ SUBSECTION=Spring
 DESCRIPTION=Enchanted Wheelbarrow (empty)
 DUPELIST=0a0e7
 ON=@Create
-   local.t=60*60*24*7*10 	//1 week
+   local.t=60*60*24*7*10     //1 week
    TAG.NextHarvest=<eval <SERV.TIME>+<dlocal.t>>
    TIMER=3600
 ON=@ClientTooltip
@@ -36,7 +36,7 @@ ON=@DClick
       ENDIF
       NEW.BOUNCE
       DISPID=<eval <DISPIDDEC>-2>
-      local.t=60*60*24*7*10 	//1 week
+      local.t=60*60*24*7*10     //1 week
       TAG.NextHarvest=<eval <SERV.TIME>+<dlocal.t>>
       TIMER=3600
       UPDATEX

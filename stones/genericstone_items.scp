@@ -14,11 +14,11 @@ CAN=0
 ON=@Click
 if (<link.isitem>)
     if (<link.type> == T_STONE_GUILD )
-    		message "guildstone teleporter"
+            message "guildstone teleporter"
         message <link.name> <qval (<eval strlen(<link.abbrev>)>) ? [<link.abbrev>]:>
         return 1
     elif (<link.type> == T_STONE_TOWN )
-    	  message "townstone teleporter"
+          message "townstone teleporter"
         message <link.name>
         return 1
     endif
@@ -31,11 +31,11 @@ ON=@ClientTooltip
 
 if (<link.isitem>)
     if (<link.type> == T_STONE_GUILD )
-    		addcliloc 1041054
+            addcliloc 1041054
         addcliloc 1070722, <link.name> <qval (<eval strlen(<link.abbrev>)>) ? [<link.abbrev>]:>
         return 1
     elif (<link.type> == T_STONE_TOWN )
-    	  addcliloc 1070722,townstone teleporter
+          addcliloc 1070722,townstone teleporter
         addcliloc 1070722,<link.name>
         return 1
     endif

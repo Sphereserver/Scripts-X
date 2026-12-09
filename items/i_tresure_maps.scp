@@ -8,9 +8,9 @@ VERSION=X1
 ID=i_map_blank
 NAME=Tattered, Plainly Drawn Treasure Map
 TYPE=t_map
-TDATA1=300	//map width
-TDATA2=300	//map height
-TDATA3=1	//map level
+TDATA1=300    //map width
+TDATA2=300    //map height
+TDATA3=1    //map level
 TEVENTS=t_map_treasure
 
 CATEGORY=Maps - Treasure
@@ -24,9 +24,9 @@ TIMERF 1,TreasureMap_SetRandomLocation
 ID=i_map_blank
 NAME=Tattered, Expertly Drawn Treasure Map
 TYPE=t_map
-TDATA1=300	//map width
-TDATA2=300	//map height
-TDATA3=2	//map level
+TDATA1=300    //map width
+TDATA2=300    //map height
+TDATA3=2    //map level
 TEVENTS=t_map_treasure
 
 CATEGORY=Maps - Treasure
@@ -40,9 +40,9 @@ TIMERF 1,TreasureMap_SetRandomLocation
 ID=i_map_blank
 NAME=Tattered, Adeptly Drawn Treasure Map
 TYPE=t_map
-TDATA1=300	//map width
-TDATA2=300	//map height
-TDATA3=3	//map level
+TDATA1=300    //map width
+TDATA2=300    //map height
+TDATA3=3    //map level
 TEVENTS=t_map_treasure
 
 CATEGORY=Maps - Treasure
@@ -56,9 +56,9 @@ TIMERF 1,TreasureMap_SetRandomLocation
 ID=i_map_blank
 NAME=Tattered, Cleverly Drawn Treasure Map
 TYPE=t_map
-TDATA1=300	//map width
-TDATA2=300	//map height
-TDATA3=4	//map level
+TDATA1=300    //map width
+TDATA2=300    //map height
+TDATA3=4    //map level
 TEVENTS=t_map_treasure
 
 CATEGORY=Maps - Treasure
@@ -72,9 +72,9 @@ TIMERF 1,TreasureMap_SetRandomLocation
 ID=i_map_blank
 NAME=Tattered, Deviously Drawn Treasure Map
 TYPE=t_map
-TDATA1=300	//map width
-TDATA2=300	//map height
-TDATA3=5	//map level
+TDATA1=300    //map width
+TDATA2=300    //map height
+TDATA3=5    //map level
 TEVENTS=t_map_treasure
 
 CATEGORY=Maps - Treasure
@@ -106,7 +106,7 @@ ENDIF
 
 ON=@ContextMenuRequest
 IF (<SRC> == <LINK>) || (<SRC.ISGM>)
- SRC.AddContextEntry 200,6149	//Remove Chest
+ SRC.AddContextEntry 200,6149    //Remove Chest
 ENDIF
 
 ON=@ContextMenuSelect

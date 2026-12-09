@@ -406,7 +406,7 @@ ON=@CreateLoot
      //ITEM=magic_items
      ITEM=i_treasure_map4,R99
 
-[CHARDEF 0a]	//This is the  LBR graphic of the daemon that replaced the cooler sword-wielding daemon.
+[CHARDEF 0a]    //This is the  LBR graphic of the daemon that replaced the cooler sword-wielding daemon.
 DEFNAME=c_daemon_2
 NAME=#NAMES_DAEMON
 SOUND=snd_monster_daemon1
@@ -500,7 +500,7 @@ DAM=19,35
 ARMOR=30
 TAG.Barding.Diff=71.0
 DamPoison=60
-TAG.HitPoison=3	//Greater
+TAG.HitPoison=3    //Greater
 //TAG.SlayerGroup=SNAKE,REPTILE
 TEVENTS=e_carnivores2
 

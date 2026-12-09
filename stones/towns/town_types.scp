@@ -18,10 +18,10 @@ return 1
 ON=@Dclick
   If (<distance> > 2)
     src.sysmessage @038A That is too far away.
-  elif (<member.count> == 0) && (!<masteruid>)	//(<masteruid> != <src.uid>)
-    f_townsys_addchartotown <uid>,<src.uid>,1	//auto makes the master
+  elif (<member.count> == 0) && (!<masteruid>)    //(<masteruid> != <src.uid>)
+    f_townsys_addchartotown <uid>,<src.uid>,1    //auto makes the master
   elif (!<masteruid>)
-    f_townsys_addchartotown <uid>,<member.0.uid>,1	//first candidate since any member would auto be a master
+    f_townsys_addchartotown <uid>,<member.0.uid>,1    //first candidate since any member would auto be a master
   elif (<memberfromuid.<src.uid>.uid> != <src.uid>) && (!<src.isgm>)// Not a member
     // add apply for citizenship dialog
   elif (<memberfromuid.<src.uid>.priv> == <def0.STONEPRIV_ACCEPTED>)

@@ -20,6 +20,6 @@ BONUS_STATS=10
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Abort
-	SRC.SYSMESSAGE You fail utterly in your attempt to grovel.
+    SRC.SYSMESSAGE You fail utterly in your attempt to grovel.
 
 [EOF]

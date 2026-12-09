@@ -552,7 +552,7 @@ DESCRIPTION=15th Anniversary Cake
 ON=@Create
    MORE2=10
 ON=@ClientTooltip
-   addcliloc 1153151,<dMORE2>	//Slices: ~1_amt~
+   addcliloc 1153151,<dMORE2>    //Slices: ~1_amt~
 ON=@DClick
    SERV.NEWITEM i_cake_15th_anniversary_slice
    NEW.BOUNCE
@@ -1192,16 +1192,16 @@ DUPEITEM=0a12c
 [DIALOG d_telescope]
 30,30
 
-IF (<SERV.RTIME.FORMAT %H> == 0)	//Midnight
+IF (<SERV.RTIME.FORMAT %H> == 0)    //Midnight
    gumppic 0 0 0686
-ELIF (<SERV.RTIME.FORMAT %H> <= 4)	//Middle of the night
+ELIF (<SERV.RTIME.FORMAT %H> <= 4)    //Middle of the night
    gumppic 0 0 0680
-ELIF (<SERV.RTIME.FORMAT %H> <= 16)	//Daylight
+ELIF (<SERV.RTIME.FORMAT %H> <= 16)    //Daylight
    gumppic 0 0 067e
    LOCAL.Daylight=1
-ELIF (<SERV.RTIME.FORMAT %H> <= 20)	//Evening
+ELIF (<SERV.RTIME.FORMAT %H> <= 20)    //Evening
    gumppic 0 0 067f
-ELSE					//Late at night
+ELSE                    //Late at night
    gumppic 0 0 0684
 ENDIF
 
@@ -1324,8 +1324,8 @@ DESCRIPTION=Book (telescope guide)
 ON=@Create
    COLOR=012a
 ON=@ClientTooltip
-   SRC.ADDCLILOC 1158515				//Looking to the Heavens: A Primer on Britannian Astronomy
-   SRC.ADDCLILOC 1154760,Willebrord the Astronomer	//By: ~1_NAME~
+   SRC.ADDCLILOC 1158515                //Looking to the Heavens: A Primer on Britannian Astronomy
+   SRC.ADDCLILOC 1154760,Willebrord the Astronomer    //By: ~1_NAME~
 ON=@DClick
    SDIALOG d_book_telescope
    return 1

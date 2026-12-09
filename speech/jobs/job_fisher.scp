@@ -22,9 +22,9 @@ SAY=I enjoy fishing for a living.
 ON=Bye
 ON=Goodbye
 ON=Farewell
-	SAY=Goodbye.
-	BYE
-	return 1
+    SAY=Goodbye.
+    BYE
+    return 1
 ON=FISH <ANY>
 ON=CATCH
 ON=RIVER

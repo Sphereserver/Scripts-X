@@ -127,7 +127,7 @@ new.attr=attr_static
 new.p=863 1095 -30 2
 //*
 //wooden gate
-//*	DarkWoodGate
+//*    DarkWoodGate
 serv.newitem= 0866
 new.attr=attr_static
 new.p=768 1156 -29 2
@@ -142,7 +142,7 @@ new.attr=attr_static
 new.p=777 1156 -30 2
 //*
 //wooden gate
-//*	DarkWoodGate
+//*    DarkWoodGate
 serv.newitem= 086A
 new.attr=attr_static
 new.p=762 1164 -30 2
@@ -166,7 +166,7 @@ new.attr=attr_static
 new.p=780 1164 -30 2
 //*
 //candelabra
-//*	CandelabraStand
+//*    CandelabraStand
 serv.newitem= 0A29
 new.attr=attr_static
 new.p=776 1056 -9 2
@@ -274,7 +274,7 @@ new.attr=attr_static
 new.p=846 1062 -30 2
 //*
 //chest of drawers
-//*	Drawer
+//*    Drawer
 serv.newitem= 0A2C
 new.attr=attr_static
 new.p=754 1131 -10 2
@@ -286,13 +286,13 @@ new.attr=attr_static
 new.p=780 1152 -9 2
 //*
 //chest of drawers
-//*	FancyDrawer
+//*    FancyDrawer
 serv.newitem= 0A30
 new.attr=attr_static
 new.p=766 1131 -10 2
 //*
 //chest of drawers
-//*	Drawer
+//*    Drawer
 serv.newitem= 0A34
 new.attr=attr_static
 new.p=761 1163 -9 2
@@ -346,7 +346,7 @@ new.attr=attr_static
 new.p=760 1132 -10 2
 //*
 //bookcase
-//*	LibraryBookcase
+//*    LibraryBookcase
 serv.newitem= 0A97
 new.attr=attr_static
 new.p=761 1131 -10 2
@@ -361,7 +361,7 @@ new.attr=attr_static
 new.p=773 1163 -10 2
 //*
 //bookcase
-//*	LibraryBookcase
+//*    LibraryBookcase
 serv.newitem= 0A98
 new.attr=attr_static
 new.p=767 1163 -10 2
@@ -370,19 +370,19 @@ new.attr=attr_static
 new.p=773 1152 -9 2
 //*
 //bookcase
-//*	LibraryBookcase
+//*    LibraryBookcase
 serv.newitem= 0A99
 new.attr=attr_static
 new.p=776 1156 -9 2
 //*
 //bookcase
-//*	LibraryBookcase
+//*    LibraryBookcase
 serv.newitem= 0A9A
 new.attr=attr_static
 new.p=776 1155 -9 2
 //*
 //bookcase
-//*	LibraryBookcase
+//*    LibraryBookcase
 serv.newitem= 0A9B
 new.attr=attr_static
 new.p=752 1131 -9 2
@@ -397,7 +397,7 @@ new.attr=attr_static
 new.p=781 1163 -10 2
 //*
 //bookcase
-//*	LibraryBookcase
+//*    LibraryBookcase
 serv.newitem= 0A9C
 new.attr=attr_static
 new.p=752 1136 -10 2
@@ -406,7 +406,7 @@ new.attr=attr_static
 new.p=776 1157 -9 2
 //*
 //candelabra
-//*	CandelabraStand
+//*    CandelabraStand
 serv.newitem= 0B26
 new.attr=attr_static
 new.p=832 1048 -30 2
@@ -1148,7 +1148,7 @@ new.attr=attr_static
 new.p=824 1109 -30 2
 //*
 //chess board
-//*	ChessBoard
+//*    ChessBoard
 serv.newitem= 0FA6
 new.attr=attr_static
 new.p=763 1149 -24 2
@@ -1157,13 +1157,13 @@ new.attr=attr_static
 new.p=764 1144 -24 2
 //*
 //dice and cup
-//*	Dices
+//*    Dices
 serv.newitem= 0FA7
 new.attr=attr_static
 new.p=763 1137 -23 2
 //*
 //backgammon game
-//*	Backgammon
+//*    Backgammon
 serv.newitem= 0FAD
 new.attr=attr_static
 new.p=757 1147 -24 2
@@ -1228,7 +1228,7 @@ new.attr=attr_static
 new.p=798 1056 -20 2
 //*
 //anvil
-//*	AnvilSouthAddon
+//*    AnvilSouthAddon
 serv.newitem= 0FB0
 new.attr=attr_static
 new.p=764 1152 -30 2

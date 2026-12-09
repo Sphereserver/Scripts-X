@@ -19,9 +19,9 @@ SAY=Hello there. You look hungry, friend.
 ON=Bye
 ON=Goodbye
 ON=Farewell
-	SAY=Farewell and eat hearty!
-	BYE
-	return 1
+    SAY=Farewell and eat hearty!
+    BYE
+    return 1
 ON=job
 ON=what do you do
 SAY=I delight in the culinary arts!

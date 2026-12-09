@@ -19,9 +19,9 @@ BONUS_STATS=10
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You play poorly, and there is no effect.
+    SRC.SYSMESSAGE You play poorly, and there is no effect.
 
 ON=@Abort
-	SRC.SYSMESSAGE You put down your instrument.
+    SRC.SYSMESSAGE You put down your instrument.
 
 [EOF]

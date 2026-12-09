@@ -20,9 +20,9 @@ BONUS_STATS=25
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You fail to disarm the trap.
+    SRC.SYSMESSAGE You fail to disarm the trap.
 
 ON=@Abort
-	SRC.SYSMESSAGE You give up trying to disarm the trap.
+    SRC.SYSMESSAGE You give up trying to disarm the trap.
 
 [EOF]

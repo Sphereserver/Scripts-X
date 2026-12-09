@@ -296,7 +296,7 @@ ON=@Create
 DEFNAME=i_crop_vines
 TYPE=t_crops
 TDATA1=i_crop_vines1
-TDATA2=-1	// pops out a fruit.
+TDATA2=-1    // pops out a fruit.
 TDATA3=0 // can be many fruits
 VALUE=1
 CATEGORY=Vegetation
@@ -429,7 +429,7 @@ SUBSECTION=Fruits and Vegetables
 DESCRIPTION=Sprouts
 
 ON=@Create
-FRUIT=0	// not sure what this turns into ?
+FRUIT=0    // not sure what this turns into ?
 
 
 [ITEMDEF 0c6a]
@@ -3552,10 +3552,10 @@ SUBSECTION=Alchemist
 DESCRIPTION=Mandrake Root (Plant Form)
 DUPELIST=018de
 ON=@DClick
-	SERV.NEWITEM=i_reag_mandrake_root
-	NEW.BOUNCE
-	REMOVE
-	RETURN 1
+    SERV.NEWITEM=i_reag_mandrake_root
+    NEW.BOUNCE
+    REMOVE
+    RETURN 1
 
 [ITEMDEF 018de]
 //sprouting mandrake root (like the plant was pulled from the ground)

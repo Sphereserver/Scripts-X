@@ -4,9 +4,9 @@
 //****************************************************************************
 VERSION=X1
 
-[DIALOG d_HELPGM]	// 12
+[DIALOG d_HELPGM]    // 12
 // Put up a help system dialog that lists ingame commands etc.
-0, 0	// location on the screen.
+0, 0    // location on the screen.
 resizepic 0 0 3600 600 450
 page 0
 gumppic 285 178 1418

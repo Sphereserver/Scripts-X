@@ -619,7 +619,7 @@ CATEGORY=Decoration - Virtues
 SUBSECTION=Virtue Items
 DESCRIPTION=Book of Truth
 ON=@Create
-	MORE1=b_sphere
+    MORE1=b_sphere
 
 [ITEMDEF 01c14]
 // cannot be unlit.

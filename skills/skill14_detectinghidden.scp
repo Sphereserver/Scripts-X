@@ -19,10 +19,10 @@ BONUS_STATS=25
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You can see nothing hidden there.
+    SRC.SYSMESSAGE You can see nothing hidden there.
 
 ON=@Abort
-	SRC.SYSMESSAGE You stop looking for anything hidden.
+    SRC.SYSMESSAGE You stop looking for anything hidden.
 
 
 [EOF]

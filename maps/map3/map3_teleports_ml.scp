@@ -14,7 +14,7 @@ VERSION=X1
 328,1974,5,3=1733,974,-75,3=tp_Labyrinth_IsleOfTheDivide3
 328,1975,5,3=1734,974,-75,3=tp_Labyrinth_IsleOfTheDivide4
 
-2068,1372,-75,3=120,1682,0,3=tp_Umbra_Bedlam	//on OSI there's no teleport on ground, the player must click on an i_iron_maiden located here
+2068,1372,-75,3=120,1682,0,3=tp_Umbra_Bedlam    //on OSI there's no teleport on ground, the player must click on an i_iron_maiden located here
 120,1684,0,3=2068,1372,-75,3=tp_Bedlam_Umbra1
 121,1684,0,3=2068,1372,-75,3=tp_Bedlam_Umbra2
 

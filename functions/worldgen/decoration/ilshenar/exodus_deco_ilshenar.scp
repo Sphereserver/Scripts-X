@@ -3820,7 +3820,7 @@ new.attr=attr_static
 new.p=1928 26 -12 2
 //*
 // book
-//*	DrakovsJournal
+//*    DrakovsJournal
 serv.newitem= 0FF2
 new.name=Drakovs Journal
 new.attr=attr_static

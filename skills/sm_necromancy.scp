@@ -7,7 +7,7 @@ VERSION=X1
 [COMMENT sphere_skillmenu]
 SphereServer has a number of hardcoded skillmenu's, this file contains the softcoded component.
 The purpose of this specific skillmenu is as follows:
-sm_summon_familiar	= Triggered by the Necromancy "Summon Familiar" spell
+sm_summon_familiar    = Triggered by the Necromancy "Summon Familiar" spell
 
 [SKILLMENU sm_Summon_Familiar]
 What do you want to summon ?
@@ -18,7 +18,7 @@ SUMMON=c_daemon_horde_minion
 
 ON=i_pet_wisp <name>
 TEST=NECROMANCY 50.0,SPIRITSPEAK 50.0
-SUMMON=c_wisp_dark	//Should be c_wisp_shadow ?
+SUMMON=c_wisp_dark    //Should be c_wisp_shadow ?
 
 ON=i_pet_wolf_grey <name>
 TEST=NECROMANCY 60.0,SPIRITSPEAK 60.0

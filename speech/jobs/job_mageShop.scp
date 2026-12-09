@@ -6,20 +6,20 @@ VERSION=X1
 
 [SPEECH Spk_jobMageShop]
 ON=BUY
-	BUY
+    BUY
 ON=SELL
-	SELL
+    SELL
 ON=Hail
 ON=Hi
 ON=Greet
 ON=Hello
-	SAY=I greet thee.
+    SAY=I greet thee.
 ON=Bye
 ON=Goodbye
 ON=Farewell
-	SAY=I'm sure we will meet again.
-	BYE
-	return 1
+    SAY=I'm sure we will meet again.
+    BYE
+    return 1
 ON=Job
 ON=what do you do
 SAY=I am a living library of the arcane arts.
@@ -91,20 +91,20 @@ ON=Hi
 ON=Hail
 ON=Hello
 ON=Greet
-	SAY=Yes?
+    SAY=Yes?
 
 ON=Bye
 ON=Goodbye
 ON=Farewell
-	SAY=You may leave.
-	BYE
-	return 1
+    SAY=You may leave.
+    BYE
+    return 1
 ON=job
 ON=What do you do
-	SAY=I teach the arcane arts.
+    SAY=I teach the arcane arts.
 
 ON=ABBEY
-	SAY=Oh, I haven't been to my abbey in ages.
+    SAY=Oh, I haven't been to my abbey in ages.
 
 ON=ABILITIES
 ON=ABILITY

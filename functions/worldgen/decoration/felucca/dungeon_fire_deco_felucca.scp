@@ -38,7 +38,7 @@ new.attr=attr_static
 new.p=5640 1413 0
 //
 //metal chest
-//	MetalGoldenChest
+//    MetalGoldenChest
 serv.newitem=0E40
 new.attr=attr_static
 new.p=5675 1433 0
@@ -77,7 +77,7 @@ new.p=5718 1410 40
 new.type=t_normal
 //
 //fire column
-//	FlameSpurtTrap
+//    FlameSpurtTrap
 serv.newitem=03709
 new.attr=attr_static
 new.p=5688 1353 -26
@@ -116,7 +116,7 @@ new.attr=attr_static
 new.p=5690 1350 -26
 //
 //pentagram
-//	PentagramAddon
+//    PentagramAddon
 serv.newitem=0FEA
 new.attr=attr_static
 new.p=5690 1352 -26
@@ -147,7 +147,7 @@ new.attr=attr_static
 new.p=5694 1387 2
 //
 //barrel
-//	Barrel
+//    Barrel
 serv.newitem=0E77
 new.attr=attr_static
 new.p=5645 1400 22
@@ -161,13 +161,13 @@ new.attr=attr_static
 new.p=5648 1400 0
 //
 //keg
-//	Keg
+//    Keg
 serv.newitem=0E7F
 new.attr=attr_static
 new.p=5720 1386 2
 //
 //wooden chest
-//	WoodenChest
+//    WoodenChest
 serv.newitem=0E43
 new.attr=attr_static
 new.p=5675 1436 0
@@ -179,7 +179,7 @@ new.attr=attr_static
 new.p=5673 1434 0
 //
 //metal door
-//	MetalDoor2
+//    MetalDoor2
 serv.newitem=06C5
 new.attr=attr_static
 new.p=5835 1487 -1
@@ -206,13 +206,13 @@ new.attr=attr_static
 new.p=5731 1383 0
 //
 //metal chest
-//	Metalchest
+//    Metalchest
 serv.newitem=0E7C
 new.attr=attr_static
 new.p=5672 1434 0
 //
 //metal chest
-//	MetalChest
+//    MetalChest
 serv.newitem=09AB
 new.attr=attr_static
 new.p=5723 1384 -2
@@ -243,7 +243,7 @@ new.attr=attr_static
 new.p=5788 1338 -5
 //
 //metal door
-//	MetalDoor2
+//    MetalDoor2
 serv.newitem=06CD
 new.attr=attr_static
 new.p=5647 1443 0
@@ -287,7 +287,7 @@ new.attr=attr_static
 new.p=5711 1337 1
 //
 //metal chest
-//	MetalGoldenChest
+//    MetalGoldenChest
 serv.newitem=0E41
 new.attr=attr_static
 new.p=5642 1432 0
@@ -316,7 +316,7 @@ new.attr=attr_static
 new.p=5711 1336 -1
 //
 //metal door
-//	MetalDoor2
+//    MetalDoor2
 serv.newitem=06D1
 new.attr=attr_static
 new.p=5647 1410 0
@@ -330,7 +330,7 @@ new.attr=attr_static
 new.p=5712 1338 -2
 //
 //metal door
-//	MetalDoor2
+//    MetalDoor2
 serv.newitem=06C9
 new.attr=attr_static
 new.p=5691 1343 0
@@ -350,7 +350,7 @@ new.attr=attr_static
 new.p=5643 1415 0
 //
 //wooden chest
-//	WoodenChest
+//    WoodenChest
 serv.newitem=0E42
 new.attr=attr_static
 new.p=5640 1403 0
@@ -359,7 +359,7 @@ new.attr=attr_static
 new.p=5640 1404 0
 //
 //metal door
-//	MetalDoor2
+//    MetalDoor2
 serv.newitem=06CB
 new.attr=attr_static
 new.p=5651 1416 22

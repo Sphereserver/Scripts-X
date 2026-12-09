@@ -8,12 +8,12 @@ VERSION=X1
 // Orc speech
 DEFAULT=Uhhh?
 ON=Bwuzargh
-	SAY=Gruu!
+    SAY=Gruu!
 
 ON=Hi
 ON=Greet
 ON=Hello
 ON=Hail
-	SAY=Uh!
+    SAY=Uh!
 
 [EOF]

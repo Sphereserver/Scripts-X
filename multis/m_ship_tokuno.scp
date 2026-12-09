@@ -7,7 +7,7 @@ VERSION=X1
 [MULTIDEF 030]
 DEFNAME=m_tokuno_ship_n
 NAME=Tokuno Ship
-NAMELOC=1116749	//Tokuno Ship
+NAMELOC=1116749    //Tokuno Ship
 TYPE=t_ship
 VALUE=150000
 HEIGHT=2
@@ -42,7 +42,7 @@ COMPONENT=091a6,2,-3
 [MULTIDEF 031]
 DEFNAME=m_tokuno_ship_e
 NAME=Tokuno Ship
-NAMELOC=1116749	//Tokuno Ship
+NAMELOC=1116749    //Tokuno Ship
 TYPE=t_ship
 VALUE=150000
 HEIGHT=2
@@ -77,7 +77,7 @@ COMPONENT=0922d,3,2
 [MULTIDEF 032]
 DEFNAME=m_tokuno_ship_s
 NAME=Tokuno Ship
-NAMELOC=1116749	//Tokuno Ship
+NAMELOC=1116749    //Tokuno Ship
 TYPE=t_ship
 VALUE=150000
 HEIGHT=2
@@ -112,7 +112,7 @@ COMPONENT=09098,-2,3
 [MULTIDEF 033]
 DEFNAME=m_tokuno_ship_w
 NAME=Tokuno Ship
-NAMELOC=1116749	//Tokuno Ship
+NAMELOC=1116749    //Tokuno Ship
 TYPE=t_ship
 VALUE=150000
 HEIGHT=2
@@ -147,7 +147,7 @@ COMPONENT=0911f,-3,-2
 [MULTIDEF 034]
 DEFNAME=m_tokuno_ship_damaged_n
 NAME=Tokuno Ship
-NAMELOC=1116749	//Tokuno Ship
+NAMELOC=1116749    //Tokuno Ship
 TYPE=t_ship
 VALUE=150000
 HEIGHT=2
@@ -182,7 +182,7 @@ COMPONENT=09482,2,-3
 [MULTIDEF 035]
 DEFNAME=m_tokuno_ship_damaged_e
 NAME=Tokuno Ship
-NAMELOC=1116749	//Tokuno Ship
+NAMELOC=1116749    //Tokuno Ship
 TYPE=t_ship
 VALUE=150000
 HEIGHT=2
@@ -217,7 +217,7 @@ COMPONENT=09509,3,2
 [MULTIDEF 036]
 DEFNAME=m_tokuno_ship_damaged_s
 NAME=Tokuno Ship
-NAMELOC=1116749	//Tokuno Ship
+NAMELOC=1116749    //Tokuno Ship
 TYPE=t_ship
 VALUE=150000
 HEIGHT=2
@@ -252,7 +252,7 @@ COMPONENT=09374,-2,3
 [MULTIDEF 037]
 DEFNAME=m_tokuno_ship_damaged_w
 NAME=Tokuno Ship
-NAMELOC=1116749	//Tokuno Ship
+NAMELOC=1116749    //Tokuno Ship
 TYPE=t_ship
 VALUE=150000
 HEIGHT=2
@@ -287,7 +287,7 @@ COMPONENT=093fb,-3,-2
 [MULTIDEF 038]
 DEFNAME=m_tokuno_ship_destroyed_n
 NAME=Tokuno Ship
-NAMELOC=1116749	//Tokuno Ship
+NAMELOC=1116749    //Tokuno Ship
 TYPE=t_ship
 VALUE=150000
 HEIGHT=2
@@ -322,7 +322,7 @@ COMPONENT=096d8,2,-3
 [MULTIDEF 039]
 DEFNAME=m_tokuno_ship_destroyed_e
 NAME=Tokuno Ship
-NAMELOC=1116749	//Tokuno Ship
+NAMELOC=1116749    //Tokuno Ship
 TYPE=t_ship
 VALUE=150000
 HEIGHT=2
@@ -357,7 +357,7 @@ COMPONENT=09651,3,2
 [MULTIDEF 03a]
 DEFNAME=m_tokuno_ship_destroyed_s
 NAME=Tokuno Ship
-NAMELOC=1116749	//Tokuno Ship
+NAMELOC=1116749    //Tokuno Ship
 TYPE=t_ship
 VALUE=150000
 HEIGHT=2
@@ -392,7 +392,7 @@ COMPONENT=09764,-2,3
 [MULTIDEF 03b]
 DEFNAME=m_tokuno_ship_destroyed_w
 NAME=Tokuno Ship
-NAMELOC=1116749	//Tokuno Ship
+NAMELOC=1116749    //Tokuno Ship
 TYPE=t_ship
 VALUE=150000
 HEIGHT=2

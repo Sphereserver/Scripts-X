@@ -55,9 +55,9 @@ dhtmlgump 55 200 300 20 0 0 Visit the town website :
 
 [dialog d_Town_ViewCharter Button]
 ON=0 1
-  If (<argn1> == 0)	// Exit Gump
+  If (<argn1> == 0)    // Exit Gump
     sdialog d_Town_Main,0
-  elif (<argn1> == 1)	// Website
+  elif (<argn1> == 1)    // Website
     local.website=<webpage>
     If (<eval Strlen(<local.website>)> <= 3) // A website cant be that small
      local.website=<serv.url>

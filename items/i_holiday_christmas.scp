@@ -909,7 +909,7 @@ DESCRIPTION=Santa Statue (unlit)
 ON=@Create
    MOREZ=29
 ON=@ClientTooltip
-   addcliloc 502696	//turned off
+   addcliloc 502696    //turned off
 
 [ITEMDEF 04a99]
 DEFNAME=i_statue_santa_south
@@ -922,7 +922,7 @@ DESCRIPTION=Santa Statue (unlit)
 ON=@Create
    MOREZ=29
 ON=@ClientTooltip
-   addcliloc 502696	//turned off
+   addcliloc 502696    //turned off
 
 [ITEMDEF 04a9a]
 DEFNAME=i_statue_santa_east_lit
@@ -935,7 +935,7 @@ DESCRIPTION=Santa Statue (lit)
 ON=@Create
    MOREZ=29
 ON=@ClientTooltip
-   addcliloc 502695	//turned on
+   addcliloc 502695    //turned on
 
 [ITEMDEF 04a9b]
 DEFNAME=i_statue_santa_south_lit
@@ -948,7 +948,7 @@ DESCRIPTION=Santa Statue (lit)
 ON=@Create
    MOREZ=29
 ON=@ClientTooltip
-   addcliloc 502695	//turned on
+   addcliloc 502695    //turned on
 
 
 [ITEMDEF 04b20]
@@ -1964,8 +1964,8 @@ ON=@Create
    TAG.GumpID=0689
    MOREZ=1
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1158829	//Change Sign Text
-   SRC.AddContextEntry 102,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1158829    //Change Sign Text
+   SRC.AddContextEntry 102,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       TAG0.GumpID ++
@@ -2488,7 +2488,7 @@ CATEGORY=Christmas
 SUBSECTION=Misc
 DESCRIPTION=Card of Semidar (Dupre the Paladin)
 ON=@ClientTooltip
-   addcliloc 1156396	//Dupre the Paladin
+   addcliloc 1156396    //Dupre the Paladin
 
 [ITEMDEF i_card_semidar_nystul]
 ID=09c14
@@ -2499,7 +2499,7 @@ CATEGORY=Christmas
 SUBSECTION=Misc
 DESCRIPTION=Card of Semidar (Nystul the Mage)
 ON=@ClientTooltip
-   addcliloc 1156397	//Nystul the Mage
+   addcliloc 1156397    //Nystul the Mage
 
 [ITEMDEF i_card_semidar_shamino]
 ID=09c14
@@ -2510,7 +2510,7 @@ CATEGORY=Christmas
 SUBSECTION=Misc
 DESCRIPTION=Card of Semidar (Shamino Sall� Dacil)
 ON=@ClientTooltip
-   addcliloc 1156398	//Shamino Sall� Dacil
+   addcliloc 1156398    //Shamino Sall� Dacil
 
 [ITEMDEF i_card_semidar_juonar]
 ID=09c14
@@ -2521,7 +2521,7 @@ CATEGORY=Christmas
 SUBSECTION=Misc
 DESCRIPTION=Card of Semidar (Juo'nar the Lich)
 ON=@ClientTooltip
-   addcliloc 1156399	//Juo'nar the Lich
+   addcliloc 1156399    //Juo'nar the Lich
 
 [ITEMDEF i_card_semidar_professor_rafkin]
 ID=09c14
@@ -2532,7 +2532,7 @@ CATEGORY=Christmas
 SUBSECTION=Misc
 DESCRIPTION=Card of Semidar (Professor Ellie Rafkin)
 ON=@ClientTooltip
-   addcliloc 1156562	//Professor Ellie Rafkin
+   addcliloc 1156562    //Professor Ellie Rafkin
 
 [ITEMDEF i_card_semidar_minax]
 ID=09c14
@@ -2543,7 +2543,7 @@ CATEGORY=Christmas
 SUBSECTION=Misc
 DESCRIPTION=Card of Semidar (Minax the Enchantress)
 ON=@ClientTooltip
-   addcliloc 1156981	//Minax the Enchantress
+   addcliloc 1156981    //Minax the Enchantress
 
 [MULTIDEF m_sleigh_reindeer_n]
 ID=09dc6

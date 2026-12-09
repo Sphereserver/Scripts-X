@@ -19,10 +19,10 @@ BONUS_STATS=25
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You don't seem to be able to persuade that to move.
+    SRC.SYSMESSAGE You don't seem to be able to persuade that to move.
 
 ON=@Abort
-	SRC.SYSMESSAGE You give up trying to persuade that to move.
+    SRC.SYSMESSAGE You give up trying to persuade that to move.
 
 
 [EOF]

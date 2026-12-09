@@ -19,9 +19,9 @@ BONUS_STATS=25
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You can't seem to hide here.
+    SRC.SYSMESSAGE You can't seem to hide here.
 
 ON=@Abort
-	SRC.SYSMESSAGE You stop trying to hide.
+    SRC.SYSMESSAGE You stop trying to hide.
 
 [EOF]

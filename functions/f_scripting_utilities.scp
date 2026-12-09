@@ -4,17 +4,17 @@
 //****************************************************************************
 VERSION=X1
 
-[FUNCTION f_findItemSub]	// ARGN1: DEFNAME; ARGN2: subcontainers to loop (default: 5)
+[FUNCTION f_findItemSub]    // ARGN1: DEFNAME; ARGN2: subcontainers to loop (default: 5)
 // Default object: container in which we want to search.
 FORCONTID <ARGS> 5 //<QVAL <ARGN2> ? <ARGN2> : 5>
-	RETURN <UID>
+    RETURN <UID>
 ENDFOR
 RETURN 0
 
-[FUNCTION f_findTypeSub]	// ARGN1: TYPE; ARGN2: subcontainers to loop (default: 5)
+[FUNCTION f_findTypeSub]    // ARGN1: TYPE; ARGN2: subcontainers to loop (default: 5)
 // Default object: container in which we want to search.
 FORCONTTYPE <ARGS> <QVAL <ARGN2> ? <ARGN2> : 5>
-	RETURN <UID>
+    RETURN <UID>
 ENDFOR
 RETURN 0
 
@@ -30,17 +30,17 @@ return <ARGV>
 
 [function f_loopanim] // ID of anim, repeat, delay
 if <argv[1]>>1
-	for <eval (<argv[1]>-1)>
-	timerf <eval (<local._for>*<argv[2]>)>,anim <eval <argv[0]>>
-	endfor
+    for <eval (<argv[1]>-1)>
+    timerf <eval (<local._for>*<argv[2]>)>,anim <eval <argv[0]>>
+    endfor
 endif
 anim <argv[0]>
 
 [function f_loopsound]
 if <argv[1]>>1
-	for <eval (<argv[1]>-1)>
-	timerf <eval (<local._for>*<argv[2]>)>,sound <eval <argv[0]>>
-	endfor
+    for <eval (<argv[1]>-1)>
+    timerf <eval (<local._for>*<argv[2]>)>,sound <eval <argv[0]>>
+    endfor
 endif
 sound <argv[0]>
 
@@ -65,12 +65,12 @@ RETURN 0
 // Close all dialogs of the player
 [FUNCTION closealldialogs]
 IF (<DIALOGLIST.COUNT>)
-	FOR 0 <EVAL <DIALOGLIST.COUNT>-1>
-	LOCAL.DIALOGNAME=<DIALOGLIST.<dLOCAL._FOR>.ID>
-		IF (STRCMPI(d_pages_resp_alerta,<LOCAL.DIALOGNAME>))
-		DIALOGCLOSE <LOCAL.DIALOGNAME> <ARGN2>
-		ENDIF
-	ENDFOR
+    FOR 0 <EVAL <DIALOGLIST.COUNT>-1>
+    LOCAL.DIALOGNAME=<DIALOGLIST.<dLOCAL._FOR>.ID>
+        IF (STRCMPI(d_pages_resp_alerta,<LOCAL.DIALOGNAME>))
+        DIALOGCLOSE <LOCAL.DIALOGNAME> <ARGN2>
+        ENDIF
+    ENDFOR
 ENDIF
 
 // New ADDITEM function with works with 65000+ items pile
@@ -105,12 +105,12 @@ if !<isplayer>
 return 0
 endif
 if <def.scp.SkillWaitingTimes> == 1
-	if <args> != -1
-	ctag.skillrecovery = <eval <serv.time> + <args>>
-		if <serv.time> > <ctag.skillrecovery>
-		ctag.skillrecovery =
-		endif
-	endif
+    if <args> != -1
+    ctag.skillrecovery = <eval <serv.time> + <args>>
+        if <serv.time> > <ctag.skillrecovery>
+        ctag.skillrecovery =
+        endif
+    endif
 endif
 
 [FUNCTION max]
@@ -122,15 +122,15 @@ RETURN <QVAL <ARGN2> < <ARGN1>? <ARGN2> : <ARGN1>>
 [FUNCTION F_Round_Up]
 //This function will round UP any positive number to the nearest whole number. Ex: 1.12 = 2
 IF <floatval <ARGS>> < <floatval 1>
-	RETURN 1
+    RETURN 1
 else
-	LOCAL.INT = <FEVAL <FLOATVAL <ARGS>>>
+    LOCAL.INT = <FEVAL <FLOATVAL <ARGS>>>
 ENDIF
 
 IF (<FLOATVAL <ARGS>/<LOCAL.INT>> > <floatval 1>)
     RETURN <FEVAL <FLOATVAL (<ARGS>) + 1>>
 else
-	RETURN <LOCAL.INT>
+    RETURN <LOCAL.INT>
 ENDIF
 
 [FUNCTION F_Round]
@@ -154,16 +154,16 @@ return <argv[<local.toret>]>
 
 [function isdialogopen]
 for 0 <eval <dialoglist.count> - 1>
-	if strmatch("<dialoglist.<dlocal._for>.id>","<args>")
-	return 1
-	endif
+    if strmatch("<dialoglist.<dlocal._for>.id>","<args>")
+    return 1
+    endif
 endfor
 return 0
 
 
 [function abs] // Absolute value: <abs x>
 if <argn1> < 0
-	return <eval (<argn1> * -1)>
+    return <eval (<argn1> * -1)>
 endif
 return <argn1>
 
@@ -185,9 +185,9 @@ local.color1 = <qval ((<argv> < 3) || (<argv[2]> == 0)) ? 03b2:<argv[2]>>
 local.color2 = <qval ((<argv> < 4) || (<argv[3]> == 0)) ? <local.color1>:<argv[3]>>
 trysrc <ref1> uid.<ref1>.message @<local.color1>,,2 <argv[0]>
 forclients
-	if <ref1> != <uid>
-		trysrc <uid> uid.<ref1>.message @<local.color2>,,2 <argv[1]>,<explode @,<argv[4]>>
-	endif
+    if <ref1> != <uid>
+        trysrc <uid> uid.<ref1>.message @<local.color2>,,2 <argv[1]>,<explode @,<argv[4]>>
+    endif
 endfor
 
 [FUNCTION moveback]

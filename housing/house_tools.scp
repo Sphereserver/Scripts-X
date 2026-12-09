@@ -43,31 +43,31 @@ VALUE=10000
 
 ON=@ClientToolTip
 if (<TAG0.MODE>)
-	addcliloc <eval 1018322+<TAG0.MODE>>
+    addcliloc <eval 1018322+<TAG0.MODE>>
 endif
 
 ON=@Click
 if (<TAG0.MODE> == 1)
-	MESSAGE (turn)
+    MESSAGE (turn)
 elif (<TAG0.MODE> == 2)
-	MESSAGE (up)
+    MESSAGE (up)
 elif (<TAG0.MODE> == 3)
-	MESSAGE (down)
+    MESSAGE (down)
 endif
 
 ON=@DClick
 REF1=<src.REGION.uid>
 if (<CONT.TOPOBJ> != <SRC>)
-	SRC.SYSMESSAGE @32,,1 That must be in your pack for you to use it.
-	return 1
+    SRC.SYSMESSAGE @32,,1 That must be in your pack for you to use it.
+    return 1
 elif !((<ref1.isowner <src>>) || (<ref1.getcoownerpos <src>> >= 0) || (<src.isgm>))
-	SRC.SYSMESSAGE @32,,1 Only owner and co-owners can change items locations!
-	return 1
+    SRC.SYSMESSAGE @32,,1 Only owner and co-owners can change items locations!
+    return 1
 elif !(<TAG0.MODE>)
-	SDIALOG d_house_interior_decorator
+    SDIALOG d_house_interior_decorator
 else
-	TAG.House=<REGION.UID>
-	TARGET
+    TAG.House=<REGION.UID>
+    TARGET
 endif
 return 1
 
@@ -80,51 +80,51 @@ TAG.House=
 
 ON=@TargOn_Item
 if (<ARGO> == <UID>)
-	TAG.House=
-	TAG.Mode=
-	SDIALOG d_house_interior_decorator
-	return 1
+    TAG.House=
+    TAG.Mode=
+    SDIALOG d_house_interior_decorator
+    return 1
 else
-	ref1 = <argo.region.uid>
-	if (<ref1> != <TAG0.HOUSE>) || !(<SRC.f_house_isInside>)
-	serv.log <SRC.REGION.UID> --- <TAG0.HOUSE> ---- <SRC.f_house_isInside>
-		SRC.SYSMESSAGE @32,,1 You must be in your house to do this.
-		return 1
-	elif (<ARGO.CONT>) || (<ARGO.REGION.UID> != <TAG0.HOUSE>) || !(<ARGO.f_house_isInside>)
-		SRC.SYSMESSAGE @32,,1 That must be in your house.
-		return 1
-	elif !(<ARGO.isevent.ei_house_lockdown>)
-		SRC.SYSMESSAGE @32,,1 That must be locked.
-		return 1
-	elif !(<ref1.owner> == <src>)
-		SRC.SYSMESSAGE @32,,1 That must be in your house.
-		return 1
-	else
-		TAG.House=
-		if (<TAG0.Mode> == 1)
-			if !(<ARGO.FLIP>)
-				SRC.SYSMESSAGE @32,,1 You can not flip it!
-			else
-				ARGO.FLIP
-			endif
-			return 1
-		elif (<TAG0.MODE> == 2)
-			if (<eval <argo.p.z>-<ARGO.tag.startedz>> >= 15)
-				SRC.SYSMESSAGE @32,,1 This item can not go upper!
-			else
-				ARGO.NUDGEUP
-			endif
-			return 1
-		elif (<TAG0.MODE> == 3)
-			if (<eval <argo.p.z>-<ARGO.tag.startedz>> <= 0)
-				SRC.SYSMESSAGE @32,,1 This item can not go lower!
-			else
-				ARGO.NUDGEDOWN
-			endif
-			return 1
-		endif
-	endif
-	return 1
+    ref1 = <argo.region.uid>
+    if (<ref1> != <TAG0.HOUSE>) || !(<SRC.f_house_isInside>)
+    serv.log <SRC.REGION.UID> --- <TAG0.HOUSE> ---- <SRC.f_house_isInside>
+        SRC.SYSMESSAGE @32,,1 You must be in your house to do this.
+        return 1
+    elif (<ARGO.CONT>) || (<ARGO.REGION.UID> != <TAG0.HOUSE>) || !(<ARGO.f_house_isInside>)
+        SRC.SYSMESSAGE @32,,1 That must be in your house.
+        return 1
+    elif !(<ARGO.isevent.ei_house_lockdown>)
+        SRC.SYSMESSAGE @32,,1 That must be locked.
+        return 1
+    elif !(<ref1.owner> == <src>)
+        SRC.SYSMESSAGE @32,,1 That must be in your house.
+        return 1
+    else
+        TAG.House=
+        if (<TAG0.Mode> == 1)
+            if !(<ARGO.FLIP>)
+                SRC.SYSMESSAGE @32,,1 You can not flip it!
+            else
+                ARGO.FLIP
+            endif
+            return 1
+        elif (<TAG0.MODE> == 2)
+            if (<eval <argo.p.z>-<ARGO.tag.startedz>> >= 15)
+                SRC.SYSMESSAGE @32,,1 This item can not go upper!
+            else
+                ARGO.NUDGEUP
+            endif
+            return 1
+        elif (<TAG0.MODE> == 3)
+            if (<eval <argo.p.z>-<ARGO.tag.startedz>> <= 0)
+                SRC.SYSMESSAGE @32,,1 This item can not go lower!
+            else
+                ARGO.NUDGEDOWN
+            endif
+            return 1
+        endif
+    endif
+    return 1
 endif
 
 [EOF]

@@ -590,7 +590,7 @@ SUBSECTION=Year 7
 DESCRIPTION=Sewing Machine
 DUPELIST=09a49
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == 09a38)
@@ -773,7 +773,7 @@ SUBSECTION=Year 7
 DESCRIPTION=Smithing Press
 DUPELIST=09aa9
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == 09a81)
@@ -814,7 +814,7 @@ SUBSECTION=Year 7
 DESCRIPTION=Spinning Lathe
 DUPELIST=09c24
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_spinning_lathe)
@@ -896,7 +896,7 @@ SUBSECTION=Year 7
 DESCRIPTION=Fletching Station
 DUPELIST=09c38
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_fletching_station)
@@ -980,7 +980,7 @@ SUBSECTION=Year 7
 DESCRIPTION=Fletching Station (rack)
 DUPELIST=09c44
 ON=@DropOn_Self
-   IF (<ARGO.BASEID> != i_arrow_fletching)	//fletcher's tools
+   IF (<ARGO.BASEID> != i_arrow_fletching)    //fletcher's tools
       SRC.SYSMESSAGE The container cannot hold that type of object.
    ENDIF
 
@@ -1015,7 +1015,7 @@ SUBSECTION=Year 7
 DESCRIPTION=Alchemy Station
 DUPELIST=09d8e
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_alchemy_station)
@@ -1110,7 +1110,7 @@ SUBSECTION=Year 7
 DESCRIPTION=BBQ Smoker
 DUPELIST=09d9e
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_bbq_smoker)
@@ -1186,7 +1186,7 @@ DUPELIST=09ff1
 ON=@Create
    MOREZ=29
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_enchanted_writing_desk)
@@ -1640,7 +1640,7 @@ DUPEITEM=0a0ee
 [ITEMDEF 0a20a]
 DEFNAME=i_embroidery_tool
 TAG.EventName=e_embroidered
-TAG.DialogTitleCliloc=1158846	//<CENTER>Embroidery Tool</CENTER>
+TAG.DialogTitleCliloc=1158846    //<CENTER>Embroidery Tool</CENTER>
 TAG.DialogMsgSuccess="You embroider the object."
 TAG.DialogMsgRemove="You remove the embroidery from the object."
 TAG.DialogMsgFailed="The embroidery failed."
@@ -1651,7 +1651,7 @@ ON=@Create
    ATTR=attr_newbie
    USESMAX=10
 ON=@ClientTooltip
-   SRC.ADDCLILOC 1076220	//4th Year Veteran Reward
+   SRC.ADDCLILOC 1076220    //4th Year Veteran Reward
 ON=@DClick
    IF (<TOPOBJ> != <SRC>)
       SRC.SYSMESSAGE This item must be in your backpack to be used.
@@ -1683,8 +1683,8 @@ REF2=<CTAG0.EngravingItem>
 CTAG.EngravingTool=
 CTAG.EngravingItem=
 IF (<ISEMPTY <ARGS>>)
-	SYSMESSAGE The name entered was empty.
-	return 1
+    SYSMESSAGE The name entered was empty.
+    return 1
 ELIF <EVAL STRLEN(<ARGS>)> > 20
   SYSMESSAGE That name is too long (20 chars max).
   return 1
@@ -1697,7 +1697,7 @@ REF2.RESENDTOOLTIP 1
 
 [TYPEDEF e_embroidered]
 ON=@ClientTooltip
-   ADDCLILOC 1158847,<TAG.Engraved>	//Embroidered: ~1_MESSAGE~
+   ADDCLILOC 1158847,<TAG.Engraved>    //Embroidered: ~1_MESSAGE~
 
 [ITEMDEF 0a211]
 DEFNAME=i_tinker_bench_stool
@@ -1722,7 +1722,7 @@ CATEGORY=Veteran Rewards
 SUBSECTION=Year 7
 DESCRIPTION=Tinker Bench
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == 0a212)
@@ -1803,7 +1803,7 @@ CATEGORY=Veteran Rewards
 SUBSECTION=Year 5
 DESCRIPTION=Repair Bench
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == 0a277)
@@ -1880,9 +1880,9 @@ DUPEITEM=0a277
 
 resizepic 0 0 06db 370 470
 gumppic 82 0 06e4
-xmfhtmltok 10 10 350 18 0 0 0 1114513 @#1158860		//<div align=center>Repair Bench</div>
-xmfhtmlgumpcolor 118 57 190 20 1158878 0 0 32736	//Skill
-xmfhtmlgumpcolor 213 57 190 20 1158879 0 0 32736	//Charges
+xmfhtmltok 10 10 350 18 0 0 0 1114513 @#1158860        //<div align=center>Repair Bench</div>
+xmfhtmlgumpcolor 118 57 190 20 1158878 0 0 32736    //Skill
+xmfhtmlgumpcolor 213 57 190 20 1158879 0 0 32736    //Charges
 
 FOR 0 6
    ARGS=<DEF.RepairBenchDialog.<dLOCAL._FOR>>
@@ -1895,7 +1895,7 @@ FOR 0 6
 ENDFOR
 
 button 70 407 5601 5605 1 0 1
-xmfhtmlgumpcolor 95 407 200 30 1153100 0 0 32767	//Add Charges
+xmfhtmlgumpcolor 95 407 200 30 1153100 0 0 32767    //Add Charges
 
 //TO-DO: Add missing functionality
 [DIALOG d_repair_bench BUTTON]
@@ -1910,13 +1910,13 @@ ARGS=<DEF.RepairBenchDialog.<eval <ARGN>-200>>
 SRC.SYSMESSAGE You clear all the <ARGV2> charges from the bench.
 
 [DEFNAME RepairBenchDialogEntries]
-RepairBenchDialog.0	01eb8, 1044097, Tinkering , 50.0
-RepairBenchDialog.1	00fb4, 1044067, Blacksmithing, 50.0
-RepairBenchDialog.2	01034, 1044071, Carpentry, 50.0
-RepairBenchDialog.3	00f9d, 1044094, Tailoring, 50.0
-RepairBenchDialog.4	012b3, 1072392, Masonry, 50.0
-RepairBenchDialog.5	04516, 1072393, Glassblowing, 50.0
-RepairBenchDialog.6	01022, 1015156, Fletching, 50.0
+RepairBenchDialog.0    01eb8, 1044097, Tinkering , 50.0
+RepairBenchDialog.1    00fb4, 1044067, Blacksmithing, 50.0
+RepairBenchDialog.2    01034, 1044071, Carpentry, 50.0
+RepairBenchDialog.3    00f9d, 1044094, Tailoring, 50.0
+RepairBenchDialog.4    012b3, 1072392, Masonry, 50.0
+RepairBenchDialog.5    04516, 1072393, Glassblowing, 50.0
+RepairBenchDialog.6    01022, 1015156, Fletching, 50.0
 
 ////////////
 // Multis //

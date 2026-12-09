@@ -23,8 +23,8 @@ SUBSECTION=Golden
 DESCRIPTION=Platemail Arms
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS={51 65}
+    COLOR=color_o_gold
+    HITPOINTS={51 65}
 
 [ITEMDEF i_GOLDEN_PLATEMAIL_leggings]
 NAME=Golden Platemail Legs
@@ -40,8 +40,8 @@ RESOURCES=20 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 67.8
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS={51 65}
+    COLOR=color_o_gold
+    HITPOINTS={51 65}
 
 [ITEMDEF i_GOLDEN_PLATE_HELM]
 NAME=Golden Plate Helm
@@ -57,8 +57,8 @@ RESOURCES=15 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS={46 58}
+    COLOR=color_o_gold
+    HITPOINTS={46 58}
 
 [ITEMDEF i_GOLDEN_PLATEMAIL_GORGET]
 NAME=Golden Platemail Gorget
@@ -74,8 +74,8 @@ RESOURCES=10 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 51.4
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS={51 65}
+    COLOR=color_o_gold
+    HITPOINTS={51 65}
 
 [ITEMDEF i_GOLDEN_PLATEMAIL_GAUNTLETS]
 NAME=Golden Platemail Gauntlets
@@ -91,8 +91,8 @@ RESOURCES=12 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 54.7
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS={51 65}
+    COLOR=color_o_gold
+    HITPOINTS={51 65}
 
 [ITEMDEF i_GOLDEN_PLATEMAIL]
 NAME=Golden Platemail
@@ -108,8 +108,8 @@ RESOURCES=26 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 76.0
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS={51 65}
+    COLOR=color_o_gold
+    HITPOINTS={51 65}
 
 [ITEMDEF i_GOLDEN_RINGMAIL_LEGGINGS]
 NAME=Golden Ringmail Leggings
@@ -125,8 +125,8 @@ RESOURCES=16 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 28.6
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS={41 51}
+    COLOR=color_o_gold
+    HITPOINTS={41 51}
 
 [ITEMDEF i_GOLDEN_RINGMAIL_SLEEVES]
 NAME=Golden Ringmail Sleeves
@@ -142,8 +142,8 @@ RESOURCES=14 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 25.3
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS={41 51}
+    COLOR=color_o_gold
+    HITPOINTS={41 51}
 
 [ITEMDEF i_GOLDEN_RINGMAIL_GLOVES]
 NAME=Golden Ringmail Gloves
@@ -159,8 +159,8 @@ RESOURCES=10 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 18.8
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS={41 51}
+    COLOR=color_o_gold
+    HITPOINTS={41 51}
 
 [ITEMDEF i_GOLDEN_RINGMAIL_TUNIC]
 NAME=Golden Ringmail Tunic
@@ -176,8 +176,8 @@ RESOURCES=18 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 32.1
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS={41 51}
+    COLOR=color_o_gold
+    HITPOINTS={41 51}
 
 [ITEMDEF i_GOLDEN_BUCKLER_SHIELD]
 NAME=Golden Buckler
@@ -193,8 +193,8 @@ RESOURCES=10 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 6.0
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS={41 51}
+    COLOR=color_o_gold
+    HITPOINTS={41 51}
 
 [ITEMDEF i_GOLDEN_METAL_SHIELD]
 NAME=Golden Metal Shield
@@ -210,8 +210,8 @@ RESOURCES=14 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 16.0
 
 ON=@Create
-	HITPOINTS={51 65}
-	COLOR=color_o_gold
+    HITPOINTS={51 65}
+    COLOR=color_o_gold
 
 [ITEMDEF i_COPPER_PLATEMAIL_ARMS]
 NAME=Copper Platemail Arms
@@ -227,8 +227,8 @@ RESOURCES=18 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 63.5
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS={51 65}
+    COLOR=color_o_copper
+    HITPOINTS={51 65}
 
 [ITEMDEF i_COPPER_PLATEMAIL_leggings]
 NAME=Copper Platemail Legs
@@ -244,8 +244,8 @@ RESOURCES=20 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 66.8
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS={51 65}
+    COLOR=color_o_copper
+    HITPOINTS={51 65}
 
 [ITEMDEF i_COPPER_PLATE_HELM]
 NAME=Copper Plate Helm
@@ -261,8 +261,8 @@ RESOURCES=15 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS={46 58}
+    COLOR=color_o_copper
+    HITPOINTS={46 58}
 
 [ITEMDEF i_COPPER_PLATEMAIL_GORGET]
 NAME=Copper Platemail Gorget
@@ -278,8 +278,8 @@ RESOURCES=10 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 50.4
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS={51 65}
+    COLOR=color_o_copper
+    HITPOINTS={51 65}
 
 [ITEMDEF i_COPPER_PLATEMAIL_GAUNTLETS]
 NAME=Copper Platemail Gauntlets
@@ -295,8 +295,8 @@ RESOURCES=12 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 53.7
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS={51 65}
+    COLOR=color_o_copper
+    HITPOINTS={51 65}
 
 [ITEMDEF i_COPPER_PLATEMAIL]
 NAME=Copper Platemail
@@ -312,8 +312,8 @@ RESOURCES=25 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 75.0
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS={51 65}
+    COLOR=color_o_copper
+    HITPOINTS={51 65}
 
 [ITEMDEF i_SILVER_PLATEMAIL_ARMS]
 NAME=Silver Platemail Arms
@@ -329,8 +329,8 @@ RESOURCES=18 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 64.5
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS={51 65}
+    COLOR=color_o_silver
+    HITPOINTS={51 65}
 
 [ITEMDEF i_SILVER_PLATEMAIL_leggings]
 NAME=Silver Platemail Legs
@@ -346,8 +346,8 @@ RESOURCES=20 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 67.8
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS={51 65}
+    COLOR=color_o_silver
+    HITPOINTS={51 65}
 
 [ITEMDEF i_SILVER_PLATE_HELM]
 NAME=Silver Plate Helm
@@ -363,8 +363,8 @@ RESOURCES=15 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS={46 58}
+    COLOR=color_o_silver
+    HITPOINTS={46 58}
 
 [ITEMDEF i_SILVER_PLATEMAIL_GORGET]
 NAME=Silver Platemail Gorget
@@ -380,8 +380,8 @@ RESOURCES=10 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 51.4
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS={51 65}
+    COLOR=color_o_silver
+    HITPOINTS={51 65}
 
 [ITEMDEF i_SILVER_RINGMAIL_LEGGINGS]
 NAME=Silver Ringmail Leggings
@@ -397,8 +397,8 @@ RESOURCES=16 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 28.6
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS={41 51}
+    COLOR=color_o_silver
+    HITPOINTS={41 51}
 
 [ITEMDEF i_SILVER_RINGMAIL_SLEEVES]
 NAME=Silver Ringmail Sleeves
@@ -414,8 +414,8 @@ RESOURCES=14 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 25.3
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS={41 51}
+    COLOR=color_o_silver
+    HITPOINTS={41 51}
 
 [ITEMDEF i_SILVER_RINGMAIL_GLOVES]
 NAME=Silver Ringmail Gloves
@@ -431,8 +431,8 @@ RESOURCES=10 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 18.8
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS={41 51}
+    COLOR=color_o_silver
+    HITPOINTS={41 51}
 
 [ITEMDEF i_SILVER_RINGMAIL_TUNIC]
 NAME=Silver Ringmail Tunic
@@ -448,8 +448,8 @@ RESOURCES=18 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 32.1
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS=41
+    COLOR=color_o_silver
+    HITPOINTS=41
 
 [ITEMDEF i_SILVER_BUCKLER_SHIELD]
 NAME=Silver Buckler
@@ -465,8 +465,8 @@ RESOURCES=10 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 6.0
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS=41
+    COLOR=color_o_silver
+    HITPOINTS=41
 
 [ITEMDEF i_SILVER_METAL_SHIELD]
 NAME=Silver Metal Shield
@@ -482,8 +482,8 @@ RESOURCES=14 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 16.0
 
 ON=@Create
-	HITPOINTS=51
-	COLOR=color_o_silver
+    HITPOINTS=51
+    COLOR=color_o_silver
 
 [ITEMDEF i_SILVER_PLATEMAIL_GAUNTLETS]
 NAME=Silver Platemail Gauntlets
@@ -499,8 +499,8 @@ RESOURCES=12 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 53.7
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS=51
+    COLOR=color_o_silver
+    HITPOINTS=51
 
 [ITEMDEF i_SILVER_PLATEMAIL]
 NAME=Silver Platemail
@@ -516,8 +516,8 @@ RESOURCES=25 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 76.0
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS=51
+    COLOR=color_o_silver
+    HITPOINTS=51
 
 [ITEMDEF i_GOLDEN_FEMALE_PLATEMAIL]
 NAME=Golden Platemail
@@ -533,8 +533,8 @@ RESOURCES=22 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 71.0
 
 ON=@Create
-	HITPOINTS=51
-	COLOR=color_o_gold
+    HITPOINTS=51
+    COLOR=color_o_gold
 
 [ITEMDEF i_GOLDEN_CHAINMAIL_COIF]
 NAME=Golden Chainmail Coif
@@ -550,8 +550,8 @@ RESOURCES=10 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 28.6
 
 ON=@Create
-	HITPOINTS=36
-	COLOR=color_o_gold
+    HITPOINTS=36
+    COLOR=color_o_gold
 
 [ITEMDEF i_GOLDEN_CHAINMAIL_LEGGINGS]
 NAME=Golden Chainmail Leggings
@@ -567,8 +567,8 @@ RESOURCES=18 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 32.1
 
 ON=@Create
-	HITPOINTS=46
-	COLOR=color_o_gold
+    HITPOINTS=46
+    COLOR=color_o_gold
 
 [ITEMDEF i_GOLDEN_CHAINMAIL_TUNIC]
 NAME=Golden Chainmail Tunic
@@ -584,8 +584,8 @@ RESOURCES=20 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 44.8
 
 ON=@Create
-	HITPOINTS=46
-	COLOR=color_o_gold
+    HITPOINTS=46
+    COLOR=color_o_gold
 
 [ITEMDEF i_GOLDEN_HEATER_SHIELD]
 NAME=Golden Heater Shield
@@ -601,8 +601,8 @@ RESOURCES=18 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 41.6
 
 ON=@Create
-	HITPOINTS=31
-	COLOR=color_o_gold
+    HITPOINTS=31
+    COLOR=color_o_gold
 
 [ITEMDEF i_COPPER_FEMALE_PLATEMAIL]
 NAME=Copper Platemail
@@ -618,8 +618,8 @@ RESOURCES=22 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 70.0
 
 ON=@Create
-	HITPOINTS=51
-	COLOR=color_o_copper
+    HITPOINTS=51
+    COLOR=color_o_copper
 
 [ITEMDEF i_COPPER_CHAINMAIL_COIF]
 NAME=Copper Chainmail Coif
@@ -635,8 +635,8 @@ RESOURCES=10 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 27.6
 
 ON=@Create
-	HITPOINTS=36
-	COLOR=color_o_copper
+    HITPOINTS=36
+    COLOR=color_o_copper
 
 [ITEMDEF i_COPPER_CHAINMAIL_LEGGINGS]
 NAME=Copper Chainmail Leggings
@@ -652,8 +652,8 @@ RESOURCES=18 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 31.1
 
 ON=@Create
-	HITPOINTS=46
-	COLOR=color_o_copper
+    HITPOINTS=46
+    COLOR=color_o_copper
 
 [ITEMDEF i_COPPER_RINGMAIL_LEGGINGS]
 NAME=Copper Ringmail Leggings
@@ -669,8 +669,8 @@ RESOURCES=16 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 27.6
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS=41
+    COLOR=color_o_copper
+    HITPOINTS=41
 
 [ITEMDEF i_COPPER_RINGMAIL_SLEEVES]
 NAME=Copper Ringmail Sleeves
@@ -686,8 +686,8 @@ RESOURCES=14 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 24.3
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS=41
+    COLOR=color_o_copper
+    HITPOINTS=41
 
 [ITEMDEF i_COPPER_RINGMAIL_GLOVES]
 NAME=Copper Ringmail Gloves
@@ -703,8 +703,8 @@ RESOURCES=10 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 17.8
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS=41
+    COLOR=color_o_copper
+    HITPOINTS=41
 
 [ITEMDEF i_COPPER_RINGMAIL_TUNIC]
 NAME=Copper Ringmail Tunic
@@ -720,8 +720,8 @@ RESOURCES=18 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 31.1
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS=41
+    COLOR=color_o_copper
+    HITPOINTS=41
 
 [ITEMDEF i_COPPER_BUCKLER_SHIELD]
 NAME=Copper Buckler
@@ -737,8 +737,8 @@ RESOURCES=10 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 5.0
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS=41
+    COLOR=color_o_copper
+    HITPOINTS=41
 
 [ITEMDEF i_COPPER_METAL_SHIELD]
 NAME=Copper Metal Shield
@@ -754,8 +754,8 @@ RESOURCES=14 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 15.0
 
 ON=@Create
-	HITPOINTS=51
-	COLOR=color_o_copper
+    HITPOINTS=51
+    COLOR=color_o_copper
 
 [ITEMDEF i_COPPER_CHAINMAIL_TUNIC]
 NAME=Copper Chainmail Tunic
@@ -771,8 +771,8 @@ RESOURCES=20 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 43.8
 
 ON=@Create
-	HITPOINTS=46
-	COLOR=color_o_copper
+    HITPOINTS=46
+    COLOR=color_o_copper
 
 [ITEMDEF i_COPPER_HEATER_SHIELD]
 NAME=Copper Heater Shield
@@ -788,8 +788,8 @@ RESOURCES=18 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 40.6
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS=31
+    COLOR=color_o_copper
+    HITPOINTS=31
 
 [ITEMDEF i_SILVER_FEMALE_PLATEMAIL]
 NAME=Silver Platemail
@@ -805,8 +805,8 @@ RESOURCES=22 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 71.0
 
 ON=@Create
-	HITPOINTS=51
-	COLOR=color_o_silver
+    HITPOINTS=51
+    COLOR=color_o_silver
 
 [ITEMDEF i_SILVER_CHAINMAIL_COIF]
 NAME=Silver Chainmail Coif
@@ -822,8 +822,8 @@ RESOURCES=10 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 28.6
 
 ON=@Create
-	HITPOINTS=36
-	COLOR=color_o_silver
+    HITPOINTS=36
+    COLOR=color_o_silver
 
 [ITEMDEF i_SILVER_CHAINMAIL_LEGGINGS]
 NAME=Silver Chainmail Leggings
@@ -839,8 +839,8 @@ RESOURCES=18 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 32.1
 
 ON=@Create
-	HITPOINTS=46
-	COLOR=color_o_silver
+    HITPOINTS=46
+    COLOR=color_o_silver
 
 [ITEMDEF i_SILVER_CHAINMAIL_TUNIC]
 NAME=Silver Chainmail Tunic
@@ -856,8 +856,8 @@ RESOURCES=20 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 44.8
 
 ON=@Create
-	HITPOINTS=46
-	COLOR=color_o_silver
+    HITPOINTS=46
+    COLOR=color_o_silver
 
 [ITEMDEF i_SILVER_HEATER_SHIELD]
 NAME=Silver Heater Shield
@@ -873,8 +873,8 @@ RESOURCES=18 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 41.6
 
 ON=@Create
-	HITPOINTS=31
-	COLOR=color_o_silver
+    HITPOINTS=31
+    COLOR=color_o_silver
 
 [ITEMDEF i_GOLDEN_CLOSED_HELM]
 NAME=Golden Closed Helm
@@ -890,8 +890,8 @@ RESOURCES=15 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS=101
+    COLOR=color_o_gold
+    HITPOINTS=101
 
 [ITEMDEF i_GOLDEN_HELMET]
 NAME=Golden Helmet
@@ -907,8 +907,8 @@ RESOURCES=15 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS=51
+    COLOR=color_o_gold
+    HITPOINTS=51
 
 [ITEMDEF i_GOLDEN_BASCINET]
 NAME=Golden Bascinet
@@ -924,8 +924,8 @@ RESOURCES=15 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 20.2
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS=101
+    COLOR=color_o_gold
+    HITPOINTS=101
 
 [ITEMDEF i_GOLDEN_NOSE_HELM]
 NAME=Golden Nose Helm
@@ -941,8 +941,8 @@ RESOURCES=15 i_ingot_gold
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_gold
-	HITPOINTS=101
+    COLOR=color_o_gold
+    HITPOINTS=101
 
 [ITEMDEF i_COPPER_CLOSED_HELM]
 NAME=Copper Closed Helm
@@ -958,8 +958,8 @@ RESOURCES=15 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS=101
+    COLOR=color_o_copper
+    HITPOINTS=101
 
 [ITEMDEF i_COPPER_HELMET]
 NAME=Copper Helmet
@@ -975,8 +975,8 @@ RESOURCES=15 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS=51
+    COLOR=color_o_copper
+    HITPOINTS=51
 
 [ITEMDEF i_COPPER_BASCINET]
 NAME=Copper Bascinet
@@ -992,8 +992,8 @@ RESOURCES=15 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 19.2
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS=101
+    COLOR=color_o_copper
+    HITPOINTS=101
 
 [ITEMDEF i_COPPER_NOSE_HELM]
 NAME=Copper Nose Helm
@@ -1009,8 +1009,8 @@ RESOURCES=15 i_ingot_copper
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_copper
-	HITPOINTS=101
+    COLOR=color_o_copper
+    HITPOINTS=101
 
 [ITEMDEF i_SILVER_CLOSED_HELM]
 NAME=Silver Closed Helm
@@ -1026,8 +1026,8 @@ RESOURCES=15 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS=101
+    COLOR=color_o_silver
+    HITPOINTS=101
 
 [ITEMDEF i_SILVER_HELMET]
 NAME=Silver Helmet
@@ -1043,8 +1043,8 @@ RESOURCES=15 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS=51
+    COLOR=color_o_silver
+    HITPOINTS=51
 
 [ITEMDEF i_SILVER_BASCINET]
 NAME=Silver Bascinet
@@ -1060,8 +1060,8 @@ RESOURCES=15 i_ingot_silver
 SKILLMAKE=BLACKSMITHING 20.2
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS=101
+    COLOR=color_o_silver
+    HITPOINTS=101
 
 [ITEMDEF i_SILVER_NOSE_HELM]
 NAME=Silver Nose Helm
@@ -1078,8 +1078,8 @@ SKILLMAKE=BLACKSMITHING 59.6
 //Old Copper Armor
 
 ON=@Create
-	COLOR=color_o_silver
-	HITPOINTS=101
+    COLOR=color_o_silver
+    HITPOINTS=101
 
 [ITEMDEF i_OLD_COPPER_PLATEMAIL]
 NAME=Old Copper Platemail
@@ -1095,8 +1095,8 @@ RESOURCES=25 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 76.0
 
 ON=@Create
-	HITPOINTS=51
-	COLOR=color_o_oldcopper
+    HITPOINTS=51
+    COLOR=color_o_oldcopper
 
 [ITEMDEF i_OLD_COPPER_PLATEMAIL_ARMS]
 NAME=Old Copper Platemail Arms
@@ -1112,8 +1112,8 @@ RESOURCES=18 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 64.5
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=51
+    COLOR=color_o_oldcopper
+    HITPOINTS=51
 
 [ITEMDEF i_OLD_COPPER_PLATEMAIL_leggings]
 NAME=Old Copper Platemail Legs
@@ -1129,8 +1129,8 @@ RESOURCES=20 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 67.8
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=51
+    COLOR=color_o_oldcopper
+    HITPOINTS=51
 
 [ITEMDEF i_OLD_COPPER_PLATE_HELM]
 NAME=Old Copper Plate Helm
@@ -1146,8 +1146,8 @@ RESOURCES=15 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=46
+    COLOR=color_o_oldcopper
+    HITPOINTS=46
 
 [ITEMDEF i_OLD_COPPER_PLATEMAIL_GORGET]
 NAME=Old Copper Platemail Gorget
@@ -1163,8 +1163,8 @@ RESOURCES=10 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 51.4
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=51
+    COLOR=color_o_oldcopper
+    HITPOINTS=51
 
 [ITEMDEF i_OLD_COPPER_PLATEMAIL_GAUNTLETS]
 NAME=Old Copper Platemail Gauntlets
@@ -1180,8 +1180,8 @@ RESOURCES=12 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 54.7
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=51
+    COLOR=color_o_oldcopper
+    HITPOINTS=51
 
 [ITEMDEF i_OLD_COPPER_FEMALE_PLATEMAIL]
 NAME=Old Copper Platemail
@@ -1197,8 +1197,8 @@ RESOURCES=22 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 71.0
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS={51 65}
+    COLOR=color_o_oldcopper
+    HITPOINTS={51 65}
 
 [ITEMDEF i_OLD_COPPER_CHAINMAIL_COIF]
 NAME=Old Copper Chainmail Coif
@@ -1214,8 +1214,8 @@ RESOURCES=10 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 28.6
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=36
+    COLOR=color_o_oldcopper
+    HITPOINTS=36
 
 [ITEMDEF i_OLD_COPPER_CHAINMAIL_LEGGINGS]
 NAME=Old Copper Chainmail Leggings
@@ -1231,8 +1231,8 @@ RESOURCES=18 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 32.1
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=46
+    COLOR=color_o_oldcopper
+    HITPOINTS=46
 
 [ITEMDEF i_OLD_COPPER_CHAINMAIL_TUNIC]
 NAME=Old Copper Chainmail Tunic
@@ -1248,8 +1248,8 @@ RESOURCES=20 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 44.8
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=46
+    COLOR=color_o_oldcopper
+    HITPOINTS=46
 
 [ITEMDEF i_OLD_COPPER_RINGMAIL_LEGGINGS]
 NAME=Old Copper Ringmail Leggings
@@ -1265,8 +1265,8 @@ RESOURCES=16 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 28.6
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=41
+    COLOR=color_o_oldcopper
+    HITPOINTS=41
 
 [ITEMDEF i_OLD_COPPER_RINGMAIL_SLEEVES]
 NAME=Old Copper Ringmail Sleeves
@@ -1282,8 +1282,8 @@ RESOURCES=14 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 25.3
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=41
+    COLOR=color_o_oldcopper
+    HITPOINTS=41
 
 [ITEMDEF i_OLD_COPPER_RINGMAIL_GLOVES]
 NAME=Old Copper Ringmail Gloves
@@ -1299,8 +1299,8 @@ RESOURCES=12 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 18.8
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=41
+    COLOR=color_o_oldcopper
+    HITPOINTS=41
 
 [ITEMDEF i_OLD_COPPER_RINGMAIL_TUNIC]
 NAME=Old Copper Ringmail Tunic
@@ -1316,8 +1316,8 @@ RESOURCES=18 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 32.1
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=41
+    COLOR=color_o_oldcopper
+    HITPOINTS=41
 
 [ITEMDEF i_OLD_COPPER_METAL_SHIELD]
 NAME=Old Copper Metal Shield
@@ -1333,8 +1333,8 @@ RESOURCES=14 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 16.0
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=51
+    COLOR=color_o_oldcopper
+    HITPOINTS=51
 
 [ITEMDEF i_OLD_COPPER_HEATER_SHIELD]
 NAME=Old Copper Heater Shield
@@ -1350,8 +1350,8 @@ RESOURCES=18 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 41.6
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=31
+    COLOR=color_o_oldcopper
+    HITPOINTS=31
 
 [ITEMDEF i_OLD_COPPER_BUCKLER_SHIELD]
 NAME=Old Copper Buckler
@@ -1367,8 +1367,8 @@ RESOURCES=10 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 6.0
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=41
+    COLOR=color_o_oldcopper
+    HITPOINTS=41
 
 [ITEMDEF i_OLD_COPPER_CLOSED_HELM]
 NAME=Old Copper Closed Helm
@@ -1384,8 +1384,8 @@ RESOURCES=15 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=101
+    COLOR=color_o_oldcopper
+    HITPOINTS=101
 
 [ITEMDEF i_OLD_COPPER_HELMET]
 NAME=Old Copper Helmet
@@ -1401,8 +1401,8 @@ RESOURCES=15 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=51
+    COLOR=color_o_oldcopper
+    HITPOINTS=51
 
 [ITEMDEF i_OLD_COPPER_BASCINET]
 NAME=Old Copper Bascinet
@@ -1418,8 +1418,8 @@ RESOURCES=15 i_ingot_old_copper
 SKILLMAKE=BLACKSMITHING 20.2
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=101
+    COLOR=color_o_oldcopper
+    HITPOINTS=101
 
 [ITEMDEF i_OLD_COPPER_NOSE_HELM]
 NAME=Old Copper Nose Helm
@@ -1436,8 +1436,8 @@ SKILLMAKE=BLACKSMITHING 59.6
 // Rusty Armor
 
 ON=@Create
-	COLOR=color_o_oldcopper
-	HITPOINTS=101
+    COLOR=color_o_oldcopper
+    HITPOINTS=101
 
 [ITEMDEF i_RUSTY_PLATEMAIL]
 NAME=Rusty Platemail
@@ -1453,8 +1453,8 @@ RESOURCES=25 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 75.0
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=51
+    COLOR=color_o_rusty
+    HITPOINTS=51
 
 [ITEMDEF i_RUSTY_PLATEMAIL_ARMS]
 NAME=Rusty Platemail Arms
@@ -1470,8 +1470,8 @@ RESOURCES=18 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 63.5
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=51
+    COLOR=color_o_rusty
+    HITPOINTS=51
 
 [ITEMDEF i_RUSTY_PLATEMAIL_leggings]
 NAME=Rusty Platemail Legs
@@ -1487,8 +1487,8 @@ RESOURCES=20 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 66.8
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=51
+    COLOR=color_o_rusty
+    HITPOINTS=51
 
 [ITEMDEF i_RUSTY_PLATE_HELM]
 NAME=Rusty Plate Helm
@@ -1504,8 +1504,8 @@ RESOURCES=15 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=46
+    COLOR=color_o_rusty
+    HITPOINTS=46
 
 [ITEMDEF i_RUSTY_PLATEMAIL_GORGET]
 NAME=Rusty Platemail Gorget
@@ -1521,8 +1521,8 @@ RESOURCES=10 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 50.4
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=51
+    COLOR=color_o_rusty
+    HITPOINTS=51
 
 [ITEMDEF i_RUSTY_PLATEMAIL_GAUNTLETS]
 NAME=Rusty Platemail Gauntlets
@@ -1538,8 +1538,8 @@ RESOURCES=12 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 53.7
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=51
+    COLOR=color_o_rusty
+    HITPOINTS=51
 
 [ITEMDEF i_RUSTY_FEMALE_PLATEMAIL]
 NAME=Rusty Platemail
@@ -1555,8 +1555,8 @@ RESOURCES=22 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 70.0
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=51
+    COLOR=color_o_rusty
+    HITPOINTS=51
 
 [ITEMDEF i_RUSTY_CHAINMAIL_COIF]
 NAME=Rusty Chainmail Coif
@@ -1572,8 +1572,8 @@ RESOURCES=10 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 27.6
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=36
+    COLOR=color_o_rusty
+    HITPOINTS=36
 
 [ITEMDEF i_RUSTY_CHAINMAIL_LEGGINGS]
 NAME=Rusty Chainmail Leggings
@@ -1589,8 +1589,8 @@ RESOURCES=18 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 31.1
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=46
+    COLOR=color_o_rusty
+    HITPOINTS=46
 
 [ITEMDEF i_RUSTY_CHAINMAIL_TUNIC]
 NAME=Rusty Chainmail Tunic
@@ -1606,8 +1606,8 @@ RESOURCES=20 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 43.8
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=46
+    COLOR=color_o_rusty
+    HITPOINTS=46
 
 [ITEMDEF i_RUSTY_RINGMAIL_LEGGINGS]
 NAME=Rusty Ringmail Leggings
@@ -1623,8 +1623,8 @@ RESOURCES=16 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 27.6
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=41
+    COLOR=color_o_rusty
+    HITPOINTS=41
 
 [ITEMDEF i_RUSTY_RINGMAIL_SLEEVES]
 NAME=Rusty Ringmail Sleeves
@@ -1640,8 +1640,8 @@ RESOURCES=10 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 17.8
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=41
+    COLOR=color_o_rusty
+    HITPOINTS=41
 
 [ITEMDEF i_RUSTY_RINGMAIL_GLOVES]
 NAME=Rusty Ringmail Gloves
@@ -1657,8 +1657,8 @@ RESOURCES=15 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 99.0
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=41
+    COLOR=color_o_rusty
+    HITPOINTS=41
 
 [ITEMDEF i_RUSTY_RINGMAIL_TUNIC]
 NAME=Rusty Ringmail Tunic
@@ -1674,8 +1674,8 @@ RESOURCES=18 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 31.1
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=41
+    COLOR=color_o_rusty
+    HITPOINTS=41
 
 [ITEMDEF i_RUSTY_BUCKLER_shield]
 NAME=Rusty Buckler
@@ -1691,8 +1691,8 @@ RESOURCES=10 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 5.0
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=41
+    COLOR=color_o_rusty
+    HITPOINTS=41
 
 [ITEMDEF i_RUSTY_HEATER_SHIELD]
 NAME=Rusty Heater Shield
@@ -1708,8 +1708,8 @@ RESOURCES=18 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 40.6
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=31
+    COLOR=color_o_rusty
+    HITPOINTS=31
 
 [ITEMDEF i_RUSTY_METAL_SHIELD]
 NAME=Rusty Metal Shield
@@ -1725,8 +1725,8 @@ RESOURCES=14 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 15.0
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=51
+    COLOR=color_o_rusty
+    HITPOINTS=51
 
 [ITEMDEF i_RUSTY_CLOSED_HELM]
 NAME=Rusty Closed Helm
@@ -1742,8 +1742,8 @@ RESOURCES=15 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=101
+    COLOR=color_o_rusty
+    HITPOINTS=101
 
 [ITEMDEF i_RUSTY_HELMET]
 NAME=Rusty Helmet
@@ -1759,8 +1759,8 @@ RESOURCES=15 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=51
+    COLOR=color_o_rusty
+    HITPOINTS=51
 
 [ITEMDEF i_RUSTY_BASCINET]
 NAME=Rusty Bascinet
@@ -1776,8 +1776,8 @@ RESOURCES=15 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 19.2
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=101
+    COLOR=color_o_rusty
+    HITPOINTS=101
 
 [ITEMDEF i_RUSTY_NOSE_HELM]
 NAME=Rusty Nose Helm
@@ -1793,9 +1793,9 @@ RESOURCES=15 i_ingot_rusty
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_rusty
-	HITPOINTS=101
-	//----------------------- Dull Copper ---------------------
+    COLOR=color_o_rusty
+    HITPOINTS=101
+    //----------------------- Dull Copper ---------------------
 
 [ITEMDEF i_DULL_COPPER_PLATEMAIL]
 NAME=Dull Copper Platemail
@@ -1811,8 +1811,8 @@ RESOURCES=25 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 75.0
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=51
+    COLOR=color_o_dullcopper
+    HITPOINTS=51
 
 [ITEMDEF i_DULL_COPPER_PLATEMAIL_ARMS]
 NAME=Dull Copper Platemail Arms
@@ -1828,8 +1828,8 @@ RESOURCES=18 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 63.5
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=51
+    COLOR=color_o_dullcopper
+    HITPOINTS=51
 
 [ITEMDEF i_DULL_COPPER_PLATEMAIL_leggings]
 NAME=Dull Copper Platemail Legs
@@ -1845,8 +1845,8 @@ RESOURCES=20 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 66.8
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=51
+    COLOR=color_o_dullcopper
+    HITPOINTS=51
 
 [ITEMDEF i_DULL_COPPER_PLATE_HELM]
 NAME=Dull Copper Plate Helm
@@ -1862,8 +1862,8 @@ RESOURCES=15 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=46
+    COLOR=color_o_dullcopper
+    HITPOINTS=46
 
 [ITEMDEF i_DULL_COPPER_PLATEMAIL_GORGET]
 NAME=Dull Copper Platemail Gorget
@@ -1879,8 +1879,8 @@ RESOURCES=10 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 50.4
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=51
+    COLOR=color_o_dullcopper
+    HITPOINTS=51
 
 [ITEMDEF i_DULL_COPPER_PLATEMAIL_GAUNTLETS]
 NAME=Dull Copper Platemail Gauntlets
@@ -1896,8 +1896,8 @@ RESOURCES=12 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 53.7
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=51
+    COLOR=color_o_dullcopper
+    HITPOINTS=51
 
 [ITEMDEF i_DULL_COPPER_FEMALE_PLATEMAIL]
 NAME=Dull Copper Platemail
@@ -1913,8 +1913,8 @@ RESOURCES=22 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 70.0
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=51
+    COLOR=color_o_dullcopper
+    HITPOINTS=51
 
 [ITEMDEF i_DULL_COPPER_CHAINMAIL_COIF]
 NAME=Dull Copper Chainmail Coif
@@ -1930,8 +1930,8 @@ RESOURCES=10 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 27.6
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=36
+    COLOR=color_o_dullcopper
+    HITPOINTS=36
 
 [ITEMDEF i_DULL_COPPER_CHAINMAIL_LEGGINGS]
 NAME=Dull Copper Chainmail Leggings
@@ -1947,8 +1947,8 @@ RESOURCES=18 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 31.1
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=46
+    COLOR=color_o_dullcopper
+    HITPOINTS=46
 
 [ITEMDEF i_DULL_COPPER_CHAINMAIL_TUNIC]
 NAME=Dull Copper Chainmail Tunic
@@ -1964,8 +1964,8 @@ RESOURCES=20 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 43.8
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=46
+    COLOR=color_o_dullcopper
+    HITPOINTS=46
 
 [ITEMDEF i_DULL_COPPER_RINGMAIL_LEGGINGS]
 NAME=Dull Copper Ringmail Leggings
@@ -1981,8 +1981,8 @@ RESOURCES=16 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 27.6
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=46
+    COLOR=color_o_dullcopper
+    HITPOINTS=46
 
 [ITEMDEF i_DULL_COPPER_RINGMAIL_SLEEVES]
 NAME=Dull Copper Ringmail Sleeves
@@ -1998,8 +1998,8 @@ RESOURCES=14 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 24.3
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=41
+    COLOR=color_o_dullcopper
+    HITPOINTS=41
 
 [ITEMDEF i_DULL_COPPER_RINGMAIL_GLOVES]
 NAME=Dull Copper Ringmail Gloves
@@ -2015,8 +2015,8 @@ RESOURCES=10 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 17.8
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=41
+    COLOR=color_o_dullcopper
+    HITPOINTS=41
 
 [ITEMDEF i_DULL_COPPER_RINGMAIL_TUNIC]
 NAME=Dull Copper Ringmail Tunic
@@ -2032,8 +2032,8 @@ RESOURCES=18 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 31.1
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=41
+    COLOR=color_o_dullcopper
+    HITPOINTS=41
 
 [ITEMDEF i_DULL_COPPER_BUCKLER_shield]
 NAME=Dull Copper Buckler
@@ -2049,8 +2049,8 @@ RESOURCES=10 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 5.0
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=41
+    COLOR=color_o_dullcopper
+    HITPOINTS=41
 
 [ITEMDEF i_DULL_COPPER_HEATER_SHIELD]
 NAME=Dull Copper Heater Shield
@@ -2066,8 +2066,8 @@ RESOURCES=18 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 40.6
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=31
+    COLOR=color_o_dullcopper
+    HITPOINTS=31
 
 [ITEMDEF i_DULL_COPPER_METAL_SHIELD]
 NAME=Dull Copper Metal Shield
@@ -2083,8 +2083,8 @@ RESOURCES=14 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 15.0
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=51
+    COLOR=color_o_dullcopper
+    HITPOINTS=51
 
 [ITEMDEF i_DULL_COPPER_CLOSED_HELM]
 NAME=Dull Copper Closed Helm
@@ -2100,8 +2100,8 @@ RESOURCES=15 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=30
+    COLOR=color_o_dullcopper
+    HITPOINTS=30
 
 [ITEMDEF i_DULL_COPPER_HELMET]
 NAME=Dull Copper Helmet
@@ -2117,8 +2117,8 @@ RESOURCES=15 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=51
+    COLOR=color_o_dullcopper
+    HITPOINTS=51
 
 [ITEMDEF i_DULL_COPPER_BASCINET]
 NAME=Dull Copper Bascinet
@@ -2134,8 +2134,8 @@ RESOURCES=15 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 19.2
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=30
+    COLOR=color_o_dullcopper
+    HITPOINTS=30
 
 [ITEMDEF i_DULL_COPPER_NOSE_HELM]
 NAME=Dull Copper Nose Helm
@@ -2151,8 +2151,8 @@ RESOURCES=15 i_ingot_dull_copper
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_dullcopper
-	HITPOINTS=30
+    COLOR=color_o_dullcopper
+    HITPOINTS=30
 
 [ITEMDEF i_BLOODROCK_PLATEMAIL]
 NAME=Blood Rock Platemail
@@ -2168,8 +2168,8 @@ RESOURCES=25 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 80.0
 
 ON=@Create
-	HITPOINTS=51
-	COLOR=color_o_bloodrock
+    HITPOINTS=51
+    COLOR=color_o_bloodrock
 
 [ITEMDEF i_BLOODROCK_PLATEMAIL_ARMS]
 NAME=Blood Rock Platemail Arms
@@ -2185,8 +2185,8 @@ RESOURCES=18 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 68.5
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=51
+    COLOR=color_o_bloodrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLOODROCK_PLATEMAIL_leggings]
 NAME=Blood Rock Platemail Legs
@@ -2202,8 +2202,8 @@ RESOURCES=20 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 71.8
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=51
+    COLOR=color_o_bloodrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLOODROCK_PLATE_HELM]
 NAME=Blood Rock Plate Helm
@@ -2219,8 +2219,8 @@ RESOURCES=15 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 63.6
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=46
+    COLOR=color_o_bloodrock
+    HITPOINTS=46
 
 [ITEMDEF i_BLOODROCK_PLATEMAIL_GORGET]
 NAME=Blood Rock Platemail Gorget
@@ -2236,8 +2236,8 @@ RESOURCES=10 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 55.4
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=51
+    COLOR=color_o_bloodrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLOODROCK_PLATEMAIL_GAUNTLETS]
 NAME=Blood Rock Platemail Gauntlets
@@ -2253,8 +2253,8 @@ RESOURCES=12 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 58.7
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=51
+    COLOR=color_o_bloodrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLOODROCK_FEMALE_PLATEMAIL]
 NAME=Blood Rock Platemail
@@ -2270,8 +2270,8 @@ RESOURCES=22 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 75.0
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=51
+    COLOR=color_o_bloodrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLOODROCK_CHAINMAIL_COIF]
 NAME=Blood Rock Chainmail Coif
@@ -2287,8 +2287,8 @@ RESOURCES=10 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 32.6
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=36
+    COLOR=color_o_bloodrock
+    HITPOINTS=36
 
 [ITEMDEF i_BLOODROCK_CHAINMAIL_LEGGINGS]
 NAME=Blood Rock Chainmail Leggings
@@ -2304,8 +2304,8 @@ RESOURCES=18 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 32.6
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=46
+    COLOR=color_o_bloodrock
+    HITPOINTS=46
 
 [ITEMDEF i_BLOODROCK_CHAINMAIL_TUNIC]
 NAME=Blood Rock Chainmail Tunic
@@ -2321,8 +2321,8 @@ RESOURCES=20 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 48.8
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=46
+    COLOR=color_o_bloodrock
+    HITPOINTS=46
 
 [ITEMDEF i_BLOODROCK_RINGMAIL_LEGGINGS]
 NAME=Blood Rock Ringmail Leggings
@@ -2338,8 +2338,8 @@ RESOURCES=16 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 32.6
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=41
+    COLOR=color_o_bloodrock
+    HITPOINTS=41
 
 [ITEMDEF i_BLOODROCK_RINGMAIL_SLEEVES]
 NAME=Blood Rock Ringmail Sleeves
@@ -2355,8 +2355,8 @@ RESOURCES=14 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 29.3
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=41
+    COLOR=color_o_bloodrock
+    HITPOINTS=41
 
 [ITEMDEF i_BLOODROCK_RINGMAIL_GLOVES]
 NAME=Blood Rock Ringmail Gloves
@@ -2372,8 +2372,8 @@ RESOURCES=10 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 22.8
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=41
+    COLOR=color_o_bloodrock
+    HITPOINTS=41
 
 [ITEMDEF i_BLOODROCK_RINGMAIL_TUNIC]
 NAME=Blood Rock Ringmail Tunic
@@ -2389,8 +2389,8 @@ RESOURCES=18 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 36.1
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=41
+    COLOR=color_o_bloodrock
+    HITPOINTS=41
 
 [ITEMDEF i_BLOODROCK_METAL_SHIELD]
 NAME=Blood Rock Metal Shield
@@ -2406,8 +2406,8 @@ RESOURCES=14 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 20.0
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=51
+    COLOR=color_o_bloodrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLOODROCK_HEATER_SHIELD]
 NAME=Blood Rock Heater Shield
@@ -2423,8 +2423,8 @@ RESOURCES=18 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 45.6
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=31
+    COLOR=color_o_bloodrock
+    HITPOINTS=31
 
 [ITEMDEF i_BLOODROCK_BUCKLER_SHIELD]
 NAME=Blood Rock Buckler
@@ -2440,8 +2440,8 @@ RESOURCES=10 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 10.0
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=41
+    COLOR=color_o_bloodrock
+    HITPOINTS=41
 
 [ITEMDEF i_BLOODROCK_CLOSED_HELM]
 NAME=Blood Rock Closed Helm
@@ -2457,8 +2457,8 @@ RESOURCES=15 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 63.6
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=101
+    COLOR=color_o_bloodrock
+    HITPOINTS=101
 
 [ITEMDEF i_BLOODROCK_HELMET]
 NAME=Blood Rock Helmet
@@ -2474,8 +2474,8 @@ RESOURCES=15 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 63.6
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=51
+    COLOR=color_o_bloodrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLOODROCK_BASCINET]
 NAME=Blood Rock Bascinet
@@ -2491,8 +2491,8 @@ RESOURCES=15 i_ingot_bloodrock
 SKILLMAKE=BLACKSMITHING 25.2
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=101
+    COLOR=color_o_bloodrock
+    HITPOINTS=101
 
 [ITEMDEF i_BLOODROCK_NOSE_HELM]
 NAME=Blood Rock Nose Helm
@@ -2509,8 +2509,8 @@ SKILLMAKE=BLACKSMITHING 63.6
 //Black Rock Armor
 
 ON=@Create
-	COLOR=color_o_bloodrock
-	HITPOINTS=101
+    COLOR=color_o_bloodrock
+    HITPOINTS=101
 
 [ITEMDEF i_BLACKROCK_PLATEMAIL]
 NAME=Black Rock Platemail
@@ -2526,8 +2526,8 @@ RESOURCES=25 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 99.0
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=51
+    COLOR=color_o_blackrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLACKROCK_PLATEMAIL_ARMS]
 NAME=Black Rock Platemail Arms
@@ -2543,8 +2543,8 @@ RESOURCES=18 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 69.5
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=51
+    COLOR=color_o_blackrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLACKROCK_PLATEMAIL_leggings]
 NAME=Black Rock Platemail Legs
@@ -2560,8 +2560,8 @@ RESOURCES=20 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 62.8
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=51
+    COLOR=color_o_blackrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLACKROCK_PLATE_HELM]
 NAME=Black Rock Plate Helm
@@ -2577,8 +2577,8 @@ RESOURCES=15 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 64.6
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=46
+    COLOR=color_o_blackrock
+    HITPOINTS=46
 
 [ITEMDEF i_BLACKROCK_PLATEMAIL_GORGET]
 NAME=Black Rock Platemail Gorget
@@ -2594,8 +2594,8 @@ RESOURCES=10 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 56.4
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=51
+    COLOR=color_o_blackrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLACKROCK_PLATEMAIL_GAUNTLETS]
 NAME=Black Rock Platemail Gauntlets
@@ -2611,8 +2611,8 @@ RESOURCES=12 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 59.7
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=51
+    COLOR=color_o_blackrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLACKROCK_FEMALE_PLATEMAIL]
 NAME=Black Rock Platemail
@@ -2628,8 +2628,8 @@ RESOURCES=22 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 76
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=51
+    COLOR=color_o_blackrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLACKROCK_CHAINMAIL_COIF]
 NAME=Black Rock Chainmail Coif
@@ -2645,8 +2645,8 @@ RESOURCES=10 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 33.6
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=36
+    COLOR=color_o_blackrock
+    HITPOINTS=36
 
 [ITEMDEF i_BLACKROCK_CHAINMAIL_LEGGINGS]
 NAME=Black Rock Chainmail Leggings
@@ -2662,8 +2662,8 @@ RESOURCES=18 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 37.1
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=46
+    COLOR=color_o_blackrock
+    HITPOINTS=46
 
 [ITEMDEF i_BLACKROCK_CHAINMAIL_TUNIC]
 NAME=Black Rock Chainmail Tunic
@@ -2679,8 +2679,8 @@ RESOURCES=20 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 49.8
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=46
+    COLOR=color_o_blackrock
+    HITPOINTS=46
 
 [ITEMDEF i_BLACKROCK_RINGMAIL_LEGGINGS]
 NAME=Black Rock Ringmail Leggings
@@ -2696,8 +2696,8 @@ RESOURCES=16 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 33.6
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=41
+    COLOR=color_o_blackrock
+    HITPOINTS=41
 
 [ITEMDEF i_BLACKROCK_RINGMAIL_SLEEVES]
 NAME=Black Rock Ringmail Sleeves
@@ -2713,8 +2713,8 @@ RESOURCES=14 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 30.3
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=41
+    COLOR=color_o_blackrock
+    HITPOINTS=41
 
 [ITEMDEF i_BLACKROCK_RINGMAIL_GLOVES]
 NAME=Black Rock Ringmail Gloves
@@ -2730,8 +2730,8 @@ RESOURCES=10 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 23.8
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=41
+    COLOR=color_o_blackrock
+    HITPOINTS=41
 
 [ITEMDEF i_BLACKROCK_RINGMAIL_TUNIC]
 NAME=Black Rock Ringmail Tunic
@@ -2747,8 +2747,8 @@ RESOURCES=18 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 37.1
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=41
+    COLOR=color_o_blackrock
+    HITPOINTS=41
 
 [ITEMDEF i_BLACKROCK_METAL_SHIELD]
 NAME=Black Rock Metal Shield
@@ -2764,8 +2764,8 @@ RESOURCES=14 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 21.0
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=51
+    COLOR=color_o_blackrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLACKROCK_HEATER_SHIELD]
 NAME=Black Rock Heater Shield
@@ -2781,8 +2781,8 @@ RESOURCES=18 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 46.6
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=31
+    COLOR=color_o_blackrock
+    HITPOINTS=31
 
 [ITEMDEF i_BLACKROCK_BUCKLER_SHIELD]
 NAME=Black Rock Buckler
@@ -2798,8 +2798,8 @@ RESOURCES=10 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 11.0
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=41
+    COLOR=color_o_blackrock
+    HITPOINTS=41
 
 [ITEMDEF i_BLACKROCK_CLOSED_HELM]
 NAME=Black Rock Closed Helm
@@ -2815,8 +2815,8 @@ RESOURCES=15 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 64.6
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=101
+    COLOR=color_o_blackrock
+    HITPOINTS=101
 
 [ITEMDEF i_BLACKROCK_HELMET]
 NAME=Black Rock Helmet
@@ -2832,8 +2832,8 @@ SUBSECTION=Black Rock
 DESCRIPTION=Helmet
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=51
+    COLOR=color_o_blackrock
+    HITPOINTS=51
 
 [ITEMDEF i_BLACKROCK_BASCINET]
 NAME=Black Rock Bascinet
@@ -2849,8 +2849,8 @@ RESOURCES=15 i_ingot_blackrock
 SKILLMAKE=BLACKSMITHING 25.2
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=101
+    COLOR=color_o_blackrock
+    HITPOINTS=101
 
 [ITEMDEF i_BLACKROCK_NOSE_HELM]
 NAME=Black Rock Nose Helm
@@ -2867,8 +2867,8 @@ SKILLMAKE=BLACKSMITHING 64.6
 //Mytheril Rock Armor
 
 ON=@Create
-	COLOR=color_o_blackrock
-	HITPOINTS=101
+    COLOR=color_o_blackrock
+    HITPOINTS=101
 
 [ITEMDEF i_MYTHERIL_PLATEMAIL]
 NAME=Mytheril Platemail
@@ -2884,8 +2884,8 @@ RESOURCES=25 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 82
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS=51
+    COLOR=color_o_mytheril
+    HITPOINTS=51
 
 [ITEMDEF i_MYTHERIL_PLATEMAIL_ARMS]
 NAME=Mytheril Platemail Arms
@@ -2901,8 +2901,8 @@ RESOURCES=18 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 70.5
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS=51
+    COLOR=color_o_mytheril
+    HITPOINTS=51
 
 [ITEMDEF i_MYTHERIL_PLATEMAIL_leggings]
 NAME=Mytheril Platemail Legs
@@ -2918,8 +2918,8 @@ RESOURCES=20 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 73.8
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS=51
+    COLOR=color_o_mytheril
+    HITPOINTS=51
 
 [ITEMDEF i_MYTHERIL_PLATE_HELM]
 NAME=Mytheril Plate Helm
@@ -2935,8 +2935,8 @@ RESOURCES=15 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 65.6
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS=46
+    COLOR=color_o_mytheril
+    HITPOINTS=46
 
 [ITEMDEF i_MYTHERIL_PLATEMAIL_GORGET]
 NAME=Mytheril Platemail Gorget
@@ -2952,8 +2952,8 @@ RESOURCES=10 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 57.4
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS=51
+    COLOR=color_o_mytheril
+    HITPOINTS=51
 
 [ITEMDEF i_MYTHERIL_PLATEMAIL_GAUNTLETS]
 NAME=Mytheril Platemail Gauntlets
@@ -2969,8 +2969,8 @@ RESOURCES=12 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 60.7
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS=51
+    COLOR=color_o_mytheril
+    HITPOINTS=51
 
 [ITEMDEF i_MYTHERIL_FEMALE_PLATEMAIL]
 NAME=Mytheril Platemail
@@ -2986,8 +2986,8 @@ RESOURCES=22 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 77.0
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS=51
+    COLOR=color_o_mytheril
+    HITPOINTS=51
 
 [ITEMDEF i_MYTHERIL_CHAINMAIL_COIF]
 NAME=Mytheril Chainmail Coif
@@ -3003,8 +3003,8 @@ RESOURCES=10 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 34.6
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS=36
+    COLOR=color_o_mytheril
+    HITPOINTS=36
 
 [ITEMDEF i_MYTHERIL_CHAINMAIL_LEGGINGS]
 NAME=Mytheril Chainmail Leggings
@@ -3020,8 +3020,8 @@ RESOURCES=18 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 38.1
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS={46 58}
+    COLOR=color_o_mytheril
+    HITPOINTS={46 58}
 
 [ITEMDEF i_MYTHERIL_CHAINMAIL_TUNIC]
 NAME=Mytheril Chainmail Tunic
@@ -3037,8 +3037,8 @@ RESOURCES=20 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 50.8
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS={46 58}
+    COLOR=color_o_mytheril
+    HITPOINTS={46 58}
 
 [ITEMDEF i_MYTHERIL_RINGMAIL_LEGGINGS]
 NAME=Mytheril Ringmail Leggings
@@ -3054,8 +3054,8 @@ RESOURCES=16 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 34.6
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS={41 51}
+    COLOR=color_o_mytheril
+    HITPOINTS={41 51}
 
 [ITEMDEF i_MYTHERIL_RINGMAIL_SLEEVES]
 NAME=Mytheril Ringmail Sleeves
@@ -3071,8 +3071,8 @@ RESOURCES=14 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 31.3
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS={41 51}
+    COLOR=color_o_mytheril
+    HITPOINTS={41 51}
 
 [ITEMDEF i_MYTHERIL_RINGMAIL_GLOVES]
 NAME=Mytheril Ringmail Gloves
@@ -3088,8 +3088,8 @@ RESOURCES=10 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 24.8
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS={41 51}
+    COLOR=color_o_mytheril
+    HITPOINTS={41 51}
 
 [ITEMDEF i_MYTHERIL_RINGMAIL_TUNIC]
 NAME=Mytheril Ringmail Tunic
@@ -3105,8 +3105,8 @@ RESOURCES=18 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 38.1
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS={41 51}
+    COLOR=color_o_mytheril
+    HITPOINTS={41 51}
 
 [ITEMDEF i_MYTHERIL_BUCKLER_SHIELD]
 NAME=Mytheril Buckler
@@ -3122,8 +3122,8 @@ RESOURCES=10 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 12.0
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS={41 51}
+    COLOR=color_o_mytheril
+    HITPOINTS={41 51}
 
 [ITEMDEF i_MYTHERIL_HEATER_SHIELD]
 NAME=Mytheril Heater Shield
@@ -3139,8 +3139,8 @@ RESOURCES=18 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 47.6
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS={31 37}
+    COLOR=color_o_mytheril
+    HITPOINTS={31 37}
 
 [ITEMDEF i_MYTHERIL_METAL_SHIELD]
 NAME=Mytheril Metal Shield
@@ -3156,8 +3156,8 @@ RESOURCES=14 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 22.0
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS={51 65}
+    COLOR=color_o_mytheril
+    HITPOINTS={51 65}
 
 [ITEMDEF i_MYTHERIL_CLOSED_HELM]
 NAME=Mytheril Closed Helm
@@ -3173,8 +3173,8 @@ RESOURCES=15 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 63.6
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS={101 115}
+    COLOR=color_o_mytheril
+    HITPOINTS={101 115}
 
 [ITEMDEF i_MYTHERIL_HELMET]
 NAME=Mytheril Helmet
@@ -3190,8 +3190,8 @@ RESOURCES=15 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 63.6
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS={51 65}
+    COLOR=color_o_mytheril
+    HITPOINTS={51 65}
 
 [ITEMDEF i_MYTHERIL_BASCINET]
 NAME=Mytheril Bascinet
@@ -3207,8 +3207,8 @@ RESOURCES=15 i_ingot_mytheril
 SKILLMAKE=BLACKSMITHING 26.2
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS={101 115}
+    COLOR=color_o_mytheril
+    HITPOINTS={101 115}
 
 [ITEMDEF i_MYTHERIL_NOSE_HELM]
 NAME=Mytheril Nose Helm
@@ -3225,8 +3225,8 @@ SKILLMAKE=BLACKSMITHING 63.6
 //Rose Armor
 
 ON=@Create
-	COLOR=color_o_mytheril
-	HITPOINTS={101 115}
+    COLOR=color_o_mytheril
+    HITPOINTS={101 115}
 
 [ITEMDEF i_ROSE_PLATEMAIL]
 NAME=Rose Platemail
@@ -3242,8 +3242,8 @@ RESOURCES=25 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 78.0
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={51 65}
+    COLOR=color_o_rose
+    HITPOINTS={51 65}
 
 [ITEMDEF i_ROSE_PLATEMAIL_ARMS]
 NAME=Rose Platemail Arms
@@ -3259,8 +3259,8 @@ RESOURCES=18 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 66.5
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={51 65}
+    COLOR=color_o_rose
+    HITPOINTS={51 65}
 
 [ITEMDEF i_ROSE_PLATEMAIL_leggings]
 NAME=Rose Platemail Legs
@@ -3276,8 +3276,8 @@ RESOURCES=20 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 69.6
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={51 65}
+    COLOR=color_o_rose
+    HITPOINTS={51 65}
 
 [ITEMDEF i_ROSE_PLATE_HELM]
 NAME=Rose Plate Helm
@@ -3293,8 +3293,8 @@ RESOURCES=15 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 61.6
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={46 58}
+    COLOR=color_o_rose
+    HITPOINTS={46 58}
 
 [ITEMDEF i_ROSE_PLATEMAIL_GORGET]
 NAME=Rose Platemail Gorget
@@ -3310,8 +3310,8 @@ RESOURCES=10 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 53.4
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={51 65}
+    COLOR=color_o_rose
+    HITPOINTS={51 65}
 
 [ITEMDEF i_ROSE_PLATEMAIL_GAUNTLETS]
 NAME=Rose Platemail Gauntlets
@@ -3327,8 +3327,8 @@ RESOURCES=12 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 56.7
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={51 65}
+    COLOR=color_o_rose
+    HITPOINTS={51 65}
 
 [ITEMDEF i_ROSE_FEMALE_PLATEMAIL]
 NAME=Rose Platemail
@@ -3344,8 +3344,8 @@ RESOURCES=22 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 73.0
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={51 65}
+    COLOR=color_o_rose
+    HITPOINTS={51 65}
 
 [ITEMDEF i_ROSE_CHAINMAIL_COIF]
 NAME=Rose Chainmail Coif
@@ -3361,8 +3361,8 @@ RESOURCES=10 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 30.6
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={36 44}
+    COLOR=color_o_rose
+    HITPOINTS={36 44}
 
 [ITEMDEF i_ROSE_CHAINMAIL_LEGGINGS]
 NAME=Rose Chainmail Leggings
@@ -3378,8 +3378,8 @@ RESOURCES=18 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 34.1
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={46 58}
+    COLOR=color_o_rose
+    HITPOINTS={46 58}
 
 [ITEMDEF i_ROSE_CHAINMAIL_TUNIC]
 NAME=Rose Chainmail Tunic
@@ -3395,8 +3395,8 @@ RESOURCES=20 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 46.8
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={46 58}
+    COLOR=color_o_rose
+    HITPOINTS={46 58}
 
 [ITEMDEF i_ROSE_RINGMAIL_LEGGINGS]
 NAME=Rose Ringmail Leggings
@@ -3412,8 +3412,8 @@ RESOURCES=16 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 30.6
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={41 51}
+    COLOR=color_o_rose
+    HITPOINTS={41 51}
 
 [ITEMDEF i_ROSE_RINGMAIL_SLEEVES]
 NAME=Rose Ringmail Sleeves
@@ -3429,8 +3429,8 @@ RESOURCES=14 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 27.3
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={41 51}
+    COLOR=color_o_rose
+    HITPOINTS={41 51}
 
 [ITEMDEF i_ROSE_RINGMAIL_GLOVES]
 NAME=Rose Ringmail Gloves
@@ -3446,8 +3446,8 @@ RESOURCES=10 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 20.8
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={41 51}
+    COLOR=color_o_rose
+    HITPOINTS={41 51}
 
 [ITEMDEF i_ROSE_RINGMAIL_TUNIC]
 NAME=Rose Ringmail Tunic
@@ -3463,8 +3463,8 @@ RESOURCES=18 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 34.1
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={41 51}
+    COLOR=color_o_rose
+    HITPOINTS={41 51}
 
 [ITEMDEF i_ROSE_BUCKLER_SHIELD]
 NAME=Rose Buckler
@@ -3480,8 +3480,8 @@ RESOURCES=10 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 8.0
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={41 51}
+    COLOR=color_o_rose
+    HITPOINTS={41 51}
 
 [ITEMDEF i_ROSE_HEATER_SHIELD]
 NAME=Rose Heater Shield
@@ -3497,8 +3497,8 @@ RESOURCES=18 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 43.6
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={31 37}
+    COLOR=color_o_rose
+    HITPOINTS={31 37}
 
 [ITEMDEF i_ROSE_METAL_SHIELD]
 NAME=Rose Metal Shield
@@ -3514,8 +3514,8 @@ RESOURCES=14 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 18.0
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={51 65}
+    COLOR=color_o_rose
+    HITPOINTS={51 65}
 
 [ITEMDEF i_ROSE_CLOSED_HELM]
 NAME=Rose Closed Helm
@@ -3531,8 +3531,8 @@ RESOURCES=15 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 61.6
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={101 115}
+    COLOR=color_o_rose
+    HITPOINTS={101 115}
 
 [ITEMDEF i_ROSE_HELMET]
 NAME=Rose Helmet
@@ -3548,8 +3548,8 @@ RESOURCES=16 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 61.6
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={51 65}
+    COLOR=color_o_rose
+    HITPOINTS={51 65}
 
 [ITEMDEF i_ROSE_BASCINET]
 NAME=Rose Bascinet
@@ -3565,8 +3565,8 @@ RESOURCES=15 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 22.2
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={101 115}
+    COLOR=color_o_rose
+    HITPOINTS={101 115}
 
 [ITEMDEF i_ROSE_NOSE_HELM]
 NAME=Rose Nose Helm
@@ -3582,17 +3582,17 @@ RESOURCES=20 i_ingot_rose
 SKILLMAKE=BLACKSMITHING 61.6
 
 ON=@Create
-	COLOR=color_o_rose
-	HITPOINTS={101 115}
-	//Shadow Armor
+    COLOR=color_o_rose
+    HITPOINTS={101 115}
+    //Shadow Armor
 
 [FUNCTION f_shadow_curse]
 if ( <cont.karma> > 0 )
-	emote glows green.
-	effect=3,i_fx_curse,6,15,1
-	sfx snd_SPELL_CURSE
-	cont.spelleffect s_poison,50.0,1
-	TIMER=20	// check again later
+    emote glows green.
+    effect=3,i_fx_curse,6,15,1
+    sfx snd_SPELL_CURSE
+    cont.spelleffect s_poison,50.0,1
+    TIMER=20    // check again later
 endif
 
 [ITEMDEF i_SHADOW_PLATEMAIL]
@@ -3609,17 +3609,17 @@ RESOURCES=25 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 76.0
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={51 65}
+    COLOR=color_o_shadow
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_PLATEMAIL_ARMS]
 NAME=Shadow Platemail Arms
@@ -3635,17 +3635,17 @@ RESOURCES=18 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 64.5
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={51 65}
+    COLOR=color_o_shadow
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_PLATEMAIL_leggings]
 NAME=Shadow Platemail Legs
@@ -3661,17 +3661,17 @@ RESOURCES=20 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 67.8
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={51 65}
+    COLOR=color_o_shadow
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_PLATE_HELM]
 NAME=Shadow Plate Helm
@@ -3687,17 +3687,17 @@ RESOURCES=15 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={46 58}
+    COLOR=color_o_shadow
+    HITPOINTS={46 58}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_PLATEMAIL_GORGET]
 NAME=Shadow Platemail Gorget
@@ -3713,17 +3713,17 @@ RESOURCES=10 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 51.4
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={51 65}
+    COLOR=color_o_shadow
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_PLATEMAIL_GAUNTLETS]
 NAME=Shadow Platemail Gauntlets
@@ -3739,17 +3739,17 @@ RESOURCES=12 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 54.7
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={51 65}
+    COLOR=color_o_shadow
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_FEMALE_PLATEMAIL]
 NAME=Shadow Platemail
@@ -3765,17 +3765,17 @@ RESOURCES=22 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 71.0
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={51 65}
+    COLOR=color_o_shadow
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_CHAINMAIL_COIF]
 NAME=Shadow Chainmail Coif
@@ -3791,17 +3791,17 @@ RESOURCES=10 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 28.6
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={36 44}
+    COLOR=color_o_shadow
+    HITPOINTS={36 44}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_CHAINMAIL_LEGGINGS]
 NAME=Shadow Chainmail Leggings
@@ -3817,17 +3817,17 @@ RESOURCES=18 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 32.1
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={46 58}
+    COLOR=color_o_shadow
+    HITPOINTS={46 58}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_CHAINMAIL_TUNIC]
 NAME=Shadow Chainmail Tunic
@@ -3843,17 +3843,17 @@ RESOURCES=20 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 44.8
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={46 58}
+    COLOR=color_o_shadow
+    HITPOINTS={46 58}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_RINGMAIL_LEGGINGS]
 NAME=Shadow Ringmail Leggings
@@ -3869,17 +3869,17 @@ RESOURCES=16 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 28.6
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={41 51}
+    COLOR=color_o_shadow
+    HITPOINTS={41 51}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_RINGMAIL_SLEEVES]
 NAME=Shadow Ringmail Sleeves
@@ -3895,17 +3895,17 @@ RESOURCES=14 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 25.3
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={41 51}
+    COLOR=color_o_shadow
+    HITPOINTS={41 51}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_RINGMAIL_GLOVES]
 NAME=Shadow Ringmail Gloves
@@ -3921,17 +3921,17 @@ RESOURCES=10 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 18.8
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={41 51}
+    COLOR=color_o_shadow
+    HITPOINTS={41 51}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_RINGMAIL_TUNIC]
 NAME=Shadow Ringmail Tunic
@@ -3947,17 +3947,17 @@ RESOURCES=18 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 32.1
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={41 51}
+    COLOR=color_o_shadow
+    HITPOINTS={41 51}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_BUCKLER_SHIELD]
 NAME=Shadow Buckler
@@ -3973,17 +3973,17 @@ RESOURCES=10 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 6.0
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={41 51}
+    COLOR=color_o_shadow
+    HITPOINTS={41 51}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_HEATER_SHIELD]
 NAME=Shadow Heater Shield
@@ -3999,17 +3999,17 @@ RESOURCES=18 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 41.6
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={31 37}
+    COLOR=color_o_shadow
+    HITPOINTS={31 37}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_METAL_SHIELD]
 NAME=Shadow Metal Shield
@@ -4025,17 +4025,17 @@ RESOURCES=14 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 16.0
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={51 65}
+    COLOR=color_o_shadow
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_CLOSED_HELM]
 NAME=Shadow Closed Helm
@@ -4051,17 +4051,17 @@ RESOURCES=15 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={101 115}
+    COLOR=color_o_shadow
+    HITPOINTS={101 115}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_HELMET]
 NAME=Shadow Helmet
@@ -4077,17 +4077,17 @@ RESOURCES=15 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={51 65}
+    COLOR=color_o_shadow
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_BASCINET]
 NAME=Shadow Bascinet
@@ -4103,17 +4103,17 @@ RESOURCES=15 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 20.2
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={101 115}
+    COLOR=color_o_shadow
+    HITPOINTS={101 115}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
 
 [ITEMDEF i_SHADOW_NOSE_HELM]
 NAME=Shadow Bascinet
@@ -4129,18 +4129,18 @@ RESOURCES=15 i_ingot_shadow
 SKILLMAKE=BLACKSMITHING 59.6
 
 ON=@Create
-	COLOR=color_o_shadow
-	HITPOINTS={101 115}
+    COLOR=color_o_shadow
+    HITPOINTS={101 115}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_shadow_curse
-		return 1
-	endif
-	//Verite Armor
+    if <cont>
+        f_shadow_curse
+        return 1
+    endif
+    //Verite Armor
 
 [ITEMDEF i_VERITE_PLATEMAIL]
 NAME=Verite Platemail
@@ -4156,8 +4156,8 @@ RESOURCES=25 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 79.0
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={51 65}
+    COLOR=color_o_verite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VERITE_PLATEMAIL_ARMS]
 NAME=Verite Platemail Arms
@@ -4173,8 +4173,8 @@ RESOURCES=18 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 67.5
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={51 65}
+    COLOR=color_o_verite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VERITE_PLATEMAIL_leggings]
 NAME=Verite Platemail Legs
@@ -4190,8 +4190,8 @@ RESOURCES=20 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 70.8
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={51 65}
+    COLOR=color_o_verite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VERITE_PLATE_HELM]
 NAME=Verite Plate Helm
@@ -4207,8 +4207,8 @@ RESOURCES=15 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 62.6
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={46 58}
+    COLOR=color_o_verite
+    HITPOINTS={46 58}
 
 [ITEMDEF i_VERITE_PLATEMAIL_GORGET]
 NAME=Verite Platemail Gorget
@@ -4224,8 +4224,8 @@ RESOURCES=10 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 54.4
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={51 65}
+    COLOR=color_o_verite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VERITE_PLATEMAIL_GAUNTLETS]
 NAME=Verite Platemail Gauntlets
@@ -4241,8 +4241,8 @@ RESOURCES=12 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 57.7
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={51 65}
+    COLOR=color_o_verite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VERITE_FEMALE_PLATEMAIL]
 NAME=Verite Platemail
@@ -4258,8 +4258,8 @@ RESOURCES=22 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 74.0
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={51 65}
+    COLOR=color_o_verite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VERITE_CHAINMAIL_COIF]
 NAME=Verite Chainmail Coif
@@ -4275,8 +4275,8 @@ RESOURCES=10 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 31.6
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={36 44}
+    COLOR=color_o_verite
+    HITPOINTS={36 44}
 
 [ITEMDEF i_VERITE_CHAINMAIL_LEGGINGS]
 NAME=Verite Chainmail Leggings
@@ -4292,8 +4292,8 @@ RESOURCES=18 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 35.1
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={46 58}
+    COLOR=color_o_verite
+    HITPOINTS={46 58}
 
 [ITEMDEF i_VERITE_CHAINMAIL_TUNIC]
 NAME=Verite Chainmail Tunic
@@ -4309,8 +4309,8 @@ RESOURCES=20 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 47.8
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={46 58}
+    COLOR=color_o_verite
+    HITPOINTS={46 58}
 
 [ITEMDEF i_VERITE_RINGMAIL_LEGGINGS]
 NAME=Verite Ringmail Leggings
@@ -4326,8 +4326,8 @@ RESOURCES=16 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 31.6
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={41 51}
+    COLOR=color_o_verite
+    HITPOINTS={41 51}
 
 [ITEMDEF i_VERITE_RINGMAIL_SLEEVES]
 NAME=Verite Ringmail Sleeves
@@ -4343,8 +4343,8 @@ RESOURCES=14 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 28.3
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={41 51}
+    COLOR=color_o_verite
+    HITPOINTS={41 51}
 
 [ITEMDEF i_VERITE_RINGMAIL_GLOVES]
 NAME=Verite Ringmail Gloves
@@ -4360,8 +4360,8 @@ RESOURCES=10 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 21.8
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={41 51}
+    COLOR=color_o_verite
+    HITPOINTS={41 51}
 
 [ITEMDEF i_VERITE_RINGMAIL_TUNIC]
 NAME=Verite Ringmail Tunic
@@ -4377,8 +4377,8 @@ RESOURCES=18 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 35.1
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={41 51}
+    COLOR=color_o_verite
+    HITPOINTS={41 51}
 
 [ITEMDEF i_VERITE_BUCKLER_SHIELD]
 NAME=Verite Buckler
@@ -4394,8 +4394,8 @@ RESOURCES=10 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 9.0
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={41 51}
+    COLOR=color_o_verite
+    HITPOINTS={41 51}
 
 [ITEMDEF i_VERITE_HEATER_SHIELD]
 NAME=Verite Heater Shield
@@ -4411,8 +4411,8 @@ RESOURCES=18 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 44.6
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={31 37}
+    COLOR=color_o_verite
+    HITPOINTS={31 37}
 
 [ITEMDEF i_VERITE_METAL_SHIELD]
 NAME=Verite Metal Shield
@@ -4428,8 +4428,8 @@ RESOURCES=14 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 19.0
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={51 65}
+    COLOR=color_o_verite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VERITE_CLOSED_HELM]
 NAME=Verite Closed Helm
@@ -4445,8 +4445,8 @@ RESOURCES=15 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 62.6
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={101 115}
+    COLOR=color_o_verite
+    HITPOINTS={101 115}
 
 [ITEMDEF i_VERITE_HELMET]
 NAME=Verite Helmet
@@ -4462,8 +4462,8 @@ RESOURCES=15 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 62.6
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={51 65}
+    COLOR=color_o_verite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VERITE_BASCINET]
 NAME=Verite Bascinet
@@ -4479,8 +4479,8 @@ RESOURCES=15 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 23.2
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={101 115}
+    COLOR=color_o_verite
+    HITPOINTS={101 115}
 
 [ITEMDEF i_VERITE_NOSE_HELM]
 NAME=Verite Nose Helm
@@ -4496,19 +4496,19 @@ RESOURCES=15 i_ingot_verite
 SKILLMAKE=BLACKSMITHING 62.6
 
 ON=@Create
-	COLOR=color_o_verite
-	HITPOINTS={101 115}
-	//Agapite Armor
-	// Can only be worn by good karma people.
+    COLOR=color_o_verite
+    HITPOINTS={101 115}
+    //Agapite Armor
+    // Can only be worn by good karma people.
 
 [FUNCTION f_agapite_drop]
 if ( 0 > <cont.karma> )
-	emote glows red.
-	effect=3,i_fx_curse,6,15,1
-	sfx snd_SPELL_CURSE
-	drop
+    emote glows red.
+    effect=3,i_fx_curse,6,15,1
+    sfx snd_SPELL_CURSE
+    drop
 endif
-TIMER=60	// check again later
+TIMER=60    // check again later
 
 [ITEMDEF i_AGAPITE_PLATEMAIL]
 NAME=Agapite Platemail
@@ -4524,17 +4524,17 @@ RESOURCES=25 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 78.0
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={51 65}
+    COLOR=color_o_agapite
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_PLATEMAIL_ARMS]
 NAME=Agapite Platemail Arms
@@ -4550,17 +4550,17 @@ RESOURCES=18 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 66.5
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={51 65}
+    COLOR=color_o_agapite
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_PLATEMAIL_leggings]
 NAME=Agapite Platemail Legs
@@ -4576,17 +4576,17 @@ RESOURCES=20 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 69.8
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={51 65}
+    COLOR=color_o_agapite
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_PLATE_HELM]
 NAME=Agapite Plate Helm
@@ -4602,17 +4602,17 @@ RESOURCES=15 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 61.6
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={46 58}
+    COLOR=color_o_agapite
+    HITPOINTS={46 58}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_PLATEMAIL_GORGET]
 NAME=Agapite Platemail Gorget
@@ -4628,17 +4628,17 @@ RESOURCES=10 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 53.4
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={51 65}
+    COLOR=color_o_agapite
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_PLATEMAIL_GAUNTLETS]
 NAME=Agapite Platemail Gauntlets
@@ -4654,17 +4654,17 @@ RESOURCES=12 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 56.7
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={51 65}
+    COLOR=color_o_agapite
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_FEMALE_PLATEMAIL]
 NAME=Agapite Platemail
@@ -4680,17 +4680,17 @@ RESOURCES=22 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 73.0
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={51 65}
+    COLOR=color_o_agapite
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_CHAINMAIL_COIF]
 NAME=Agapite Chainmail Coif
@@ -4706,17 +4706,17 @@ RESOURCES=10 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 30.6
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={36 44}
+    COLOR=color_o_agapite
+    HITPOINTS={36 44}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_CHAINMAIL_LEGGINGS]
 NAME=Agapite Chainmail Leggings
@@ -4732,17 +4732,17 @@ RESOURCES=18 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 34.1
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={46 58}
+    COLOR=color_o_agapite
+    HITPOINTS={46 58}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_CHAINMAIL_TUNIC]
 NAME=Agapite Chainmail Tunic
@@ -4758,17 +4758,17 @@ RESOURCES=20 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 46.8
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={46 58}
+    COLOR=color_o_agapite
+    HITPOINTS={46 58}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_RINGMAIL_LEGGINGS]
 NAME=Agapite Ringmail Leggings
@@ -4784,17 +4784,17 @@ RESOURCES=16 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 30.6
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={41 51}
+    COLOR=color_o_agapite
+    HITPOINTS={41 51}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_RINGMAIL_SLEEVES]
 NAME=Agapite Ringmail Sleeves
@@ -4810,17 +4810,17 @@ RESOURCES=14 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 27.3
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={41 51}
+    COLOR=color_o_agapite
+    HITPOINTS={41 51}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_RINGMAIL_GLOVES]
 NAME=Agapite Ringmail Gloves
@@ -4836,17 +4836,17 @@ RESOURCES=10 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 20.8
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={41 51}
+    COLOR=color_o_agapite
+    HITPOINTS={41 51}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_RINGMAIL_TUNIC]
 NAME=Agapite Ringmail Tunic
@@ -4862,17 +4862,17 @@ RESOURCES=18 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 34.1
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={41 51}
+    COLOR=color_o_agapite
+    HITPOINTS={41 51}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_BUCKLER_SHIELD]
 NAME=Agapite Buckler
@@ -4888,17 +4888,17 @@ RESOURCES=10 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 8.0
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={41 51}
+    COLOR=color_o_agapite
+    HITPOINTS={41 51}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_HEATER_SHIELD]
 NAME=Agapite Heater Shield
@@ -4914,17 +4914,17 @@ RESOURCES=18 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 43.6
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={31 37}
+    COLOR=color_o_agapite
+    HITPOINTS={31 37}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_METAL_SHIELD]
 NAME=Agapite Metal Shield
@@ -4940,17 +4940,17 @@ RESOURCES=14 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 18
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={51 65}
+    COLOR=color_o_agapite
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_CLOSED_HELM]
 NAME=Agapite Closed Helm
@@ -4966,17 +4966,17 @@ RESOURCES=15 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 61.6
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={101 115}
+    COLOR=color_o_agapite
+    HITPOINTS={101 115}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_HELMET]
 NAME=Agapite Helmet
@@ -4992,17 +4992,17 @@ RESOURCES=15 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 61.6
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={51 65}
+    COLOR=color_o_agapite
+    HITPOINTS={51 65}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_BASCINET]
 NAME=Agapite Bascinet
@@ -5018,17 +5018,17 @@ RESOURCES=15 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 22.2
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={101 115}
+    COLOR=color_o_agapite
+    HITPOINTS={101 115}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
 
 [ITEMDEF i_AGAPITE_NOSE_HELM]
 NAME=Agapite Nose Helm
@@ -5044,18 +5044,18 @@ RESOURCES=15 i_ingot_agapite
 SKILLMAKE=BLACKSMITHING 61.6
 
 ON=@Create
-	COLOR=color_o_agapite
-	HITPOINTS={101 115}
+    COLOR=color_o_agapite
+    HITPOINTS={101 115}
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	if <cont>
-		f_agapite_drop
-		return 1
-	endif
-	//Valorite Armor
+    if <cont>
+        f_agapite_drop
+        return 1
+    endif
+    //Valorite Armor
 
 [ITEMDEF i_VALORITE_PLATEMAIL]
 NAME=Valorite Platemail
@@ -5071,8 +5071,8 @@ RESOURCES=25 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 79.0
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={51 65}
+    COLOR=color_o_valorite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VALORITE_PLATEMAIL_ARMS]
 NAME=Valorite Platemail Arms
@@ -5088,8 +5088,8 @@ RESOURCES=18 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 67.5
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={51 65}
+    COLOR=color_o_valorite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VALORITE_PLATEMAIL_leggings]
 NAME=Valorite Platemail Legs
@@ -5105,8 +5105,8 @@ RESOURCES=20 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 70.8
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={51 65}
+    COLOR=color_o_valorite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VALORITE_PLATE_HELM]
 NAME=Valorite Plate Helm
@@ -5122,8 +5122,8 @@ RESOURCES=15 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 62.6
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={46 58}
+    COLOR=color_o_valorite
+    HITPOINTS={46 58}
 
 [ITEMDEF i_VALORITE_PLATEMAIL_GORGET]
 NAME=Valorite Platemail Gorget
@@ -5139,8 +5139,8 @@ RESOURCES=10 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 54.4
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={51 65}
+    COLOR=color_o_valorite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VALORITE_PLATEMAIL_GAUNTLETS]
 NAME=Valorite Platemail Gauntlets
@@ -5156,8 +5156,8 @@ RESOURCES=12 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 57.7
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={51 65}
+    COLOR=color_o_valorite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VALORITE_FEMALE_PLATEMAIL]
 NAME=Valorite Platemail
@@ -5173,8 +5173,8 @@ RESOURCES=22 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 74.0
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={51 65}
+    COLOR=color_o_valorite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VALORITE_CHAINMAIL_COIF]
 NAME=Valorite Chainmail Coif
@@ -5190,8 +5190,8 @@ RESOURCES=10 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 31.6
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={36 44}
+    COLOR=color_o_valorite
+    HITPOINTS={36 44}
 
 [ITEMDEF i_VALORITE_CHAINMAIL_LEGGINGS]
 NAME=Valorite Chainmail Leggings
@@ -5207,8 +5207,8 @@ RESOURCES=18 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 35.1
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={46 58}
+    COLOR=color_o_valorite
+    HITPOINTS={46 58}
 
 [ITEMDEF i_VALORITE_CHAINMAIL_TUNIC]
 NAME=Valorite Chainmail Tunic
@@ -5224,8 +5224,8 @@ RESOURCES=25 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 47.8
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={46 58}
+    COLOR=color_o_valorite
+    HITPOINTS={46 58}
 
 [ITEMDEF i_valorite_ringmail_leggings]
 NAME=Valorite Ringmail Leggings
@@ -5241,8 +5241,8 @@ RESOURCES=16 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 31.6
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={41 51}
+    COLOR=color_o_valorite
+    HITPOINTS={41 51}
 
 [ITEMDEF i_VALORITE_RINGMAIL_SLEEVES]
 NAME=Valorite Ringmail Sleeves
@@ -5258,8 +5258,8 @@ RESOURCES=14 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 28.3
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={41 51}
+    COLOR=color_o_valorite
+    HITPOINTS={41 51}
 
 [ITEMDEF i_VALORITE_RINGMAIL_GLOVES]
 NAME=Valorite Ringmail Gloves
@@ -5275,8 +5275,8 @@ RESOURCES=10 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 21.8
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={41 51}
+    COLOR=color_o_valorite
+    HITPOINTS={41 51}
 
 [ITEMDEF i_VALORITE_RINGMAIL_TUNIC]
 NAME=Valorite Ringmail Tunic
@@ -5292,8 +5292,8 @@ RESOURCES=18 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 35.1
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={41 51}
+    COLOR=color_o_valorite
+    HITPOINTS={41 51}
 
 [ITEMDEF i_VALORITE_BUCKLER_SHIELD]
 NAME=Valorite Buckler
@@ -5309,8 +5309,8 @@ RESOURCES=10 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 9.0
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={41 51}
+    COLOR=color_o_valorite
+    HITPOINTS={41 51}
 
 [ITEMDEF i_VALORITE_HEATER_SHIELD]
 NAME=Valorite Heater Shield
@@ -5326,8 +5326,8 @@ RESOURCES=18 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 44.6
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={31 37}
+    COLOR=color_o_valorite
+    HITPOINTS={31 37}
 
 [ITEMDEF i_valorite_metal_shield]
 NAME=Valorite Metal Shield
@@ -5343,8 +5343,8 @@ RESOURCES=14 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 19.0
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={51 65}
+    COLOR=color_o_valorite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VALORITE_CLOSED_HELM]
 NAME=Valorite Closed Helm
@@ -5360,8 +5360,8 @@ RESOURCES=15 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 62.6
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={101 115}
+    COLOR=color_o_valorite
+    HITPOINTS={101 115}
 
 [ITEMDEF i_VALORITE_HELMET]
 NAME=Valorite Helmet
@@ -5377,8 +5377,8 @@ RESOURCES=15 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 62.6
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={51 65}
+    COLOR=color_o_valorite
+    HITPOINTS={51 65}
 
 [ITEMDEF i_VALORITE_BASCINET]
 NAME=Valorite Bascinet
@@ -5394,8 +5394,8 @@ RESOURCES=15 i_ingot_valorite
 SKILLMAKE=BLACKSMITHING 23.2
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={101 115}
+    COLOR=color_o_valorite
+    HITPOINTS={101 115}
 
 [ITEMDEF i_VALORITE_NOSE_HELM]
 NAME=Valorite Nose Helm
@@ -5412,8 +5412,8 @@ SKILLMAKE=BLACKSMITHING 62.6
 //Bronze
 
 ON=@Create
-	COLOR=color_o_valorite
-	HITPOINTS={101 115}
+    COLOR=color_o_valorite
+    HITPOINTS={101 115}
 
 [ITEMDEF i_BRONZE_PLATEMAIL]
 NAME=Bronze Platemail
@@ -5429,8 +5429,8 @@ RESOURCES=25 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 75.0
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={51 65}
+    COLOR=color_o_bronze
+    HITPOINTS={51 65}
 
 [ITEMDEF i_BRONZE_PLATEMAIL_ARMS]
 NAME=Bronze Platemail Arms
@@ -5446,8 +5446,8 @@ RESOURCES=18 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 63.5
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={51 65}
+    COLOR=color_o_bronze
+    HITPOINTS={51 65}
 
 [ITEMDEF i_BRONZE_PLATEMAIL_leggings]
 NAME=Bronze Platemail Legs
@@ -5463,8 +5463,8 @@ RESOURCES=20 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 66.8
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={51 65}
+    COLOR=color_o_bronze
+    HITPOINTS={51 65}
 
 [ITEMDEF i_BRONZE_PLATE_HELM]
 NAME=Bronze Plate Helm
@@ -5480,8 +5480,8 @@ RESOURCES=15 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={46 58}
+    COLOR=color_o_bronze
+    HITPOINTS={46 58}
 
 [ITEMDEF i_BRONZE_PLATEMAIL_GORGET]
 NAME=Bronze Platemail Gorget
@@ -5497,8 +5497,8 @@ RESOURCES=10 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 50.4
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={51 65}
+    COLOR=color_o_bronze
+    HITPOINTS={51 65}
 
 [ITEMDEF i_BRONZE_PLATEMAIL_GAUNTLETS]
 NAME=Bronze Platemail Gauntlets
@@ -5514,8 +5514,8 @@ RESOURCES=12 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 53.7
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={51 65}
+    COLOR=color_o_bronze
+    HITPOINTS={51 65}
 
 [ITEMDEF i_BRONZE_FEMALE_PLATEMAIL]
 NAME=Bronze Platemail
@@ -5531,8 +5531,8 @@ RESOURCES=22 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 70.0
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={51 65}
+    COLOR=color_o_bronze
+    HITPOINTS={51 65}
 
 [ITEMDEF i_BRONZE_CHAINMAIL_COIF]
 NAME=Bronze Chainmail Coif
@@ -5548,8 +5548,8 @@ RESOURCES=10 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 27.6
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={36 44}
+    COLOR=color_o_bronze
+    HITPOINTS={36 44}
 
 [ITEMDEF i_BRONZE_CHAINMAIL_LEGGINGS]
 NAME=Bronze Chainmail Leggings
@@ -5565,8 +5565,8 @@ RESOURCES=18 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 31.1
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={46 58}
+    COLOR=color_o_bronze
+    HITPOINTS={46 58}
 
 [ITEMDEF i_BRONZE_CHAINMAIL_TUNIC]
 NAME=Bronze Chainmail Tunic
@@ -5582,8 +5582,8 @@ RESOURCES=20 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 43.8
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={46 58}
+    COLOR=color_o_bronze
+    HITPOINTS={46 58}
 
 [ITEMDEF i_BRONZE_RINGMAIL_LEGGINGS]
 NAME=Bronze Ringmail Leggings
@@ -5599,8 +5599,8 @@ RESOURCES=16 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 27.6
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={41 51}
+    COLOR=color_o_bronze
+    HITPOINTS={41 51}
 
 [ITEMDEF i_BRONZE_RINGMAIL_SLEEVES]
 NAME=Bronze Ringmail Sleeves
@@ -5616,8 +5616,8 @@ RESOURCES=14 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 24.3
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={41 51}
+    COLOR=color_o_bronze
+    HITPOINTS={41 51}
 
 [ITEMDEF i_BRONZE_RINGMAIL_GLOVES]
 NAME=Bronze Ringmail Gloves
@@ -5633,8 +5633,8 @@ RESOURCES=10 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 17.8
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={41 51}
+    COLOR=color_o_bronze
+    HITPOINTS={41 51}
 
 [ITEMDEF i_BRONZE_RINGMAIL_TUNIC]
 NAME=Bronze Ringmail Tunic
@@ -5650,8 +5650,8 @@ RESOURCES=18 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 31.1
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={41 51}
+    COLOR=color_o_bronze
+    HITPOINTS={41 51}
 
 [ITEMDEF i_BRONZE_BUCKLER_shield]
 NAME=Bronze Buckler
@@ -5667,8 +5667,8 @@ RESOURCES=10 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 5.0
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={41 51}
+    COLOR=color_o_bronze
+    HITPOINTS={41 51}
 
 [ITEMDEF i_BRONZE_HEATER_SHIELD]
 NAME=Bronze Heater Shield
@@ -5684,8 +5684,8 @@ RESOURCES=18 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 40.6
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={31 37}
+    COLOR=color_o_bronze
+    HITPOINTS={31 37}
 
 [ITEMDEF i_BRONZE_METAL_SHIELD]
 NAME=Bronze Metal Shield
@@ -5701,8 +5701,8 @@ RESOURCES=14 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 15.0
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={51 65}
+    COLOR=color_o_bronze
+    HITPOINTS={51 65}
 
 [ITEMDEF i_BRONZE_CLOSED_HELM]
 NAME=Bronze Closed Helm
@@ -5718,8 +5718,8 @@ RESOURCES=15 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={30 45}
+    COLOR=color_o_bronze
+    HITPOINTS={30 45}
 
 [ITEMDEF i_BRONZE_HELMET]
 NAME=Bronze Helmet
@@ -5735,8 +5735,8 @@ RESOURCES=15 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={51 65}
+    COLOR=color_o_bronze
+    HITPOINTS={51 65}
 
 [ITEMDEF i_BRONZE_BASCINET]
 NAME=Bronze Bascinet
@@ -5752,8 +5752,8 @@ RESOURCES=15 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 19.2
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={30 35}
+    COLOR=color_o_bronze
+    HITPOINTS={30 35}
 
 [ITEMDEF i_BRONZE_NOSE_HELM]
 NAME=Bronze Nose Helm
@@ -5769,7 +5769,7 @@ RESOURCES=15 i_ingot_bronze
 SKILLMAKE=BLACKSMITHING 58.6
 
 ON=@Create
-	COLOR=color_o_bronze
-	HITPOINTS={30 45}
+    COLOR=color_o_bronze
+    HITPOINTS={30 45}
 
 [EOF]

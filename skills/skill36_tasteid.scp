@@ -20,9 +20,9 @@ BONUS_STATS=50
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You cannot discern anything about this substance.
+    SRC.SYSMESSAGE You cannot discern anything about this substance.
 
 ON=@Abort
-	SRC.SYSMESSAGE You decide against tasting anything.
+    SRC.SYSMESSAGE You decide against tasting anything.
 
 [EOF]

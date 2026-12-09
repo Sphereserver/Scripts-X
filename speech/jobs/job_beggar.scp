@@ -16,140 +16,140 @@ ON=*work*
 ON=*what*do*do*
 ON=*profession*
 ON=*occupation*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 1
-				 SAY I, um ... don't do well with employment
-			ENDDO
-		ELSE
-			DORAND 1
-				SAY I, um ... don't do well with employment
-			ENDDO
-		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 1
-				SAY I'm between jobs at the moment. But if thou couldst find it in thine heart to help out a soul in need, I'm sure that my luck will change!
-			ENDDO
-		ELSE
-			DORAND 1
-				SAY I'm between jobs at the moment. But if thou couldst find it in thine heart to help out a soul in need, I'm sure that my luck will change!
-			ENDDO
-		ENDIF
-	ELSE
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 1
-				SAY I  haven't found suitable work, yet. So I am forced to ask complete strangers, like thyself, <SRC.SEX <Mi'Lord/Mi'Lady>, for assistance in order to get a day's meal! 'Tis horrible! Wouldst thou help? Just a few coins?
-			ENDDO
-		ELSE
-			DORAND 1
-				SAY I  haven't found suitable work, yet. So I am forced to ask complete strangers, like thyself, <SRC.SEX <Mi'Lord/Mi'Lady>, for assistance in order to get a day's meal! 'Tis horrible! Wouldst thou help? Just a few coins?
-			ENDDO
-		ENDIF
-	ENDIF
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 1
+                 SAY I, um ... don't do well with employment
+            ENDDO
+        ELSE
+            DORAND 1
+                SAY I, um ... don't do well with employment
+            ENDDO
+        ENDIF
+    ELIF ( <SRC.KARMA.NEUTRAL> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 1
+                SAY I'm between jobs at the moment. But if thou couldst find it in thine heart to help out a soul in need, I'm sure that my luck will change!
+            ENDDO
+        ELSE
+            DORAND 1
+                SAY I'm between jobs at the moment. But if thou couldst find it in thine heart to help out a soul in need, I'm sure that my luck will change!
+            ENDDO
+        ENDIF
+    ELSE
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 1
+                SAY I  haven't found suitable work, yet. So I am forced to ask complete strangers, like thyself, <SRC.SEX <Mi'Lord/Mi'Lady>, for assistance in order to get a day's meal! 'Tis horrible! Wouldst thou help? Just a few coins?
+            ENDDO
+        ELSE
+            DORAND 1
+                SAY I  haven't found suitable work, yet. So I am forced to ask complete strangers, like thyself, <SRC.SEX <Mi'Lord/Mi'Lady>, for assistance in order to get a day's meal! 'Tis horrible! Wouldst thou help? Just a few coins?
+            ENDDO
+        ENDIF
+    ENDIF
 ON=gold
 ON=coin
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 1
-				SAY 'Twould be nice to have some gold of mine own!
-			ENDDO
-		ELSE
-			DORAND 1
-				SAY 'Twould be nice to have some gold of mine own!
-			ENDDO
-		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 2
-				SAY Gold? Gold? Didst thou say gold? Couldst thou give gold?!
-						                  SAY Wouldst thou please give?
-			ENDDO
-		ELSE
-			DORAND 2
-				SAY Gold? Gold? Didst thou say gold? Couldst thou give gold?!
-						                  SAY Wouldst thou please give?
-			ENDDO
-		ENDIF
-	ELSE
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 2
-				SAY Gold? Gold? Didst thou say gold? Couldst thou give gold?!
-						                  SAY Wouldst thou please give?
-			ENDDO
-		ELSE
-			DORAND 2
-				SAY Ahh! That color! That marvelous yellow! Please allow me to partake of that which thou dost seem to have in abundance, <SRC.SEX <Mi'Lord/Mi'Lady>.
-						                  SAY I would deeply appreciate some assistance, if thou art able.
-			ENDDO
-		ENDIF
-	ENDIF
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 1
+                SAY 'Twould be nice to have some gold of mine own!
+            ENDDO
+        ELSE
+            DORAND 1
+                SAY 'Twould be nice to have some gold of mine own!
+            ENDDO
+        ENDIF
+    ELIF ( <SRC.KARMA.NEUTRAL> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 2
+                SAY Gold? Gold? Didst thou say gold? Couldst thou give gold?!
+                                          SAY Wouldst thou please give?
+            ENDDO
+        ELSE
+            DORAND 2
+                SAY Gold? Gold? Didst thou say gold? Couldst thou give gold?!
+                                          SAY Wouldst thou please give?
+            ENDDO
+        ENDIF
+    ELSE
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 2
+                SAY Gold? Gold? Didst thou say gold? Couldst thou give gold?!
+                                          SAY Wouldst thou please give?
+            ENDDO
+        ELSE
+            DORAND 2
+                SAY Ahh! That color! That marvelous yellow! Please allow me to partake of that which thou dost seem to have in abundance, <SRC.SEX <Mi'Lord/Mi'Lady>.
+                                          SAY I would deeply appreciate some assistance, if thou art able.
+            ENDDO
+        ENDIF
+    ENDIF
 ON=beggar
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 1
-				SAY I just do what I can to get by. Wouldst thou like to help?
-			ENDDO
-		ELSE
-			DORAND 1
-				SAY I just do what I can to get by. Wouldst thou like to help?
-			ENDDO
-		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 1
-				SAY I don't beg! I simply ask. There's a difference.
-			ENDDO
-		ELSE
-			DORAND 1
-				SAY I don't beg! I simply ask. There's a difference.
-			ENDDO
-		ENDIF
-	ELSE
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 1
-				SAY Beg, convince, cajole ... it's all in the way thou dost look at it.
-			ENDDO
-		ELSE
-			DORAND 1
-				SAY Beg, convince, cajole ... it's all in the way thou dost look at it.
-			ENDDO
-		ENDIF
-	ENDIF
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 1
+                SAY I just do what I can to get by. Wouldst thou like to help?
+            ENDDO
+        ELSE
+            DORAND 1
+                SAY I just do what I can to get by. Wouldst thou like to help?
+            ENDDO
+        ENDIF
+    ELIF ( <SRC.KARMA.NEUTRAL> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 1
+                SAY I don't beg! I simply ask. There's a difference.
+            ENDDO
+        ELSE
+            DORAND 1
+                SAY I don't beg! I simply ask. There's a difference.
+            ENDDO
+        ENDIF
+    ELSE
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 1
+                SAY Beg, convince, cajole ... it's all in the way thou dost look at it.
+            ENDDO
+        ELSE
+            DORAND 1
+                SAY Beg, convince, cajole ... it's all in the way thou dost look at it.
+            ENDDO
+        ENDIF
+    ENDIF
 ON=donate
 ON=money
 ON=help
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 1
-				SAY Wouldst thou please give - to help me live?
-			ENDDO
-		ELSE
-			DORAND 1
-				SAY Wouldst thou please give - to help me live?
-			ENDDO
-		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 1
-				SAY Just a little money would help get me back on my feet.
-			ENDDO
-		ELSE
-			DORAND 1
-				SAY Just a little money would help get me back on my feet.
-			ENDDO
-		ENDIF
-	ELSE
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 1
-				SAY Please, <SRC.SEX good Sir/good Lady>, have a heart and donate some needed help.
-			ENDDO
-		ELSE
-			DORAND 1
-				SAY Please, <SRC.SEX good Sir/good Lady>, have a heart and donate some needed help.
-			ENDDO
-		ENDIF
-	ENDIF
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 1
+                SAY Wouldst thou please give - to help me live?
+            ENDDO
+        ELSE
+            DORAND 1
+                SAY Wouldst thou please give - to help me live?
+            ENDDO
+        ENDIF
+    ELIF ( <SRC.KARMA.NEUTRAL> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 1
+                SAY Just a little money would help get me back on my feet.
+            ENDDO
+        ELSE
+            DORAND 1
+                SAY Just a little money would help get me back on my feet.
+            ENDDO
+        ENDIF
+    ELSE
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 1
+                SAY Please, <SRC.SEX good Sir/good Lady>, have a heart and donate some needed help.
+            ENDDO
+        ELSE
+            DORAND 1
+                SAY Please, <SRC.SEX good Sir/good Lady>, have a heart and donate some needed help.
+            ENDDO
+        ENDIF
+    ENDIF
 
 [COMMENT SPEECH jobBeggar]
 //BEGGAR
@@ -165,11 +165,11 @@ SAY=Sadly I am between jobs at the moment, and just this morning my house burnt 
 ON=Bye
 ON=Goodbye
 ON=Farewell
-	SAY=Farewell, good noble.  Most like I will have died of hunger in the morning.
-	BYE
-	return 1
+    SAY=Farewell, good noble.  Most like I will have died of hunger in the morning.
+    BYE
+    return 1
 ON=BEGGAR
-	SAY=Oh good fellow! You mistake me, I am an honest sort but down on my luck temporarily.
+    SAY=Oh good fellow! You mistake me, I am an honest sort but down on my luck temporarily.
 ON=COIN
 ON=MONEY
 SAY=Oh I would do almost anything for a coin, good friend!

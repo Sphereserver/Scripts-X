@@ -20,7 +20,7 @@ ADV_RATE=10.0,200.0,800.0
 VALUES=1,20,80
 
 ON=@Abort
-	SRC.SYSMESSAGE You stop casting the spell.
+    SRC.SYSMESSAGE You stop casting the spell.
 
 
 [EOF]

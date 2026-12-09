@@ -19,9 +19,9 @@ BONUS_STATS=25
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You fail to peek into the container.
+    SRC.SYSMESSAGE You fail to peek into the container.
 
 ON=@Abort
-	SRC.SYSMESSAGE You give up trying to peek into the container.
+    SRC.SYSMESSAGE You give up trying to peek into the container.
 
 [EOF]

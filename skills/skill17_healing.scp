@@ -21,9 +21,9 @@ BONUS_STATS=20
 ADV_RATE=10.0,100.0,250.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You apply the bandages, but they barely help.
+    SRC.SYSMESSAGE You apply the bandages, but they barely help.
 
 ON=@Abort
-	SRC.SYSMESSAGE You stop applying the bandages.
+    SRC.SYSMESSAGE You stop applying the bandages.
 
 [EOF]

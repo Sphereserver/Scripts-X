@@ -7,7 +7,7 @@ VERSION=X1
 [COMMENT sphere_skillmenu]
 SphereServer has a number of hardcoded skillmenu's, this file contains the softcoded component.
 The purpose of this specific skillmenu is as follows:
-sm_inscription		= Triggered by DClicking a blank scroll
+sm_inscription        = Triggered by DClicking a blank scroll
 
 [SKILLMENU sm_inscription]
 Spell Circles

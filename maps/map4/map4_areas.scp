@@ -6,7 +6,7 @@ VERSION=X1
 
 [COMMENT sphere_map4]
 Samurai Empire (SE, map4,statics4,staidx4), map #4
-MAP4=1448,1448,-1,4,4	//5120 sectors of size 16x16
+MAP4=1448,1448,-1,4,4    //5120 sectors of size 16x16
 
 
 ////////////////////////////////////////

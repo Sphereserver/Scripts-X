@@ -296,7 +296,7 @@ DESCRIPTION=Stone Cache (container)
 DEFNAME=i_obelisk
 NAME=Obelisk
 //CAN=can_i_damageable
-//MORE1H=	//max hitpoints
+//MORE1H=    //max hitpoints
 CATEGORY=Quests
 SUBSECTION=Shattered Obelisk
 DESCRIPTION=Obelisk
@@ -361,8 +361,8 @@ NAME=The Town Cryer
 
 [TYPEDEF t_town_cryer]
 ON=@ClientTooltip
-   addcliloc 1042971,"<TAG.Title>"	//~1_NOTHING~
-   addcliloc 1154760,<TAG.Author>	//By: ~1_NAME~
+   addcliloc 1042971,"<TAG.Title>"    //~1_NOTHING~
+   addcliloc 1154760,<TAG.Author>    //By: ~1_NAME~
 ON=@DClick
    SDIALOG d_town_cryer
    return 1
@@ -736,7 +736,7 @@ TYPE=t_weapon_whip
 SKILL=Macefighting
 DAM=13,17
 SPEED=41
-//TAG.OVERRIDE.SPEED=32		//3.25
+//TAG.OVERRIDE.SPEED=32        //3.25
 REQSTR=20
 FLIP=1
 RESOURCES=5 i_ingot_iron,10 i_hides_cut
@@ -757,7 +757,7 @@ TYPE=t_weapon_whip
 SKILL=Fencing
 DAM=13,17
 SPEED=41
-//TAG.OVERRIDE.SPEED=32		//3.25
+//TAG.OVERRIDE.SPEED=32        //3.25
 REQSTR=20
 FLIP=1
 RESOURCES=5 i_ingot_iron,10 i_hides_cut
@@ -778,7 +778,7 @@ TYPE=t_weapon_whip
 SKILL=Swordsmanship
 DAM=13,17
 SPEED=41
-//TAG.OVERRIDE.SPEED=32		//3.25
+//TAG.OVERRIDE.SPEED=32        //3.25
 REQSTR=20
 FLIP=1
 RESOURCES=5 i_ingot_iron,10 i_hides_cut
@@ -1002,23 +1002,23 @@ CATEGORY=Quests
 SUBSECTION=Rising Tide
 DESCRIPTION=Plunderbeacon (multi)
 MULTIREGION=-9,-5,2,6
-COMPONENT=04724,-2,1,9		//lighthouse
-COMPONENT=0472f,-3,1,9		//lighthouse
-COMPONENT=04730,-4,1,9		//lighthouse
-COMPONENT=04217,-5,-2,10	//culverin
-COMPONENT=04217,-5,0,10		//culverin
-COMPONENT=04217,-5,2,10		//culverin
-COMPONENT=04219,-1,-2,9		//culverin
-COMPONENT=04219,-1,0,9		//culverin
-COMPONENT=04219,-1,2,9		//culverin
-COMPONENT=0a2c0,-6,5,3		//blundercannon
-COMPONENT=0a2c0,-4,5,3		//blundercannon
-COMPONENT=0a2c0,-2,5,3		//blundercannon
-COMPONENT=0a2c0,0,5,3		//blundercannon
-COMPONENT=0a2c2,-6,-4,3		//blundercannon
-COMPONENT=0a2c2,-4,-4,3		//blundercannon
-COMPONENT=0a2c2,-2,-4,3		//blundercannon
-COMPONENT=0a2c2,0,-4,3		//blundercannon
+COMPONENT=04724,-2,1,9        //lighthouse
+COMPONENT=0472f,-3,1,9        //lighthouse
+COMPONENT=04730,-4,1,9        //lighthouse
+COMPONENT=04217,-5,-2,10    //culverin
+COMPONENT=04217,-5,0,10        //culverin
+COMPONENT=04217,-5,2,10        //culverin
+COMPONENT=04219,-1,-2,9        //culverin
+COMPONENT=04219,-1,0,9        //culverin
+COMPONENT=04219,-1,2,9        //culverin
+COMPONENT=0a2c0,-6,5,3        //blundercannon
+COMPONENT=0a2c0,-4,5,3        //blundercannon
+COMPONENT=0a2c0,-2,5,3        //blundercannon
+COMPONENT=0a2c0,0,5,3        //blundercannon
+COMPONENT=0a2c2,-6,-4,3        //blundercannon
+COMPONENT=0a2c2,-4,-4,3        //blundercannon
+COMPONENT=0a2c2,-2,-4,3        //blundercannon
+COMPONENT=0a2c2,0,-4,3        //blundercannon
 
 /////////////////////////
 // Forgotten Treasures //
@@ -1951,7 +1951,7 @@ NAME=mooring block
 [MULTIDEF 050]
 DEFNAME=m_pumpkin_rowboat_n
 NAME=Pumpkin Rowboat
-NAMELOC=1159233	//Pumpkin Rowboat
+NAMELOC=1159233    //Pumpkin Rowboat
 TYPE=t_ship
 HEIGHT=5
 CAN=can_i_block
@@ -1964,14 +1964,14 @@ CATEGORY=Quests
 SUBSECTION=Forsaken Foes
 DESCRIPTION=Pumpkin Rowboat (multi)(north)
 MULTIREGION=-1,-3,1,4
-COMPONENT=03ebd,1,2,2	//tiller
-COMPONENT=0a42e,1,3	//pumpkin rowboat
-COMPONENT=0a468,0,-1,3	//mooring line
+COMPONENT=03ebd,1,2,2    //tiller
+COMPONENT=0a42e,1,3    //pumpkin rowboat
+COMPONENT=0a468,0,-1,3    //mooring line
 
 [MULTIDEF 051]
 DEFNAME=m_pumpkin_rowboat_e
 NAME=Pumpkin Rowboat
-NAMELOC=1159233	//Pumpkin Rowboat
+NAMELOC=1159233    //Pumpkin Rowboat
 TYPE=t_ship
 HEIGHT=5
 CAN=can_i_block
@@ -1984,14 +1984,14 @@ CATEGORY=Quests
 SUBSECTION=Forsaken Foes
 DESCRIPTION=Pumpkin Rowboat (multi)(east)
 MULTIREGION=-4,-1,3,1
-COMPONENT=03e62,-1,1,9	//tiller
-COMPONENT=0a44a,-2,0	//pumpkin rowboat
-COMPONENT=0a467,1,0,3	//mooring line
+COMPONENT=03e62,-1,1,9    //tiller
+COMPONENT=0a44a,-2,0    //pumpkin rowboat
+COMPONENT=0a467,1,0,3    //mooring line
 
 [MULTIDEF 052]
 DEFNAME=m_pumpkin_rowboat_s
 NAME=Pumpkin Rowboat
-NAMELOC=1159233	//Pumpkin Rowboat
+NAMELOC=1159233    //Pumpkin Rowboat
 TYPE=t_ship
 HEIGHT=5
 CAN=can_i_block
@@ -2004,14 +2004,14 @@ CATEGORY=Quests
 SUBSECTION=Forsaken Foes
 DESCRIPTION=Pumpkin Rowboat (multi)(south)
 MULTIREGION=-1,-4,1,3
-COMPONENT=03ec3,1,-1,9	//tiller
-COMPONENT=0a459,0,-2	//pumpkin rowboat
-COMPONENT=0a468,0,1,3	//mooring line
+COMPONENT=03ec3,1,-1,9    //tiller
+COMPONENT=0a459,0,-2    //pumpkin rowboat
+COMPONENT=0a468,0,1,3    //mooring line
 
 [MULTIDEF 053]
 DEFNAME=m_pumpkin_rowboat_w
 NAME=Pumpkin Rowboat
-NAMELOC=1159233	//Pumpkin Rowboat
+NAMELOC=1159233    //Pumpkin Rowboat
 TYPE=t_ship
 HEIGHT=5
 CAN=can_i_block
@@ -2024,9 +2024,9 @@ CATEGORY=Quests
 SUBSECTION=Forsaken Foes
 DESCRIPTION=Pumpkin Rowboat (multi)(west)
 MULTIREGION=-3,-1,4,1
-COMPONENT=03e77,2,1,2	//tiller
-COMPONENT=0a43c,3,1	//pumpkin rowboat
-COMPONENT=0a467,-1,0,3	//mooring line
+COMPONENT=03e77,2,1,2    //tiller
+COMPONENT=0a43c,3,1    //pumpkin rowboat
+COMPONENT=0a467,-1,0,3    //mooring line
 
 /////////////////
 // Jolly Roger //
@@ -2240,7 +2240,7 @@ DAM=19,26
 FLIP=1
 SKILL=Macefighting
 SPEED=47
-//TAG.OVERRIDE.SPEED=27	// 27.5
+//TAG.OVERRIDE.SPEED=27    // 27.5
 VALUE=14
 WEIGHT=4.0
 TWOHANDS=Y

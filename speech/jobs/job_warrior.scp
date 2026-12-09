@@ -17,9 +17,9 @@ SAY=I greet thee.
 ON=Bye
 ON=Goodbye
 ON=Hail
-	SAY=Farewell to thee.
-	BYE
-	return 1
+    SAY=Farewell to thee.
+    BYE
+    return 1
 ON=job
 ON=what do you do
 SAY=I help strong warriors like yourself fight battles.

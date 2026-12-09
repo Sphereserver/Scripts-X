@@ -9,12 +9,12 @@ VERSION=X1
 page 0
 resizepic 0 0 5100 550 360
 text 30 30 0 0
-//button 20 320 5200 5201 1 0 900		// cancel
-//button 100 320 <eval g_btn_gray_apply> <eval g_btn_gray_apply_press> 1 0 901	// apply
-//button 180 320 5202 5203 1 0 902	// save
-button 20 320 5042 5043 1 0 902		// continue
-button 180 320 5052 5053 1 0 903	// delete
-button 210 320 5050 5051 1 0 904	// bounce
+//button 20 320 5200 5201 1 0 900        // cancel
+//button 100 320 <eval g_btn_gray_apply> <eval g_btn_gray_apply_press> 1 0 901    // apply
+//button 180 320 5202 5203 1 0 902    // save
+button 20 320 5042 5043 1 0 902        // continue
+button 180 320 5052 5053 1 0 903    // delete
+button 210 320 5050 5051 1 0 904    // bounce
 gumppic 275 15 2001
 tilepic 350 140 <DISPIDDEC>
 text 10 50 0 3
@@ -83,55 +83,55 @@ More2
 [DIALOG d_ITEMPROP1 BUTTON]
 
 ON=903
-	TRY REMOVE
+    TRY REMOVE
 
 ON=904
-	TRY BOUNCE
+    TRY BOUNCE
 
 ON=802
-	DIALOG=d_ITEMPROP2
+    DIALOG=d_ITEMPROP2
 
 ON=2
-	TRYP 255 INPDLG=SERIAL 8
+    TRYP 255 INPDLG=SERIAL 8
 
 ON=3
-	TRYP 4 INPDLG=ID 32
+    TRYP 4 INPDLG=ID 32
 
 ON=4
-	TRYP 4 INPDLG=NAME 30
+    TRYP 4 INPDLG=NAME 30
 
 ON=5
-	TRYP 4 INPDLG=COLOR 32
+    TRYP 4 INPDLG=COLOR 32
 
 ON=6
-	TRYP 4 INPDLG=TIMER 8
+    TRYP 4 INPDLG=TIMER 8
 
 ON=7
-	TRYP 4 INPDLG=P 16
+    TRYP 4 INPDLG=P 16
 
 ON=8
-	TRYP 4 INPDLG=AMOUNT 5
+    TRYP 4 INPDLG=AMOUNT 5
 
 ON=9
-	TRYP 4 INPDLG=TYPE 32
+    TRYP 4 INPDLG=TYPE 32
 
 ON=10
-	TRYP 4 INPDLG=MORE1 32
+    TRYP 4 INPDLG=MORE1 32
 
 ON=11
-	TRYP 4 INPDLG=MORE2 32
+    TRYP 4 INPDLG=MORE2 32
 
 [DIALOG d_ITEMPROP2]
 70, 70
 page 0
 resizepic 0 0 5100 550 360
 text 30 30 0 0
-//button 20 320 5200 5201 1 0 900		// cancel
-//button 100 320 <eval g_btn_gray_apply> <eval g_btn_gray_apply_press> 1 0 901	// apply
-//button 180 320 5202 5203 1 0 902	// save
-button 20 320 5042 5043 1 0 902		// continue
-button 180 320 5052 5053 1 0 903	// delete
-button 210 320 5050 5051 1 0 904	// bounce
+//button 20 320 5200 5201 1 0 900        // cancel
+//button 100 320 <eval g_btn_gray_apply> <eval g_btn_gray_apply_press> 1 0 901    // apply
+//button 180 320 5202 5203 1 0 902    // save
+button 20 320 5042 5043 1 0 902        // continue
+button 180 320 5052 5053 1 0 903    // delete
+button 210 320 5050 5051 1 0 904    // bounce
 gumppic 275 15 2001
 tilepic 350 140 <DISPIDDEC>
 text 10 50 0 3
@@ -200,39 +200,39 @@ DispID
 [DIALOG d_ITEMPROP2 BUTTON]
 
 ON=903
-	TRY REMOVE
+    TRY REMOVE
 
 ON=904
-	TRY BOUNCE
+    TRY BOUNCE
 
 ON=801
-	DIALOG=d_ITEMPROP1
+    DIALOG=d_ITEMPROP1
 
 ON=12
-	TRYP 4 INPDLG=ATTR 8
+    TRYP 4 INPDLG=ATTR 8
 
 ON=13
-	TRYP 4 INPDLG=WEIGHT 4
+    TRYP 4 INPDLG=WEIGHT 4
 
 ON=14
-	TRYP 5 INPDLG=LAYER 2
+    TRYP 5 INPDLG=LAYER 2
 
 ON=15
-	TRYP 4 INPDLG=INSTANCES 4
+    TRYP 4 INPDLG=INSTANCES 4
 
 ON=16
-	TRYP 4 INPDLG=ARMOR 4
+    TRYP 4 INPDLG=ARMOR 4
 
 ON=17
-	TRYP 4 INPDLG=VALUE 7
+    TRYP 4 INPDLG=VALUE 7
 
 ON=18
-	TRYP 4 INPDLG=DYE 4
+    TRYP 4 INPDLG=DYE 4
 
 ON=19
-	TRYP 4 INPDLG=MOREP 16
+    TRYP 4 INPDLG=MOREP 16
 
 ON=20
-	TRYP 4 INPDLG=LINK 8
+    TRYP 4 INPDLG=LINK 8
 
 [EOF]

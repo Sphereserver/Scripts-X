@@ -15,9 +15,9 @@ SAY=I greet thee.
 ON=Bye
 ON=Goodbye
 ON=Hail
-	SAY=Farewell.
-	BYE
-	return 1
+    SAY=Farewell.
+    BYE
+    return 1
 ON=PLATE
 ON=ARMOR
 SAY=Plate Armor's the best, but requires great strength.  Leather is for weaklings.

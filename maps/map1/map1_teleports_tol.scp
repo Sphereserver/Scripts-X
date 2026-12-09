@@ -6,8 +6,8 @@ VERSION=X1
 
 [Teleporters]
 //Time of Legends Teleports
-6945,1813,80,1=5813,2960,14,1=tp_DragonTurtle_SakTeb	//add i_fx_bless_effect here
-7013,1956,40,1=5319,981,0,1=tp_DragonTurtle_Destard		//add i_fx_bless_effect here
+6945,1813,80,1=5813,2960,14,1=tp_DragonTurtle_SakTeb    //add i_fx_bless_effect here
+7013,1956,40,1=5319,981,0,1=tp_DragonTurtle_Destard        //add i_fx_bless_effect here
 
 7007,2060,5,1=7162,1906,45,1=tp_Passage_DragonTurtle1
 7007,2059,5,1=7162,1905,45,1=tp_Passage_DragonTurtle2

@@ -7,11 +7,11 @@ VERSION=X1
 [function f_house_timer_reset_all]
 local.p <src.p>
 for 0 254
-	if (<serv.maplist.<dlocal._for>>)
-		src.p=0,0,0,<dlocal._for>
-		serv.log processing map <dlocal._for>
-  		src.f_house_timer_activate
- 	endif
+    if (<serv.maplist.<dlocal._for>>)
+        src.p=0,0,0,<dlocal._for>
+        serv.log processing map <dlocal._for>
+          src.f_house_timer_activate
+     endif
 endfor
 src.p <local.p>
 
@@ -35,10 +35,10 @@ NEW.REMOVE
 
 [function f_house_timer_activate]
 foritems 7168
-	if (<type> == t_multi) || (<type> == t_multi_custom)
-		ref1 <region.link>
-		ref1.timer=60*60*24*<def.hs_can_decay>
-	endif
+    if (<type> == t_multi) || (<type> == t_multi_custom)
+        ref1 <region.link>
+        ref1.timer=60*60*24*<def.hs_can_decay>
+    endif
 endfor
 
 [function f_house_can_access]
@@ -88,37 +88,37 @@ ref1 = <owner>
 local.list = <argv[0]>
 dhtmlgump 88 125 220 20 0 0 <def.bfont_lslateblue><def.bfont_size7><def.center><local.list> List <<local.list><qval (strmatch(*access*,<local.list>))?es:s>> / <def0.hs_max_co_owners>
 if (strmatch(*ban*,<local.list>))
-	local.fontcolor = <def.bfont_lred>
+    local.fontcolor = <def.bfont_lred>
 elif (strmatch(*access*,<local.list>))
-	local.fontcolor =  <def.bfont_lgray>
+    local.fontcolor =  <def.bfont_lgray>
 else
-	local.fontcolor = <def.bfont_white>
+    local.fontcolor = <def.bfont_white>
 endif
 local.x=7
 local.y=170
 if <<local.list><qval (strmatch(*access*,<local.list>))?es:s>>
-	for  0 <eval <<local.list><qval (strmatch(*access*,<local.list>))?es:s>>-1>
-	if ((<isowner <src>>) || (<get<local.list>pos <src>> >= 0) || (<src.isgm>)) && ((strmatch(*coowner*,<local.list>)) || (strmatch(*friend*,<local.list>)))
-		if (<<local.list>.<local._for>> == <src.uid>) || (<isowner <src>>) || (<src.isgm>)
-			dhtmlgump <eval <local.x>+36> <eval <local.y>+3> 120 20 0 0 <local.fontcolor><<local.list>.<local._for>.name>
-			if <argv[1]>
-				button <local.x> <local.y> 4017 4018 1 0 <eval (100+<local._for>)>
-			endif
-		else
-			dhtmlgump <eval <local.x>+36> <eval <local.y>+3> 120 20 0 0 <local.fontcolor><<local.list>.<local._for>.name>
-		endif
-	elif ((<isowner <src>>) || (<GetCoownerPos <src>> >= 0) || (<src.isgm>)) && ((strmatch(*friend*,<local.list>)) || (strmatch(*access*,<local.list>)) || (strmatch(*ban*,<local.list>)))
-		dhtmlgump <eval <local.x>+36> <eval <local.y>+3> 120 20 0 0 <local.fontcolor><<local.list>.<local._for>.name>
-		if <argv[1]>
-			button <local.x> <local.y> 4017 4018 1 0 <eval (100+<local._for>)>
-		endif
-	endif
-	local.y += 20
-	if <local.y> >= 370
-		local.x += 124
-		local.y = 170
-	endif
-	endfor
+    for  0 <eval <<local.list><qval (strmatch(*access*,<local.list>))?es:s>>-1>
+    if ((<isowner <src>>) || (<get<local.list>pos <src>> >= 0) || (<src.isgm>)) && ((strmatch(*coowner*,<local.list>)) || (strmatch(*friend*,<local.list>)))
+        if (<<local.list>.<local._for>> == <src.uid>) || (<isowner <src>>) || (<src.isgm>)
+            dhtmlgump <eval <local.x>+36> <eval <local.y>+3> 120 20 0 0 <local.fontcolor><<local.list>.<local._for>.name>
+            if <argv[1]>
+                button <local.x> <local.y> 4017 4018 1 0 <eval (100+<local._for>)>
+            endif
+        else
+            dhtmlgump <eval <local.x>+36> <eval <local.y>+3> 120 20 0 0 <local.fontcolor><<local.list>.<local._for>.name>
+        endif
+    elif ((<isowner <src>>) || (<GetCoownerPos <src>> >= 0) || (<src.isgm>)) && ((strmatch(*friend*,<local.list>)) || (strmatch(*access*,<local.list>)) || (strmatch(*ban*,<local.list>)))
+        dhtmlgump <eval <local.x>+36> <eval <local.y>+3> 120 20 0 0 <local.fontcolor><<local.list>.<local._for>.name>
+        if <argv[1]>
+            button <local.x> <local.y> 4017 4018 1 0 <eval (100+<local._for>)>
+        endif
+    endif
+    local.y += 20
+    if <local.y> >= 370
+        local.x += 124
+        local.y = 170
+    endif
+    endfor
 endif
 
 [function f_house_render_signs]
@@ -129,126 +129,126 @@ local.sign=2979
 buttontileart 20 132 07588 07588  1 0 2965 2965 0 -10 -5
 buttontileart 50 132 07588 07588 1 0 2966 2966 0 -10 -5
 for 1 112
-	if (<local.y> > 360)
-		local.y=132
-		local.btn1 += 60
-		local.btn2 += 60
-	endif
-	buttontileart <local.btn1> <local.y> 07588 07588 1 0 <local.sign> <local.sign> 0 -10 -5
-	local.sign +=1
-	buttontileart <local.btn2> <local.y> 07588 07588 1 0 <local.sign> <local.sign> 0 -10 -5
-	local.sign +=1
-	local._for +=1
-	local.y += 25
-	if (<dlocal.sign> == 3087)
-		local.sign = 3139
-	elif (<dlocal.sign> > 3140)
-		return
-	endif
+    if (<local.y> > 360)
+        local.y=132
+        local.btn1 += 60
+        local.btn2 += 60
+    endif
+    buttontileart <local.btn1> <local.y> 07588 07588 1 0 <local.sign> <local.sign> 0 -10 -5
+    local.sign +=1
+    buttontileart <local.btn2> <local.y> 07588 07588 1 0 <local.sign> <local.sign> 0 -10 -5
+    local.sign +=1
+    local._for +=1
+    local.y += 25
+    if (<dlocal.sign> == 3087)
+        local.sign = 3139
+    elif (<dlocal.sign> > 3140)
+        return
+    endif
 endfor
 
 [FUNCTION f_house_add_list]
 ref1= <region.uid>
 ref2 = <argo>
 if <ref2.isplayer>
-	if (<ref2> == <src>)
-		src.sysmessage @32,,1 You cannot add yourself to the <local.list> list.
-		ref1.dialog d_house_menu
-		return 1
-	endif
-	if (<ref1.isowner <ref2>>)
-		src.sysmessage @32,,1 <ref2.name> is the owner of this property.
-		ref1.dialog d_house_menu
-		return 1
-	elif (<ref1.GetCoownerPos <ref2>> >= 0)
-		src.sysmessage @32,,1 <ref2.name> is a co-owner of this property.
-		src.sysmessage @32,,1 remove them from this list before adding them to another.
-		ref1.dialog d_house_menu
-		return 1
-	elif (<ref1.GetFriendPos <ref2>> >= 0)
-		src.sysmessage @32,,1 <ref2.name> is a friend of this property.
-		src.sysmessage @32,,1 remove them from this list before adding them to another.
-		ref1.dialog d_house_menu
-		return 1
-	elif (<ref1.GetAccessPos <ref2>> >= 0)
-		src.sysmessage @32,,1 <ref2.name> is on the access list.
-		src.sysmessage @32,,1 remove them from this list before adding them to another.
-		ref1.dialog d_house_menu
-		return 1
-	elif (<ref1.GetBanPos <ref2>> >= 0)
-		src.sysmessage @32,,1 <ref2.name> is on the bans list.
-		src.sysmessage @32,,1 remove them from this list before adding them to another.
-		ref1.dialog d_house_menu
-		return 1
-	elseif <argn> == 1
-		if <ref1.Coowners> < <ddef.hs_max_co_owners>
-			ref2.events=+e_house_count_block
-			ref1.AddCoowner=<ref2>
-			src.sysmessage @52,,1 <ref2.name> has been added as a Co-Owner for this property.
-			ref2.sysmessage @52,,1 You have been made a Co-Owner for this property.
-			ref2.events=-e_house_count_block
-			ref1.dialog d_house_menu
-			return 1
-		else
-			src.sysmessage @32,,1 You already have the maximum number of Co-Owners permitted for this property. (<ddef.hs_max_co_owners>)
-			src.sysmessage @32,,1 Remove someone from the list and try again.
-			ref1.dialog d_house_menu
-			return 1
-		endif
-	elseif <argn> == 2
-		if <ref1.Friends> < <ddef.hs_max_friends>
-			ref2.events=+e_house_count_block
-			ref1.AddFriend=<ref2>
-			src.sysmessage @52,,1 <ref2.name> has been added as a Friend for this property.
-			ref2.sysmessage @52,,1 You have been made a Friend for this property.
-			ref2.events=-e_house_count_block
-			ref1.dialog d_house_menu
-			return 1
-		else
-			src.sysmessage @32,,1 You already have the maximum number of Friends permitted for this property. (<ddef.hs_max_friends>)
-			src.sysmessage @32,,1 Remove someone from the list and try again.
-			ref1.dialog d_house_menu
-			return 1
-		endif
-	elseif <argn> == 3
-		if <ref1.Bans> <= 10
-			ref1.AddBan=<ref2>
-			src.sysmessage @32,,1 <ref2.name> has been banned from the property.
-			ref2.sysmessage @32,,1 You have been banned from this property.
-			ref2.go <link.p>
-			ref1.dialog d_house_menu
-			return 1
-		else
-			src.sysmessage @32,,1 Your Ban list is full.
-			src.sysmessage @32,,1 Remove someone from the list and try again.
-			ref1.dialog d_house_menu
-			return 1
-		endif
-	elseif <argn> == 4
-		if <ref1.Accesses> <= 10
-			ref1.AddAccess=<ref2>
-			src.sysmessage @52,,1 <ref2.name> has been granted access to the property.
-			ref2.sysmessage @52,,1 You have been granted access to the property.
-			ref1.dialog d_house_menu
-			return 1
-		else
-			src.sysmessage @32,,1 Your Access list is full.
-			src.sysmessage @32,,1 Remove someone from the list and try again.
-			ref1.dialog d_house_menu
-			return 1
-		endif
-	endif
+    if (<ref2> == <src>)
+        src.sysmessage @32,,1 You cannot add yourself to the <local.list> list.
+        ref1.dialog d_house_menu
+        return 1
+    endif
+    if (<ref1.isowner <ref2>>)
+        src.sysmessage @32,,1 <ref2.name> is the owner of this property.
+        ref1.dialog d_house_menu
+        return 1
+    elif (<ref1.GetCoownerPos <ref2>> >= 0)
+        src.sysmessage @32,,1 <ref2.name> is a co-owner of this property.
+        src.sysmessage @32,,1 remove them from this list before adding them to another.
+        ref1.dialog d_house_menu
+        return 1
+    elif (<ref1.GetFriendPos <ref2>> >= 0)
+        src.sysmessage @32,,1 <ref2.name> is a friend of this property.
+        src.sysmessage @32,,1 remove them from this list before adding them to another.
+        ref1.dialog d_house_menu
+        return 1
+    elif (<ref1.GetAccessPos <ref2>> >= 0)
+        src.sysmessage @32,,1 <ref2.name> is on the access list.
+        src.sysmessage @32,,1 remove them from this list before adding them to another.
+        ref1.dialog d_house_menu
+        return 1
+    elif (<ref1.GetBanPos <ref2>> >= 0)
+        src.sysmessage @32,,1 <ref2.name> is on the bans list.
+        src.sysmessage @32,,1 remove them from this list before adding them to another.
+        ref1.dialog d_house_menu
+        return 1
+    elseif <argn> == 1
+        if <ref1.Coowners> < <ddef.hs_max_co_owners>
+            ref2.events=+e_house_count_block
+            ref1.AddCoowner=<ref2>
+            src.sysmessage @52,,1 <ref2.name> has been added as a Co-Owner for this property.
+            ref2.sysmessage @52,,1 You have been made a Co-Owner for this property.
+            ref2.events=-e_house_count_block
+            ref1.dialog d_house_menu
+            return 1
+        else
+            src.sysmessage @32,,1 You already have the maximum number of Co-Owners permitted for this property. (<ddef.hs_max_co_owners>)
+            src.sysmessage @32,,1 Remove someone from the list and try again.
+            ref1.dialog d_house_menu
+            return 1
+        endif
+    elseif <argn> == 2
+        if <ref1.Friends> < <ddef.hs_max_friends>
+            ref2.events=+e_house_count_block
+            ref1.AddFriend=<ref2>
+            src.sysmessage @52,,1 <ref2.name> has been added as a Friend for this property.
+            ref2.sysmessage @52,,1 You have been made a Friend for this property.
+            ref2.events=-e_house_count_block
+            ref1.dialog d_house_menu
+            return 1
+        else
+            src.sysmessage @32,,1 You already have the maximum number of Friends permitted for this property. (<ddef.hs_max_friends>)
+            src.sysmessage @32,,1 Remove someone from the list and try again.
+            ref1.dialog d_house_menu
+            return 1
+        endif
+    elseif <argn> == 3
+        if <ref1.Bans> <= 10
+            ref1.AddBan=<ref2>
+            src.sysmessage @32,,1 <ref2.name> has been banned from the property.
+            ref2.sysmessage @32,,1 You have been banned from this property.
+            ref2.go <link.p>
+            ref1.dialog d_house_menu
+            return 1
+        else
+            src.sysmessage @32,,1 Your Ban list is full.
+            src.sysmessage @32,,1 Remove someone from the list and try again.
+            ref1.dialog d_house_menu
+            return 1
+        endif
+    elseif <argn> == 4
+        if <ref1.Accesses> <= 10
+            ref1.AddAccess=<ref2>
+            src.sysmessage @52,,1 <ref2.name> has been granted access to the property.
+            ref2.sysmessage @52,,1 You have been granted access to the property.
+            ref1.dialog d_house_menu
+            return 1
+        else
+            src.sysmessage @32,,1 Your Access list is full.
+            src.sysmessage @32,,1 Remove someone from the list and try again.
+            ref1.dialog d_house_menu
+            return 1
+        endif
+    endif
 endif
 
 [FUNCTION f_house_open]
 args = <multiregion>
 foritems <eval (<argv[2]>+<argv[3]>)>
-	if (<type> == t_door) || (<type> == t_door_locked) || (<type> == t_telepad)
-		ref1=<uid>
-		if <ref1.tag0.access>
-			ref1.tag.access=
-		endif
-	endif
+    if (<type> == t_door) || (<type> == t_door_locked) || (<type> == t_telepad)
+        ref1=<uid>
+        if <ref1.tag0.access>
+            ref1.tag.access=
+        endif
+    endif
 endfor
 delban -1
 delaccess -1
@@ -259,64 +259,64 @@ delfriend -1
 ref1=<link>
 local.value = <args>
 if (<tag0.demolition>)
-	src.sysmessage @32,,1 This house is scheduled for demolition and cannot be upgraded.
-	return 1
+    src.sysmessage @32,,1 This house is scheduled for demolition and cannot be upgraded.
+    return 1
 endif
 if (<src.gold> >= <dlocal.value>)
-	src.gold -= <dlocal.value>
-	tag0.boughtstorage += <dlocal.value>
-	if (<dlocal.value> == <QVAL (<value>)? <eval (<value>/8)>:<eval (<tag0.value>/8)>>)
-		local.storage=25
-	elif (<dlocal.value> == <QVAL (<value>)? <eval <value>/4>:<eval <tag0.value>/4>>)
-		local.storage=50
-	elif (<dlocal.value> == <QVAL (<value>)? <eval ((<value>/8)*3)>:<eval ((<tag0.value>/8)*3)>>)
-		local.storage=75
-	else
-		local.storage=100
-	endif
-	IncreasedStorage += <dlocal.storage>
-	src.sysmessage @,,1 <dlocal.value> gp has been deducted from your bank to pay for this upgrade.
+    src.gold -= <dlocal.value>
+    tag0.boughtstorage += <dlocal.value>
+    if (<dlocal.value> == <QVAL (<value>)? <eval (<value>/8)>:<eval (<tag0.value>/8)>>)
+        local.storage=25
+    elif (<dlocal.value> == <QVAL (<value>)? <eval <value>/4>:<eval <tag0.value>/4>>)
+        local.storage=50
+    elif (<dlocal.value> == <QVAL (<value>)? <eval ((<value>/8)*3)>:<eval ((<tag0.value>/8)*3)>>)
+        local.storage=75
+    else
+        local.storage=100
+    endif
+    IncreasedStorage += <dlocal.storage>
+    src.sysmessage @,,1 <dlocal.value> gp has been deducted from your bank to pay for this upgrade.
 else
-	src.sysmessage @32,,1 You do not have the funds to pay for this storage upgrade.
-	return 1
+    src.sysmessage @32,,1 You do not have the funds to pay for this storage upgrade.
+    return 1
 endif
 
 [function f_house_item_lock]
 ref1=<region.uid>
 if !(<ref1.IsOwner <uid>> || <ref1.GetCoownerPos <uid>> >= 0 || <ref1.GetFriendPos <uid>> >= 0 || <IsGM>) // Double check to prevent players to get the target on their house and use it on another.
-	sysmessage You must be in your house to do that.
-	return 1
+    sysmessage You must be in your house to do that.
+    return 1
 endif
 if <def.hs_hs_secure_locks_limit>
-	if <ref1.currentstorage> >= <ref1.maxstorage>
-		sysmessage @32,,1 Your house reached its storage limit.
-		return 1
-	endif
+    if <ref1.currentstorage> >= <ref1.maxstorage>
+        sysmessage @32,,1 Your house reached its storage limit.
+        return 1
+    endif
 endif
 if (<argo.isitem> && <argo.region.uid> == <ref1>)
-	if <argo.isevent.ei_house_lockdown>
-		argo.message @,,2 501719	// This is already locked down!
-		return 1
-	endif
-	if <argo.cont>
-		sysmessage @,,2 501729	// This item cannot be locked down.
-		return 1
-	endif
-	if <argo.f_isContainer>
-		sysmessage @,,1 You cannot lockdown containers, use secure instead.
-		return 1
-	endif
-	ref1.lockitem <argo>
-	argo.message @,,2 501721 	// Locked down!
-	if ((<argo.attr>&attr_decay) && (<argo.timer> >= 0))
-		argo.tag.decay=1
-		argo.timer -1
-		argo.attr &= ~attr_decay
-		if (<ref1.GetFriendPos <uid>> >= 0)
-			argo.tag.lockedby <uid>
-		endif
-	endif
-	argo.resendtooltip 1,0
+    if <argo.isevent.ei_house_lockdown>
+        argo.message @,,2 501719    // This is already locked down!
+        return 1
+    endif
+    if <argo.cont>
+        sysmessage @,,2 501729    // This item cannot be locked down.
+        return 1
+    endif
+    if <argo.f_isContainer>
+        sysmessage @,,1 You cannot lockdown containers, use secure instead.
+        return 1
+    endif
+    ref1.lockitem <argo>
+    argo.message @,,2 501721     // Locked down!
+    if ((<argo.attr>&attr_decay) && (<argo.timer> >= 0))
+        argo.tag.decay=1
+        argo.timer -1
+        argo.attr &= ~attr_decay
+        if (<ref1.GetFriendPos <uid>> >= 0)
+            argo.tag.lockedby <uid>
+        endif
+    endif
+    argo.resendtooltip 1,0
 endif
 
 [function f_house_item_unlock]
@@ -325,112 +325,112 @@ if !(<ref1.IsOwner <uid>> || (<ref1.GetCoownerPos <uid>> >= 0) || (<ref1.GetFrie
     return 1
 endif
 if (<ref1.GetSecuredContainerPos <argo>> >= 0) && ((<ref1.IsOwner <uid>>) || (<IsGM>))
-	ref1.release <argo>
-	argo.tag.access=
-	argo.message @,,2 501718	// No longer secure!
+    ref1.release <argo>
+    argo.tag.access=
+    argo.message @,,2 501718    // No longer secure!
 elif (<argo.isitem> && <argo.region.uid> == <ref1>)
-	if (<ref1.GetFriendPos <uid>> >= 0) && (<argo.tag0.lockedby> != <uid>)
-		sysmessage @32,,1 Friends can only unlock items if they are locked them.
-		return 1
-	endif
-	ref1.unlockitem <argo>
-	argo.tag.lockedby=
-	argo.message @,,2 501726	// No longer locked down!
+    if (<ref1.GetFriendPos <uid>> >= 0) && (<argo.tag0.lockedby> != <uid>)
+        sysmessage @32,,1 Friends can only unlock items if they are locked them.
+        return 1
+    endif
+    ref1.unlockitem <argo>
+    argo.tag.lockedby=
+    argo.message @,,2 501726    // No longer locked down!
 endif
 if (<argo.tag0.decay>)
-	argo.tag.decay=
-	argo.timer <eval <serv.DecayTimer>*60>
-	argo.attr |= attr_decay
+    argo.tag.decay=
+    argo.timer <eval <serv.DecayTimer>*60>
+    argo.attr |= attr_decay
 endif
 argo.resendtooltip 1,0
 
 [function f_house_item_secure]
 ref1=<region.uid>
 if !(<ref1.IsOwner <uid>> || (<ref1.GetCoownerPos <uid>> >= 0) || <IsGM>) // Double check to prevent players to get the target on their house and use it on another.
-	sysmessage @32,,1 Only owner and co-owner can secure items.
+    sysmessage @32,,1 Only owner and co-owner can secure items.
     return 1
 endif
 if <def.hs_hs_secure_locks_limit>
-	if (<ref1.currentstorage> >= <ref1.maxstorage>) || (<eval <argo.count>+1> >= <ref1.maxstorage>)
-		sysmessage @32,,1 Your house reached its storage limit.
-		return 1
-	endif
+    if (<ref1.currentstorage> >= <ref1.maxstorage>) || (<eval <argo.count>+1> >= <ref1.maxstorage>)
+        sysmessage @32,,1 Your house reached its storage limit.
+        return 1
+    endif
 endif
 if !<argo>
-	return 1
+    return 1
 endif
 if (<argo.isitem> && <argo.region.uid> == <ref1>)
-	if (<argo.f_isContainer>)
-		ref1.secure <argo>
-		argo.tag.access = 1
-		argo.message @,,2 501716	// Secure!
-		if ((<argo.attr>&attr_decay) && (<argo.timer> >= 0))
-			argo.tag.decay=1
-			argo.timer -1
-			argo.attr &= ~attr_decay
-		endif
-		argo.resendtooltip 1
-	else
-		sysmessage @,,2 501712. 	// This isn't a container!
-	endif
+    if (<argo.f_isContainer>)
+        ref1.secure <argo>
+        argo.tag.access = 1
+        argo.message @,,2 501716    // Secure!
+        if ((<argo.attr>&attr_decay) && (<argo.timer> >= 0))
+            argo.tag.decay=1
+            argo.timer -1
+            argo.attr &= ~attr_decay
+        endif
+        argo.resendtooltip 1
+    else
+        sysmessage @,,2 501712.     // This isn't a container!
+    endif
 endif
 
 
 [function f_d_house_secure]
 ref1=<argo.region.uid>
 if <src> == <ref1.owner>
-	if (<argo.type> == t_door) || (<argo.type> == t_door_locked) || (<argo.type> == t_telepad)
-		if <argo.isevent.ei_house_door> || <argo.isevent.ei_house_telepad>
-			dialogclose d_house_secure
-			argo.sdialog d_house_secure
-		endif
-	elif (<argo.f_isContainer>)
-		if <argo.isevent.t_house_secure>
-			dialogclose d_house_secure
-			argo.sdialog d_house_secure
-		else
-			src.sysmessage @32,,1 You can only modify containers which are secured.
-			return 1
-		endif
-	endif
+    if (<argo.type> == t_door) || (<argo.type> == t_door_locked) || (<argo.type> == t_telepad)
+        if <argo.isevent.ei_house_door> || <argo.isevent.ei_house_telepad>
+            dialogclose d_house_secure
+            argo.sdialog d_house_secure
+        endif
+    elif (<argo.f_isContainer>)
+        if <argo.isevent.t_house_secure>
+            dialogclose d_house_secure
+            argo.sdialog d_house_secure
+        else
+            src.sysmessage @32,,1 You can only modify containers which are secured.
+            return 1
+        endif
+    endif
 else
-	src.sysmessage @32,,1 You can only modify items which are in your house.
-	return 1
+    src.sysmessage @32,,1 You can only modify items which are in your house.
+    return 1
 endif
 
 [FUNCTION f_house_eject]
 ref1=<src.region.uid>
 ref2=<argo.region.uid>
 if !<argo.isplayer>
-	src.sysmessage @32,,1 Invalid Target.
-	return 1
+    src.sysmessage @32,,1 Invalid Target.
+    return 1
 elif <argo> == <src>
-	src.sysmessage @32,,1 You cannot eject yourself from this property.
-	return 1
+    src.sysmessage @32,,1 You cannot eject yourself from this property.
+    return 1
 elif <ref1> != <ref2>
-	src.sysmessage @32,,1 That person is not in your house.
-	return 1
+    src.sysmessage @32,,1 That person is not in your house.
+    return 1
 elif (<argo.IsOwner <uid>> || (<argo.GetCoownerPos <uid>> >= 0) || (<argo.GetFriendPos <uid>> >= 0) || <argo.IsGM>)
-	src.sysmessage @32,,1 You cannot eject this person.
-	return 1
+    src.sysmessage @32,,1 You cannot eject this person.
+    return 1
 else
-	argo.go <uid.<ref1.link>.p>
+    argo.go <uid.<ref1.link>.p>
 endif
 
 [FUNCTION f_house_declare_guild]
 if (<argo.ischar>) || (<argo.topobj.ischar>)
-	src.sysmessage @32,,1 That is not allowed
-	return 1
+    src.sysmessage @32,,1 That is not allowed
+    return 1
 endif
 if (<argo.type> != t_stone_guild)
-	src.sysmessage @32,,1 That is not allowed
-	return 1
+    src.sysmessage @32,,1 That is not allowed
+    return 1
 endif
 if (<argo.type> == t_stone_guild) && (<argo.region.uid> == <src.region.uid>)
-	ref1.tag.is_guild=<argo.uid>
-	ref1.resendtooltip
-	src.sysmessage @,,1 All <uid.<argo.uid>.name> guild members now have access to this building.
-	src.sysmessage @,,1 Don't forget to set your door codes if areas are/need to be restricted.
+    ref1.tag.is_guild=<argo.uid>
+    ref1.resendtooltip
+    src.sysmessage @,,1 All <uid.<argo.uid>.name> guild members now have access to this building.
+    src.sysmessage @,,1 Don't forget to set your door codes if areas are/need to be restricted.
 endif
 
 [FUNCTION f_house_move_item]
@@ -439,18 +439,18 @@ endif
 ref1=<src.region.uid>
 ref8=<argv[0]>
 if (<ref8.uid> == <src.uid>) || (<ref8.isplayer>) || (<ref8.link> == <ref1>)
-	src.sysmessage @32,,1 You cannot move that.
-	return 1
+    src.sysmessage @32,,1 You cannot move that.
+    return 1
 endif
 if (<ref8.topobj.ischar>)
-	src.sysmessage @32,,1 That would be hillarious... but I am afraid we can't allow it.
-	return 1
+    src.sysmessage @32,,1 That would be hillarious... but I am afraid we can't allow it.
+    return 1
 endif
 if (<ref8.region.uid> == <src.region.uid>)
-	ref8.move <argv[1]>,<argv[2]>,0
-	ref8.update
+    ref8.move <argv[1]>,<argv[2]>,0
+    ref8.update
 else
-	src.sysmessage @32,,1 You cannot move this any further.
+    src.sysmessage @32,,1 You cannot move this any further.
 endif
 return 1
 
@@ -469,15 +469,15 @@ return <f_house_move_item <argo.uid>,-1,0>
 [FUNCTION f_house_flip] // unused function?
 ref1=<src.region.uid>
 if (<argo.uid> == <src.uid>) || (<argo.isplayer>)
-	src.sysmessage @32,,1 You cannot flip that.
-	return 1
+    src.sysmessage @32,,1 You cannot flip that.
+    return 1
 elif (<argo.link> == <ref1>)
-	src.sysmessage @32,,1 You cannot flip that.
-	return 1
+    src.sysmessage @32,,1 You cannot flip that.
+    return 1
 endif
 if (<argo.topobj.ischar>)
-	src.sysmessage @32,,1 That would be hillarious... but I am afraid we can't allow it.
-	return 1
+    src.sysmessage @32,,1 That would be hillarious... but I am afraid we can't allow it.
+    return 1
 endif
 ref8=<argo>
 ref8.flip
@@ -485,27 +485,27 @@ return 1
 
 [function f_house_visitor_count]
 ref1 = <region.uid>
-if <ref1.isvalid> && !(<ref1.isowner <uid>> || <isgm>)	// <ref1.GetCoownerPos <uid>> >= 0 || <ref1.GetFriendPos <uid>> >= 0
-	uid.<ref1.link>.more2 += 1
+if <ref1.isvalid> && !(<ref1.isowner <uid>> || <isgm>)    // <ref1.GetCoownerPos <uid>> >= 0 || <ref1.GetFriendPos <uid>> >= 0
+    uid.<ref1.link>.more2 += 1
 endif
 
 [FUNCTION f_house_transfer]
 if !<argo.isplayer> || <argo> == <src>
-	src.sysmessage @,,1 Invalid Target.
-	return 1
+    src.sysmessage @,,1 Invalid Target.
+    return 1
 endif
 ref1=<args>
 if !(<argo.houses> < <serv.MaxHousesAccount>)
-	src.sysmessage @,,1 <argo.name> already has the maximum number of houses: <serv.MaxHousesAccount>
-	return 1
+    src.sysmessage @,,1 <argo.name> already has the maximum number of houses: <serv.MaxHousesAccount>
+    return 1
 endif
 src.sysmessage @,,1 Please wait until <argo.name> accept the trade.
 if (<findtype.t_eq_trade_window.isvalid>)
-	sysmessage @,,1 You already have a trade window open.
-	return 1
+    sysmessage @,,1 You already have a trade window open.
+    return 1
 elif (<src.findtype.t_eq_trade_window>)
-	src.sysmessage @,,1 You already have a trade window open.
-	return 1
+    src.sysmessage @,,1 You already have a trade window open.
+    return 1
 endif
 src.events=+e_house_transfer
 argo.events=+e_house_transfer
@@ -523,117 +523,117 @@ REF1=<uid>
 REF2=<src>
 REF3=<ARGS>
 if (<REF1> == <REF2>) || !((<REF1.ISPLAYER>) && (<REF2.ISPLAYER>))
-	return 1
+    return 1
 endif
 for 2
-	SERV.NEWITEM i_bulletin_board
-	LOCAL.TRADE_WINDOW_<dLOCAL._FOR>=<NEW>
-	NEW.TYPE t_eq_trade_window
-	REF<LOCAL._FOR>.EQUIP <NEW>
+    SERV.NEWITEM i_bulletin_board
+    LOCAL.TRADE_WINDOW_<dLOCAL._FOR>=<NEW>
+    NEW.TYPE t_eq_trade_window
+    REF<LOCAL._FOR>.EQUIP <NEW>
 endfor
 UID.<LOCAL.TRADE_WINDOW_1>.LINK=<LOCAL.TRADE_WINDOW_2>
 UID.<LOCAL.TRADE_WINDOW_2>.LINK=<LOCAL.TRADE_WINDOW_1>
 REF1.SENDPACKET 06F W02F B0 D<REF2> D<LOCAL.TRADE_WINDOW_1> D<LOCAL.TRADE_WINDOW_2> 01 <f_TradeWindow_PacketSplit <REF2.NAME>>
 REF2.SENDPACKET 06F W02F B0 D<REF1> D<LOCAL.TRADE_WINDOW_2> D<LOCAL.TRADE_WINDOW_1> 01 <f_TradeWindow_PacketSplit <REF1.NAME>>
 if (<REF3>)
-	REF3.CONT=<LOCAL.TRADE_WINDOW_1>
+    REF3.CONT=<LOCAL.TRADE_WINDOW_1>
 endif
 
 [FUNCTION f_TradeWindow_PacketSplit]
 LOCAL.LENGTH=<eval STRLEN(<ARGS>)>
 ARGS=<ASC <ARGS>>
 for <eval (30-<LOCAL.LENGTH>)>
-	ARGS .= " 00"
+    ARGS .= " 00"
 endfor
 return <ARGS>
 
 [FUNCTION f_house_swap]
 ref2=<owner>
 if (<baseid> == m_tower)
-	local.xy=16x14
+    local.xy=16x14
 else
-	args = <multiregion>
-	local.left=<argv[0]>
-	local.top=<argv[1]>
-	local.right=<argv[2]>
-	local.bottom= <argv[3]>
-	local.x <eval (<local.bottom> - <local.top>) + 1>
-	local.y <eval (<local.right> - <local.left>) + 1>
+    args = <multiregion>
+    local.left=<argv[0]>
+    local.top=<argv[1]>
+    local.right=<argv[2]>
+    local.bottom= <argv[3]>
+    local.x <eval (<local.bottom> - <local.top>) + 1>
+    local.y <eval (<local.right> - <local.left>) + 1>
     local.x /= 2
     local.y /= 2
     local.x=<eval max 7,<local.x>>
     local.y=<eval max 7,<local.y>>
     local.x=<eval min 18,<local.x>>
     local.y=<eval min 18,<local.y>>
-	local.xy <dlocal.x>x<dlocal.y>
+    local.xy <dlocal.x>x<dlocal.y>
 endif
 forchars <eval (((<argv[2]>+<argv[3]>)/2)+2)>
-	if (<region.uid> == <uid>)
-		if (strmatch(<obody>,<def.vendor_body_male>)) || (strmatch(<obody>,<def.vendor_body_female>))
-			src.sysmessage @32,,1 Warning! There are vendors in the building.
-			src.sysmessage @32,,1 To continue, remove them and select convert again.
-			return 1
-		endif
-	endif
+    if (<region.uid> == <uid>)
+        if (strmatch(<obody>,<def.vendor_body_male>)) || (strmatch(<obody>,<def.vendor_body_female>))
+            src.sysmessage @32,,1 Warning! There are vendors in the building.
+            src.sysmessage @32,,1 To continue, remove them and select convert again.
+            return 1
+        endif
+    endif
 endfor
 if (<eval <value>+<increasedstorage>> < <serv.multidef.m_foundation_<local.xy>.value>)
-	local.extra=<eval <serv.multidef.m_foundation_<local.xy>.value>-(<value>+<tag0.boughtstorage>)>
-	if (<ref2.gold> >= <dlocal.extra>)
-		ref2.gold -= <dlocal.extra>
-		ref2.sysmessage @,,1 <dlocal.extra> gp has been deducted from your bank for this conversion.
-		local.p=<p>
-		local.buildon=<tag0.buildon>
-		local.transfer=<tag0.lasttransfer>
-		remove
-		serv.newitem m_foundation_<local.xy>
-		new.p <local.p>
-		new.multicreate
-		new.owner <ref2>
-		new.tag0.convert=1
-		new.tag.buildon=<local.buildon>
-		new.tag.lasttransfer=<local.transfer>
-		ref2.sysmessage @,,1 The number of houses you own is now <ref2.houses>
-	else
-		src.sysmessage @32,,1 You lack the funds to convert this house.
-		return 1
-	endif
+    local.extra=<eval <serv.multidef.m_foundation_<local.xy>.value>-(<value>+<tag0.boughtstorage>)>
+    if (<ref2.gold> >= <dlocal.extra>)
+        ref2.gold -= <dlocal.extra>
+        ref2.sysmessage @,,1 <dlocal.extra> gp has been deducted from your bank for this conversion.
+        local.p=<p>
+        local.buildon=<tag0.buildon>
+        local.transfer=<tag0.lasttransfer>
+        remove
+        serv.newitem m_foundation_<local.xy>
+        new.p <local.p>
+        new.multicreate
+        new.owner <ref2>
+        new.tag0.convert=1
+        new.tag.buildon=<local.buildon>
+        new.tag.lasttransfer=<local.transfer>
+        ref2.sysmessage @,,1 The number of houses you own is now <ref2.houses>
+    else
+        src.sysmessage @32,,1 You lack the funds to convert this house.
+        return 1
+    endif
 else
-	local.total=<eval ((<value>+<tag0.boughtstorage>)-<serv.multidef.m_foundation_<local.xy>.value>)>
-	ref2.gold += <dlocal.total>
-	ref2.sysmessage @,,1 You have been refunded the difference of <dlocal.total>gp for this conversion.
-	local.p=<p>
-	local.buildon=<tag0.buildon>
-	local.transfer=<tag0.lasttransfer>
-	remove
-	serv.newitem m_foundation_<local.xy>
-	new.p <local.p>
-	new.multicreate
-	new.owner <ref2>
-	new.tag0.convert=1
-	new.tag.buildon=<local.buildon>
-	new.tag.lasttransfer=<local.transfer>
-	ref2.sysmessage @,,1 The number of houses you own is now <ref2.houses>
+    local.total=<eval ((<value>+<tag0.boughtstorage>)-<serv.multidef.m_foundation_<local.xy>.value>)>
+    ref2.gold += <dlocal.total>
+    ref2.sysmessage @,,1 You have been refunded the difference of <dlocal.total>gp for this conversion.
+    local.p=<p>
+    local.buildon=<tag0.buildon>
+    local.transfer=<tag0.lasttransfer>
+    remove
+    serv.newitem m_foundation_<local.xy>
+    new.p <local.p>
+    new.multicreate
+    new.owner <ref2>
+    new.tag0.convert=1
+    new.tag.buildon=<local.buildon>
+    new.tag.lasttransfer=<local.transfer>
+    ref2.sysmessage @,,1 The number of houses you own is now <ref2.houses>
 endif
 
 [FUNCTION f_house_isInside]
 ref1 = <region.uid>
 if ((<ref1.TYPE> == t_multi) || (<ref1.TYPE> == t_multi_custom))
-	return 1
+    return 1
 endif
 return 0
 
 [FUNCTION f_house_checkPlacement]
 REF1=<LINK.owner>//Owner
 if !<ref1.uid>
-	return 1
+    return 1
 endif
 if <def.custom_placement>
-	if (<f_house_checkNearArea>)
-		REF1.SYSMESSAGE @,,1 Bu alana evi kuramassınız.. // FIXME: translate to english!
-		if !(<REF1.ISGM>)
-			link.redeed
-			return 1
-		endif
+    if (<f_house_checkNearArea>)
+        REF1.SYSMESSAGE @,,1 Bu alana evi kuramassınız.. // FIXME: translate to english!
+        if !(<REF1.ISGM>)
+            link.redeed
+            return 1
+        endif
 	endif
 endif
 trysrc <ref1> DIALOG d_house_placement

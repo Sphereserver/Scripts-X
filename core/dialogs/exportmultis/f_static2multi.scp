@@ -41,11 +41,11 @@ f_static2multi
 
 // Targp coordinates of the targetted point.
 [FUNCTION f_static2multi]
-If !<Argn1>	// Pick the top left corner of the multi area.
+If !<Argn1>    // Pick the top left corner of the multi area.
    Sysmessage @tcolor_orange <Def.f_Multis_<Src.CTag0.AccountLang>_Select_Top>
    TargetFg f_static2multi 1
    Return
-Elseif <Argn1> == 1	// Pick the bottom right corner of the multi area.
+Elseif <Argn1> == 1    // Pick the bottom right corner of the multi area.
    Sysmessage @tcolor_orange <Def.f_Multis_<Src.CTag0.AccountLang>_Select_Bottom>
    Tag.Coordinate.X1 = <Targp.X>
    Tag.Coordinate.Y1 = <Targp.Y>
@@ -53,14 +53,14 @@ Elseif <Argn1> == 1	// Pick the bottom right corner of the multi area.
    Tag.Coordinate.M1 = <Targp.M>
    TargetFg f_static2multi 2
    Return
-Else	// Time to convert to multis script
+Else    // Time to convert to multis script
    Tag.Coordinate.X2 = <Targp.X>
    Tag.Coordinate.Y2 = <Targp.Y>
    Tag.Coordinate.Z2 = <Targp.Z>
    Tag.Coordinate.M2 = <Targp.M>
    If <Tag0.Coordinate.X1> < <Tag0.Coordinate.X2>
       Local.Width = 1 + <Tag0.Coordinate.X2> - <Tag0.Coordinate.X1>
-      Local.CX = (<Tag0.Coordinate.X1> + <Tag0.Coordinate.X2>) / 2	// X center of the area
+      Local.CX = (<Tag0.Coordinate.X1> + <Tag0.Coordinate.X2>) / 2    // X center of the area
       Local.Left = (<Local.Width> / 2) - 1
       Local.Right = (<Local.Width> / 2) - 1
    Else
@@ -70,7 +70,7 @@ Else	// Time to convert to multis script
 
    If <Tag0.Coordinate.Y1> < <Tag0.Coordinate.Y2>
       Local.Height = 1 + <Tag0.Coordinate.Y2> - <Tag0.Coordinate.Y1>
-      Local.CY = (<Tag0.Coordinate.Y1> + <Tag0.Coordinate.Y2>) / 2	// Y center of the area
+      Local.CY = (<Tag0.Coordinate.Y1> + <Tag0.Coordinate.Y2>) / 2    // Y center of the area
       Local.Top = (<Local.Height> / 2) - 1
       Local.Bottom = (<Local.Height> / 2)
    Else
@@ -82,7 +82,7 @@ Else	// Time to convert to multis script
    Serv.Log <Def.f_Multis_<Src.CTag0.AccountLang>_Multi_Size>, <Def.f_Multis_<Src.CTag0.AccountLang>_Width_X> <dLocal.Width> - <Def.f_Multis_<Src.CTag0.AccountLang>_Height_Y> <dLocal.Height>
    Serv.Log <Def.f_Multis_<Src.CTag0.AccountLang>_Multi_Center>, X: <dLocal.CX>, Y: <dLocal.CY>
    Local.Pos = <dTag0.Coordinate.X1>,<dTag0.Coordinate.Y1>,<dTag0.Coordinate.M1>
-   Local.End 	= <dTag0.Coordinate.X2>,<dTag0.Coordinate.Y2>,<dTag0.Coordinate.M2>
+   Local.End     = <dTag0.Coordinate.X2>,<dTag0.Coordinate.Y2>,<dTag0.Coordinate.M2>
    Sysmessage @tcolor_green <Def.f_Multis_<Src.CTag0.AccountLang>_Start_Coordinates> <Local.Pos>
    Sysmessage @tcolor_cyan <Def.f_Multis_<Src.CTag0.AccountLang>_End_Coordinates> <Local.End>
 
@@ -107,7 +107,7 @@ Else	// Time to convert to multis script
             Local.Statics = <Serv.Map(<Local.Pos>).Statics>
             If <Local.Statics> > 0
 
-	       Local.dX = <f_convertToMultiCoordinate <dLocal.X> <dLocal.CX>>
+           Local.dX = <f_convertToMultiCoordinate <dLocal.X> <dLocal.CX>>
                Local.dY = <f_convertToMultiCoordinate <dLocal.Y> <dLocal.CY>>
                Local.TerrainZ = <Serv.Map(<Local.Pos>).Terrain.Z>
                For Z 0 <Eval <Local.Statics> - 1>

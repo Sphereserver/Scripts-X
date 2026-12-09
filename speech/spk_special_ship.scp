@@ -6,70 +6,70 @@ VERSION=X1
 
 [speech spk_ship_cmds]
 on=set name *
-	// changes ship name, where *=name.
-	// name=<strmid(<args>,8,64)>
+    // changes ship name, where *=name.
+    // name=<strmid(<args>,8,64)>
 
-on=furl sail	// stop
-on=stop			// stops current ship movement.
-	shipstop
+on=furl sail    // stop
+on=stop            // stops current ship movement.
+    shipstop
 
 on=turn left
-on=port			// turn left
-	shipturnleft
+on=port            // turn left
+    shipturnleft
 
 on=turn right
-on=starboard	// turn right
-	shipturnright
+on=starboard    // turn right
+    shipturnright
 
-on=left			// move ship in desired direction.
+on=left            // move ship in desired direction.
 on=drift left
-	shipdriftleft
+    shipdriftleft
 
-on=right		// move ship in desired direction.
+on=right        // move ship in desired direction.
 on=drift right
-	shipdriftright
+    shipdriftright
 
-on=back			// move ship backwards
-on=backward		// move ship backwards
-on=backwards	// move ship backwards
-	shipback
+on=back            // move ship backwards
+on=backward        // move ship backwards
+on=backwards    // move ship backwards
+    shipback
 
 on=forward
-on=foreward		// moves ship forward.
-on=unfurl sail	// moves ship forward.
-	shipfore
+on=foreward        // moves ship forward.
+on=unfurl sail    // moves ship forward.
+    shipfore
 
 on=forward left
-	shipforeleft
+    shipforeleft
 
 on=forward right
-	shipforeright
+    shipforeright
 
 on=backward left
 on=back left
-	shipbackleft
+    shipbackleft
 
 on=backward right
 on=back right
-	shipbackright
+    shipbackright
 
 on=raise anchor
-	shipanchorraise
+    shipanchorraise
 
 on=drop anchor
-	shipanchordrop
+    shipanchordrop
 
-on=turn around	// turns ship around and proceeds.
-on=come about	// turns ship around and proceeds.
-	shipturn
+on=turn around    // turns ship around and proceeds.
+on=come about    // turns ship around and proceeds.
+    shipturn
 
 on=up
-	shipup
+    shipup
 
 on=down
-	shipdown
+    shipdown
 
 on=land
-	shipland
+    shipland
 
 [eof]

@@ -51,12 +51,12 @@ IF !(<isempty <ARGV[0]>>)
 ENDIF
 
 [DEFNAME BeardStyles]
-Beard.Style.Human.1		i_beard_goatee,		0c670,	-67,	-50
-Beard.Style.Human.2		i_beard_short_med,	0c6d8,	-67,	-47
-Beard.Style.Human.3		i_beard_vandyke,	0c6da,	-67,	-50
-Beard.Style.Human.4		i_beard_long,		0c671,	-67,	-55
-Beard.Style.Human.5		i_beard_short,		0c672,	-67,	-47
-Beard.Style.Human.6		i_beard_long_med,	0c6d9,	-67,	-55
-Beard.Style.Human.7		i_beard_mustache,	0c678,	-67,	-48
+Beard.Style.Human.1        i_beard_goatee,        0c670,    -67,    -50
+Beard.Style.Human.2        i_beard_short_med,    0c6d8,    -67,    -47
+Beard.Style.Human.3        i_beard_vandyke,    0c6da,    -67,    -50
+Beard.Style.Human.4        i_beard_long,        0c671,    -67,    -55
+Beard.Style.Human.5        i_beard_short,        0c672,    -67,    -47
+Beard.Style.Human.6        i_beard_long_med,    0c6d9,    -67,    -55
+Beard.Style.Human.7        i_beard_mustache,    0c678,    -67,    -48
 
 [EOF]

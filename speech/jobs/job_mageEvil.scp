@@ -10,18 +10,18 @@ ON=Hi
 ON=Hello
 ON=Greet
 ON=Hail
-	SAY=What?  Did I hear a mouse squeaking?  Ah I see... 'tis a lowly dog whining.
+    SAY=What?  Did I hear a mouse squeaking?  Ah I see... 'tis a lowly dog whining.
 
 ON=Bye
 ON=Goodbye
 ON=Farewell
-	SAY=Go!
-	BYE
-	return 1
+    SAY=Go!
+    BYE
+    return 1
 
 ON=job
 ON=what do you do
-	SAY=I am the human embodiment of the arcane arts.
+    SAY=I am the human embodiment of the arcane arts.
 
 ON=ABBEY
 SAY=Ask me not of the secret abbey.

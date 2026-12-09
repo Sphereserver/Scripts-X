@@ -12,19 +12,19 @@ RETURN <EVAL <P.X>+<ARGN1>>, <EVAL <P.Y>+<ARGN2>>, <EVAL <P.Z>+<ARGN3>>
 
 [FUNCTION f_moveback]
 IF (<ARGN1>)
-	DOSWITCH (<DIR>)
-	LOCAL.OK=<MOVE s>
-	LOCAL.OK=<MOVE sw>
-	LOCAL.OK=<MOVE w>
-	LOCAL.OK=<MOVE nw>
-	LOCAL.OK=<MOVE n>
-	LOCAL.OK=<MOVE ne>
-	LOCAL.OK=<MOVE e>
-	LOCAL.OK=<MOVE se>
-	ENDDO
-	IF (<LOCAL.OK>&08)
-		RETURN 1
-	ENDIF
+    DOSWITCH (<DIR>)
+    LOCAL.OK=<MOVE s>
+    LOCAL.OK=<MOVE sw>
+    LOCAL.OK=<MOVE w>
+    LOCAL.OK=<MOVE nw>
+    LOCAL.OK=<MOVE n>
+    LOCAL.OK=<MOVE ne>
+    LOCAL.OK=<MOVE e>
+    LOCAL.OK=<MOVE se>
+    ENDDO
+    IF (<LOCAL.OK>&08)
+        RETURN 1
+    ENDIF
 ENDIF
 DOSWITCH (<DIR>)
 MOVE s
@@ -40,19 +40,19 @@ FIX
 
 [FUNCTION f_moveforward]
 IF (<ARGN1>)
-	DOSWITCH (<DIR>)
-	LOCAL.OK=<MOVE n>
-	LOCAL.OK=<MOVE ne>
-	LOCAL.OK=<MOVE e>
-	LOCAL.OK=<MOVE se>
-	LOCAL.OK=<MOVE s>
-	LOCAL.OK=<MOVE sw>
-	LOCAL.OK=<MOVE w>
-	LOCAL.OK=<MOVE nw>
-	ENDDO
-	IF (<LOCAL.OK>&08)
-		RETURN 1
-	ENDIF
+    DOSWITCH (<DIR>)
+    LOCAL.OK=<MOVE n>
+    LOCAL.OK=<MOVE ne>
+    LOCAL.OK=<MOVE e>
+    LOCAL.OK=<MOVE se>
+    LOCAL.OK=<MOVE s>
+    LOCAL.OK=<MOVE sw>
+    LOCAL.OK=<MOVE w>
+    LOCAL.OK=<MOVE nw>
+    ENDDO
+    IF (<LOCAL.OK>&08)
+        RETURN 1
+    ENDIF
 ENDIF
 DOSWITCH (<DIR>)
 MOVE n
@@ -70,37 +70,37 @@ REF1=<QVAL <ARGN1>?<ARGN1>:<SRC.UID>>
 LOCAL.DX=<REF1.P.X>-<P.X>
 LOCAL.DY=<REF1.P.Y>-<P.Y>
 IF (<REF1.DIR> == 0)
-	IF (<LOCAL.DX> == 0) && (<LOCAL.DY> > 0)
-		RETURN 1
-	ENDIF
+    IF (<LOCAL.DX> == 0) && (<LOCAL.DY> > 0)
+        RETURN 1
+    ENDIF
 ELIF (<REF1.DIR> == 1)
-	IF (<LOCAL.DX> == -<LOCAL.DY>) && (<LOCAL.DX> < 0)
-		RETURN 1
-	ENDIF
+    IF (<LOCAL.DX> == -<LOCAL.DY>) && (<LOCAL.DX> < 0)
+        RETURN 1
+    ENDIF
 ELIF (<REF1.DIR> == 2)
-	IF (<LOCAL.DY> == 0) && (<LOCAL.DX> < 0)
-		RETURN 1
-	ENDIF
+    IF (<LOCAL.DY> == 0) && (<LOCAL.DX> < 0)
+        RETURN 1
+    ENDIF
 ELIF (<REF1.DIR> == 3)
-	IF (<LOCAL.DX> == <LOCAL.DY>) && (<LOCAL.DX> < 0)
-		RETURN 1
-	ENDIF
+    IF (<LOCAL.DX> == <LOCAL.DY>) && (<LOCAL.DX> < 0)
+        RETURN 1
+    ENDIF
 ELIF (<REF1.DIR> == 4)
-	IF (<LOCAL.DX> == 0) && (<LOCAL.DY> < 0)
-		RETURN 1
-	ENDIF
+    IF (<LOCAL.DX> == 0) && (<LOCAL.DY> < 0)
+        RETURN 1
+    ENDIF
 ELIF (<REF1.DIR> == 5)
-	IF (<LOCAL.DX> == -<LOCAL.DY>) && (<LOCAL.DX> > 0)
-		RETURN 1
-	ENDIF
+    IF (<LOCAL.DX> == -<LOCAL.DY>) && (<LOCAL.DX> > 0)
+        RETURN 1
+    ENDIF
 ELIF (<REF1.DIR> == 6)
-	IF (<LOCAL.DY> == 0) && (<LOCAL.DX> > 0)
-		RETURN 1
-	ENDIF
+    IF (<LOCAL.DY> == 0) && (<LOCAL.DX> > 0)
+        RETURN 1
+    ENDIF
 ELIF (<REF1.DIR> == 7)
-	IF (<LOCAL.DX> == <LOCAL.DY>) && (<LOCAL.DX> > 0)
-		RETURN 1
-	ENDIF
+    IF (<LOCAL.DX> == <LOCAL.DY>) && (<LOCAL.DX> > 0)
+        RETURN 1
+    ENDIF
 ENDIF
 RETURN 0
 

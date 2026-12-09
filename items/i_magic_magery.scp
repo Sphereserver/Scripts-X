@@ -163,7 +163,7 @@ ON=@Create
    MOREP=-1,-1
    MORE1=10
 ON=@ClientTooltip
-   addcliloc 1075217,<dMORE1>	//~1_val~ charges remaining
+   addcliloc 1075217,<dMORE1>    //~1_val~ charges remaining
 
 [ITEMDEF 01f15]
 //recall rune

@@ -7,7 +7,7 @@
 [function f_create_spawner]
 for 0 5
   if !(<isempty <argv<dlocal._for>>>)
-    if (strmatch(*:*,<argv<dlocal._for>>))	//check to see if more than one npc on the spawner
+    if (strmatch(*:*,<argv<dlocal._for>>))    //check to see if more than one npc on the spawner
       local.spawn_array=<explode :,<argv<dlocal._for>>>
     endif
 
@@ -23,29 +23,29 @@ for 0 5
     endif
 /////end of validation
 
-    if (<resourcetype <argv[<dlocal._for>]>> == <def.res_chardef>)	//check for if it's an npc or an item
+    if (<resourcetype <argv[<dlocal._for>]>> == <def.res_chardef>)    //check for if it's an npc or an item
       local.type=t_spawn_char
-    elseif (<resourcetype <argv[<dlocal._for>]>> == <def.res_itemdef>)	//<serv.itemdef.<argv<dlocal._for>>>
+    elseif (<resourcetype <argv[<dlocal._for>]>> == <def.res_itemdef>)    //<serv.itemdef.<argv<dlocal._for>>>
       local.type=t_spawn_item
     endif
 
     serv.newitem i_worldgem_bit
-    new.type=<local.type>					//<qval <serv.chardef.<argv<dlocal._for>>>?t_spawn_char:t_spawn_item>
+    new.type=<local.type>                    //<qval <serv.chardef.<argv<dlocal._for>>>?t_spawn_char:t_spawn_item>
     if (<new.type> == t_spawn_char)
       new.events=+t_custom_spawner_char
     else
-      new.events=+t_custom_spawner_item		//this will apply for items/multis
+      new.events=+t_custom_spawner_item        //this will apply for items/multis
       new.attr=090
     endif
     if (<local.spawn_array>)
       new.tag.spawn_array=<local.spawn_array>
       new.more1=<strarg <local.spawn_array>>
     else
-      new.more1=<argv<dlocal._for>> 					//more1
+      new.more1=<argv<dlocal._for>>                     //more1
     endif
-    new.p=<argv[6]>,<argv[7]>,<argv[8]>,<dvar0.spawner_facet>	//<argv[9]>	//p
-    new.morep=<argv[10]>,<argv[11]>,<argv[12]>				//morep
-    new.amount=<argv[<eval 15 + <local._for>>]>				//amount
+    new.p=<argv[6]>,<argv[7]>,<argv[8]>,<dvar0.spawner_facet>    //<argv[9]>    //p
+    new.morep=<argv[10]>,<argv[11]>,<argv[12]>                //morep
+    new.amount=<argv[<eval 15 + <local._for>>]>                //amount
     new.update
     new.timer=<R<argv[10]>,<argv[11]>>
   endif

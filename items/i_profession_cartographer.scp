@@ -158,7 +158,7 @@ CATEGORY=Items by Professions
 SUBSECTION=Cartographer
 DESCRIPTION=Cartography Table (South)(Off)
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_cartography_table)

@@ -19,9 +19,9 @@ BONUS_STATS=50
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You fail your attempt at contacting the netherworld.
+    SRC.SYSMESSAGE You fail your attempt at contacting the netherworld.
 
 ON=@Abort
-	SRC.SYSMESSAGE You stop trying to commune with the netherworld.
+    SRC.SYSMESSAGE You stop trying to commune with the netherworld.
 
 [EOF]

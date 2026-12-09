@@ -9,7 +9,7 @@ while !<isempty <def.worlddecorator_facet_<dlocal.n>_<dlocal.x>>>
 endwhile
 src.sysmessage @<eval 026+(<local.n>*20)> Decorating <def0.worlddecorator_facet_<dlocal.n>> complete.
 
-[function f_link_double_doors]	//And remove double door
+[function f_link_double_doors]    //And remove double door
 //send an item to 1 1 1 <map_plane> and make it run this function, then remove the item
 local.p=<p>
 for 0 5

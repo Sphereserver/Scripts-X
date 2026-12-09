@@ -18,51 +18,51 @@ resizepic 10 10 3000 550 380
 dhtmlgump 20 15 510 25 0 0 <def0.center>TOWNMASTER FUNCTIONS<def0.centere>
 
 If (<def0.TOWNSCONFIG_ALLOW_CHANGENAME> || <src.isgm>)
-	If (<tag0.changename_time> <= <serv.time>)	// Set Town Name
-	  button 20 40 4005 4007 1 0 1
-	  dhtmlgump 55 40 240 30 0 0 Set the town name.
-	else
-	  gumppic 20 40 4020
-	  dhtmlgump 55 40 370 30 0 0 Set the town name. N/A FOR <f_stonesys_determine_timeleft <tag0.changename_time>>
-	endif
+    If (<tag0.changename_time> <= <serv.time>)    // Set Town Name
+      button 20 40 4005 4007 1 0 1
+      dhtmlgump 55 40 240 30 0 0 Set the town name.
+    else
+      gumppic 20 40 4020
+      dhtmlgump 55 40 370 30 0 0 Set the town name. N/A FOR <f_stonesys_determine_timeleft <tag0.changename_time>>
+    endif
 else
   gumppic 20 40 4020
   dhtmlgump 55 40 370 30 0 0 Set the town name. N/A.
 endif
 
 If (<def0.TOWNSCONFIG_ALLOW_CHANGEABBR> || <src.isgm>)
-	If (<tag0.changeabbrev_time> <= <serv.time>)	// Set Town Abbrev
-	  button 20 70 4005 4007 1 0 2
-	  dhtmlgump 55 70 240 30 0 0 Set the town's abbreviation.
-	else
-	  gumppic 20 70 4020
-	  dhtmlgump 55 70 370 30 0 0 Set the town's abbreviation. N/A FOR FOR <f_stonesys_determine_timeleft <tag0.changeabbrev_time>>
-	endif
+    If (<tag0.changeabbrev_time> <= <serv.time>)    // Set Town Abbrev
+      button 20 70 4005 4007 1 0 2
+      dhtmlgump 55 70 240 30 0 0 Set the town's abbreviation.
+    else
+      gumppic 20 70 4020
+      dhtmlgump 55 70 370 30 0 0 Set the town's abbreviation. N/A FOR FOR <f_stonesys_determine_timeleft <tag0.changeabbrev_time>>
+    endif
 else
   gumppic 20 70 4020
   dhtmlgump 55 70 370 30 0 0 Set the town's abbreviation. N/A.
 endif
 
 If (<def0.TOWNSCONFIG_ALLOW_CHANGEALIGN> || <src.isgm>)
-	If (<f_townsys_iswarring>)
-	  gumppic 20 100 4020
-	  dhtmlgump 55 100 450 30 0 0 Change alignment. N/A DURING WARs // Town Type
-	elif (<tag0.changealign_time> <= <serv.time>)
-	  button 20 100 4005 4007 1 0 3
-	  dhtmlgump 55 100 450 30 0 0 Change alignment: Currently <def0.townsconfig_align_<align>> // Town Type
-	else
-	  gumppic 20 100 4020
-	  dhtmlgump 55 100 450 30 0 0 Change alignment. N/A FOR <f_stonesys_determine_timeleft <tag0.changealign_time>> // Town Type
-	endif
+    If (<f_townsys_iswarring>)
+      gumppic 20 100 4020
+      dhtmlgump 55 100 450 30 0 0 Change alignment. N/A DURING WARs // Town Type
+    elif (<tag0.changealign_time> <= <serv.time>)
+      button 20 100 4005 4007 1 0 3
+      dhtmlgump 55 100 450 30 0 0 Change alignment: Currently <def0.townsconfig_align_<align>> // Town Type
+    else
+      gumppic 20 100 4020
+      dhtmlgump 55 100 450 30 0 0 Change alignment. N/A FOR <f_stonesys_determine_timeleft <tag0.changealign_time>> // Town Type
+    endif
 else
   gumppic 20 100 4020
   dhtmlgump 55 100 450 30 0 0 Change alignment. N/A.
 endif
 
 dhtmlgump 55 130 200 30 0 0 Set the town's charter.
-  button 20 130 4005 4007 1 0 4	// Set Charter
+  button 20 130 4005 4007 1 0 4    // Set Charter
 
-If (<member.count> > 1)	// Dismiss a member
+If (<member.count> > 1)    // Dismiss a member
   dhtmlgump 55 160 200 30 0 0 Dismiss a member.
   button 20 160 4005 4007 1 0 5
 else
@@ -71,11 +71,11 @@ else
 endif
 
 If (<def0.TOWNSCONFIG_ALLOW_WARMENU> || <src.isgm>)
-	dhtmlgump 55 190 200 30 0 0 Go to the War Menu.
-	  button 20 190 4005 4007 1 0 6	// War Menu
+    dhtmlgump 55 190 200 30 0 0 Go to the War Menu.
+      button 20 190 4005 4007 1 0 6    // War Menu
 else
-	dhtmlgump 55 190 200 30 0 0 Go to the War Menu.
-	gumppic 20 160 4020	// War Menu
+    dhtmlgump 55 190 200 30 0 0 Go to the War Menu.
+    gumppic 20 160 4020    // War Menu
 endif
 
 If (<member.count <def0.STONEPRIV_CANDIDATE>> > 0) // Candidates
@@ -122,37 +122,37 @@ ON=0 12
     return 1
   endif
 
-  If (<argn1> == 1)	// Town Name
+  If (<argn1> == 1)    // Town Name
     If ((<def0.TOWNSCONFIG_ALLOW_CHANGENAME> || <src.isgm>) && (<tag0.changename_time> <= <serv.time>))
       src.ctag.town_prompthandler_townuid=<uid>
       try src.promptconsole f_prompthandler_townname,Enter new town name (min: <dDEF0.TOWNSCONFIG_NAME_MINLENGTH> max: <dDEF0.TOWNSCONFIG_NAME_MAXLENGTH>):
     endif
-  elif (<argn1> == 2)	// Town Abbrev
+  elif (<argn1> == 2)    // Town Abbrev
     If ((<def0.TOWNSCONFIG_ALLOW_CHANGEABBR> || <src.isgm>) && (<tag0.changeabbrev_time> <= <serv.time>))
       src.ctag.town_prompthandler_townuid=<uid>
       try src.promptconsole f_prompthandler_townabbrev,Enter new town abbreviation (min: <dDEF0.TOWNSCONFIG_ABBREV_MINLENGTH> max: <dDEF0.TOWNSCONFIG_ABBREV_MAXLENGTH>):
     endif
-  elif (<argn1> == 3)	// Town Type
+  elif (<argn1> == 3)    // Town Type
     If ((<def0.TOWNSCONFIG_ALLOW_CHANGEALIGN> || <src.isgm>) && ((!<f_townsys_iswarring>) || (<tag0.changealign_time> <= <serv.time>)))
       sdialog d_Town_ChangeAlign,0
     endif
-  elif (<argn1> == 4)	// Charter
+  elif (<argn1> == 4)    // Charter
     sdialog d_Town_SetCharter,0,
-  elif (<argn1> == 5)	// Dismiss member
+  elif (<argn1> == 5)    // Dismiss member
     sdialog d_Town_CharList,0,<def0.TOWNSDLG_LISTTYPE_DISMISSMEMBER>
-  elif (<argn1> == 6)	// War Menu
-  	If (<def0.TOWNSCONFIG_ALLOW_WARMENU> || <src.isgm>)
-    	sdialog d_Town_Master_Warfare,0
+  elif (<argn1> == 6)    // War Menu
+      If (<def0.TOWNSCONFIG_ALLOW_WARMENU> || <src.isgm>)
+        sdialog d_Town_Master_Warfare,0
     endif
-  elif (<argn1> == 7)	// Candidate Menu
+  elif (<argn1> == 7)    // Candidate Menu
     sdialog d_Town_CharList,0,<def0.TOWNSDLG_LISTTYPE_ADMINCANDIDATES>
-  elif (<argn1> == 8)	// Set Townmaster title
+  elif (<argn1> == 8)    // Set Townmaster title
     src.ctag.town_prompthandler_townuid=<uid>
     src.ctag.town_prompthandler_thisuid=<src.uid>
     try src.promptconsole f_prompthandler_towntitle,New title (<dDEF0.TOWNSCONFIG_TITLE_MAXLENGTH> characters max):
-  elif (<argn1> == 9)	// Grant title
+  elif (<argn1> == 9)    // Grant title
     sdialog d_Town_CharList,0,<def0.TOWNSDLG_LISTTYPE_GRANTTITLE>
-  elif (<argn1> == 10)	// Move stone
+  elif (<argn1> == 10)    // Move stone
     If (<def0.TOWNSCONFIG_ALLOWTELEPORT>)
       if ( <tag0.stonesys_moveruid> )
         ref1 = <tag0.stonesys_moveruid>

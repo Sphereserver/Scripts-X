@@ -209,7 +209,7 @@ If <Local.File>
    File.Writeline " "
    File.Writeline [AREADEF a_<CTag0.Region.Record.Area.Name>]
    File.Writeline EVENTS=r_default,r_default_rock,r_default_water,r_default_tree,r_default_grass
-   File.Writeline NAME=<CTag0.Region.Record.Name>	//<ARGS>
+   File.Writeline NAME=<CTag0.Region.Record.Name>    //<ARGS>
    File.Writeline FLAGS=region_antimagic_all|region_antimagic_recall_in|region_antimagic_recall_out|region_antimagic_gate|region_antimagic_teleport|region_antimagic_damage|region_flag_ship|region_flag_nobuilding|region_flag_announce|region_flag_insta_logout|region_flag_underground|region_flag_nodecay|region_flag_safe|region_flag_no_pvp|region_flag_arena|region_flag_nomining|region_flag_walk_noblockheight
    File.Writeline GROUP=<CTag0.Region.Record.Group>
    File.Writeline P=<CTag0.Region.Record.P>

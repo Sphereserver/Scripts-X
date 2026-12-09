@@ -65,8 +65,8 @@ items/material_nonbase/
 //items/not_complete/  //uncomment this line before execute dui command to avoid
 items/weapons/
 multis/
-core/regionresources.scp 	//Must be define after ITEM
-core/regiontypes.scp		//Must be define after ITEM
+core/regionresources.scp     //Must be define after ITEM
+core/regiontypes.scp        //Must be define after ITEM
 events/
 spells/
 npcs/
@@ -270,7 +270,7 @@ Xen
 Ylem
 Zan
 
-[PLEVEL 1]	// extra player commands.
+[PLEVEL 1]    // extra player commands.
 AFK
 DETAIL
 WHERE
@@ -282,7 +282,7 @@ PASSWORD
 EMAIL
 HELPPAGE
 
-[PLEVEL 2]	// extra counselor commands.
+[PLEVEL 2]    // extra counselor commands.
 //HELP
 CAST
 TELE
@@ -306,8 +306,8 @@ JAIL
 FORGIVE
 
 // Scripted functions
-t	// teleport
-sm	// staff message
+t    // teleport
+sm    // staff message
 
 
 [PLEVEL 3]

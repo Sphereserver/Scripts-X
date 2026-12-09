@@ -6,8 +6,8 @@ VERSION=X1
 
 [Teleporters]
 //Mondain's Legacy Teleports
-535,992,0,0=6985,340,0,0=tp_Yew_Heartwood	//add i_fx_field_paralyze here
-6984,338,0,0=535,994,0,0=tp_Heartwood_Yew	//add i_fx_field_paralyze here
+535,992,0,0=6985,340,0,0=tp_Yew_Heartwood    //add i_fx_field_paralyze here
+6984,338,0,0=535,994,0,0=tp_Heartwood_Yew    //add i_fx_field_paralyze here
 
 1714,2997,0,0=6309,892,-1,0=tp_TrinsicTerritory_PaintedCaves1
 1714,2996,0,0=6309,891,-1,0=tp_TrinsicTerritory_PaintedCaves2
@@ -19,7 +19,7 @@ VERSION=X1
 587,1638,0,0=6478,863,11,0=tp_YewTerritory_BlightedGrove1
 588,1638,0,0=6478,863,11,0=tp_YewTerritory_BlightedGrove2
 589,1638,0,0=6478,863,11,0=tp_YewTerritory_BlightedGrove3
-6477,862,10,0=587,1641,-1,0=tp_BlightedGrove_YewTerritory	//add i_fx_field_paralyze here
+6477,862,10,0=587,1641,-1,0=tp_BlightedGrove_YewTerritory    //add i_fx_field_paralyze here
 
 6472,869,20,0=6574,888,0,0=tp_BlightedGrove_BlightedGroveCave1
 6473,869,20,0=6575,888,0,0=tp_BlightedGrove_BlightedGroveCave2
@@ -49,8 +49,8 @@ VERSION=X1
 6554,104,0,0=6555,115,0,0=tp_PrismOfLight_Teleport3
 6582,109,0,0=6552,142,0,0=tp_PrismOfLight_Teleport4
 
-6537,175,0,0=6515,184,0,0=tp_PrismOfLight_PrismOfLightKeyRoom		//add i_moongate_blue here (color=0481)
-6515,184,0,0=6537,175,0,0=tp_PrismOfLightKeyRoom_PrismOfLight		//add i_moongate_blue here (color=0481)
+6537,175,0,0=6515,184,0,0=tp_PrismOfLight_PrismOfLightKeyRoom        //add i_moongate_blue here (color=0481)
+6515,184,0,0=6537,175,0,0=tp_PrismOfLightKeyRoom_PrismOfLight        //add i_moongate_blue here (color=0481)
 
 6477,94,-49,0=6476,76,-35,0=tp_PrismOfLight_PrismOfLightSnakePit
 6471,75,-23,0=6477,94,-49,0=tp_PrismOfLightSnakePit_PrismOfLight
@@ -58,8 +58,8 @@ VERSION=X1
 6578,160,12,0=6577,177,30,0=tp_PrismOfLight_PrismOfLightCamp
 6577,176,30,0=6578,159,13,0=tp_PrismOfLightCamp_PrismOfLight
 
-6541,117,-15,0=6523,136,-20,0=tp_PrismOfLight_PrismOfLightBossRoom	//add i_moongate_red here
-6523,136,-20,0=6541,117,-15,0=tp_PrismOfLightBossRoom_PrismOfLight	//add i_moongate_red here
+6541,117,-15,0=6523,136,-20,0=tp_PrismOfLight_PrismOfLightBossRoom    //add i_moongate_red here
+6523,136,-20,0=6541,117,-15,0=tp_PrismOfLightBossRoom_PrismOfLight    //add i_moongate_red here
 
 5577,3018,25,0=6222,335,60,0=tp_LostLands_PalaceOfParoxysmus1
 5578,3019,25,0=6222,335,60,0=tp_LostLands_PalaceOfParoxysmus2

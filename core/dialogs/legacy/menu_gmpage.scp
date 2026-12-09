@@ -58,8 +58,8 @@ SYSMESSAGE Help request aborted.
 [ITEMDEF i_teleport_delay]
 // Create an object that just is an equipped timer.
 // src.newitem i_teleport_delay
-// src.act.equip		// We must equip this on the char we want to effect.
-// src.act.timer 100	// if we want to change the time
+// src.act.equip        // We must equip this on the char we want to effect.
+// src.act.timer 100    // if we want to change the time
 //
 NAME=Delay Teleport
 ID=i_handr_1
@@ -68,27 +68,27 @@ WEIGHT=0
 LAYER=layer_special
 
 ON=@Create
-	ATTR=attr_invis|attr_decay
-	MORE1=10
-	MOREP=a_helpdesk
+    ATTR=attr_invis|attr_decay
+    MORE1=10
+    MOREP=a_helpdesk
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	// Take the effect we would like.
-	if ( <cont> )
-		if ( <more1> )
-			cont.message <EVAL(<more1>)> // put countdown above my head.
-			more1=<more1>-1
-			TIMER=1
-			return 1
-		else
-			cont.go <morep>
-		endif
-	endif
-	// normal timer fall through is to delete the item
-	remove
-	return 1
+    // Take the effect we would like.
+    if ( <cont> )
+        if ( <more1> )
+            cont.message <EVAL(<more1>)> // put countdown above my head.
+            more1=<more1>-1
+            TIMER=1
+            return 1
+        else
+            cont.go <morep>
+        endif
+    endif
+    // normal timer fall through is to delete the item
+    remove
+    return 1
 
 [EOF]

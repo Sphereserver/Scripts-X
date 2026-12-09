@@ -20,9 +20,9 @@ BONUS_STATS=25
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You are unable to pick the lock.
+    SRC.SYSMESSAGE You are unable to pick the lock.
 
 ON=@Abort
-	SRC.SYSMESSAGE You stop trying to pick the lock.
+    SRC.SYSMESSAGE You stop trying to pick the lock.
 
 [EOF]

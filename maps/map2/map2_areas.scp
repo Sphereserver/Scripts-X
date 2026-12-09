@@ -6,7 +6,7 @@ VERSION=X1
 
 [COMMENT sphere_map2]
 Ilshenar
-MAP2=2304,1600,-1,2,2	//900 sectors of size 64x64
+MAP2=2304,1600,-1,2,2    //900 sectors of size 64x64
 
 ////////////////////////////////////////
 // Facet

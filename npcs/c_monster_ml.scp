@@ -148,26 +148,26 @@ SUBSECTION=Slimes
 DESCRIPTION=Plague spawn
 
 on=@create
-	npc=brain_monster
-	color=010
-	str={201, 300}
-	dex={80}
-	int={16, 20}
-	maxhits={121, 180}
-	//resphysical={35, 45}
-	resfire={30, 40}
-	rescold={25, 35}
-	respoison={65, 75}
-	resenergy={25, 35}
-	magicresistance={25.0}
-	tactics={25.0}
-	wrestling={50.0}
-	fame=1000
-	karma=-1000
-	body={c_elemental_earth 1 c_headless 1 {c_man 1 c_woman 1} 1 c_gorilla 1 c_serpent_giant 1 c_slime 1}
+    npc=brain_monster
+    color=010
+    str={201, 300}
+    dex={80}
+    int={16, 20}
+    maxhits={121, 180}
+    //resphysical={35, 45}
+    resfire={30, 40}
+    rescold={25, 35}
+    respoison={65, 75}
+    resenergy={25, 35}
+    magicresistance={25.0}
+    tactics={25.0}
+    wrestling={50.0}
+    fame=1000
+    karma=-1000
+    body={c_elemental_earth 1 c_headless 1 {c_man 1 c_woman 1} 1 c_gorilla 1 c_serpent_giant 1 c_slime 1}
 
 on=@createloot
-	item=i_gold,{25 50}
+    item=i_gold,{25 50}
 
 [CHARDEF 07c]
 //Master Theophilus is a named necromancer that can be found in Bedlam. While it uses the Evil Mage graphical ID this NPC was introduced in ML.

@@ -19,29 +19,29 @@ BONUS_STATS=25
 ADV_RATE=10.0,200.0,800.0
 
 ON=@PreStart
-	IF !(<FLAGS> & statf_invisible|statf_hidden)
-		SYSMESSAGE You must hide first
-		return 1
-	ELIF (<HIDING> < 80.0)
-		SYSMESSAGE You are not hidden well enough.  Become better at hiding.
-		REVEAL
-		return 1
-	ELIF (<GetCharArmorRating> >= 42)
-		SYSMESSAGE You could not hope to move quietly wearing this much armor.
-		REVEAL
-		return 1
-	ENDIF
+    IF !(<FLAGS> & statf_invisible|statf_hidden)
+        SYSMESSAGE You must hide first
+        return 1
+    ELIF (<HIDING> < 80.0)
+        SYSMESSAGE You are not hidden well enough.  Become better at hiding.
+        REVEAL
+        return 1
+    ELIF (<GetCharArmorRating> >= 42)
+        SYSMESSAGE You could not hope to move quietly wearing this much armor.
+        REVEAL
+        return 1
+    ENDIF
 
 ON=@Success
-	STEPSTEALTH = <eval <STEALTH>/50>
-	SYSMESSAGE You begin to move quietly.
+    STEPSTEALTH = <eval <STEALTH>/50>
+    SYSMESSAGE You begin to move quietly.
 
 ON=@Fail
-	SYSMESSAGE You fail in your attempt to move unnoticed.
-	REVEAL
+    SYSMESSAGE You fail in your attempt to move unnoticed.
+    REVEAL
 
 ON=@Abort
-	SYSMESSAGE You give up trying to hide here.
+    SYSMESSAGE You give up trying to hide here.
 
 [FUNCTION GetCharArmorRating]
 ARGS=4,6,7,10,13,19,24
@@ -71,33 +71,33 @@ ELIF (<DISPIDDEC> >= 9793) && (<DISPIDDEC> <= 9800)
 ENDIF
 
 [DEFNAME ArmorRating]
-ArmorRating.Studded.Layer4	6
-ArmorRating.Studded.Layer7	2
-ArmorRating.Studded.Layer10	2
-ArmorRating.Studded.Layer13	10
-ArmorRating.Studded.Layer19	4
-ArmorRating.Bone.Layer4		15
-ArmorRating.Bone.Layer6		10
-ArmorRating.Bone.Layer7		5
-ArmorRating.Bone.Layer13	25
-ArmorRating.Bone.Layer19	10
-ArmorRating.Ring.Layer4		15
-ArmorRating.Ring.Layer7		5
-ArmorRating.Ring.Layer13	25
-ArmorRating.Ring.Layer19	10
-ArmorRating.Chain.Layer4	15
-ArmorRating.Chain.Layer6	10
-ArmorRating.Chain.Layer13	25
-ArmorRating.Plate.Layer24	15
-ArmorRating.Plate.Layer6	10
-ArmorRating.Plate.Layer7	5
-ArmorRating.Plate.Layer10	5
-ArmorRating.Plate.Layer13	25
-ArmorRating.Plate.Layer19	10
-ArmorRating.Dragon.Layer4	15
-ArmorRating.Dragon.Layer6	10
-ArmorRating.Dragon.Layer7	5
-ArmorRating.Dragon.Layer13	25
-ArmorRating.Dragon.Layer19	10
+ArmorRating.Studded.Layer4    6
+ArmorRating.Studded.Layer7    2
+ArmorRating.Studded.Layer10    2
+ArmorRating.Studded.Layer13    10
+ArmorRating.Studded.Layer19    4
+ArmorRating.Bone.Layer4        15
+ArmorRating.Bone.Layer6        10
+ArmorRating.Bone.Layer7        5
+ArmorRating.Bone.Layer13    25
+ArmorRating.Bone.Layer19    10
+ArmorRating.Ring.Layer4        15
+ArmorRating.Ring.Layer7        5
+ArmorRating.Ring.Layer13    25
+ArmorRating.Ring.Layer19    10
+ArmorRating.Chain.Layer4    15
+ArmorRating.Chain.Layer6    10
+ArmorRating.Chain.Layer13    25
+ArmorRating.Plate.Layer24    15
+ArmorRating.Plate.Layer6    10
+ArmorRating.Plate.Layer7    5
+ArmorRating.Plate.Layer10    5
+ArmorRating.Plate.Layer13    25
+ArmorRating.Plate.Layer19    10
+ArmorRating.Dragon.Layer4    15
+ArmorRating.Dragon.Layer6    10
+ArmorRating.Dragon.Layer7    5
+ArmorRating.Dragon.Layer13    25
+ArmorRating.Dragon.Layer19    10
 
 [EOF]

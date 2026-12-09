@@ -18,10 +18,10 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Wands
 DESCRIPTION=Wand of Summon Undead
 ON=@Create
-	MOREX=s_summon_undead
-	MOREY=50.0
-	MORE2=10
-	ATTR=attr_magic
+    MOREX=s_summon_undead
+    MOREY=50.0
+    MORE2=10
+    ATTR=attr_magic
 
 [ITEMDEF i_wand_animate_dead]
 ID=i_wand_4
@@ -31,10 +31,10 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Wands
 DESCRIPTION=Wand of Animate Dead
 ON=@Create
-	MOREX=s_animate_dead
-	MOREY=50.0
-	MORE2=10
-	ATTR=attr_magic
+    MOREX=s_animate_dead
+    MOREY=50.0
+    MORE2=10
+    ATTR=attr_magic
 
 [ITEMDEF i_wand_bone_armor]
 ID=i_wand_4
@@ -44,10 +44,10 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Wands
 DESCRIPTION=Wand of Bone Armor
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_bone_armor
-	MOREY=50.0
-	MORE2=10
+    ATTR=attr_magic
+    MOREX=s_bone_armor
+    MOREY=50.0
+    MORE2=10
 
 [ITEMDEF i_wand_light]
 ID=i_wand_4
@@ -57,10 +57,10 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Wands
 DESCRIPTION=Wand of Light
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_light
-	MOREY=50.0
-	MORE2=10
+    ATTR=attr_magic
+    MOREX=s_light
+    MOREY=50.0
+    MORE2=10
 
 [ITEMDEF i_wand_fire_bolt]
 ID=i_wand_4
@@ -70,10 +70,10 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Wands
 DESCRIPTION=Wand of Fire Bolt
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_Fire_Bolt
-	MOREY=50.0
-	MORE2=10
+    ATTR=attr_magic
+    MOREX=s_Fire_Bolt
+    MOREY=50.0
+    MORE2=10
 
 [ITEMDEF i_wand_hallucination]
 ID=i_wand_4
@@ -83,10 +83,10 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Wands
 DESCRIPTION=Wand of Hallucination
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_Hallucination
-	MOREY=50.0
-	MORE2=10
+    ATTR=attr_magic
+    MOREX=s_Hallucination
+    MOREY=50.0
+    MORE2=10
 
 [ITEMDEF i_wand_fireworks]
 ID=i_wand_3
@@ -96,37 +96,37 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Wands
 DESCRIPTION=Wand of Fireworks
 ON=@Create
-	ATTR=attr_magic
-	MORE2=20
+    ATTR=attr_magic
+    MORE2=20
 ON=@DClick
-	IF (<MOREY> == 0)
-		MOREY=50.0	// mark the wand as "primed"
-		MORE2=20	   // init number of charges
-	ENDIF
-	IF (<MORE2> <= 0)
-		SRC.MESSAGE This is out of charges
-		RETURN 1
-	ENDIF
-	MORE2 -= 1
-	NAME=fireworks wand <EVAL <MORE2>> charges
-	SERV.NEWITEM=i_fx_curse
-	NEW.NAME=fireworks display
-	NEW.MOVE=-2+RAND(5),-2+RAND(5),20+RAND(12)
-	NEW.TIMER=5
-	NEW.SOUND=011c
-	SERV.NEWITEM=i_fx_curse
-	NEW.NAME=fireworks display
-	NEW.COLOR=2
-	NEW.MOVE=-2+RAND(5),-2+RAND(5),20+RAND(12)
-	NEW.TIMER=6
-	NEW.SOUND=011e
-	SERV.NEWITEM=i_fx_curse
-	NEW.NAME=fireworks display
-	NEW.COLOR=481
-	NEW.MOVE=-2+RAND(5),-2+RAND(5),20+RAND(12)
-	NEW.TIMER=4
-	NEW.SOUND=011c
-	RETURN 1
+    IF (<MOREY> == 0)
+        MOREY=50.0    // mark the wand as "primed"
+        MORE2=20       // init number of charges
+    ENDIF
+    IF (<MORE2> <= 0)
+        SRC.MESSAGE This is out of charges
+        RETURN 1
+    ENDIF
+    MORE2 -= 1
+    NAME=fireworks wand <EVAL <MORE2>> charges
+    SERV.NEWITEM=i_fx_curse
+    NEW.NAME=fireworks display
+    NEW.MOVE=-2+RAND(5),-2+RAND(5),20+RAND(12)
+    NEW.TIMER=5
+    NEW.SOUND=011c
+    SERV.NEWITEM=i_fx_curse
+    NEW.NAME=fireworks display
+    NEW.COLOR=2
+    NEW.MOVE=-2+RAND(5),-2+RAND(5),20+RAND(12)
+    NEW.TIMER=6
+    NEW.SOUND=011e
+    SERV.NEWITEM=i_fx_curse
+    NEW.NAME=fireworks display
+    NEW.COLOR=481
+    NEW.MOVE=-2+RAND(5),-2+RAND(5),20+RAND(12)
+    NEW.TIMER=4
+    NEW.SOUND=011c
+    RETURN 1
 
 [ITEMDEF i_wand_identify]
 ID=i_wand_1

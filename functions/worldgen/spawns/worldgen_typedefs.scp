@@ -4,8 +4,8 @@
 on=@timer
 if (!<isempty <tag.spawn_array>>)
   args=<tag0.spawn_array>
-  args=<def0.<argv[<R0,<eval <argv>-1>>]>>	//pick a random spawn
-  //serv.b @040 <resourcetype <args>> == <def.res_chardef>	//<more1> <args>
+  args=<def0.<argv[<R0,<eval <argv>-1>>]>>    //pick a random spawn
+  //serv.b @040 <resourcetype <args>> == <def.res_chardef>    //<more1> <args>
   if (<resourcetype <dargs>> == <def.res_chardef>)
     type=t_spawn_char
   elseif (<resourcetype <dargs>> == <def.res_itemdef>)
@@ -40,8 +40,8 @@ return 1
 on=@timer
 if (!<isempty <tag.spawn_array>>)
   args=<tag0.spawn_array>
-  args=<def0.<argv[<R0,<eval <argv>-1>>]>>	//pick a random spawn
-  //serv.b @040 <resourcetype <args>> == <def.res_chardef>	//<more1> <args>
+  args=<def0.<argv[<R0,<eval <argv>-1>>]>>    //pick a random spawn
+  //serv.b @040 <resourcetype <args>> == <def.res_chardef>    //<more1> <args>
   if (<resourcetype <dargs>> == <def.res_chardef>)
     type=t_spawn_char
   elseif (<resourcetype <dargs>> == <def.res_itemdef>)

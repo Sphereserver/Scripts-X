@@ -581,7 +581,7 @@ CATEGORY=Decor Collection
 SUBSECTION=Artisan Festival
 DESCRIPTION=Paper Lantern, Ankh(E)(lit)
 ON=@Create
-	MOREZ=220
+    MOREZ=220
 
 [ITEMDEF 0a224]
 // Ankh Paper Lantern (E)(lit)
@@ -614,7 +614,7 @@ CATEGORY=Decor Collection
 SUBSECTION=Artisan Festival
 DESCRIPTION=Paper Lantern, Ankh(S)(lit)
 ON=@Create
-	MOREZ=220
+    MOREZ=220
 
 [ITEMDEF 0a228]
 // Ankh Paper Lantern (S)(lit)
@@ -647,7 +647,7 @@ CATEGORY=Decor Collection
 SUBSECTION=Artisan Festival
 DESCRIPTION=Paper Lantern, Axe(E)(lit)
 ON=@Create
-	MOREZ=240
+    MOREZ=240
 
 [ITEMDEF 0a22c]
 // Axe Paper Lantern (E)(lit)
@@ -680,7 +680,7 @@ CATEGORY=Decor Collection
 SUBSECTION=Artisan Festival
 DESCRIPTION=Paper Lantern, Axe(S)(lit)
 ON=@Create
-	MOREZ=240
+    MOREZ=240
 
 [ITEMDEF 0a230]
 // Axe Paper Lantern (S)(lit)
@@ -713,7 +713,7 @@ CATEGORY=Decor Collection
 SUBSECTION=Artisan Festival
 DESCRIPTION=Paper Lantern, Sword(E)(lit)
 ON=@Create
-	MOREZ=220
+    MOREZ=220
 
 [ITEMDEF 0a234]
 // Sword Paper Lantern (E)(lit)
@@ -746,7 +746,7 @@ CATEGORY=Decor Collection
 SUBSECTION=Artisan Festival
 DESCRIPTION=Paper Lantern, Sword(S)(lit)
 ON=@Create
-	MOREZ=220
+    MOREZ=220
 
 [ITEMDEF 0a238]
 // Sword Paper Lantern (S)(lit)
@@ -779,7 +779,7 @@ CATEGORY=Decor Collection
 SUBSECTION=Artisan Festival
 DESCRIPTION=Paper Lantern, Masks(E)(lit)
 ON=@Create
-	MOREZ=240
+    MOREZ=240
 
 [ITEMDEF 0a23c]
 // Masks Paper Lantern (E)(lit)
@@ -812,7 +812,7 @@ CATEGORY=Decor Collection
 SUBSECTION=Artisan Festival
 DESCRIPTION=Paper Lantern, Masks(S)(lit)
 ON=@Create
-	MOREZ=240
+    MOREZ=240
 
 [ITEMDEF 0a240]
 // Masks Paper Lantern (S)(lit)

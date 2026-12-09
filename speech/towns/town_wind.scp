@@ -14,88 +14,88 @@ VERSION=X1
 [SPEECH TOWN_WIND]
 
 ON=*lab*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY Labs are places of study and discovery. We've one to the northwest of Wind, and one to the east.
-				SAY We have two labs, and without them we'd not have a tenth of the knowledge we do. They are both north, but on separate sides of the city.
-				SAY Labs are simply quiet, out of the way places for us to develop more magical devices. One is west, near the provisioner. One is east, near the food.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY Labs are places of study and discovery. We've one to the northwest of Wind, and one to the east.
-				SAY We have two labs, and without them we'd not have a tenth of the knowledge we do. They are both north, but on separate sides of the city.
-				SAY Labs are simply quiet, out of the way places for us to develop more magical devices. One is west, near the provisioner. One is east, near the food.
-			ENDDO
-		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY Labs are places of study and discovery. We've one to the northwest of Wind, and one to the east.
-				SAY We have two labs, and without them we'd not have a tenth of the knowledge we do. They are both north, but on separate sides of the city.
-				SAY Labs are simply quiet, out of the way places for us to develop more magical devices. One is west, near the provisioner. One is east, near the food.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY Labs are places of study and discovery. We've one to the northwest of Wind, and one to the east.
-				SAY We have two labs, and without them we'd not have a tenth of the knowledge we do. They are both north, but on separate sides of the city.
-				SAY Labs are simply quiet, out of the way places for us to develop more magical devices. One is west, near the provisioner. One is east, near the food.
-			ENDDO
-		ENDIF
-	ELSE
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND  3
-				SAY Labs are places of study and discovery. We've one to the northwest of Wind, and one to the east.
-				SAY We have two labs, and without them we'd not have a tenth of the knowledge we do. They are both north, but on separate sides of the city.
-				SAY Labs are simply quiet, out of the way places for us to develop more magical devices. One is west, near the provisioner. One is east, near the food.
-			ENDDO
-		ELSE
-			DORAND  3
-				SAY Labs are places of study and discovery. We've one to the northwest of Wind, and one to the east.
-				SAY We have two labs, and without them we'd not have a tenth of the knowledge we do. They are both north, but on separate sides of the city.
-				SAY Labs are simply quiet, out of the way places for us to develop more magical devices. One is west, near the provisioner. One is east, near the food.
-			ENDDO
-		ENDIF
-	ENDIF
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY Labs are places of study and discovery. We've one to the northwest of Wind, and one to the east.
+                SAY We have two labs, and without them we'd not have a tenth of the knowledge we do. They are both north, but on separate sides of the city.
+                SAY Labs are simply quiet, out of the way places for us to develop more magical devices. One is west, near the provisioner. One is east, near the food.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY Labs are places of study and discovery. We've one to the northwest of Wind, and one to the east.
+                SAY We have two labs, and without them we'd not have a tenth of the knowledge we do. They are both north, but on separate sides of the city.
+                SAY Labs are simply quiet, out of the way places for us to develop more magical devices. One is west, near the provisioner. One is east, near the food.
+            ENDDO
+        ENDIF
+    ELIF ( <SRC.KARMA.NEUTRAL> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY Labs are places of study and discovery. We've one to the northwest of Wind, and one to the east.
+                SAY We have two labs, and without them we'd not have a tenth of the knowledge we do. They are both north, but on separate sides of the city.
+                SAY Labs are simply quiet, out of the way places for us to develop more magical devices. One is west, near the provisioner. One is east, near the food.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY Labs are places of study and discovery. We've one to the northwest of Wind, and one to the east.
+                SAY We have two labs, and without them we'd not have a tenth of the knowledge we do. They are both north, but on separate sides of the city.
+                SAY Labs are simply quiet, out of the way places for us to develop more magical devices. One is west, near the provisioner. One is east, near the food.
+            ENDDO
+        ENDIF
+    ELSE
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND  3
+                SAY Labs are places of study and discovery. We've one to the northwest of Wind, and one to the east.
+                SAY We have two labs, and without them we'd not have a tenth of the knowledge we do. They are both north, but on separate sides of the city.
+                SAY Labs are simply quiet, out of the way places for us to develop more magical devices. One is west, near the provisioner. One is east, near the food.
+            ENDDO
+        ELSE
+            DORAND  3
+                SAY Labs are places of study and discovery. We've one to the northwest of Wind, and one to the east.
+                SAY We have two labs, and without them we'd not have a tenth of the knowledge we do. They are both north, but on separate sides of the city.
+                SAY Labs are simply quiet, out of the way places for us to develop more magical devices. One is west, near the provisioner. One is east, near the food.
+            ENDDO
+        ENDIF
+    ENDIF
 ON=*inn*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY We do have an inn. In fact, we have three. Frankly, we have neither space nor inclination to put up visitors.
-				SAY Inns are scattered throughout Wind. One is northwest, one is northeast, and one is south.
-				SAY We have inns scattered about. It only takes looking.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY We do have an inn. In fact, we have three. Frankly, we have neither space nor inclination to put up visitors.
-				SAY Inns are scattered throughout Wind. One is northwest, one is northeast, and one is south.
-				SAY We have inns scattered about. It only takes looking.
-			ENDDO
-		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY We do have an inn. In fact, we have three. Frankly, we have neither space nor inclination to put up visitors.
-				SAY Inns are scattered throughout Wind. One is northwest, one is northeast, and one is south.
-				SAY We have inns scattered about. It only takes looking.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY We do have an inn. In fact, we have three. Frankly, we have neither space nor inclination to put up visitors.
-				SAY Inns are scattered throughout Wind. One is northwest, one is northeast, and one is south.
-				SAY We have inns scattered about. It only takes looking.
-			ENDDO
-		ENDIF
-	ELSE
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY We do have an inn. In fact, we have three. Frankly, we have neither space nor inclination to put up visitors.
-				SAY Inns are scattered throughout Wind. One is northwest, one is northeast, and one is south.
-				SAY We have inns scattered about. It only takes looking.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY We do have an inn. In fact, we have three. Frankly, we have neither space nor inclination to put up visitors.
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY We do have an inn. In fact, we have three. Frankly, we have neither space nor inclination to put up visitors.
+                SAY Inns are scattered throughout Wind. One is northwest, one is northeast, and one is south.
+                SAY We have inns scattered about. It only takes looking.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY We do have an inn. In fact, we have three. Frankly, we have neither space nor inclination to put up visitors.
+                SAY Inns are scattered throughout Wind. One is northwest, one is northeast, and one is south.
+                SAY We have inns scattered about. It only takes looking.
+            ENDDO
+        ENDIF
+    ELIF ( <SRC.KARMA.NEUTRAL> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY We do have an inn. In fact, we have three. Frankly, we have neither space nor inclination to put up visitors.
+                SAY Inns are scattered throughout Wind. One is northwest, one is northeast, and one is south.
+                SAY We have inns scattered about. It only takes looking.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY We do have an inn. In fact, we have three. Frankly, we have neither space nor inclination to put up visitors.
+                SAY Inns are scattered throughout Wind. One is northwest, one is northeast, and one is south.
+                SAY We have inns scattered about. It only takes looking.
+            ENDDO
+        ENDIF
+    ELSE
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY We do have an inn. In fact, we have three. Frankly, we have neither space nor inclination to put up visitors.
+                SAY Inns are scattered throughout Wind. One is northwest, one is northeast, and one is south.
+                SAY We have inns scattered about. It only takes looking.
+            ENDDO
+        ELSE
+            DORAND 3
+        		SAY We do have an inn. In fact, we have three. Frankly, we have neither space nor inclination to put up visitors.
 				SAY Inns are scattered throughout Wind. One is northwest, one is northeast, and one is south.
 				SAY We have inns scattered about. It only takes looking.
 			ENDDO

@@ -82,7 +82,7 @@ new.attr=attr_static//
 new.p=5686 322 0 1 1//
 //*//
 //bookcase//
-//*	FullBookcase 	//
+//*    FullBookcase     //
 serv.newitem= 00A9B//
 new.attr=attr_static//
 new.p=5658 320 0 1 1//
@@ -114,7 +114,7 @@ new.attr=attr_static//
 new.p=5834 345 6 1//
 //*//
 //metal chest//
-//*	MetalGoldenChest 	//
+//*    MetalGoldenChest     //
 serv.newitem= 00E41//
 new.attr=attr_static//
 new.p=5717 144 -16 1//
@@ -152,7 +152,7 @@ new.attr=attr_static//
 new.p=5843 367 0 1 1//
 //*//
 //metal chest//
-//*	MetalGoldenChest 	//
+//*    MetalGoldenChest     //
 serv.newitem= 00E40//
 new.attr=attr_static//
 new.p=5702 306 0 1 1//
@@ -167,7 +167,7 @@ new.attr=attr_static//
 new.p=5753 211 -7 1//
 //*//
 //wooden chest//
-//*	WoodenChest 	//
+//*    WoodenChest     //
 serv.newitem= 00E42//
 new.attr=attr_static//
 new.p=5828 364 0 1 1//
@@ -193,7 +193,7 @@ new.attr=attr_static//
 new.p=5673 325 -3 1//
 //*//
 //wooden chest//
-//*	WoodenChest 	//
+//*    WoodenChest     //
 serv.newitem= 00E43//
 new.attr=attr_static//
 new.p=5840 357 0 1 1//
@@ -222,7 +222,7 @@ new.attr=attr_static//
 new.p=5830 367 0 1 1//
 //*//
 //bookcase//
-//*	FullBookcase 	//
+//*    FullBookcase     //
 serv.newitem= 00A99//
 new.attr=attr_static//
 new.p=5656 332 0 1 1//
@@ -243,7 +243,7 @@ new.attr=attr_static//
 new.p=5656 327 0 1 1//
 //*//
 //bookcase//
-//*	FullBookcase 	//
+//*    FullBookcase     //
 serv.newitem= 00A9A//
 new.attr=attr_static//
 new.p=5656 328 0 1 1//
@@ -273,13 +273,13 @@ new.attr=attr_static//
 new.p=5832 346 15 1//
 //*//
 //wooden gate//
-//*	DarkWoodGate 	//
+//*    DarkWoodGate     //
 serv.newitem= 00866//
 new.attr=attr_static//
 new.p=5839 363 0 1 1//
 //*//
 //wooden gate//
-//*	DarkWoodGate 	//
+//*    DarkWoodGate     //
 serv.newitem= 00868//
 new.attr=attr_static//
 new.p=5840 363 0 1 1//

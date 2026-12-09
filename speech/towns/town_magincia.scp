@@ -5,67 +5,67 @@
 VERSION=X1
 
 // Purpose: Britannia Magincia Script
-// Notes:	This is used for general information pertaining to all Britannian
-//			residents of Magincia
+// Notes:    This is used for general information pertaining to all Britannian
+//            residents of Magincia
 //
 // Current Keyword List:
-//	trinsic, okllo, ocllo, jhelom, nujelm, nujel'm, cove, skara brae, minoc,
-//	vesper, yew, wind, serpent's hold, serpents hold, serpents' hold, virtue,
-//	avatar, shrine, dock, Shipwright, Ship wright, mapmaker, cartographer,
-//	map, Fish Market, Provisioner, Merchant Guild, Merchant's Guild, Tailor,
-//	Healer, Magic Shop, Mage shop, Mage Guild, Magic Guild, Tavern, Baker,
-//	Jeweler, Inn, Warehouse, Tinker, Miner's Guild, Mining Guild, miner Guild,
-//	Temple, Town Square, House of Parliament, New Magincia, Buccaneer's Den,
-//	Moonglow, Lyceum, Nujel'm, Nujelm, politic, allies, Britain, capital,
-//	Lord British, ruler, king, Parliament, council, magic, mage, pirate,
-//	item of protection, items of protection, kidnap, ransom, youth, mine, pride
-//	history, artwork, craft, artist, architecture
+//    trinsic, okllo, ocllo, jhelom, nujelm, nujel'm, cove, skara brae, minoc,
+//    vesper, yew, wind, serpent's hold, serpents hold, serpents' hold, virtue,
+//    avatar, shrine, dock, Shipwright, Ship wright, mapmaker, cartographer,
+//    map, Fish Market, Provisioner, Merchant Guild, Merchant's Guild, Tailor,
+//    Healer, Magic Shop, Mage shop, Mage Guild, Magic Guild, Tavern, Baker,
+//    Jeweler, Inn, Warehouse, Tinker, Miner's Guild, Mining Guild, miner Guild,
+//    Temple, Town Square, House of Parliament, New Magincia, Buccaneer's Den,
+//    Moonglow, Lyceum, Nujel'm, Nujelm, politic, allies, Britain, capital,
+//    Lord British, ruler, king, Parliament, council, magic, mage, pirate,
+//    item of protection, items of protection, kidnap, ransom, youth, mine, pride
+//    history, artwork, craft, artist, architecture
 //
 [SPEECH town_Magincia]
 
 ON=*dock*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY The docks are located on the far south side of the city.
-			SAY The ships dock at the south side of the city, by the shipwrights and the fish market.
-			SAY To the far south, the docks of the city are located near the shipwrights and the fish market.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY The docks are on the far south side of the city.
-			SAY The ships dock is at the south side of the city, over by the shipwrights and the fish market.
-			SAY Way over to the south, the docks of the city are near the shipwrights and the fish market.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY The docks are located on the far south side of the city.
+            SAY The ships dock at the south side of the city, by the shipwrights and the fish market.
+            SAY To the far south, the docks of the city are located near the shipwrights and the fish market.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY The docks are on the far south side of the city.
+            SAY The ships dock is at the south side of the city, over by the shipwrights and the fish market.
+            SAY Way over to the south, the docks of the city are near the shipwrights and the fish market.
+        ENDDO
+    ENDIF
 
 ON=*Shipwright*
 ON=*Ship wright*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY The shipwrights, why 'tis located on the south side of the city on the docks.
-			SAY On the south side of the city, by the docks, 'tis where thou wilt find the shipwrights.
-			SAY The shipwrights sits on the docks, across from the fish market on the south side of the city.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY The shipwright's, why 'tis located on the south side of the city on the docks.
-			SAY On the south side of the city, by the docks, 'tis where thou'lt find the shipwright's place.
-			SAY The shipwright's on the docks, across from the fish market over on the south side of the city.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY The shipwrights, why 'tis located on the south side of the city on the docks.
+            SAY On the south side of the city, by the docks, 'tis where thou wilt find the shipwrights.
+            SAY The shipwrights sits on the docks, across from the fish market on the south side of the city.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY The shipwright's, why 'tis located on the south side of the city on the docks.
+            SAY On the south side of the city, by the docks, 'tis where thou'lt find the shipwright's place.
+            SAY The shipwright's on the docks, across from the fish market over on the south side of the city.
+        ENDDO
+    ENDIF
 
 ON=*mapmaker*
 ON=*cartographer*
 ON=* map*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 2
-			SAY Cartographer's can usually be found sharing space with shipwrights.
-			SAY If there's not a mapmaker to be found at the shipwright's, then I can't help thee much.
-		ENDDO
-	ELSE
-		DORAND 2
-			SAY The mapmaker's are found sharing space with ship builders.
-			SAY If there ain't a mapmaker to be found at the shipwright's, then I can't help thee much.
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 2
+            SAY Cartographer's can usually be found sharing space with shipwrights.
+            SAY If there's not a mapmaker to be found at the shipwright's, then I can't help thee much.
+        ENDDO
+    ELSE
+        DORAND 2
+            SAY The mapmaker's are found sharing space with ship builders.
+        	SAY If there ain't a mapmaker to be found at the shipwright's, then I can't help thee much.
 		ENDDO
 	ENDIF
 

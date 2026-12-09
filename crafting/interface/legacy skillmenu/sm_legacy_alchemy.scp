@@ -7,7 +7,7 @@ VERSION=X1
 [COMMENT sphere_skillmenu]
 SphereServer has a number of hardcoded skillmenu's, this file contains the softcoded component.
 The purpose of this specific skillmenu is as follows:
-sm_alchemy			= Triggered by DClicking a alchemy tool
+sm_alchemy            = Triggered by DClicking a alchemy tool
 
 [SKILLMENU sm_alchemy]
 What sort of potion do you want to make?

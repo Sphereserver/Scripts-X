@@ -107,7 +107,7 @@ IF (<ISPLAYER>)
 
  button 250 115 4020 4022 0 0 0
  dtext 285 115 0c1 Gold
- dcroppedtext 360 115 125 20 1000 <QVAL (<SERV.FeatureTOL> & 02)? <VIRTUALGOLD> : <GOLD>>	//FEATURE_TOL_VIRTUALGOLD
+ dcroppedtext 360 115 125 20 1000 <QVAL (<SERV.FeatureTOL> & 02)? <VIRTUALGOLD> : <GOLD>>    //FEATURE_TOL_VIRTUALGOLD
 
  button 250 135 4020 4022 0 0 0
  dtext 285 135 0c1 Guild
@@ -131,7 +131,7 @@ IF (<ISPLAYER>)
  dtext 285 235 0c1 Deaths
  dcroppedtext 360 235 125 20 1000 <DEATHS>
 
- IF (<SERV.OptionFlags> & 010)	//OF_PetSlots
+ IF (<SERV.OptionFlags> & 010)    //OF_PetSlots
   button 250 275 4020 4022 0 0 0
   dtext 285 275 0c1 Followers
   dcroppedtext 360 275 125 20 1000 <CURFOLLOWER>/<MAXFOLLOWER>
@@ -167,7 +167,7 @@ ELSE
  dtext 285 175 0c1 Bonded
  dcroppedtext 360 175 125 20 1000 <BONDED>
 
- IF (<SERV.OptionFlags> & 010)	//OF_PetSlots
+ IF (<SERV.OptionFlags> & 010)    //OF_PetSlots
   button 250 195 4005 4007 1 0 134
   dtext 285 195 0c1 FollowerSlot
   dcroppedtext 360 195 125 20 1000 <FOLLOWERSLOTS>
@@ -212,7 +212,7 @@ button 10 195 4005 4007 1 0 206
 dtext 45 195 2048 Dam
 dcroppedtext 120 195 125 20 1000 <DAM>
 
-IF (<SERV.CombatFlags> & 08)	//COMBATF_ELEMENTAL_ENGINE
+IF (<SERV.CombatFlags> & 08)    //COMBATF_ELEMENTAL_ENGINE
  button 10 215 4005 4007 1 0 207
  dtext 45 215 903 DamPhysical
  dcroppedtext 120 215 125 20 1000 <DAMPHYSICAL>%
@@ -258,7 +258,7 @@ button 250 155 4005 4007 1 0 217
 dtext 285 155 393 MaxMana
 dcroppedtext 360 155 125 20 1000 <MAXMANA>
 
-IF (<SERV.CombatFlags> & 08)	//COMBATF_ELEMENTAL_ENGINE
+IF (<SERV.CombatFlags> & 08)    //COMBATF_ELEMENTAL_ENGINE
  button 250 215 4005 4007 1 0 218
  dtext 285 215 903 ResPhysical
  dcroppedtext 360 215 125 20 1000 <RESPHYSICAL>%
@@ -494,40 +494,40 @@ DIALOG d_charprop1 4
 SRC.SYSMESSAGE Flags modified
 
 [DEFNAME CharFlagNames]
-CharFlag.1	"Invulnerable"
-CharFlag.2	"Dead"
-CharFlag.3	"Frozen"
-CharFlag.4	"Invisible"
-CharFlag.5	"Freeze cast"
-CharFlag.6	"Warmode"
-CharFlag.7	"Reactive Armor"
-CharFlag.8	"Poisoned"
-CharFlag.9	"Nightsight"
-CharFlag.10	"Magic Reflect"
-CharFlag.11	"Polymorphed"
-CharFlag.12	"Incognito"
-CharFlag.13	"Spirit Speak"
-CharFlag.14	"Insubstantial"
-CharFlag.15	"Emote actions"
-CharFlag.16	"Communication crystal"
-CharFlag.17	"Has shield"
-CharFlag.18	"Can move with bow"
-CharFlag.19	"Stoned"
-CharFlag.20	"Hovering"
-CharFlag.21	"Flying"
-CharFlag.23	"Hallucinated"
-CharFlag.24	"Hidden"
-CharFlag.25	"Indoors"
-CharFlag.26	"Criminal"
-CharFlag.27	"Summoned"
-CharFlag.28	"Pet"
-CharFlag.29	"Spawned"
-CharFlag.30	"Save parity"
-CharFlag.31	"Ridden"
-CharFlag.32	"Mounted on horseback"
+CharFlag.1    "Invulnerable"
+CharFlag.2    "Dead"
+CharFlag.3    "Frozen"
+CharFlag.4    "Invisible"
+CharFlag.5    "Freeze cast"
+CharFlag.6    "Warmode"
+CharFlag.7    "Reactive Armor"
+CharFlag.8    "Poisoned"
+CharFlag.9    "Nightsight"
+CharFlag.10    "Magic Reflect"
+CharFlag.11    "Polymorphed"
+CharFlag.12    "Incognito"
+CharFlag.13    "Spirit Speak"
+CharFlag.14    "Insubstantial"
+CharFlag.15    "Emote actions"
+CharFlag.16    "Communication crystal"
+CharFlag.17    "Has shield"
+CharFlag.18    "Can move with bow"
+CharFlag.19    "Stoned"
+CharFlag.20    "Hovering"
+CharFlag.21    "Flying"
+CharFlag.23    "Hallucinated"
+CharFlag.24    "Hidden"
+CharFlag.25    "Indoors"
+CharFlag.26    "Criminal"
+CharFlag.27    "Summoned"
+CharFlag.28    "Pet"
+CharFlag.29    "Spawned"
+CharFlag.30    "Save parity"
+CharFlag.31    "Ridden"
+CharFlag.32    "Mounted on horseback"
 
 [FUNCTION GetCharActionName]
-IF ((<ACTION> >= skill_anatomy) && (<ACTION> <= skill_throwing))	//1 ~ 57
+IF ((<ACTION> >= skill_anatomy) && (<ACTION> <= skill_throwing))    //1 ~ 57
  return <DEFMSG.skillact_using> <SERV.SKILL.<eval <ACTION> & 0ff>.KEY>
 ELIF (<ACTION> == 100)
  return <DEFMSG.skillact_following>

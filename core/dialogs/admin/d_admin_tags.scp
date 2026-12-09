@@ -107,8 +107,8 @@ On=9
    Dialog d_SphereAdmin_PlayerTweak 6
 
 On=1000,1999
-	Tag.<Tagat.<Eval <ArgN>-1000>.Key>=
-	Dialog d_SphereAdmin_PlayerTags
-	Src.Sysmessage @<def.tcolor_orange> <Def.d_admin_<Src.CTag0.AccountLang>_Tags_Sys> <Name> <Def.d_admin_<Src.CTag0.AccountLang>_Updated_Sys>
+    Tag.<Tagat.<Eval <ArgN>-1000>.Key>=
+    Dialog d_SphereAdmin_PlayerTags
+    Src.Sysmessage @<def.tcolor_orange> <Def.d_admin_<Src.CTag0.AccountLang>_Tags_Sys> <Name> <Def.d_admin_<Src.CTag0.AccountLang>_Updated_Sys>
 
 [EOF]

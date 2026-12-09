@@ -25,6 +25,6 @@ VERSION=X1
 64,337,11,3=987,195,12,4=tp_FanDancersDojo_TokunoIslands3
 64,336,11,3=987,194,12,4=tp_FanDancersDojo_TokunoIslands4
 
-1339,766,19,4=106,1882,0,3=tp_TokunoIslands_TheCitadel	//on OSI there's no teleport on ground, the player must click on an i_crate_small located here
+1339,766,19,4=106,1882,0,3=tp_TokunoIslands_TheCitadel    //on OSI there's no teleport on ground, the player must click on an i_crate_small located here
 
 [EOF]

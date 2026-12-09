@@ -3205,7 +3205,7 @@ CATEGORY=Provisions - Food
 SUBSECTION=Drinks - Booze
 DESCRIPTION=Amber Ale
 ON=@Create
-	COLOR=COLOR_RED2
+    COLOR=COLOR_RED2
 
 [ITEMDEF i_ale_honey]
 ID=i_bottle_ale
@@ -3217,7 +3217,7 @@ CATEGORY=Provisions - Food
 SUBSECTION=Drinks - Booze
 DESCRIPTION=Honey Ale
 ON=@Create
-	COLOR=COLOR_O_GOLD
+    COLOR=COLOR_O_GOLD
 
 [ITEMDEF i_ale_brown]
 ID=i_bottle_ale
@@ -3229,7 +3229,7 @@ CATEGORY=Provisions - Food
 SUBSECTION=Drinks - Booze
 DESCRIPTION=Brown Ale
 ON=@Create
-	COLOR=COLORS_BROWN
+    COLOR=COLORS_BROWN
 
 [ITEMDEF i_ale_spiced]
 ID=i_bottle_ale
@@ -3241,7 +3241,7 @@ CATEGORY=Provisions - Food
 SUBSECTION=Drinks - Booze
 DESCRIPTION=Spiced Ale
 ON=@Create
-	COLOR=02c
+    COLOR=02c
 
 [ITEMDEF i_ale_smoked]
 ID=i_bottle_ale
@@ -3253,7 +3253,7 @@ CATEGORY=Provisions - Food
 SUBSECTION=Drinks - Booze
 DESCRIPTION=Smoked Porter
 ON=@Create
-	COLOR=COLOR_GRAY_DK
+    COLOR=COLOR_GRAY_DK
 
 [ITEMDEF i_ale_stout]
 ID=i_bottle_ale
@@ -3265,7 +3265,7 @@ CATEGORY=Provisions - Food
 SUBSECTION=Drinks - Booze
 DESCRIPTION=Stout Ale
 ON=@Create
-	COLOR=COLOR_O_BLACKROCK
+    COLOR=COLOR_O_BLACKROCK
 
 [ITEMDEF i_ale_oktoberfest]
 ID=i_bottle_ale
@@ -3277,7 +3277,7 @@ CATEGORY=Provisions - Food
 SUBSECTION=Drinks - Booze
 DESCRIPTION=Oktoberfest Ale
 ON=@Create
-	COLOR=COLORS_ORANGE
+    COLOR=COLORS_ORANGE
 
 [ITEMDEF i_fish_full_moon]
 ID=i_aquarium_full_moon_fish
@@ -3287,7 +3287,7 @@ CATEGORY=Provisions - Food
 SUBSECTION=Fish
 DESCRIPTION=Full Moon Fish
 ON=@Create
-	COLOR=colors_brown
+    COLOR=colors_brown
 
 [ITEMDEF i_frostingbowl]
 ID=i_bowl_dough

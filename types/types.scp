@@ -6,14 +6,14 @@ VERSION=X1
 
 [TYPEDEF t_shrine]
 ON=@ContextMenuRequest
-SRC.AddContextEntry 101,3006195,<QVAL (<SRC.FLAGS> & statf_dead)? 0:1>	//Resurrect
+SRC.AddContextEntry 101,3006195,<QVAL (<SRC.FLAGS> & statf_dead)? 0:1>    //Resurrect
 
 ON=@ContextMenuSelect
 IF (<ARGN> == 101) && (<SRC.FLAGS> & statf_dead)
  SRC.RESURRECT
 ENDIF
 
-[TYPEDEF t_chest_trap]	// FIXME: does the spell work?
+[TYPEDEF t_chest_trap]    // FIXME: does the spell work?
 // Replace the TYPE of any container with this custom TYPE
 // 1. Check tinkering
 // 2. Check tools (no, 50% blow up)
@@ -181,9 +181,9 @@ SOUND 05a4
 return 1
 
 ON=@ClientTooltip
-SRC.ADDCLILOC 1074247,<dTAG0.LiveCreatures>,30	//Live Creatures: ~1_NUM~ / ~2_MAX~
+SRC.ADDCLILOC 1074247,<dTAG0.LiveCreatures>,30    //Live Creatures: ~1_NUM~ / ~2_MAX~
 IF (<TAG0.Decorations>)
-   SRC.ADDCLILOC 1074249,<dTAG0.Decorations>	//Decorations: ~1_NUM~
+   SRC.ADDCLILOC 1074249,<dTAG0.Decorations>    //Decorations: ~1_NUM~
 ENDIF
 
 ON=@DropOn_Self
@@ -224,24 +224,24 @@ return 0
 
 ON=@ClientToolTip
 IF (<MOREM> == 0)
- SRC.ADDCLILOC 1041502	//for somewhere in Felucca
+ SRC.ADDCLILOC 1041502    //for somewhere in Felucca
 ELIF (<MOREM> == 1)
- SRC.ADDCLILOC 1041503	//for somewhere in Trammel
+ SRC.ADDCLILOC 1041503    //for somewhere in Trammel
 ELIF (<MOREM> == 2)
- SRC.ADDCLILOC 1060850	//for somewhere in Ilshenar
+ SRC.ADDCLILOC 1060850    //for somewhere in Ilshenar
 ELIF (<MOREM> == 3)
- SRC.ADDCLILOC 1060851	//for somewhere in Malas
+ SRC.ADDCLILOC 1060851    //for somewhere in Malas
 ELIF (<MOREM> == 4)
- SRC.ADDCLILOC 1115645	//for somewhere in Tokuno Islands
+ SRC.ADDCLILOC 1115645    //for somewhere in Tokuno Islands
 ELIF (<MOREM> == 5)
- SRC.ADDCLILOC 1115646	//for somewhere in Ter Mur
+ SRC.ADDCLILOC 1115646    //for somewhere in Ter Mur
 ENDIF
 
 ON=@ContextMenuRequest
 IF !(<MORE1>)
- SRC.AddContextEntry 120,6147,<QVAL (<TOPOBJ> == <SRC>)? 0:1>	//Decode Map
+ SRC.AddContextEntry 120,6147,<QVAL (<TOPOBJ> == <SRC>)? 0:1>    //Decode Map
 ELSE
- SRC.AddContextEntry 121,6148,<QVAL (<TOPOBJ> == <SRC>)? 0:1>	//Dig For Treasure
+ SRC.AddContextEntry 121,6148,<QVAL (<TOPOBJ> == <SRC>)? 0:1>    //Dig For Treasure
 ENDIF
 
 ON=@ContextMenuSelect
@@ -303,7 +303,7 @@ ON=@DClick
 [TYPEDEF t_mailbox]
 //FIXME: Implement keys, secure locks, pickable locks, and traps.
 // ON=@Create
-// 	attr=010
+//     attr=010
 ON=@Dropon_Self
     if !<rescount>
         args=<dupelist>
@@ -346,20 +346,20 @@ endif
 //LINK - uid of the player who trapped the container
 
 on=@dclick
-if (<type> != t_container_locked) 	//don't fire if the container is locked and doesnt open
-  if (<src.distance <uid>> > 2) && (<src.action> == skill_magery) && (<src.actarg1> == 21)	//using telekenisis
+if (<type> != t_container_locked)     //don't fire if the container is locked and doesnt open
+  if (<src.distance <uid>> > 2) && (<src.action> == skill_magery) && (<src.actarg1> == 21)    //using telekenisis
     local.telekinesis=1
   endif
   args=<morep>
-  if (<morex> == 1)	//dart trap
+  if (<morex> == 1)    //dart trap
     src.damage <qval <local.telekinesis>?0:<morey>> dam_physical <link>
     src.effect 3,i_xbolt,6,15,1,0
     src.sound 548
-  elseif (<morex> == 2)	//poison trap
+  elseif (<morex> == 2)    //poison trap
     src.damage <qval <local.telekinesis>?0:<morey>> dam_poison <link>
     src.effect 3,i_trap_gas,6,25,1,0
     src.sound 560
-  elseif (<morex> == 3)		//explosion trap
+  elseif (<morex> == 3)        //explosion trap
     src.damage <qval <local.telekinesis>?0:<morey>> dam_fire <link>
     src.effect 3,i_fx_explode,6,15,1,0
     src.sound 283

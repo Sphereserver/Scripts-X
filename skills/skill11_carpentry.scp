@@ -9,7 +9,7 @@ DEFNAME=Skill_Carpentry
 KEY=Carpentry
 TITLE=Carpenter
 FLAGS=skf_craft
-DELAY=1.2		//Old value=3.0
+DELAY=1.2        //Old value=3.0
 STAT_STR=60
 STAT_DEX=30
 STAT_INT=40
@@ -21,10 +21,10 @@ ADV_RATE=2.5,50.0,200.0
 VALUES=1,20,80
 
 ON=@Fail
-	SRC.SYSMESSAGE You fail to create the item
+    SRC.SYSMESSAGE You fail to create the item
 
 ON=@Abort
-	SRC.SYSMESSAGE You fail to complete the item.
+    SRC.SYSMESSAGE You fail to complete the item.
 
 
 [EOF]

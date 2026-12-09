@@ -76,8 +76,8 @@ VERSION=X1
 1079,884,0,5=1080,977,-21,5=tp_NavreysLair_Underworld3
 1079,885,0,5=1080,977,-21,5=tp_NavreysLair_Underworld4
 
-1187,1126,-42,5=1180,885,0,5=tp_Underworld_ShrineOfTruth		//add i_moongate_blue here
-1180,885,0,5=1187,1126,-42,5=tp_ShrineOfTruth_Underworld		//add i_moongate_blue here
+1187,1126,-42,5=1180,885,0,5=tp_Underworld_ShrineOfTruth        //add i_moongate_blue here
+1180,885,0,5=1187,1126,-42,5=tp_ShrineOfTruth_Underworld        //add i_moongate_blue here
 
 1006,1110,-42,5=1012,1071,-32,5=tp_Underworld_Teleport1
 1006,1127,-42,5=1010,1144,-65,5=tp_Underworld_Teleport2
@@ -105,8 +105,8 @@ VERSION=X1
 1186,1183,-40,5=1184,1183,-43,5=tp_Underworld_Teleport24
 1162,1120,-42,5=1147,1089,-42,5=tp_Underworld_Teleport25
 
-37,28,0,5=946,70,72,5=tp_TombOfKings_GreatStygianAbyss	//add i_moongate_blue here
-946,70,72,5=37,28,0,5=tp_GreatStygianAbyss_TombOfKings	//add i_moongate_blue here
+37,28,0,5=946,70,72,5=tp_TombOfKings_GreatStygianAbyss    //add i_moongate_blue here
+946,70,72,5=37,28,0,5=tp_GreatStygianAbyss_TombOfKings    //add i_moongate_blue here
 
 33,241,7,5=996,3842,-41,5=tp_TombOfKings_HolyCity1
 34,241,7,5=997,3842,-41,5=tp_TombOfKings_HolyCity2
@@ -140,13 +140,13 @@ VERSION=X1
 6026,196,22,0=6991,801,28,0=tp_Hythloth_AbyssalInfernalsLair1
 6026,197,22,0=6991,801,28,0=tp_Hythloth_AbyssalInfernalsLair2
 
-6973,800,29,0=5955,92,22,0=tp_AbyssalInfernalsLair_Hythloth			//add i_fx_bless_effect here
-7047,712,30,0=5836,1481,-2,0=tp_AbyssalInfernalsLair_FireDungeon	//add i_fx_bless_effect here
+6973,800,29,0=5955,92,22,0=tp_AbyssalInfernalsLair_Hythloth            //add i_fx_bless_effect here
+7047,712,30,0=5836,1481,-2,0=tp_AbyssalInfernalsLair_FireDungeon    //add i_fx_bless_effect here
 
-644,3857,-43,5=594,3846,-31,5=tp_TalonPoint_AthenaeumIsle			//add i_fx_bless_effect here
-594,3846,-31,5=644,3857,-43,5=tp_AthenaeumIsle_TalonPoint			//add i_fx_bless_effect here
+644,3857,-43,5=594,3846,-31,5=tp_TalonPoint_AthenaeumIsle            //add i_fx_bless_effect here
+594,3846,-31,5=644,3857,-43,5=tp_AthenaeumIsle_TalonPoint            //add i_fx_bless_effect here
 
-1049,2939,38,5=1019,2913,38,5=tp_ToxicDesert_ToxicDesertPuzzle		//add i_fx_sparkle here
-1019,2913,38,5=1049,2939,38,5=tp_ToxicDesertPuzzle_ToxicDesert		//add i_fx_sparkle here
+1049,2939,38,5=1019,2913,38,5=tp_ToxicDesert_ToxicDesertPuzzle        //add i_fx_sparkle here
+1019,2913,38,5=1049,2939,38,5=tp_ToxicDesertPuzzle_ToxicDesert        //add i_fx_sparkle here
 
 [EOF]

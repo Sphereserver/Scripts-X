@@ -215,7 +215,7 @@ SCROLL_ITEM=i_scroll_poison_strike
 FLAGS=spellflag_dir_anim|spellflag_targ_char|spellflag_harm|spellflag_resist|spellflag_nounparalyze|spellflag_area|spellflag_fx_targ
 EFFECT_ID=//FIXME
 EFFECT=36,40
-//LAYER=layer_flag_poison	// TODO: Necromancers with > 60.0 skill have a 3-9% chance to poison the target, using .poison x,x would be enough, no need for layer flag?
+//LAYER=layer_flag_poison    // TODO: Necromancers with > 60.0 skill have a 3-9% chance to poison the target, using .poison x,x would be enough, no need for layer flag?
 DURATION=0
 MANAUSE=17
 SKILLREQ=NECROMANCY 50.0
@@ -227,22 +227,22 @@ local.AreaRadius=2
 
 ON=@Effect
 if (<IsItem>)
-	return 1
+    return 1
 endif
 // Each target runs its own @Effect, so the base damage is computed here for the area targets too
 local.damage=<eval <r36,40> + ((300 + (<src.SpiritSpeak> * 9)) / 1000)>
 if (<src.act> == <uid>)
-	damage=<dlocal.damage>,<src>,dam_magic,0,0,0,100,0	// Poison damage
-	if (<src.Poisoning> > 600)	// Necromancers having more than 60.0 skill points in Poisoning skill have a 3% to 9% chance (scales with poison skill) to poison their target.
-		local.chances = <eval 3 + <muldiv <src.poisoning>/10,3,60>>	// with 60 points you have a base of 3% to poison target, each 10 points until 120 represents another 1% chance
-		if (<r100> <= <dlocal.chances>)	// If caster got enough chances
-			Poison <src.Poisoning>	// poison me
-		endif
-	endif
+    damage=<dlocal.damage>,<src>,dam_magic,0,0,0,100,0    // Poison damage
+    if (<src.Poisoning> > 600)    // Necromancers having more than 60.0 skill points in Poisoning skill have a 3% to 9% chance (scales with poison skill) to poison their target.
+        local.chances = <eval 3 + <muldiv <src.poisoning>/10,3,60>>    // with 60 points you have a base of 3% to poison target, each 10 points until 120 represents another 1% chance
+        if (<r100> <= <dlocal.chances>)    // If caster got enough chances
+            Poison <src.Poisoning>    // poison me
+        endif
+    endif
 else
-	local.distance = <src.act.distance>
-	local.dam=<eval <local.damage> / (<local.distance>+1)>
-	damage=<dlocal.dam>,<src>,dam_magic,0,0,0,100,0	// Poison damage
+    local.distance = <src.act.distance>
+    local.dam=<eval <local.damage> / (<local.distance>+1)>
+    damage=<dlocal.dam>,<src>,dam_magic,0,0,0,100,0    // Poison damage
 endif
 
 // s_Strangle
@@ -260,7 +260,7 @@ endif
 // -Then the damage is multiplied based on the victim's current and maximum Stamina values.
 // -The more the victim is fatigued, the more damage this spell deals.
 // -The damage is multiplied by the result of this formula:
-	// -3 - (Cur Stamina ÷ Max Stamina x 2. For example, suppose the base damage for a Strangle hit is 5. The target currently has 40 out of a maximum of 80 stamina. Final damage for that hit is: 5 x (3 - (40 ÷ 80 x 2) = 10.
+    // -3 - (Cur Stamina ÷ Max Stamina x 2. For example, suppose the base damage for a Strangle hit is 5. The target currently has 40 out of a maximum of 80 stamina. Final damage for that hit is: 5 x (3 - (40 ÷ 80 x 2) = 10.
 [SPELL 111]
 DEFNAME=s_strangle
 NAME=Strangle
@@ -365,12 +365,12 @@ INTERRUPT=100.0,60.0
 ON=@Success
 local.AreaRadius=4
 
-ON=@Effect	//It does more damage to good characters.
+ON=@Effect    //It does more damage to good characters.
 if (!<IsChar>)
-	return 1
+    return 1
 endif
-if (<karma> > 1000)	// There's no much information on what is considered 'good', so we use Karma at base.
-	argn2 += <eval <argn2>/4>	// There's no information about damage bonuses, so +25% damage for 'good' characters.
+if (<karma> > 1000)    // There's no much information on what is considered 'good', so we use Karma at base.
+    argn2 += <eval <argn2>/4>    // There's no information about damage bonuses, so +25% damage for 'good' characters.
 endif
 
 [SPELL 116]

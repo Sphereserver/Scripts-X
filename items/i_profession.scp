@@ -802,8 +802,8 @@ SUBSECTION=Archer/Bowyer
 DESCRIPTION=Arrow Junk Shafts
 DUPELIST=01025
 ON=@DClick
-	SRC.SKILLMENU=sm_bolts
-	RETURN 1
+    SRC.SKILLMENU=sm_bolts
+    RETURN 1
 
 [ITEMDEF 01025]
 //arrow shafts
@@ -3271,7 +3271,7 @@ CATEGORY=Items by Professions
 SUBSECTION=Glassblower
 DESCRIPTION=Glassblowing Tool (Off)
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_glassblowing_tool)
@@ -3329,7 +3329,7 @@ CATEGORY=Items by Professions
 SUBSECTION=Masonry
 DESCRIPTION=Masonry Tool (Off)
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_masonry_tool)
@@ -3474,7 +3474,7 @@ CATEGORY=Items by Professions
 SUBSECTION=Miscellaneous
 DESCRIPTION=Salvage Station (Off)
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_salvage_station)

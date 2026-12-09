@@ -20,50 +20,50 @@ if <def.scp.CraftingSystem> == 0
 return 0
 endif
 if <local.skillmenu> == sm_blacksmith
-	if <def0.scp.NewCrafting_Blacksmithing> == 1
-	craftskill Blacksmithing
-	return 1
-	endif
+    if <def0.scp.NewCrafting_Blacksmithing> == 1
+    craftskill Blacksmithing
+    return 1
+    endif
 elif <local.skillmenu> == sm_alchemy
-	if <def0.scp.NewCrafting_Alchemy> == 1
-	craftskill Alchemy
-	return 1
-	endif
+    if <def0.scp.NewCrafting_Alchemy> == 1
+    craftskill Alchemy
+    return 1
+    endif
 elif <local.skillmenu> == sm_bowcraft
-	if <def0.scp.NewCrafting_Bowcraft> == 1
-	craftskill Bowcraft
-	return 1
-	endif
+    if <def0.scp.NewCrafting_Bowcraft> == 1
+    craftskill Bowcraft
+    return 1
+    endif
 elif <local.skillmenu> == sm_cartography
-	if <def0.scp.NewCrafting_Cartography> == 1
-	craftskill Cartography
-	return 1
-	endif
+    if <def0.scp.NewCrafting_Cartography> == 1
+    craftskill Cartography
+    return 1
+    endif
 elif <local.skillmenu> == sm_carpentry
-	if <def0.scp.NewCrafting_Carpentry> == 1
-	craftskill Carpentry
-	return 1
-	endif
+    if <def0.scp.NewCrafting_Carpentry> == 1
+    craftskill Carpentry
+    return 1
+    endif
 elif (<local.skillmenu> == sm_tailor_leather) || (<local.skillmenu> == sm_tailor_cloth)
-	if <def0.scp.NewCrafting_Tailoring> == 1
-	craftskill Tailoring
-	return 1
-	endif
+    if <def0.scp.NewCrafting_Tailoring> == 1
+    craftskill Tailoring
+    return 1
+    endif
 elif <local.skillmenu> == sm_tinker
-	if <def0.scp.NewCrafting_Tinkering> == 1
-	craftskill Tinkering
-	return 1
-	endif
+    if <def0.scp.NewCrafting_Tinkering> == 1
+    craftskill Tinkering
+    return 1
+    endif
 elif <local.skillmenu> == sm_inscription
-	if <def0.scp.NewCrafting_Inscription> == 1
-	craftskill Inscription
-	return 1
-	endif
+    if <def0.scp.NewCrafting_Inscription> == 1
+    craftskill Inscription
+    return 1
+    endif
 elif <local.skillmenu> == sm_cooking
-	if <def0.scp.NewCrafting_Cooking> == 1
-	craftskill Cooking
-	return 1
-	endif
+    if <def0.scp.NewCrafting_Cooking> == 1
+    craftskill Cooking
+    return 1
+    endif
 endif
 return 0
 
@@ -93,7 +93,7 @@ ref2.name = <serv.itemdef.<ref2.baseid>.name>
 
 //FIX for giving the color of folded cloth to the new item (Legacy and OSI like crafting menu)
 if <ARGO.isvalid> && <uid.<ref2>.SKILLMAKE.1.key> == Skill_Tailoring && <ARGO.baseid> == i_cloth
-	ref2.color=<argo.color>
+    ref2.color=<argo.color>
 endif
 
 ctag.craft.message =

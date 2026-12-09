@@ -15,47 +15,47 @@ VERSION=X1
 [SPEECH TOWN_TRINSIC]
 
 ON=*guard*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		DORAND 3
-			SAY Personally, I think we got too many guards, considerin' how many soldiers call Trinsic home.
-			SAY We got guard towers everywhere. A pain is what I call it.
-			SAY Every corner of the city ... 'bout every nook ... has a guard on it.
-		ENDDO
-	ELSE
-		DORAND  3
-			SAY We have guardhouses at most strategic locations: especially wall corners with good visibility.
-			SAY Trinsic has at least six guard towers. We think 'tis better to overprepare than be surprised.
-			SAY Our guard force is separate from our paladins. While one fights the forces of evil, the other is busy against the forces of greed.
-		ENDDO
-	ENDIF
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        DORAND 3
+            SAY Personally, I think we got too many guards, considerin' how many soldiers call Trinsic home.
+            SAY We got guard towers everywhere. A pain is what I call it.
+            SAY Every corner of the city ... 'bout every nook ... has a guard on it.
+        ENDDO
+    ELSE
+        DORAND  3
+            SAY We have guardhouses at most strategic locations: especially wall corners with good visibility.
+            SAY Trinsic has at least six guard towers. We think 'tis better to overprepare than be surprised.
+            SAY Our guard force is separate from our paladins. While one fights the forces of evil, the other is busy against the forces of greed.
+        ENDDO
+    ENDIF
 ON=*armourer*
 ON=*armorer*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		DORAND 3
-			SAY Look to the north of town for armour.
-			SAY The armourer is just north of the mayor's house, at the very top of town.
-			SAY The armour shop is north of the monastery and mayor's house.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY The armourer is a busy laborer, with all the fighters nearabouts, but if you need protection, 'tis the best place to go. Look to the north of town.
-	 		SAY Thou'lt find the armourer just north of the mayor's house, at the very north of town.
-			SAY The armour shop is north of the monastery and mayor's house. I think you'll be pleased with the selection.
-		ENDDO
-	ENDIF
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        DORAND 3
+            SAY Look to the north of town for armour.
+            SAY The armourer is just north of the mayor's house, at the very top of town.
+            SAY The armour shop is north of the monastery and mayor's house.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY The armourer is a busy laborer, with all the fighters nearabouts, but if you need protection, 'tis the best place to go. Look to the north of town.
+             SAY Thou'lt find the armourer just north of the mayor's house, at the very north of town.
+            SAY The armour shop is north of the monastery and mayor's house. I think you'll be pleased with the selection.
+        ENDDO
+    ENDIF
 
 ON=*engineer*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 2
-				SAY Engineers meet two doors north of the inn, in the northwest section of town.
-	  			SAY The Guild of Engineers meets in their hall in the northwest section of town.
-			ENDDO
-		ELSE
-			DORAND 2
-				SAY Engineers meet two doors north of the inn, in the northwest section of town.
-	  			SAY The Guild of Engineers meets in their hall in the northwest section of town.
-			ENDDO
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 2
+                SAY Engineers meet two doors north of the inn, in the northwest section of town.
+                  SAY The Guild of Engineers meets in their hall in the northwest section of town.
+            ENDDO
+        ELSE
+            DORAND 2
+                SAY Engineers meet two doors north of the inn, in the northwest section of town.
+                  SAY The Guild of Engineers meets in their hall in the northwest section of town.
+        	ENDDO
 		ENDIF
 	ELIF ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )

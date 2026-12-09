@@ -3,52 +3,52 @@
 
 [defname world_spawner_settings]
 
-worldspawner_facet_0		Felucca
-worldspawner_facet_0_0		Vendors,spawn_vendors_felucca
-worldspawner_facet_0_1		Graveyards,spawn_graveyards_felucca
-worldspawner_facet_0_2		Towns,spawn_towns_life_felucca
-worldspawner_facet_0_3		Wild Life,spawn_wild_life_felucca
-worldspawner_facet_0_4		Dungeons,spawn_dungeons_felucca
-worldspawner_facet_0_5		Sea Life,spawn_sea_life_felucca
-worldspawner_facet_0_6		Reagents,spawn_reagents_felucca
-worldspawner_facet_0_7		Lost Lands,spawn_lost_lands_felucca
-worldspawner_facet_0_8		Outdoors,spawn_outdoors_felucca
+worldspawner_facet_0        Felucca
+worldspawner_facet_0_0        Vendors,spawn_vendors_felucca
+worldspawner_facet_0_1        Graveyards,spawn_graveyards_felucca
+worldspawner_facet_0_2        Towns,spawn_towns_life_felucca
+worldspawner_facet_0_3        Wild Life,spawn_wild_life_felucca
+worldspawner_facet_0_4        Dungeons,spawn_dungeons_felucca
+worldspawner_facet_0_5        Sea Life,spawn_sea_life_felucca
+worldspawner_facet_0_6        Reagents,spawn_reagents_felucca
+worldspawner_facet_0_7        Lost Lands,spawn_lost_lands_felucca
+worldspawner_facet_0_8        Outdoors,spawn_outdoors_felucca
 
-worldspawner_facet_1		Trammel
-worldspawner_facet_1_0		Vendors,spawn_vendors_trammel
-worldspawner_facet_1_1		Graveyards,spawn_graveyards_trammel
-worldspawner_facet_1_2		Towns,spawn_towns_life_trammel
-worldspawner_facet_1_3		Wild Life,spawn_wild_life_trammel
-worldspawner_facet_1_4		Dungeons,spawn_dungeons_trammel
-worldspawner_facet_1_5		Sea Life,spawn_sea_life_trammel
-worldspawner_facet_1_6		Reagents,spawn_reagents_trammel
-worldspawner_facet_1_7		Lost Lands,spawn_lost_lands_trammel
-worldspawner_facet_1_8		Outdoors,spawn_outdoors_trammel
+worldspawner_facet_1        Trammel
+worldspawner_facet_1_0        Vendors,spawn_vendors_trammel
+worldspawner_facet_1_1        Graveyards,spawn_graveyards_trammel
+worldspawner_facet_1_2        Towns,spawn_towns_life_trammel
+worldspawner_facet_1_3        Wild Life,spawn_wild_life_trammel
+worldspawner_facet_1_4        Dungeons,spawn_dungeons_trammel
+worldspawner_facet_1_5        Sea Life,spawn_sea_life_trammel
+worldspawner_facet_1_6        Reagents,spawn_reagents_trammel
+worldspawner_facet_1_7        Lost Lands,spawn_lost_lands_trammel
+worldspawner_facet_1_8        Outdoors,spawn_outdoors_trammel
 
-worldspawner_facet_2		Ilshenar
-worldspawner_facet_2_0		Vendors,spawn_vendors_ilshenar
-worldspawner_facet_2_1		Caves,spawn_caves_ilshenar
-worldspawner_facet_2_2		Towns,spawn_towns_ilshenar
-worldspawner_facet_2_3	 	Dungeons,spawn_dungeons_ilshenar
-worldspawner_facet_2_4		Outdoors,spawn_outdoors_ilshenar
+worldspawner_facet_2        Ilshenar
+worldspawner_facet_2_0        Vendors,spawn_vendors_ilshenar
+worldspawner_facet_2_1        Caves,spawn_caves_ilshenar
+worldspawner_facet_2_2        Towns,spawn_towns_ilshenar
+worldspawner_facet_2_3         Dungeons,spawn_dungeons_ilshenar
+worldspawner_facet_2_4        Outdoors,spawn_outdoors_ilshenar
 
-worldspawner_facet_3		Malas
-worldspawner_facet_3_0		Vendors,spawn_vendors_malas
-worldspawner_facet_3_1		Dungeons,spawn_dungeons_malas
-worldspawner_facet_3_2		Orc Forts,spawn_orc_forts_malas
-worldspawner_facet_3_3		Outdoors,spawn_outdoors_malas
+worldspawner_facet_3        Malas
+worldspawner_facet_3_0        Vendors,spawn_vendors_malas
+worldspawner_facet_3_1        Dungeons,spawn_dungeons_malas
+worldspawner_facet_3_2        Orc Forts,spawn_orc_forts_malas
+worldspawner_facet_3_3        Outdoors,spawn_outdoors_malas
 
-worldspawner_facet_4		Tokuno
-worldspawner_facet_4_0		Vendors,spawn_vendors_tokuno
-worldspawner_facet_4_1		Towns,spawn_towns_life_tokuno
-worldspawner_facet_4_2		Dungeons,spawn_dungeons_tokuno
-worldspawner_facet_4_3		Outdoors,spawn_outdoors_tokuno
+worldspawner_facet_4        Tokuno
+worldspawner_facet_4_0        Vendors,spawn_vendors_tokuno
+worldspawner_facet_4_1        Towns,spawn_towns_life_tokuno
+worldspawner_facet_4_2        Dungeons,spawn_dungeons_tokuno
+worldspawner_facet_4_3        Outdoors,spawn_outdoors_tokuno
 
-worldspawner_facet_5		Ter Mur
-worldspawner_facet_5_0		Vendors,spawn_vendors_ter_mur
-Worldspawner_facet_5_1		Ter Mur,spawn_outdoors_ter_mur
-Worldspawner_facet_5_2		Underworld,spawn_underworld_ter_mur
-Worldspawner_facet_5_3		Abyss,spawn_abyss_ter_mur
+worldspawner_facet_5        Ter Mur
+worldspawner_facet_5_0        Vendors,spawn_vendors_ter_mur
+Worldspawner_facet_5_1        Ter Mur,spawn_outdoors_ter_mur
+Worldspawner_facet_5_2        Underworld,spawn_underworld_ter_mur
+Worldspawner_facet_5_3        Abyss,spawn_abyss_ter_mur
 
 
 [itemdef i_world_spawner]
@@ -157,7 +157,7 @@ src.sysmessage @<eval 026+(<local.n>*20)> Spawning <argv[0]> in <def0.worldspawn
 var0.spawner_facet=
 sdialog d_world_spawner <eval <local.n>+2>
 
-onbutton=999999	//remove all spawns
+onbutton=999999    //remove all spawns
 dialog d_remove_spawns
 
 [DIALOG d_remove_spawns]

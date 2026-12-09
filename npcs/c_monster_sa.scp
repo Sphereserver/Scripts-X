@@ -117,7 +117,7 @@ MOVERATE=200
 TAG.Barding.Diff=85.5
 TAG.SlayerGroup=MAGE
 DamPoison=25
-TAG.HitPoison=3	//Greater
+TAG.HitPoison=3    //Greater
 CATEGORY=Monsters
 SUBSECTION=Treefolk
 DESCRIPTION=Elder Reaper
@@ -1385,7 +1385,7 @@ MAXFOOD=30
 RESOURCES=1 i_ribs_raw
 
 CATEGORY=Named Creatures
-SUBSECTION=Arachnids		//It has the  Arachnid Slayer vulnerability
+SUBSECTION=Arachnids        //It has the  Arachnid Slayer vulnerability
 DESCRIPTION=Mimic
 
 ON=@Create
@@ -1619,7 +1619,7 @@ FOODTYPE=t_ingot
 MAXFOOD=35
 RESOURCES=6 i_ribs_raw,11 i_hide_horned,6 i_reag_dragon_blood
 TAG.Barding.Diff=82.8
-TAG.HitPoison=5	//Lethal
+TAG.HitPoison=5    //Lethal
 TAG.SlayerGroup=REPTILE
 CATEGORY=Monsters
 SUBSECTION=Reptiles
@@ -1643,8 +1643,8 @@ ON=@Create
    RESENERGY={5 10}
    RESFIRE={0 10}
    RESPOISON=100
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 
 ON=@Createloot
    ITEM=i_gold,{400 500}
@@ -2342,8 +2342,8 @@ DESCRIPTION=Horrific Beast (Moloch)
 
 ON=@SpellCast
 IF (<IsPlayer>)
-	//SysMessage=You canno't cast in your current state.
-	return 1
+    //SysMessage=You canno't cast in your current state.
+    return 1
 endif
 
 [CHARDEF 02eb]  //FIXME Die on spawn

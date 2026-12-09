@@ -31,18 +31,18 @@ f_onserver_connection_acquired
 [FUNCTION f_axis_preload]
 // This function is called every time someone connects from Axis to retrieve information.
 // Variables:
-//	LOCAL.Account --> Account name connecting
-//	LOCAL.IP      --> IP address connecting
+//    LOCAL.Account --> Account name connecting
+//    LOCAL.IP      --> IP address connecting
 // Return:
-//	0 --> Deny access without send deny message
-//	1 --> Deny access and send deny message
-//	2 --> Allow access (default action)
+//    0 --> Deny access without send deny message
+//    1 --> Deny access and send deny message
+//    2 --> Allow access (default action)
 
 [FUNCTION f_onclient_exceed_network_quota]
 // This function is called after a client exceeded its in/out network traffic quota.
 // Variables:
-//	LOCAL.Account --> Account name connecting ("NA" if no account attached)
-//	LOCAL.IP      --> IP address connecting
+//    LOCAL.Account --> Account name connecting ("NA" if no account attached)
+//    LOCAL.IP      --> IP address connecting
 //      SRC --> Client Object
 //      ARGN1 --> (1: output quota; 2: input quota)
 //      ARGN2 --> bytes sent/received
@@ -56,101 +56,101 @@ f_onserver_connection_acquired
 [FUNCTION f_onaccount_connect]
 // This function is called when an client connect on server, before password checks.
 // Variables:
-//	LOCAL.Account  --> Account name given
-//	LOCAL.Password --> Password given
+//    LOCAL.Account  --> Account name given
+//    LOCAL.Password --> Password given
 // Return:
-//	0 --> Use internal password checks (default action)
-//	1 --> Disconnect client assuming the given password is wrong
-//	6 --> Skip internal password checks (password checks must be done manually on scripts)
+//    0 --> Use internal password checks (default action)
+//    1 --> Disconnect client assuming the given password is wrong
+//    6 --> Skip internal password checks (password checks must be done manually on scripts)
 
 
 [FUNCTION f_onaccount_login]
 // This function is called after client entered correct password.
 // Variables:
-//	ARGS  --> Account name connecting
-//	ARGO  --> Client connecting
+//    ARGS  --> Account name connecting
+//    ARGO  --> Client connecting
 //  ARGN1 --> Login type (3: UO client connected to login server, 4: client connected to game server,
-//				5: HTTP, 6: telnet, 7: UOG, 8: Axis)
+//                5: HTTP, 6: telnet, 7: UOG, 8: Axis)
 // Return:
-//	0 --> Allow connection (default action)
-//	1 --> Deny connection
+//    0 --> Allow connection (default action)
+//    1 --> Deny connection
 
 
 [FUNCTION f_onaccount_create]
 // This function is called before an account get created.
 // Variables:
-//	ARGS --> Account name being created
+//    ARGS --> Account name being created
 // Return:
-//	0 --> Allow account creation (default action)
-//	1 --> Deny account creation
+//    0 --> Allow account creation (default action)
+//    1 --> Deny account creation
 
 
 [FUNCTION f_onaccount_delete]
 // This function is called before an account get deleted.
 // Variables:
-//	ARGS --> Account name being deleted
+//    ARGS --> Account name being deleted
 // RETURN
-//	0 --> Allow account deletion (default action)
-//	1 --> Deny account deletion
+//    0 --> Allow account deletion (default action)
+//    1 --> Deny account deletion
 
 
 [FUNCTION f_onaccount_pwchange]
 // This function is called when an account password is being changed.
 // Variables:
-//	ARGS 				--> Account name
-//	LOCAL.PASSWORD  	--> New password
-//	LOCAL.OLDPASSWORD	--> Old password (empty if creating a new account, or, you know, no previous password)
+//    ARGS                 --> Account name
+//    LOCAL.PASSWORD      --> New password
+//    LOCAL.OLDPASSWORD    --> Old password (empty if creating a new account, or, you know, no previous password)
 // Return:
-//	0 --> Allow password change (default action)
-//	1 --> Deny password change
+//    0 --> Allow password change (default action)
+//    1 --> Deny password change
 
 
 [FUNCTION f_onchar_create_init]
 // This function is called before an account character is created.
 // Variables:
 //  Read-Write:
-//	 ARGN1 --> Feature flags sent by client
-//	 ARGN2 --> Character profession (0=Advanced, 1=Warrior, 2=Mage, 3=Blacksmith, 4=Necromancer, 5=Paladin, 6=Samurai, 7=Ninja)
-//	 ARGN3 --> Character race (1=Human, 2=Elf, 3=Gargoyle)
+//     ARGN1 --> Feature flags sent by client
+//     ARGN2 --> Character profession (0=Advanced, 1=Warrior, 2=Mage, 3=Blacksmith, 4=Necromancer, 5=Paladin, 6=Samurai, 7=Ninja)
+//     ARGN3 --> Character race (1=Human, 2=Elf, 3=Gargoyle)
 //  Read-Only:
-//	 ARGS  --> Account name
-//	 ARGO  --> Client creating the character
+//     ARGS  --> Account name
+//     ARGO  --> Client creating the character
 // Return:
-//	0 --> Allow character creation (default action)
-//	1 --> Deny character creation
+//    0 --> Allow character creation (default action)
+//    1 --> Deny character creation
 
 
 [FUNCTION f_onchar_create]
 // This function is called after an account character got created.
 // Variables (Read-Only):
-//	SRC   --> Character being created
-//	ARGN1 --> Feature flags sent by client
-//	ARGN2 --> Character profession (0=Advanced, 1=Warrior, 2=Mage, 3=Blacksmith, 4=Necromancer, 5=Paladin, 6=Samurai, 7=Ninja)
-//	ARGN3 --> Character race (1=Human, 2=Elf, 3=Gargoyle)
-//	ARGS  --> Account name
-//	ARGO  --> Client creating the character
+//    SRC   --> Character being created
+//    ARGN1 --> Feature flags sent by client
+//    ARGN2 --> Character profession (0=Advanced, 1=Warrior, 2=Mage, 3=Blacksmith, 4=Necromancer, 5=Paladin, 6=Samurai, 7=Ninja)
+//    ARGN3 --> Character race (1=Human, 2=Elf, 3=Gargoyle)
+//    ARGS  --> Account name
+//    ARGO  --> Client creating the character
 // Return:
-//	0 --> Allow character creation (default action)
-//	1 --> Deny character creation
+//    0 --> Allow character creation (default action)
+//    1 --> Deny character creation
 
-//f_meditation_setup	//Uncomment this line to enable passive meditation (more info on sphere_skills.scp)
+//f_meditation_setup    //Uncomment this line to enable passive meditation (more info on sphere_skills.scp)
 
 
 [FUNCTION f_onchar_delete]
 // This function is called before an account character got deleted.
 // Variables:
-//	SRC  --> Char being deleted
-//	ARGO --> Client deleting the character (only available if the char is being deleted from client Character Selection menu)
+//    SRC  --> Char being deleted
+//    ARGO --> Client deleting the character (only available if the char is being deleted from client Character Selection menu)
 // Return:
-//	0 --> Allow character deletion (default action)
-//	1 --> Deny character deletion
+//    0 --> Allow character deletion (default action)
+//    1 --> Deny character deletion
 
 
 [FUNCTION f_onserver_start]
 // This function is called on server startup.
 
-//SERV.ServIP=xxx.xxx.xxx.xxx	//Add your public IP here (not domain) if you are behind a router
-f_DTL_mdb_update 		// Load into MDB (in-memory database) the database file used for the loot dynamic templates
+//SERV.ServIP=xxx.xxx.xxx.xxx    //Add your public IP here (not domain) if you are behind a router
+f_DTL_mdb_update         // Load into MDB (in-memory database) the database file used for the loot dynamic templates
 
 
 [FUNCTION f_onserver_exit]
@@ -160,13 +160,13 @@ f_DTL_mdb_update 		// Load into MDB (in-memory database) the database file used 
 [FUNCTION f_onserver_save]
 // This function is called before server worldsave start.
 // Variables:
-//	ARGN1 --> Save is forced (writable)
-//	ARGN2 --> Save stage (for backgroud save goes 1 to 6146 [sector count + 2])
+//    ARGN1 --> Save is forced (writable)
+//    ARGN2 --> Save stage (for backgroud save goes 1 to 6146 [sector count + 2])
 // Return:
-//	0 --> Allow save (default action)
-//	1 --> Deny save
+//    0 --> Allow save (default action)
+//    1 --> Deny save
 
-//SERV.SaveStatics	//Uncomment this line if you are building your server, so static items are saved also with normal saves, or comment it again in live servers to speed up the save proccess (if commented, you MUST type manually .serv.savestatics to save static items)
+//SERV.SaveStatics    //Uncomment this line if you are building your server, so static items are saved also with normal saves, or comment it again in live servers to speed up the save proccess (if commented, you MUST type manually .serv.savestatics to save static items)
 
 
 [FUNCTION f_onserver_save_ok]
@@ -180,14 +180,14 @@ f_DTL_mdb_update 		// Load into MDB (in-memory database) the database file used 
 [FUNCTION f_onserver_save_finished]
 // This function is called after server completely finished saving (also at end of background save).
 // Variables:
-//	ARGS --> Time it took to save (in seconds, 4 digit precision)
+//    ARGS --> Time it took to save (in seconds, 4 digit precision)
 
 
 [FUNCTION f_onserver_blockip]
 // This function is called when an IP get blocked from the server.
 // Variables:
-//	ARGS  --> IP being blocked
-//	ARGN1 --> Time to block the IP, in tenths of second (writable)
+//    ARGS  --> IP being blocked
+//    ARGN1 --> Time to block the IP, in tenths of second (writable)
 
 
 [FUNCTION f_onserver_timer]
@@ -196,20 +196,20 @@ f_DTL_mdb_update 		// Load into MDB (in-memory database) the database file used 
 [FUNCTION f_onserver_connectreq_ex]
 //called after an IP exceeds MaxConnectRequestsPerIP
 // Variables:
-//	ARGS --> IP address.
-//	ARGN1 --> System time in milliseconds since the last connection.
-//	ARGN2 --> System time in milliseconds of this connection attempt.
-//	ARGN3 --> Number of connection attempts since the IP History entry for this IP was (re)created.
-//	LOCAL.BAN_TIMEOUT --> 5 * 60 (default), seconds to keep banned the ip from new connections to the server (permanent if negative).
+//    ARGS --> IP address.
+//    ARGN1 --> System time in milliseconds since the last connection.
+//    ARGN2 --> System time in milliseconds of this connection attempt.
+//    ARGN3 --> Number of connection attempts since the IP History entry for this IP was (re)created.
+//    LOCAL.BAN_TIMEOUT --> 5 * 60 (default), seconds to keep banned the ip from new connections to the server (permanent if negative).
 // RETURN
-//	1 --> Only reject the connection.
-//	2 --> Reject and ban the IP for <LOCAL.BAN_TIMEOUT> seconds.
+//    1 --> Only reject the connection.
+//    2 --> Reject and ban the IP for <LOCAL.BAN_TIMEOUT> seconds.
 
 [FUNCTION f_onserver_connection_acquired]
 //called after an IP successifully establishes a connection with the server and passess the security checks
 // Variables:
-//	ARGS --> IP address.
-//	ARGN1 --> System time in milliseconds since the last connection.
-//	ARGN2 --> System time in milliseconds of this connection attempt.
+//    ARGS --> IP address.
+//    ARGN1 --> System time in milliseconds since the last connection.
+//    ARGN2 --> System time in milliseconds of this connection attempt.
 
 [EOF]

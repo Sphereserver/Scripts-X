@@ -18,9 +18,9 @@ SAY=Oh, you again.  I'm a Council Member of this beautiful city.  Now where was 
 ON=Bye
 ON=Goodbye
 ON=Farewell
-	SAY=Yes, goodbye already.  Hmm... where did I leave my notes?
-	BYE
-	return 1
+    SAY=Yes, goodbye already.  Hmm... where did I leave my notes?
+    BYE
+    return 1
 ON=PARLIAMENT
 SAY=Hmm?  The parliament is meeting...right now!  I must hurry!
 ON=FIND

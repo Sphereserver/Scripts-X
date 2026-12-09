@@ -4,30 +4,30 @@
 //****************************************************************************
 VERSION=X1
 
-[FUNCTION t]	// A better teleporting command than .tele.
+[FUNCTION t]    // A better teleporting command than .tele.
 TARGETFG t_sub
 
 [FUNCTION t_sub]
 IF (<ARGO>)
-	GO <ARGO.P>
+    GO <ARGO.P>
 ELSEIF (<TARGP>)
-	GO <TARGP>
+    GO <TARGP>
 ELSE
-	SYSMESSAGE Target not valid
+    SYSMESSAGE Target not valid
 ENDIF
 TARGETFG t_sub
 
-[FUNCTION sm]	// Staff message. Talk via sysmessages with other Game Masters (starting from PLEVEL 2).
+[FUNCTION sm]    // Staff message. Talk via sysmessages with other Game Masters (starting from PLEVEL 2).
 IF (<ISEMPTY <ARGS>>)
-	SYSMESSAGE Syntax: .sm [text]
-	RETURN 1
+    SYSMESSAGE Syntax: .sm [text]
+    RETURN 1
 ENDIF
 LOCAL.NAME=<NAME>
 FOR (<SERV.CLIENTS>)
-	IF (<SERV.CLIENT.<EVAL <LOCAL._FOR>-1>.ACCOUNT.PLEVEL>>1)
-		REF1=<SERV.CLIENT.<EVAL <LOCAL._FOR>-1>.UID>
-		REF1.SYSMESSAGE @<TAG0.NAME.HUE> <LOCAL.NAME>: <ARGS>
-	ENDIF
+    IF (<SERV.CLIENT.<EVAL <LOCAL._FOR>-1>.ACCOUNT.PLEVEL>>1)
+        REF1=<SERV.CLIENT.<EVAL <LOCAL._FOR>-1>.UID>
+        REF1.SYSMESSAGE @<TAG0.NAME.HUE> <LOCAL.NAME>: <ARGS>
+    ENDIF
 ENDFOR
 
 //Function for reinitialise all NPC spawn point
@@ -35,11 +35,11 @@ ENDFOR
 SRC.SYSMESSAGE @032 REINITIALISATION OF SPAWNS ...
 local.servertick=<serv.rticks>
 forinstances i_worldgem_bit
-	IF (<type> == t_spawn_char)
-		reset //reset the spawn equivalent of a dclick
-		timer=1
-		local.count ++
-	endif
+    IF (<type> == t_spawn_char)
+        reset //reset the spawn equivalent of a dclick
+        timer=1
+        local.count ++
+    endif
 endfor
 SRC.SYSMESSAGE @032 <EVAL <local.count>> Spawn of NPC reset in <EVAL <serv.rticks>-<dlocal.servertick>> secs
 
@@ -48,15 +48,15 @@ SRC.SYSMESSAGE @032 <EVAL <local.count>> Spawn of NPC reset in <EVAL <serv.rtick
 SRC.SYSMESSAGE @032 REINITIALISATION OF SPAWNS ...
 local.servertick=<serv.rticks>
 forinstances i_worldgem_bit
-	IF (<type> == t_spawn_item)
-		reset //reset the spawn equivalent of a dclick
-		timer=1
-		local.count ++
-	endif
+    IF (<type> == t_spawn_item)
+        reset //reset the spawn equivalent of a dclick
+        timer=1
+        local.count ++
+    endif
 endfor
 SRC.SYSMESSAGE @032 <EVAL <local.count>> Spawn of ITEM reset in <EVAL <serv.rticks>-<dlocal.servertick>> secs
 
-[function f_remove_all_npcs]	//removes all npcs that are not invul, or owned
+[function f_remove_all_npcs]    //removes all npcs that are not invul, or owned
 local.p=<P>
 p=1,1,1,0
 update

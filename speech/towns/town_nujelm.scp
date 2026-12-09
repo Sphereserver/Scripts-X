@@ -5,38 +5,38 @@
 VERSION=X1
 
 // Purpose: Britannia Nujelm City Script
-// Notes:	This is used for general information pertaining to all Britannian
-//			residents of Nujelm
+// Notes:    This is used for general information pertaining to all Britannian
+//            residents of Nujelm
 // Current Keyword List:
-//	cemet*ry, graveyard, graves, mall, market, blacksmith, boyer, weaponsmith,
-//	tanner, supplies, food, customs, custom*house, mansion, manor, palace, jew*r,
-//	jew*ry, casino, gambl, gaming, wager, conservatory, bard* guild, concert,
-//	tavern, mystical spirit, silver bow, tailor, clothier, gazebo, patio, pergola,
-//	arbor, bower, inn, restful slumber, bank, merchant* guild, slave auction,
-//	slave market, jail, chess, britain, capital, trinsic, okllo, ocllo, jhelom,
-//	nujelm, nujel'm, moonglow, cove, skara brae, minoc, vesper, buccaneer's den,
-//	buccaneers den, buccaneers' den, magincia, yew, wind, serpent's hold,
-//	serpents hold, serpents' hold, lord british, ruler, king, virtue, avatar,
-//	shrine
+//    cemet*ry, graveyard, graves, mall, market, blacksmith, boyer, weaponsmith,
+//    tanner, supplies, food, customs, custom*house, mansion, manor, palace, jew*r,
+//    jew*ry, casino, gambl, gaming, wager, conservatory, bard* guild, concert,
+//    tavern, mystical spirit, silver bow, tailor, clothier, gazebo, patio, pergola,
+//    arbor, bower, inn, restful slumber, bank, merchant* guild, slave auction,
+//    slave market, jail, chess, britain, capital, trinsic, okllo, ocllo, jhelom,
+//    nujelm, nujel'm, moonglow, cove, skara brae, minoc, vesper, buccaneer's den,
+//    buccaneers den, buccaneers' den, magincia, yew, wind, serpent's hold,
+//    serpents hold, serpents' hold, lord british, ruler, king, virtue, avatar,
+//    shrine
 //
 [SPEECH town_Nujelm]
 
 ON=*cemet*ry*
 ON=*graveyard*
 ON=*graves*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY And why wouldst thou be needing a cemetery? Sure, thou'rt neither so old, nor so ill? Well, thou'lt find it to the far northwest, outside the city walls.
-			SAY Be merry, <SRC.SEX fellow/lady> - sure thou didst not come to Nujel'm seeking graves? We are of better cheer here, and keep our graveyard out of sight at the northwest corner of the island.
-			SAY 'Tis odd to meet one in Nujel'm so interested in the resting place of the dead, although truly half our citizens are making their way to early graves. They keep the cemetery out of sight at northwest tip of the island.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY The cemetery? Ahh, they've tried to hide that from visitors to Nujel'm. Hurts the tourist trade they say. Outside the city walls 'tis, near the houses of the reg'lar folk.
-			SAY I'll say this, <SRC.SEX milord/milady> - in hidin' the graves so far from town, they blessed the poor deceased with a bit of rest they wouldn't find inside the town walls.
-			SAY Cemetery's on the far northwestern tip of the isle.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY And why wouldst thou be needing a cemetery? Sure, thou'rt neither so old, nor so ill? Well, thou'lt find it to the far northwest, outside the city walls.
+            SAY Be merry, <SRC.SEX fellow/lady> - sure thou didst not come to Nujel'm seeking graves? We are of better cheer here, and keep our graveyard out of sight at the northwest corner of the island.
+            SAY 'Tis odd to meet one in Nujel'm so interested in the resting place of the dead, although truly half our citizens are making their way to early graves. They keep the cemetery out of sight at northwest tip of the island.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY The cemetery? Ahh, they've tried to hide that from visitors to Nujel'm. Hurts the tourist trade they say. Outside the city walls 'tis, near the houses of the reg'lar folk.
+            SAY I'll say this, <SRC.SEX milord/milady> - in hidin' the graves so far from town, they blessed the poor deceased with a bit of rest they wouldn't find inside the town walls.
+            SAY Cemetery's on the far northwestern tip of the isle.
+        ENDDO
+    ENDIF
 ON=*mall*
 ON=*market*
 ON=*blacksmith*
@@ -45,110 +45,110 @@ ON=*weaponsmith*
 ON=*tanner*
 ON=*supplies*
 ON=*food*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY If thou'rt looking to buy or sell something, there's a mall to the west of the city, where thou'lt find almost everything - blacksmith, boyer, weaponsmith, tanner, food and supplies.
-			SAY Most of our tradespeople have set up shop in the mall in the mall in the far west quarter of town. Thou'lt find it past the houses that lie outside the city walls.
-			SAY If thou seekst to buy or sell goods, most tradespeople keep shops in the mall at the far west end of town. If thou'rt merely hungry, thou canst get a good meal at The Silver Bow or Mystical Spirits.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY If it's necessaries thou needs, most merchants trade in a mall outside the city walls.
-			SAY There's a mall's got most everything a traveler might need. 'Tis on the northwest finger o'the island.
-			SAY I do my marketing at the merchant's mall outside the city.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY If thou'rt looking to buy or sell something, there's a mall to the west of the city, where thou'lt find almost everything - blacksmith, boyer, weaponsmith, tanner, food and supplies.
+            SAY Most of our tradespeople have set up shop in the mall in the mall in the far west quarter of town. Thou'lt find it past the houses that lie outside the city walls.
+            SAY If thou seekst to buy or sell goods, most tradespeople keep shops in the mall at the far west end of town. If thou'rt merely hungry, thou canst get a good meal at The Silver Bow or Mystical Spirits.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY If it's necessaries thou needs, most merchants trade in a mall outside the city walls.
+            SAY There's a mall's got most everything a traveler might need. 'Tis on the northwest finger o'the island.
+            SAY I do my marketing at the merchant's mall outside the city.
+        ENDDO
+    ENDIF
 ON=*customs*
 ON=*custom*house*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY The customs house? Aye, let me see ... how best to describe? Well, 'tis just inside the city walls on the northwest, to the east of the fountain.
-			SAY Thou'lt find the customs house overlooking the northeast bay. 'Tis inside the city walls, next door to the concert hall.
-			SAY The customs house lies inside the city walls, between the fountain and the concert house.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY The customs house? Aye, 'tis near the northeast harbor, inside the city walls.
-			SAY Well, I ain't been inside myself, but I pass by often enough. 'Tis near the fountain.
-			SAY The customs house ... right across from the reflectin' pool, 'tis. Faces the harbor.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY The customs house? Aye, let me see ... how best to describe? Well, 'tis just inside the city walls on the northwest, to the east of the fountain.
+            SAY Thou'lt find the customs house overlooking the northeast bay. 'Tis inside the city walls, next door to the concert hall.
+            SAY The customs house lies inside the city walls, between the fountain and the concert house.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY The customs house? Aye, 'tis near the northeast harbor, inside the city walls.
+            SAY Well, I ain't been inside myself, but I pass by often enough. 'Tis near the fountain.
+            SAY The customs house ... right across from the reflectin' pool, 'tis. Faces the harbor.
+        ENDDO
+    ENDIF
 ON=*mansion*
 ON=*manor*
 ON=*palace*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY Wouldst thou be thinking of the great building to the center of town? 'Tis a manor house, home of a wealthly ... er, merchant ... who made his fortune here in Nujel'm.
-			SAY Travelers from less civilized towns often mistake the large building in the center of town for a palace. But, 'tis merely a manor house, and the man who lords over it made his fortune here in Nujel'm.
-			SAY Dost thou ask about the manor in the center of town? Know'st thou, other Britannians seem to think our fair Nujel'm somewhat seedy and unprincipled, but sure if our city be so safe that so rich a man to feels at home within its walls, then our Nujel'm hath been misjudged.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY That great building in center of town? Belongs to a wealthy merchant, 'tis said. Bound to be more than that living in there say I.
-			SAY If thou'rt asking about the huge building in the center of town, 'tis rumored that wild feasting goes on there 'til the wee hours a'night with food, drink and dancin' such as thou hain't never seen.
-			SAY Art interested in the town manor in the center of town? I keep my nose out of such matters, I do.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY Wouldst thou be thinking of the great building to the center of town? 'Tis a manor house, home of a wealthly ... er, merchant ... who made his fortune here in Nujel'm.
+            SAY Travelers from less civilized towns often mistake the large building in the center of town for a palace. But, 'tis merely a manor house, and the man who lords over it made his fortune here in Nujel'm.
+            SAY Dost thou ask about the manor in the center of town? Know'st thou, other Britannians seem to think our fair Nujel'm somewhat seedy and unprincipled, but sure if our city be so safe that so rich a man to feels at home within its walls, then our Nujel'm hath been misjudged.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY That great building in center of town? Belongs to a wealthy merchant, 'tis said. Bound to be more than that living in there say I.
+            SAY If thou'rt asking about the huge building in the center of town, 'tis rumored that wild feasting goes on there 'til the wee hours a'night with food, drink and dancin' such as thou hain't never seen.
+            SAY Art interested in the town manor in the center of town? I keep my nose out of such matters, I do.
+        ENDDO
+    ENDIF
 ON=*jew*r*
 ON=*jew*ry*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY Our jeweler is a fine artisan, truly breathtaking work. Thou'lt find the shop in at the northeast corner of town, just north of the casino.
-			SAY Ha, ha the jeweler here does a fair trade here in Nujel'm. The shop lies across from the casino, look thee, and they catch 'em winning and losing. Thou'lt find both in the northeast corner of town.
-			SAY The jeweler's shop is in the northeast corner of town, east of the conservatory and north of the casino.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY The jeweler's a decent craftsman, I'm told. Gem of a location for the shop, over there in the northeast quarter.
-			SAY The jeweler's shop is next to the casino. Methinks 'tis more of a pawn shop than jeweler's, but I can't be sure.
-			SAY Never been to the shop myself, but I hear the jeweler makes out alright. 'Tis over at the northeastern tip of the island.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY Our jeweler is a fine artisan, truly breathtaking work. Thou'lt find the shop in at the northeast corner of town, just north of the casino.
+            SAY Ha, ha the jeweler here does a fair trade here in Nujel'm. The shop lies across from the casino, look thee, and they catch 'em winning and losing. Thou'lt find both in the northeast corner of town.
+            SAY The jeweler's shop is in the northeast corner of town, east of the conservatory and north of the casino.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY The jeweler's a decent craftsman, I'm told. Gem of a location for the shop, over there in the northeast quarter.
+            SAY The jeweler's shop is next to the casino. Methinks 'tis more of a pawn shop than jeweler's, but I can't be sure.
+            SAY Never been to the shop myself, but I hear the jeweler makes out alright. 'Tis over at the northeastern tip of the island.
+        ENDDO
+    ENDIF
 ON=*casino*
 ON=*gambl*
 ON=*gaming*
 ON=*wager*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY 'Tis true there's no lack of gaming here in Nujel'm. Thy best bet, if thou'lt pardon that pun, would be the casino, which is in the northeast quarter, just  north of the Mystical Spirits tavern.
-			SAY So going to try thy luck at cards? Or dice, perchance? Good luck my friend - as 'they say, Fortune's a strumpet, may she smile on thee! Try the casino in the northeast quarter, near the concert hall.
-			SAY Seek'st thou a gaming house? The try the casino in the northeast quarter, next door to the Mystical Spirits. I think thou'lt find Nujel'm lives up to her reputation.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY If thou'rt lookin' to bet, head for the casino at the northeastern corner of the isle.
-			SAY The casino's a short ways from the harbor. If you'll pardon my saying - be wary, <SRC.SEX milord/milady>, Nujel'm ain't kind to those who've lost their money.
-			SAY If thou'rt lookin' for a casino, thou'lt find it at the northeast end of the isle.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY 'Tis true there's no lack of gaming here in Nujel'm. Thy best bet, if thou'lt pardon that pun, would be the casino, which is in the northeast quarter, just  north of the Mystical Spirits tavern.
+            SAY So going to try thy luck at cards? Or dice, perchance? Good luck my friend - as 'they say, Fortune's a strumpet, may she smile on thee! Try the casino in the northeast quarter, near the concert hall.
+            SAY Seek'st thou a gaming house? The try the casino in the northeast quarter, next door to the Mystical Spirits. I think thou'lt find Nujel'm lives up to her reputation.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY If thou'rt lookin' to bet, head for the casino at the northeastern corner of the isle.
+            SAY The casino's a short ways from the harbor. If you'll pardon my saying - be wary, <SRC.SEX milord/milady>, Nujel'm ain't kind to those who've lost their money.
+            SAY If thou'rt lookin' for a casino, thou'lt find it at the northeast end of the isle.
+        ENDDO
+    ENDIF
 ON=*conservatory*
 ON=*bard* guild*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY There are those that claim our city decadent, lacking all substance. But truly friend, we have a fine and bardic conservatory and concert hall just east of the customs house, and culture thrives in Nujhel'm.
-			SAY We have both a renowned conservatory and concert hall. Thou'lt find both to the north of town, between the customs house and the casino.
-			SAY If thou'rt a music lover, Nujhel'm's conservatory and concert hall are two of her best kept secrets. The conservatory overlooks the northeast bay of the island, and the concert hall is just to the south of it.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY 'Tis something like a bard's guild at the mouth of the harbor. 'Tis pretty music they got there.
-			SAY I'm thinkin' there's some type o' bard's guild alongside our concert hall. Both are in the north of town, inside the town walls.
-			SAY If thou'rt looking for music, try the building on the harbor across from the customs house.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY There are those that claim our city decadent, lacking all substance. But truly friend, we have a fine and bardic conservatory and concert hall just east of the customs house, and culture thrives in Nujhel'm.
+            SAY We have both a renowned conservatory and concert hall. Thou'lt find both to the north of town, between the customs house and the casino.
+            SAY If thou'rt a music lover, Nujhel'm's conservatory and concert hall are two of her best kept secrets. The conservatory overlooks the northeast bay of the island, and the concert hall is just to the south of it.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY 'Tis something like a bard's guild at the mouth of the harbor. 'Tis pretty music they got there.
+            SAY I'm thinkin' there's some type o' bard's guild alongside our concert hall. Both are in the north of town, inside the town walls.
+            SAY If thou'rt looking for music, try the building on the harbor across from the customs house.
+        ENDDO
+    ENDIF
 ON=*concert*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY Wilt thou hear sweet music? We have a beautiful concert hall in the north of the city, next door to the customs house. There's a conservatory for bards across the street, should you wish to study further.
-			SAY A passion for music is a splendid thing. Shouldst thou wish to visit our concert hall or our conservatory, they are both in the north of town, between the customs house and the casino.
-			SAY If thou'rt a music lover, Nujhel'm's conservatory and concert hall are two of her best kept secrets. The conservatory overlooks the northeast bay of the island, and the concert hall is just to the south of it.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY There's a concert house in the north of town, just across from the customs house.
-			SAY If thou'rt looking to hear some music, there's a concert hall next to The Silver Bow.
-			SAY Aye, there's a concert hall across from the Mystical Spirits. Heard music as I stopped for a pint t'other day, I did.
-		ENDDO
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY Wilt thou hear sweet music? We have a beautiful concert hall in the north of the city, next door to the customs house. There's a conservatory for bards across the street, should you wish to study further.
+            SAY A passion for music is a splendid thing. Shouldst thou wish to visit our concert hall or our conservatory, they are both in the north of town, between the customs house and the casino.
+            SAY If thou'rt a music lover, Nujhel'm's conservatory and concert hall are two of her best kept secrets. The conservatory overlooks the northeast bay of the island, and the concert hall is just to the south of it.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY There's a concert house in the north of town, just across from the customs house.
+            SAY If thou'rt looking to hear some music, there's a concert hall next to The Silver Bow.
+            SAY Aye, there's a concert hall across from the Mystical Spirits. Heard music as I stopped for a pint t'other day, I did.
+    	ENDDO
 	ENDIF
 ON=*tavern*
 	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )

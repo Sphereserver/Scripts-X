@@ -20,9 +20,9 @@ BONUS_STATS=20
 ADV_RATE=10.0,200.0,800.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You fail to tame the creature.
+    SRC.SYSMESSAGE You fail to tame the creature.
 
 ON=@Abort
-	SRC.SYSMESSAGE You give up trying to tame the creature.
+    SRC.SYSMESSAGE You give up trying to tame the creature.
 
 [EOF]

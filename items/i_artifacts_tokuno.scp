@@ -82,24 +82,24 @@ CATEGORY=Artifacts
 SUBSECTION=Lesser Treasures of Tokuno
 DESCRIPTION=Pigments of Tokuno (Lesser)
 ON=@ClientTooltip
-   addcliloc 1060584,<dMORE1>	//uses remaining: ~1_val~
+   addcliloc 1060584,<dMORE1>    //uses remaining: ~1_val~
 ON=@Create
    ATTR=attr_magic|attr_identified
    MORE1=1
    DORAND 10
-      COLOR=05		//Chaos Blue
-      COLOR=02e		//Pale Orange
-      COLOR=0145	//Fresh Plum
-      COLOR=01c8	//Light Green
-      COLOR=0227	//Noble Gold
-      COLOR=024f	//Pale Blue
-      COLOR=041a	//Burnt Brown
-      COLOR=03e9	//Silver
-      COLOR=03f0	//Deep Brown
-      COLOR=04b9	//Fresh Rose
+      COLOR=05        //Chaos Blue
+      COLOR=02e        //Pale Orange
+      COLOR=0145    //Fresh Plum
+      COLOR=01c8    //Light Green
+      COLOR=0227    //Noble Gold
+      COLOR=024f    //Pale Blue
+      COLOR=041a    //Burnt Brown
+      COLOR=03e9    //Silver
+      COLOR=03f0    //Deep Brown
+      COLOR=04b9    //Fresh Rose
    ENDDO
 ON=@DClick
-   SYSMESSAGELOC color_text,1070929	//Select the artifact or enhanced magic item to dye.
+   SYSMESSAGELOC color_text,1070929    //Select the artifact or enhanced magic item to dye.
    TARGET
    RETURN 1
 ON=@TargOn_Item
@@ -112,7 +112,7 @@ ON=@TargOn_Item
             REMOVE
          ENDIF
       ELSE
-         SRC.SYSMESSAGELOC color_text,1070931	//You can only dye artifacts and enhanced magic items with this tub.
+         SRC.SYSMESSAGELOC color_text,1070931    //You can only dye artifacts and enhanced magic items with this tub.
       ENDIF
    ELSE
       SRC.SYSMESSAGE That is not accessible.
@@ -130,33 +130,33 @@ CATEGORY=Artifacts
 SUBSECTION=Greater Treasures of Tokuno
 DESCRIPTION=Pigments of Tokuno (Greater)
 ON=@ClientTooltip
-   addcliloc 1060584,<dMORE1>	//uses remaining: ~1_val~
+   addcliloc 1060584,<dMORE1>    //uses remaining: ~1_val~
 ON=@Create
    ATTR=attr_magic|attr_identified
    MORE1=1
    DORAND 19
-      COLOR=021		//Berserker Red
-      COLOR=0455	//Shadow Dancer Black
-      COLOR=047e	//Luna White
-      COLOR=0486	//VioletCourage Purple
-      COLOR=048f	//Dryad Green
-      COLOR=04f2	//Invulnerability Blue
-      COLOR=0501	//Paragon Gold
-      COLOR=054f	//Fire Orange
-      COLOR=058c	//Nox Green
-      COLOR=066c	//Rum Red
-      COLOR=096a	//Faded Coal
-      COLOR=096b	//Coal
-      COLOR=096c	//Midnight Coal
-      COLOR=0972	//Faded Gold
-      COLOR=0975	//Faded Bronze
-      COLOR=0977	//Storm Bronze
-      COLOR=097b	//Faded Rose
-      COLOR=097c	//Rose
-      COLOR=097e	//Deep Rose
+      COLOR=021        //Berserker Red
+      COLOR=0455    //Shadow Dancer Black
+      COLOR=047e    //Luna White
+      COLOR=0486    //VioletCourage Purple
+      COLOR=048f    //Dryad Green
+      COLOR=04f2    //Invulnerability Blue
+      COLOR=0501    //Paragon Gold
+      COLOR=054f    //Fire Orange
+      COLOR=058c    //Nox Green
+      COLOR=066c    //Rum Red
+      COLOR=096a    //Faded Coal
+      COLOR=096b    //Coal
+      COLOR=096c    //Midnight Coal
+      COLOR=0972    //Faded Gold
+      COLOR=0975    //Faded Bronze
+      COLOR=0977    //Storm Bronze
+      COLOR=097b    //Faded Rose
+      COLOR=097c    //Rose
+      COLOR=097e    //Deep Rose
    ENDDO
 ON=@DClick
-   SYSMESSAGELOC color_text,1070929	//Select the artifact or enhanced magic item to dye.
+   SYSMESSAGELOC color_text,1070929    //Select the artifact or enhanced magic item to dye.
    TARGET
    RETURN 1
 ON=@TargOn_Item
@@ -169,7 +169,7 @@ ON=@TargOn_Item
             REMOVE
          ENDIF
       ELSE
-         SRC.SYSMESSAGELOC color_text,1070931	//You can only dye artifacts and enhanced magic items with this tub.
+         SRC.SYSMESSAGELOC color_text,1070931    //You can only dye artifacts and enhanced magic items with this tub.
       ENDIF
    ELSE
       SRC.SYSMESSAGE That is not accessible.
@@ -360,7 +360,7 @@ SUBSECTION=Lesser Treasures of Tokuno
 DESCRIPTION=Flute of Renewal
 ON=@Create
    ATTR=attr_magic|attr_identified
-   DORAND 6	// Can be one of the 7 super slayer excepting Fey
+   DORAND 6    // Can be one of the 7 super slayer excepting Fey
       SLAYER_GROUP=faction_elemental
       SLAYER_GROUP=faction_demon
       SLAYER_GROUP=faction_repond
@@ -370,7 +370,7 @@ ON=@Create
    ENDDO
    TAG.Charges=300
 ON=@ClientTooltip
-   addcliloc 1060584,<dTAG0.Charges>	//uses remaining: ~1_val~
+   addcliloc 1060584,<dTAG0.Charges>    //uses remaining: ~1_val~
 
 [ITEMDEF i_gloves_of_the_sun]
 ID=i_leather_gloves

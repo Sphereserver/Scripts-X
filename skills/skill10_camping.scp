@@ -19,10 +19,10 @@ BONUS_STATS=50
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You fail to ignite the campfire.
+    SRC.SYSMESSAGE You fail to ignite the campfire.
 
 ON=@Abort
-	SRC.SYSMESSAGE You give up trying to light the campfire.
+    SRC.SYSMESSAGE You give up trying to light the campfire.
 
 
 [EOF]

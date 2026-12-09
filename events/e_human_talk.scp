@@ -7,163 +7,163 @@ VERSION=X1
 
 [EVENTS e_Human_Greet]
 ON=@NPCHearGreeting
-	// They just spoke to me for the first time.
-	IF ( <SRC.FAME.INFAMOUS> || <SRC.FAME.OUTLAW> )
-		IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-			DORAND 5
-				SAY I don't have time for the likes of thee.  Begone!
-				SAY Please leave this place immediately.
-				SAY Thou'rt not welcome here.
-				SAY What dost thou want from me, dog?
-				SAY Off with thee!
-			ENDDO
-		ELIF ( <SRC.KARMA.NEUTRAL> )
-			IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-				DORAND 7
-					SAY Might I help thee?
-					SAY Get thee gone from here.
-					SAY I do not deal with thy kind.
-					SAY Yes?
-					SAY Might I assist thee?
-					SAY Hello.
-					SAY What dost thou need?
-				ENDDO
-			ELSE
-				DORAND 7
-					SAY Might I help thee?
-					SAY Get gone from here.
-					SAY I don't deal with thy kind.
-					SAY Yes?
-					SAY What?
-					SAY Hello.
-					SAY What's thou need?
-				ENDDO
-			ENDIF
-		ELSE
-			IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-				DORAND 6
-					SAY Good day.
-					SAY How might I help thee?
-					SAY Yes?
-					SAY How may I assist thee?
-					SAY Hello.
-					SAY What dost thou need, <SRC.SEX milord/milady>?
-				ENDDO
-			ELSE
-				DORAND 6
-					SAY Good day.
-					SAY How can I help thee?
-					SAY Yes?
-					SAY What's thou needin'?
-					SAY Hello.
-					SAY What's thou need, <SRC.SEX milord/milady>?
-				ENDDO
-			ENDIF
-		ENDIF
-	ELIF ( <SRC.FAME.ANONYMOUS> )
-		IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-			IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-				DORAND 5
-					SAY Huh?
-					SAY Umm?  Thou didst want something?
-					SAY Yes?  Might I help thee?
-					SAY What?
-					SAY What dost thou want?
-				ENDDO
-			ELSE
-				DORAND 5
-					SAY Huh?
-					SAY Umm? Thou want somethin'?
-					SAY Yes? Kin I help thee?
-					SAY What?
-					SAY What's thou want?
-				ENDDO
-			ENDIF
-		ELIF ( <SRC.KARMA.NEUTRAL> )
-			IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-				DORAND 7
-					SAY Greetings.  What might I do for thee?
-					SAY Greetings.  What might I help thee with?
-					SAY Good morrow!  How might I help thee?
-					SAY Yes?
-					SAY Hello, my friend!  How may I assist thee?
-					SAY Hello!
-					SAY What dost thou need?
-				ENDDO
-			ELSE
-				DORAND 7
-					SAY Greetings. What can I do for thee?
-					SAY Greetings. What can I help thee with?
-					SAY Good morrow!  How can I help thee?
-					SAY Yes?
-					SAY Hello! ?
-					SAY Hello!
-					SAY What's thou need?
-				ENDDO
-			ENDIF
-		ELSE
-			IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-				DORAND 6
-					SAY Greetings!  Is there something I might do for thee?
-					SAY Good morrow!  How might I help thee?
-					SAY Yes?
-					SAY Hello, my friend!  How may I assist thee?
-					SAY Well hello!
-					SAY What dost thou need, <SRC.SEX milord/milady>?
-				ENDDO
-			ELSE
-				DORAND 6
-					SAY Greetings! Is there somethin' I can do for thee?
-					SAY Good morrow! How can I help thee?
-					SAY Yes?
-					SAY Hello, my friend! How may I help thee?
-					SAY Well hello!
-					SAY What's thou need, <SRC.SEX milord/milady>?
-				ENDDO
-			ENDIF
-		ENDIF
-	ELSE
-		IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-			IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-				DORAND 5
-					SAY Greetings to thee.
-					SAY How might I fulfill thy grandiose wishes?
-					SAY Yes, oh perfumed one?
-					SAY What?
-					SAY What dost thou desire of my lowly self?
-				ENDDO
-			ELSE
-				DORAND 5
-					SAY Greetings to thee.
-					SAY How can I do for thee?
-					SAY Yes, oh perfumed one?
-					SAY What?
-					SAY What's thou want of my low self?
-				ENDDO
-			ENDIF
-		ELIF ( <SRC.KARMA.NEUTRAL> )
-			IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-				DORAND 6
-					SAY Greetings.  What might I do for thee, <SRC.SEX milord/milady>?
-					SAY Good morrow <SRC.SEX milord/milady>!  How might I help thee this day?
-					SAY Yes?  Didst thou need something?
-					SAY Hello!  How may I assist thee?
-					SAY Hello!
-					SAY What might I do for thee?
-				ENDDO
-			ELSE
-				DORAND 6
-					SAY Greetings.  What can I do for thee, <SRC.SEX milord/milady>?
-					SAY Good morrow <SRC.SEX milord/milady>!  How can I help thee today?
-					SAY Yes?  Did thou need somethin'?
-					SAY Hello!  How may I help thee?
-					SAY Hello!
-					SAY What can I do for thee?
-				ENDDO
-			ENDIF
-		ELSE
-			IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-				DORAND 7
+    // They just spoke to me for the first time.
+    IF ( <SRC.FAME.INFAMOUS> || <SRC.FAME.OUTLAW> )
+        IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+            DORAND 5
+                SAY I don't have time for the likes of thee.  Begone!
+                SAY Please leave this place immediately.
+                SAY Thou'rt not welcome here.
+                SAY What dost thou want from me, dog?
+                SAY Off with thee!
+            ENDDO
+        ELIF ( <SRC.KARMA.NEUTRAL> )
+            IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+                DORAND 7
+                    SAY Might I help thee?
+                    SAY Get thee gone from here.
+                    SAY I do not deal with thy kind.
+                    SAY Yes?
+                    SAY Might I assist thee?
+                    SAY Hello.
+                    SAY What dost thou need?
+                ENDDO
+            ELSE
+                DORAND 7
+                    SAY Might I help thee?
+                    SAY Get gone from here.
+                    SAY I don't deal with thy kind.
+                    SAY Yes?
+                    SAY What?
+                    SAY Hello.
+                    SAY What's thou need?
+                ENDDO
+            ENDIF
+        ELSE
+            IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+                DORAND 6
+                    SAY Good day.
+                    SAY How might I help thee?
+                    SAY Yes?
+                    SAY How may I assist thee?
+                    SAY Hello.
+                    SAY What dost thou need, <SRC.SEX milord/milady>?
+                ENDDO
+            ELSE
+                DORAND 6
+                    SAY Good day.
+                    SAY How can I help thee?
+                    SAY Yes?
+                    SAY What's thou needin'?
+                    SAY Hello.
+                    SAY What's thou need, <SRC.SEX milord/milady>?
+                ENDDO
+            ENDIF
+        ENDIF
+    ELIF ( <SRC.FAME.ANONYMOUS> )
+        IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+            IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+                DORAND 5
+                    SAY Huh?
+                    SAY Umm?  Thou didst want something?
+                    SAY Yes?  Might I help thee?
+                    SAY What?
+                    SAY What dost thou want?
+                ENDDO
+            ELSE
+                DORAND 5
+                    SAY Huh?
+                    SAY Umm? Thou want somethin'?
+                    SAY Yes? Kin I help thee?
+                    SAY What?
+                    SAY What's thou want?
+                ENDDO
+            ENDIF
+        ELIF ( <SRC.KARMA.NEUTRAL> )
+            IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+                DORAND 7
+                    SAY Greetings.  What might I do for thee?
+                    SAY Greetings.  What might I help thee with?
+                    SAY Good morrow!  How might I help thee?
+                    SAY Yes?
+                    SAY Hello, my friend!  How may I assist thee?
+                    SAY Hello!
+                    SAY What dost thou need?
+                ENDDO
+            ELSE
+                DORAND 7
+                    SAY Greetings. What can I do for thee?
+                    SAY Greetings. What can I help thee with?
+                    SAY Good morrow!  How can I help thee?
+                    SAY Yes?
+                    SAY Hello! ?
+                    SAY Hello!
+                    SAY What's thou need?
+                ENDDO
+            ENDIF
+        ELSE
+            IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+                DORAND 6
+                    SAY Greetings!  Is there something I might do for thee?
+                    SAY Good morrow!  How might I help thee?
+                    SAY Yes?
+                    SAY Hello, my friend!  How may I assist thee?
+                    SAY Well hello!
+                    SAY What dost thou need, <SRC.SEX milord/milady>?
+                ENDDO
+            ELSE
+                DORAND 6
+                    SAY Greetings! Is there somethin' I can do for thee?
+                    SAY Good morrow! How can I help thee?
+                    SAY Yes?
+                    SAY Hello, my friend! How may I help thee?
+                    SAY Well hello!
+                    SAY What's thou need, <SRC.SEX milord/milady>?
+                ENDDO
+            ENDIF
+        ENDIF
+    ELSE
+        IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+            IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+                DORAND 5
+                    SAY Greetings to thee.
+                    SAY How might I fulfill thy grandiose wishes?
+                    SAY Yes, oh perfumed one?
+                    SAY What?
+                    SAY What dost thou desire of my lowly self?
+                ENDDO
+            ELSE
+                DORAND 5
+                    SAY Greetings to thee.
+                    SAY How can I do for thee?
+                    SAY Yes, oh perfumed one?
+                    SAY What?
+                    SAY What's thou want of my low self?
+                ENDDO
+            ENDIF
+        ELIF ( <SRC.KARMA.NEUTRAL> )
+            IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+                DORAND 6
+                    SAY Greetings.  What might I do for thee, <SRC.SEX milord/milady>?
+                    SAY Good morrow <SRC.SEX milord/milady>!  How might I help thee this day?
+                    SAY Yes?  Didst thou need something?
+                    SAY Hello!  How may I assist thee?
+                    SAY Hello!
+                    SAY What might I do for thee?
+                ENDDO
+            ELSE
+                DORAND 6
+                    SAY Greetings.  What can I do for thee, <SRC.SEX milord/milady>?
+                    SAY Good morrow <SRC.SEX milord/milady>!  How can I help thee today?
+                    SAY Yes?  Did thou need somethin'?
+                    SAY Hello!  How may I help thee?
+                    SAY Hello!
+                    SAY What can I do for thee?
+                ENDDO
+            ENDIF
+        ELSE
+            IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        		DORAND 7
 					SAY Greetings, <SRC.SEX good sir/good lady>!  What might I do for thee?
 					SAY Good morrow, <SRC.SEX milord/milady>!  How might I help thee?
 					SAY Yes?  What can I do for thee today?

@@ -67,7 +67,7 @@ gumppic 20 247 8002
 gumppic 20 317 8001
 gumppic 20 387 8002
 gumppic 20 457 8003
-xmfhtmlgump 125 40 345 16 1151948 0 0	//Switch Mastery
+xmfhtmlgump 125 40 345 16 1151948 0 0    //Switch Mastery
 
 LOCAL.Y=60
 FOR 1 57
@@ -88,9 +88,9 @@ ENDFOR
 ON=1 57
 IF (<TOPOBJ> == <SRC>)
  IF (<SRC.<ARGN>> < 90.0)
-  SRC.SYSMESSAGELOC -1,1156236,90,<SERV.SKILL.<ARGN>.KEY> 	//You need at least ~1_SKILL_REQUIREMENT~ ~2_SKILL_NAME~ skill to use that mastery.
+  SRC.SYSMESSAGELOC -1,1156236,90,<SERV.SKILL.<ARGN>.KEY>     //You need at least ~1_SKILL_REQUIREMENT~ ~2_SKILL_NAME~ skill to use that mastery.
  ELSE
-  SRC.SYSMESSAGELOC -1,1155886,<SERV.SKILL.<ARGN>.KEY>		//Your active skill mastery is now set to ~1_MasterySkill~!
+  SRC.SYSMESSAGELOC -1,1155886,<SERV.SKILL.<ARGN>.KEY>        //Your active skill mastery is now set to ~1_MasterySkill~!
   TAG.Mastery=<ARGN>
   RESENDTOOLTIP
  ENDIF
@@ -98,24 +98,24 @@ ENDIF
 
 
 [DEFNAME SkillMasteriesClilocs]
-SkillMastery.5	1155782	//Parrying
-SkillMastery.9	1151947	//Peacemaking
-SkillMastery.15	1151945	//Discord
-SkillMastery.22	1151946	//Provocation
-SkillMastery.25	1155771	//Magery
-SkillMastery.30	1155783	//Poisoning
-SkillMastery.31	1155786	//Archery
-SkillMastery.35	1155785	//Animal Taming
-SkillMastery.40	1155780	//Swordsmanship
-SkillMastery.41	1155779	//Mace Fighting
-SkillMastery.42	1155778	//Fencing
-SkillMastery.43	1155784	//Wrestling
-SkillMastery.49	1155773	//Necromancy
-SkillMastery.51	1155776	//Chivalry
-SkillMastery.52	1155775	//Bushido
-SkillMastery.53	1155777	//Ninjitsu
-SkillMastery.54	1155774	//Spellweaving
-SkillMastery.55	1155772	//Mysticism
-SkillMastery.57	1155781	//Throwing
+SkillMastery.5    1155782    //Parrying
+SkillMastery.9    1151947    //Peacemaking
+SkillMastery.15    1151945    //Discord
+SkillMastery.22    1151946    //Provocation
+SkillMastery.25    1155771    //Magery
+SkillMastery.30    1155783    //Poisoning
+SkillMastery.31    1155786    //Archery
+SkillMastery.35    1155785    //Animal Taming
+SkillMastery.40    1155780    //Swordsmanship
+SkillMastery.41    1155779    //Mace Fighting
+SkillMastery.42    1155778    //Fencing
+SkillMastery.43    1155784    //Wrestling
+SkillMastery.49    1155773    //Necromancy
+SkillMastery.51    1155776    //Chivalry
+SkillMastery.52    1155775    //Bushido
+SkillMastery.53    1155777    //Ninjitsu
+SkillMastery.54    1155774    //Spellweaving
+SkillMastery.55    1155772    //Mysticism
+SkillMastery.57    1155781    //Throwing
 
 [EOF]

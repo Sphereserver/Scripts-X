@@ -7,7 +7,7 @@ VERSION=X1
 [COMMENT sphere_skillmenu]
 SphereServer has a number of hardcoded skillmenu's, this file contains the softcoded component.
 The purpose of this specific skillmenu is as follows:
-sm_cartography		= Triggered by DClicking a cartography tool
+sm_cartography        = Triggered by DClicking a cartography tool
 
 [SKILLMENU sm_cartography]
 What sort of map do you want to draw?

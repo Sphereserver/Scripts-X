@@ -20,7 +20,7 @@ CAN=MT_WALK|MT_RUN|MT_NONHUM
 DAM=15,33
 ARMOR=40
 
-TAG.Barding.Diff=10000	//Immune to barding
+TAG.Barding.Diff=10000    //Immune to barding
 FollowerSlots=1
 FACTION_GROUP=faction_wolf
 

@@ -34,14 +34,14 @@ SRC.CTAG.Hairstylist.Dye.Beard=<ARGV[4]>
 SDIALOG <ARGV[2]>
 
 [DEFNAME HairStylistMenu]
-HairStylist.Menu.1		New Hair,		50000,	d_hair_style
-HairStylist.Menu.2		New Beard,		50000,	d_beard_style
-HairStylist.Menu.3		Normal Hair Dye,	50,	d_hair_dye, 1, 1
-HairStylist.Menu.4		Bright Hair Dye,	500000,	d_hair_dye, 1, 1
-HairStylist.Menu.5		Hair Only Dye,		30000,	d_hair_dye, 1, 0
-HairStylist.Menu.6		Beard Only Dye,		30000,	d_hair_dye, 0, 1
-HairStylist.Menu.7		Bright Hair Only Dye,	500000,	d_hair_dye, 1, 0
-HairStylist.Menu.8		Bright Beard Only Dye,	500000,	d_hair_dye, 0, 1
+HairStylist.Menu.1        New Hair,        50000,    d_hair_style
+HairStylist.Menu.2        New Beard,        50000,    d_beard_style
+HairStylist.Menu.3        Normal Hair Dye,    50,    d_hair_dye, 1, 1
+HairStylist.Menu.4        Bright Hair Dye,    500000,    d_hair_dye, 1, 1
+HairStylist.Menu.5        Hair Only Dye,        30000,    d_hair_dye, 1, 0
+HairStylist.Menu.6        Beard Only Dye,        30000,    d_hair_dye, 0, 1
+HairStylist.Menu.7        Bright Hair Only Dye,    500000,    d_hair_dye, 1, 0
+HairStylist.Menu.8        Bright Beard Only Dye,    500000,    d_hair_dye, 0, 1
 
 
 [DIALOG d_hair_style]
@@ -97,40 +97,40 @@ IF !(<isempty <ARGV[0]>>)
 ENDIF
 
 [DEFNAME HairStyles]
-Hair.Style.Human.1.Male		i_hair_short,		0c60c,	-67,	-40
-Hair.Style.Human.1.Female	i_hair_short,		0ed1c,	-67,	-40
-Hair.Style.Human.2.Male		i_hair_pageboy,		0ed26,	-67,	-42
-Hair.Style.Human.2.Female	i_hair_pageboy,		0ed26,	-67,	-42
-Hair.Style.Human.3.Male		i_hair_mohawk,		0c60f,	-67,	-35
-Hair.Style.Human.3.Female	i_hair_mohawk,		0ed27,	-67,	-35
-Hair.Style.Human.4.Male		i_hair_long,		0c60d,	-67,	-50
-Hair.Style.Human.4.Female	i_hair_long,		0ed1d,	-67,	-50
-Hair.Style.Human.5.Male		i_hair_curly,		0c618,	-67,	-40
-Hair.Style.Human.5.Female	i_hair_curly,		0ed25,	-67,	-40
-Hair.Style.Human.6.Male		i_hair_topknot,		0ed29,	-63,	-40
-Hair.Style.Human.6.Female	i_hair_topknot,		0ed29,	-63,	-40
-Hair.Style.Human.7.Male		i_hair_ponytail,	0c60e,	-67,	-50
-Hair.Style.Human.7.Female	i_hair_ponytail,	0ed1e,	-67,	-50
-Hair.Style.Human.8.Male		i_hair_2_pigtails,	0c612,	-67,	-50
-Hair.Style.Human.8.Female	i_hair_2_pigtails,	0ede6,	-67,	-50
-Hair.Style.Human.9.Male		i_hair_receding,	0ede5,	-68,	-40
-Hair.Style.Human.9.Female	i_hair_buns,		0ed28,	-68,	-40
+Hair.Style.Human.1.Male        i_hair_short,        0c60c,    -67,    -40
+Hair.Style.Human.1.Female    i_hair_short,        0ed1c,    -67,    -40
+Hair.Style.Human.2.Male        i_hair_pageboy,        0ed26,    -67,    -42
+Hair.Style.Human.2.Female    i_hair_pageboy,        0ed26,    -67,    -42
+Hair.Style.Human.3.Male        i_hair_mohawk,        0c60f,    -67,    -35
+Hair.Style.Human.3.Female    i_hair_mohawk,        0ed27,    -67,    -35
+Hair.Style.Human.4.Male        i_hair_long,        0c60d,    -67,    -50
+Hair.Style.Human.4.Female    i_hair_long,        0ed1d,    -67,    -50
+Hair.Style.Human.5.Male        i_hair_curly,        0c618,    -67,    -40
+Hair.Style.Human.5.Female    i_hair_curly,        0ed25,    -67,    -40
+Hair.Style.Human.6.Male        i_hair_topknot,        0ed29,    -63,    -40
+Hair.Style.Human.6.Female    i_hair_topknot,        0ed29,    -63,    -40
+Hair.Style.Human.7.Male        i_hair_ponytail,    0c60e,    -67,    -50
+Hair.Style.Human.7.Female    i_hair_ponytail,    0ed1e,    -67,    -50
+Hair.Style.Human.8.Male        i_hair_2_pigtails,    0c612,    -67,    -50
+Hair.Style.Human.8.Female    i_hair_2_pigtails,    0ede6,    -67,    -50
+Hair.Style.Human.9.Male        i_hair_receding,    0ede5,    -68,    -40
+Hair.Style.Human.9.Female    i_hair_buns,        0ed28,    -68,    -40
 
-Hair.Style.Elf.1.Male		i_hair_long_feather,	0c6e5,	-67,	-42
-Hair.Style.Elf.1.Female		i_hair_long_feather,	0edf5,	-65,	-42
-Hair.Style.Elf.2.Male		i_hair_short1,		0c6e6,	-67,	-40
-Hair.Style.Elf.2.Female		i_hair_short1,		0edf6,	-67,	-42
-Hair.Style.Elf.3.Male		i_hair_elven_mullet,	0c6e7,	-67,	-42
-Hair.Style.Elf.3.Female		i_hair_elven_mullet,	0edf7,	-67,	-45
-Hair.Style.Elf.4.Male		i_hair_elven_topknot,	0c6cc,	-67,	-40
-Hair.Style.Elf.4.Female		i_hair_elven_topknot,	0eddc,	-67,	-42
-Hair.Style.Elf.5.Male		i_hair_elven_braid,	0c6cd,	-67,	-42
-Hair.Style.Elf.5.Female		i_hair_elven_braid,	0eddd,	-67,	-45
-Hair.Style.Elf.6.Male		i_hair_elven_spike,	0c6cf,	-67,	-40
-Hair.Style.Elf.6.Female		i_hair_elven_spike,	0eddf,	-65,	-40
-Hair.Style.Elf.7.Male		i_hair_elven_ml,	0c6e4,	-67,	-42
-Hair.Style.Elf.7.Female		i_hair_elven_flower,	0edda,	-65,	-45
-Hair.Style.Elf.8.Male		i_hair_elven_long,	0c6cb,	-67,	-45
-Hair.Style.Elf.8.Female		i_hair_elven_buns,	0edde,	-65,	-45
+Hair.Style.Elf.1.Male        i_hair_long_feather,    0c6e5,    -67,    -42
+Hair.Style.Elf.1.Female        i_hair_long_feather,    0edf5,    -65,    -42
+Hair.Style.Elf.2.Male        i_hair_short1,        0c6e6,    -67,    -40
+Hair.Style.Elf.2.Female        i_hair_short1,        0edf6,    -67,    -42
+Hair.Style.Elf.3.Male        i_hair_elven_mullet,    0c6e7,    -67,    -42
+Hair.Style.Elf.3.Female        i_hair_elven_mullet,    0edf7,    -67,    -45
+Hair.Style.Elf.4.Male        i_hair_elven_topknot,    0c6cc,    -67,    -40
+Hair.Style.Elf.4.Female        i_hair_elven_topknot,    0eddc,    -67,    -42
+Hair.Style.Elf.5.Male        i_hair_elven_braid,    0c6cd,    -67,    -42
+Hair.Style.Elf.5.Female        i_hair_elven_braid,    0eddd,    -67,    -45
+Hair.Style.Elf.6.Male        i_hair_elven_spike,    0c6cf,    -67,    -40
+Hair.Style.Elf.6.Female        i_hair_elven_spike,    0eddf,    -65,    -40
+Hair.Style.Elf.7.Male        i_hair_elven_ml,    0c6e4,    -67,    -42
+Hair.Style.Elf.7.Female        i_hair_elven_flower,    0edda,    -65,    -45
+Hair.Style.Elf.8.Male        i_hair_elven_long,    0c6cb,    -67,    -45
+Hair.Style.Elf.8.Female        i_hair_elven_buns,    0edde,    -65,    -45
 
 [EOF]

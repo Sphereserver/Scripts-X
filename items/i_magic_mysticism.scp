@@ -29,7 +29,7 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Books
 DESCRIPTION=Mysticism Spellbook
 ON=@Create
-	ATTR=attr_magic|attr_newbie
+    ATTR=attr_magic|attr_newbie
 
 
 [ITEMDEF 02d9e]
@@ -42,9 +42,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Nether Bolt
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_nether_bolt
-	MOREY={10 50}
+    ATTR=attr_magic
+    MOREX=s_nether_bolt
+    MOREY={10 50}
 
 [ITEMDEF 02d9f]
 DEFNAME=i_scroll_healing_stone
@@ -56,9 +56,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Healing Stone
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_healing_stone
-	MOREY={10 50}
+    ATTR=attr_magic
+    MOREX=s_healing_stone
+    MOREY={10 50}
 
 [ITEMDEF 02da0]
 DEFNAME=i_scroll_purge_magic
@@ -70,9 +70,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Purge Magic
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_purge_magic
-	MOREY={20 60}
+    ATTR=attr_magic
+    MOREX=s_purge_magic
+    MOREY={20 60}
 
 [ITEMDEF 02da1]
 DEFNAME=i_scroll_enchant
@@ -84,9 +84,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Enchant
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_enchant
-	MOREY={20 60}
+    ATTR=attr_magic
+    MOREX=s_enchant
+    MOREY={20 60}
 
 [ITEMDEF 02da2]
 DEFNAME=i_scroll_sleep
@@ -98,9 +98,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Sleep
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_sleep
-	MOREY={30 70}
+    ATTR=attr_magic
+    MOREX=s_sleep
+    MOREY={30 70}
 
 [ITEMDEF 02da3]
 DEFNAME=i_scroll_eagle_strike
@@ -112,9 +112,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Eagle Strike
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_eagle_strike
-	MOREY={30 70}
+    ATTR=attr_magic
+    MOREX=s_eagle_strike
+    MOREY={30 70}
 
 [ITEMDEF 02da4]
 DEFNAME=i_scroll_animated_weapon
@@ -126,9 +126,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Animated Weapon
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_animated_weapon
-	MOREY={40 75}
+    ATTR=attr_magic
+    MOREX=s_animated_weapon
+    MOREY={40 75}
 
 [ITEMDEF 02da5]
 DEFNAME=i_scroll_stone_form
@@ -140,9 +140,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Stone Form
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_stone_form
-	MOREY={40 75}
+    ATTR=attr_magic
+    MOREX=s_stone_form
+    MOREY={40 75}
 
 [ITEMDEF 02da6]
 DEFNAME=i_scroll_spell_trigger
@@ -154,9 +154,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Spell Trigger
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_spell_trigger
-	MOREY={50 80}
+    ATTR=attr_magic
+    MOREX=s_spell_trigger
+    MOREY={50 80}
 
 [ITEMDEF 02da7]
 DEFNAME=i_scroll_mass_sleep
@@ -168,9 +168,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Mass Sleep
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_mass_sleep
-	MOREY={50 80}
+    ATTR=attr_magic
+    MOREX=s_mass_sleep
+    MOREY={50 80}
 
 [ITEMDEF 02da8]
 DEFNAME=i_scroll_cleansing_winds
@@ -182,9 +182,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Cleansing Winds
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_cleansing_winds
-	MOREY={60 85}
+    ATTR=attr_magic
+    MOREX=s_cleansing_winds
+    MOREY={60 85}
 
 [ITEMDEF 02da9]
 DEFNAME=i_scroll_bombard
@@ -196,9 +196,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Bombard
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_bombard
-	MOREY={60 85}
+    ATTR=attr_magic
+    MOREX=s_bombard
+    MOREY={60 85}
 
 [ITEMDEF 02daa]
 DEFNAME=i_scroll_spell_plague
@@ -210,9 +210,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Spell Plague
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_spell_plague
-	MOREY={70 90}
+    ATTR=attr_magic
+    MOREX=s_spell_plague
+    MOREY={70 90}
 
 [ITEMDEF 02dab]
 DEFNAME=i_scroll_hail_storm
@@ -224,9 +224,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Hail Storm
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_hail_storm
-	MOREY={70 90}
+    ATTR=attr_magic
+    MOREX=s_hail_storm
+    MOREY={70 90}
 
 [ITEMDEF 02dac]
 DEFNAME=i_scroll_nether_cyclone
@@ -238,9 +238,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Nether Cyclone
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_nether_cyclone
-	MOREY={80 100}
+    ATTR=attr_magic
+    MOREX=s_nether_cyclone
+    MOREY={80 100}
 
 [ITEMDEF 02dad]
 DEFNAME=i_scroll_rising_colossus
@@ -252,9 +252,9 @@ CATEGORY=Provisions - Alchemy & Magic
 SUBSECTION=Scrolls - Mysticism
 DESCRIPTION=Rising Colossus
 ON=@Create
-	ATTR=attr_magic
-	MOREX=s_rising_colossus
-	MOREY={80 100}
+    ATTR=attr_magic
+    MOREX=s_rising_colossus
+    MOREY={80 100}
 
 [ITEMDEF 02dae]
 //old healing stone (see 04078)
@@ -284,37 +284,37 @@ more1=<morex>
 more2=<morex>/3
 
 ON=@DClick
-if (<morey>>0)	// It's on cooldown, we cannot use it.
-	return 1
+if (<morey>>0)    // It's on cooldown, we cannot use it.
+    return 1
 endif
-if (<more1> < <more2>)	// Healing Amount is lesser than Healing Power, we cannot use it.
-	return 1
+if (<more1> < <more2>)    // Healing Amount is lesser than Healing Power, we cannot use it.
+    return 1
 endif
-if (<src.hits> >= <src.maxhits>)	// We have max HP, no need of use it.
-	return 1
+if (<src.hits> >= <src.maxhits>)    // We have max HP, no need of use it.
+    return 1
 endif
 more1 -= <more2>
 src.hits +=<more2>
 if (<src.hits> > <src.maxhits>)
-	src.hits=<src.maxhits>
+    src.hits=<src.maxhits>
 endif
 morez = 1
 timerf 2,morez=0
-if (<timer> < 0)	// Is timer stopped?
-	timer = 1	// activate it again
+if (<timer> < 0)    // Is timer stopped?
+    timer = 1    // activate it again
 endif
 return 1
 
 ON=@Timer
-local.restore = <eval <morex>/15>	// Each 15 seconds the stone replenish totally its energy, so the energy restored in 1 second = total energy / 15
+local.restore = <eval <morex>/15>    // Each 15 seconds the stone replenish totally its energy, so the energy restored in 1 second = total energy / 15
 more1 += <local.restore>
-if (<more1> < <morex> )	// Stone still not reached it Total Healing
-	timer = 1
-else	// Healing Amount is equal or higher than Total Healing
-	if (<more1> > <morex>)	// Stone passed the Total Healing
-		more1 = <morex>		// so Healing Amount reverted to it's limit.
-	endif
-	timer = -1	//	Reached the Total Healing value, no need to continue ticking.
+if (<more1> < <morex> )    // Stone still not reached it Total Healing
+    timer = 1
+else    // Healing Amount is equal or higher than Total Healing
+    if (<more1> > <morex>)    // Stone passed the Total Healing
+        more1 = <morex>        // so Healing Amount reverted to it's limit.
+    endif
+    timer = -1    //    Reached the Total Healing value, no need to continue ticking.
 endif
 return 1
 

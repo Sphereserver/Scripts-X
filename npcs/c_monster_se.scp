@@ -935,7 +935,7 @@ SUBSECTION=Birds
 DESCRIPTION=Crane
 
 ON=@Create
-	NPC=brain_animal
+    NPC=brain_animal
 
     KARMA=200
 

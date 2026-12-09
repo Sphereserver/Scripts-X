@@ -491,9 +491,9 @@ CATEGORY=Provisions - Miscellaneous
 SUBSECTION=Keys
 DESCRIPTION=Key Ring
 ON=@Create
-	ATTR=attr_newbie
+    ATTR=attr_newbie
 ON=@DClick
-	SRC.MESSAGE Drop keys on an empty key ring
+    SRC.MESSAGE Drop keys on an empty key ring
 
 [ITEMDEF 01012]
 DEFNAME=i_key_magic
@@ -505,7 +505,7 @@ CATEGORY=Provisions - Miscellaneous
 SUBSECTION=Keys
 DESCRIPTION=Magic Key
 ON=@Create
-	ATTR=attr_magic|attr_newbie
+    ATTR=attr_magic|attr_newbie
 
 [ITEMDEF 01013]
 DEFNAME=i_key_rusty

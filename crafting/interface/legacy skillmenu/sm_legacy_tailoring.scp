@@ -7,8 +7,8 @@ VERSION=X1
 [COMMENT sphere_skillmenu]
 SphereServer has a number of hardcoded skillmenu's, this file contains the softcoded component.
 The purpose of these specific skillmenus is as follows:
-sm_tailor_leather		= Triggered by DClicking a sewing kit and using it on leather
-sm_tailor_cloth			= Triggered by DClicking a sewing kit and using it on cloth
+sm_tailor_leather        = Triggered by DClicking a sewing kit and using it on leather
+sm_tailor_cloth            = Triggered by DClicking a sewing kit and using it on cloth
 
 [SKILLMENU sm_tailor_leather]
 Leather

@@ -7,7 +7,7 @@ VERSION=X1
 [COMMENT sphere_skillmenu]
 SphereServer has a number of hardcoded skillmenu's, this file contains the softcoded component.
 The purpose of this specific skillmenu is as follows:
-sm_tinker				= Triggered by DClicking tinker tools
+sm_tinker                = Triggered by DClicking tinker tools
 
 [SKILLMENU sm_tinker]
 Tinkering

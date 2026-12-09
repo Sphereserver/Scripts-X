@@ -162,7 +162,7 @@ DESCRIPTION=Cupid's Arrow
 DUPELIST=04f7b,04f7e,04f7f
 ON=@ClientTooltip
    IF !(<ISEMPTY <TAG.Name1>>) && !(<ISEMPTY <TAG.Name2>>)
-    addcliloc 1152273,<TAG.Name1>,<TAG.Name2>	//~1_val~ is madly in love with ~2_val~
+    addcliloc 1152273,<TAG.Name1>,<TAG.Name2>    //~1_val~ is madly in love with ~2_val~
    ENDIF
 ON=@DClick
    IF (<TOPOBJ> != <SRC>)
@@ -535,27 +535,27 @@ SUBSECTION=Decoration
 DESCRIPTION=Suit of Armor
 DUPELIST=0a812
 ON=@ClientTooltip
-	ADDCLILOC 1159851	// The Royal Taste Tester
-	IF (<TAG0.NextRose> > <SERV.TIME>)
-		local.t=<EVAL (<DTAG0.NEXTROSE>-<SERV.TIME>)/10>/60
-		ADDCLILOC <def.empty_cliloc>,Next gift in<def.br><FormatMinutes <dlocal.t>>
-	ENDIF
+    ADDCLILOC 1159851    // The Royal Taste Tester
+    IF (<TAG0.NextRose> > <SERV.TIME>)
+        local.t=<EVAL (<DTAG0.NEXTROSE>-<SERV.TIME>)/10>/60
+        ADDCLILOC <def.empty_cliloc>,Next gift in<def.br><FormatMinutes <dlocal.t>>
+    ENDIF
 ON=@DClick
-	IF (<TAG0.NextRose> > <SERV.TIME>)
-		local.t=<EVAL (<DTAG0.NEXTROSE>-<SERV.TIME>)/10>/60
-		SRC.SYSMESSAGE Next gift is in <FormatMinutes <dlocal.t>>.
-	ELSE
-		SERV.NEWITEM=i_friendship_rose
-		NEW.BOUNCE
+    IF (<TAG0.NextRose> > <SERV.TIME>)
+        local.t=<EVAL (<DTAG0.NEXTROSE>-<SERV.TIME>)/10>/60
+        SRC.SYSMESSAGE Next gift is in <FormatMinutes <dlocal.t>>.
+    ELSE
+        SERV.NEWITEM=i_friendship_rose
+        NEW.BOUNCE
       COLOR=<NEW.COLOR>
-		EFFECT=2,i_fx_sparkle_4,10,12,0,<COLOR>
-		SOUND=575
-		SRC.MESSAGE @,,2 <def.empty_cliloc>,*You collect a <NEW.NAME> from the <NAME>*
-		local.t=60*60*24*7 	//1 week
-		TAG.NextRose=<EVAL <SERV.TIME>+(<dlocal.t>*10)>
-	ENDIF
-	RESENDTOOLTIP 1,0
-	return 1
+        EFFECT=2,i_fx_sparkle_4,10,12,0,<COLOR>
+        SOUND=575
+        SRC.MESSAGE @,,2 <def.empty_cliloc>,*You collect a <NEW.NAME> from the <NAME>*
+        local.t=60*60*24*7     //1 week
+        TAG.NextRose=<EVAL <SERV.TIME>+(<dlocal.t>*10)>
+    ENDIF
+    RESENDTOOLTIP 1,0
+    return 1
 
 [ITEMDEF 0a812]
 // The Royal Taste Tester Suit of Armor (partialhue)

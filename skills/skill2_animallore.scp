@@ -20,9 +20,9 @@ BONUS_STATS=50
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You can't think of anything off hand
+    SRC.SYSMESSAGE You can't think of anything off hand
 
 ON=@Abort
-	SRC.SYSMESSAGE You stop trying to understand the creature.
+    SRC.SYSMESSAGE You stop trying to understand the creature.
 
 [EOF]

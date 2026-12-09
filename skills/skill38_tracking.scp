@@ -20,19 +20,19 @@ BONUS_STATS=25
 ADV_RATE=2.5,50.0,200.0
 
 ON=@PreStart
-	IF !(<SRC.ISPLAYER>)
-	 return 1
-	ENDIF
+    IF !(<SRC.ISPLAYER>)
+     return 1
+    ENDIF
 
 ON=@Stroke
-	LOCAL.ModZ=<eval <ACT.P.Z>/-10>
-	SRC.ARROWQUEST <eval <ACT.P.X>+<LOCAL.ModZ>>,<eval <ACT.P.Y>+<LOCAL.ModZ>>,38
+    LOCAL.ModZ=<eval <ACT.P.Z>/-10>
+    SRC.ARROWQUEST <eval <ACT.P.X>+<LOCAL.ModZ>>,<eval <ACT.P.Y>+<LOCAL.ModZ>>,38
 
 ON=@Fail
-	SRC.SYSMESSAGE Tracking failed.
+    SRC.SYSMESSAGE Tracking failed.
 
 ON=@Abort
-	SRC.SYSMESSAGE You stop tracking.
-	SRC.ARROWQUEST 0,0,38
+    SRC.SYSMESSAGE You stop tracking.
+    SRC.ARROWQUEST 0,0,38
 
 [EOF]

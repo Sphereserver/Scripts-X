@@ -7,7 +7,7 @@ VERSION=X1
 [MULTIDEF 0]
 DEFNAME=m_small_ship_n
 NAME=Small Ship
-NAMELOC=1116741	//Small Ship
+NAMELOC=1116741    //Small Ship
 TYPE=t_ship
 VALUE=12500
 HEIGHT=3
@@ -20,15 +20,15 @@ CATEGORY=Multis
 SUBSECTION=Ships
 DESCRIPTION=Small Ship
 MULTIREGION=-2,-5,2,5
-COMPONENT=03e4e,1, 4	//tiller
-COMPONENT=i_ship_hatch_n,0,-4	//hatch
-COMPONENT=03eb2,2,0		//plank right
-COMPONENT=03eb1,-2,0	//plank left
+COMPONENT=03e4e,1, 4    //tiller
+COMPONENT=i_ship_hatch_n,0,-4    //hatch
+COMPONENT=03eb2,2,0        //plank right
+COMPONENT=03eb1,-2,0    //plank left
 
 [MULTIDEF 01]
 DEFNAME=m_small_ship_e
 NAME=Small Ship
-NAMELOC=1116741	//Small Ship
+NAMELOC=1116741    //Small Ship
 TYPE=t_ship
 VALUE=12500
 HEIGHT=3
@@ -49,7 +49,7 @@ COMPONENT=03e8a,0,-2
 [MULTIDEF 02]
 DEFNAME=m_small_ship_s
 NAME=Small Ship
-NAMELOC=1116741	//Small Ship
+NAMELOC=1116741    //Small Ship
 TYPE=t_ship
 VALUE=12500
 HEIGHT=3
@@ -70,7 +70,7 @@ COMPONENT=03eb2,2,  0
 [MULTIDEF 03]
 DEFNAME=m_small_ship_w
 NAME=Small Ship
-NAMELOC=1116741	//Small Ship
+NAMELOC=1116741    //Small Ship
 TYPE=t_ship
 VALUE=12500
 HEIGHT=3
@@ -91,7 +91,7 @@ COMPONENT=03e85,0, 2
 [MULTIDEF 04]
 DEFNAME=m_small_dragon_ship_n
 NAME=Small Dragon Ship
-NAMELOC=1116742	//Small Dragon Ship
+NAMELOC=1116742    //Small Dragon Ship
 TYPE=t_ship
 VALUE=12500
 HEIGHT=3
@@ -112,7 +112,7 @@ COMPONENT=03eb1,-2, 0
 [MULTIDEF 05]
 DEFNAME=m_small_dragon_ship_e
 NAME=Small Dragon Ship
-NAMELOC=1116742	//Small Dragon Ship
+NAMELOC=1116742    //Small Dragon Ship
 TYPE=t_ship
 VALUE=12500
 HEIGHT=3
@@ -133,7 +133,7 @@ COMPONENT=03e8a,0,-2
 [MULTIDEF 06]
 DEFNAME=m_small_dragon_ship_s
 NAME=Small Dragon Ship
-NAMELOC=1116742	//Small Dragon Ship
+NAMELOC=1116742    //Small Dragon Ship
 TYPE=t_ship
 VALUE=12500
 HEIGHT=3
@@ -154,7 +154,7 @@ COMPONENT=03eb1,-2, 0
 [MULTIDEF 07]
 DEFNAME=m_small_dragon_ship_w
 NAME=Small Dragon Ship
-NAMELOC=1116742	//Small Dragon Ship
+NAMELOC=1116742    //Small Dragon Ship
 TYPE=t_ship
 VALUE=12500
 HEIGHT=3
@@ -175,7 +175,7 @@ COMPONENT=03e8a,0,-2
 [MULTIDEF 08]
 DEFNAME=m_medium_ship_n
 NAME=Medium Ship
-NAMELOC=1116743	//Medium Ship
+NAMELOC=1116743    //Medium Ship
 TYPE=t_ship
 VALUE=14200
 HEIGHT=3
@@ -196,7 +196,7 @@ COMPONENT=03eb1,-2, 0, 0
 [MULTIDEF 09]
 DEFNAME=m_medium_ship_e
 NAME=Medium Ship
-NAMELOC=1116743	//Medium Ship
+NAMELOC=1116743    //Medium Ship
 TYPE=t_ship
 VALUE=14200
 HEIGHT=3
@@ -217,7 +217,7 @@ COMPONENT=03e8a,0,-2, 0
 [MULTIDEF 0a]
 DEFNAME=m_medium_ship_s
 NAME=Medium Ship
-NAMELOC=1116743	//Medium Ship
+NAMELOC=1116743    //Medium Ship
 TYPE=t_ship
 VALUE=14200
 HEIGHT=3
@@ -238,7 +238,7 @@ COMPONENT=03eb1,-2,0,0
 [MULTIDEF 0b]
 DEFNAME=m_medium_ship_w
 NAME=Medium Ship
-NAMELOC=1116743	//Medium Ship
+NAMELOC=1116743    //Medium Ship
 TYPE=t_ship
 VALUE=14200
 HEIGHT=3
@@ -259,7 +259,7 @@ COMPONENT=03e8a,0,-2,0
 [MULTIDEF 0c]
 DEFNAME=m_medium_dragon_ship_n
 NAME=Medium Dragon Ship
-NAMELOC=1116744	//Medium Dragon Ship
+NAMELOC=1116744    //Medium Dragon Ship
 TYPE=t_ship
 VALUE=14200
 HEIGHT=3
@@ -280,7 +280,7 @@ COMPONENT=03eb1,-2, 0, 0
 [MULTIDEF 0d]
 DEFNAME=m_medium_dragon_ship_e
 NAME=Medium Dragon Ship
-NAMELOC=1116744	//Medium Dragon Ship
+NAMELOC=1116744    //Medium Dragon Ship
 TYPE=t_ship
 VALUE=14200
 HEIGHT=3
@@ -301,7 +301,7 @@ COMPONENT=03e8a,0,-2, 0
 [MULTIDEF 0e]
 DEFNAME=m_medium_dragon_ship_s
 NAME=Medium Dragon Ship
-NAMELOC=1116744	//Medium Dragon Ship
+NAMELOC=1116744    //Medium Dragon Ship
 TYPE=t_ship
 VALUE=14200
 HEIGHT=3
@@ -322,7 +322,7 @@ COMPONENT=03eb1,-2, 0,0
 [MULTIDEF 0f]
 DEFNAME=m_medium_dragon_ship_w
 NAME=Medium Dragon Ship
-NAMELOC=1116744	//Medium Dragon Ship
+NAMELOC=1116744    //Medium Dragon Ship
 TYPE=t_ship
 VALUE=14200
 HEIGHT=3
@@ -343,7 +343,7 @@ COMPONENT=03e8a,0,-2
 [MULTIDEF 010]
 DEFNAME=m_large_ship_n
 NAME=Large Ship
-NAMELOC=1116745	//Large Ship
+NAMELOC=1116745    //Large Ship
 TYPE=t_ship
 VALUE=15900
 HEIGHT=3
@@ -364,7 +364,7 @@ COMPONENT=03eb1,-2, -1, 0
 [MULTIDEF 011]
 DEFNAME=m_large_ship_e
 NAME=Large Ship
-NAMELOC=1116745	//Large Ship
+NAMELOC=1116745    //Large Ship
 TYPE=t_ship
 VALUE=15900
 HEIGHT=3
@@ -385,7 +385,7 @@ COMPONENT=03e8a,1,-2, 0
 [MULTIDEF 012]
 DEFNAME=m_large_ship_s
 NAME=Large Ship
-NAMELOC=1116745	//Large Ship
+NAMELOC=1116745    //Large Ship
 TYPE=t_ship
 VALUE=15900
 HEIGHT=3
@@ -406,7 +406,7 @@ COMPONENT=03eb1,-2, 1,0
 [MULTIDEF 013]
 DEFNAME=m_large_ship_w
 NAME=Large Ship
-NAMELOC=1116745	//Large Ship
+NAMELOC=1116745    //Large Ship
 TYPE=t_ship
 VALUE=15900
 HEIGHT=3
@@ -427,7 +427,7 @@ COMPONENT=03e8a,-1,-2,0
 [MULTIDEF 014]
 DEFNAME=m_large_dragon_ship_n
 NAME=Large Dragon Ship
-NAMELOC=1116746	//Large Dragon Ship
+NAMELOC=1116746    //Large Dragon Ship
 TYPE=t_ship
 VALUE=15900
 HEIGHT=3
@@ -448,7 +448,7 @@ COMPONENT=03eb1,-2, -1, 0
 [MULTIDEF 015]
 DEFNAME=m_large_dragon_ship_e
 NAME=Large Dragon Ship
-NAMELOC=1116746	//Large Dragon Ship
+NAMELOC=1116746    //Large Dragon Ship
 TYPE=t_ship
 VALUE=15900
 HEIGHT=3
@@ -469,7 +469,7 @@ COMPONENT=03e8a,1,-2, 0
 [MULTIDEF 016]
 DEFNAME=m_large_dragon_ship_s
 NAME=Large Dragon Ship
-NAMELOC=1116746	//Large Dragon Ship
+NAMELOC=1116746    //Large Dragon Ship
 TYPE=t_ship
 VALUE=15900
 HEIGHT=3
@@ -490,7 +490,7 @@ COMPONENT=03eb1,-2, 1,0
 [MULTIDEF 017]
 DEFNAME=m_large_dragon_ship_w
 NAME=Large Dragon Ship
-NAMELOC=1116746	//Large Dragon Ship
+NAMELOC=1116746    //Large Dragon Ship
 TYPE=t_ship
 VALUE=15900
 HEIGHT=3
@@ -514,7 +514,7 @@ COMPONENT=03e8a,-1,-2,0
 [MULTIDEF 03c]
 DEFNAME=m_rowboat_n
 NAME=Rowboat
-NAMELOC=1116750	//Rowboat
+NAMELOC=1116750    //Rowboat
 TYPE=t_ship
 VALUE=6200
 HEIGHT=2
@@ -536,7 +536,7 @@ COMPONENT=03ebc,0,4
 [MULTIDEF 03d]
 DEFNAME=m_rowboat_e
 NAME=Rowboat
-NAMELOC=1116750	//Rowboat
+NAMELOC=1116750    //Rowboat
 TYPE=t_ship
 VALUE=6200
 HEIGHT=2
@@ -558,7 +558,7 @@ COMPONENT=03e63,-4,0
 [MULTIDEF 03e]
 DEFNAME=m_rowboat_s
 NAME=Rowboat
-NAMELOC=1116750	//Rowboat
+NAMELOC=1116750    //Rowboat
 TYPE=t_ship
 VALUE=6200
 HEIGHT=2
@@ -580,7 +580,7 @@ COMPONENT=03ec4,0,-4
 [MULTIDEF 03f]
 DEFNAME=m_rowboat_w
 NAME=Rowboat
-NAMELOC=1116750	//Rowboat
+NAMELOC=1116750    //Rowboat
 TYPE=t_ship
 VALUE=6200
 HEIGHT=2

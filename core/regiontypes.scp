@@ -76,9 +76,9 @@ SRC.SOUND={0a 1 0b 1}
 [REGIONTYPE r_forests]
 ON=@RegPeriodic
 IF (<SRC.SECTOR.ISNIGHTTIME>)
- SRC.SOUND={00 2 01 2 02 2 07d 1}	//Play these sounds at night.
+ SRC.SOUND={00 2 01 2 02 2 07d 1}    //Play these sounds at night.
 ELSE
- SRC.SOUND={08 10 09 10 0219 1 07d 1}	//Play these sounds during the day.
+ SRC.SOUND={08 10 09 10 0219 1 07d 1}    //Play these sounds during the day.
 ENDIF
 
 [REGIONTYPE r_jungle]

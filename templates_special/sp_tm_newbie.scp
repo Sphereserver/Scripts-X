@@ -449,7 +449,7 @@ ITEM=i_mace_disc
 
 [NEWBIE MAGERY]
 ITEM=i_spellbook
-MORE1=0382a8c38		//3 spells on circle 1-4 (to enable full spellbook just set MORE1=0ffffffff and MORE2=0ffffffff)
+MORE1=0382a8c38        //3 spells on circle 1-4 (to enable full spellbook just set MORE1=0ffffffff and MORE2=0ffffffff)
 ITEM=random_first_circle
 ITEM=random_second_circle
 ITEM=random_third_circle
@@ -459,7 +459,7 @@ COLOR=colors_blue
 
 [NEWBIE MAGERY ELF]
 ITEM=i_spellbook
-MORE1=0382a8c38		//3 spells on circle 1-4 (to enable full spellbook just set MORE1=0ffffffff and MORE2=0ffffffff)
+MORE1=0382a8c38        //3 spells on circle 1-4 (to enable full spellbook just set MORE1=0ffffffff and MORE2=0ffffffff)
 ITEM=random_first_circle
 ITEM=random_second_circle
 ITEM=random_third_circle

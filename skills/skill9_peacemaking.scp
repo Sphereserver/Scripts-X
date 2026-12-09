@@ -19,10 +19,10 @@ BONUS_STATS=5
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE You attempt to calm everyone, but fail.
+    SRC.SYSMESSAGE You attempt to calm everyone, but fail.
 
 ON=@Abort
-	SRC.SYSMESSAGE You fail to complete the song.
+    SRC.SYSMESSAGE You fail to complete the song.
 
 
 [EOF]

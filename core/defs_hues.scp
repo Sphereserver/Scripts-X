@@ -12,15 +12,15 @@ color_red2                   33
 color_cyan                   88
 color_gray_dk                802
 color_gray_lt                904
-color_dye_high               1000	//highest dyeable color = 1001
+color_dye_high               1000    //highest dyeable color = 1001
 color_ice                    1152
 color_snow                   1153
 color_rock                   1154
 color_spectral               16385
 
-color_hide_spined            08ac	//pre-AOS: 0283
-color_hide_horned            0845	//pre-AOS: 0227
-color_hide_barbed            0851	//pre-AOS: 01c1
+color_hide_spined            08ac    //pre-AOS: 0283
+color_hide_horned            0845    //pre-AOS: 0227
+color_hide_barbed            0851    //pre-AOS: 01c1
 
 color_log_oak                07da
 color_log_ash                04a7
@@ -78,29 +78,29 @@ colors_blood           {33 38}
 colors_lava            {{32 34} 1 {53 55} 1 {43 45} 1}
 
 [DEFNAME text_hues]
-tcolor_white		07f9
-tcolor_grey			0389
-tcolor_red			026
-tcolor_cyan			1152
-tcolor_yellow		037	//0aa1
-tcolor_orange		04ea
-tcolor_green		044
-tcolor_cyan_lt		180
-tcolor_violet		109
-tcolor_violet_lt	116
+tcolor_white        07f9
+tcolor_grey            0389
+tcolor_red            026
+tcolor_cyan            1152
+tcolor_yellow        037    //0aa1
+tcolor_orange        04ea
+tcolor_green        044
+tcolor_cyan_lt        180
+tcolor_violet        109
+tcolor_violet_lt    116
 
 [DEFNAME DIALOG_COLORS]
-dcolor_gm			22818336
-dcolor_white		16777215
-dcolor_lred			1897774
-dcolor_red			15540260
-dcolor_purple		18117214
-dcolor_yelow		181172140
-dcolor_lblue		7154235
-dcolor_dblue		722958
-dcolor_lorange		720628
-dcolor_lgreen1		1621840
-dcolor_lgreen2		22616011
+dcolor_gm            22818336
+dcolor_white        16777215
+dcolor_lred            1897774
+dcolor_red            15540260
+dcolor_purple        18117214
+dcolor_yelow        181172140
+dcolor_lblue        7154235
+dcolor_dblue        722958
+dcolor_lorange        720628
+dcolor_lgreen1        1621840
+dcolor_lgreen2        22616011
 
 [DEFNAME console_text_color]
 CTCOL_DEFAULT   0

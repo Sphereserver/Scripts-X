@@ -1568,8 +1568,8 @@ ON=@Create
    RESENERGY={50 60}
    RESFIRE={50 60}
    RESPOISON={20 30}
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 ON=@CreateLoot
    ITEM=loot_wyrm_shadow
 
@@ -2035,7 +2035,7 @@ NAME=ice elemental
 SOUND=snd_elementl_erthel1
 ICON=i_pet_elem_ice
 CAN=mt_walk|mt_usehands|mt_equip
-BLOODCOLOR= color_ice	//this is a single value
+BLOODCOLOR= color_ice    //this is a single value
 
 DAM=22,45
 ARMOR=35
@@ -2099,7 +2099,7 @@ ARMOR=60
 
 MOVERATE=150
 TAG.Barding.Diff=105.1
-TAG.HitPoison=5	//Lethal
+TAG.HitPoison=5    //Lethal
 DAMPOISON=90
 
 DESIRES=r_swamp,t_coin,t_gold,t_gem,t_wand,t_potion,t_scroll,t_reagent

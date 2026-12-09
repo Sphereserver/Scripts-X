@@ -6,16 +6,16 @@ VERSION=X1
 
 [SPEECH Spk_jobHAIRSTYLIST]
 ON=*buy*
-	IF (<SRC.FLAGS> & statf_dead)
-		SRC.SYSMESSAGE You cannot use the services of a hairstylist right now.
-		return 1
-	ELIF (<SRC.FLAGS> & statf_polymorph)
-		SRC.SYSMESSAGE Your current form does not allow for new styles.
-		return 1
-	ELIF (<SRC.f_isGargoyle>)
-		SRC.SYSMESSAGE A hairstylist cannot style your horns!
-		return 1
-	ENDIF
-	SDIALOG d_hairstylist
+    IF (<SRC.FLAGS> & statf_dead)
+        SRC.SYSMESSAGE You cannot use the services of a hairstylist right now.
+        return 1
+    ELIF (<SRC.FLAGS> & statf_polymorph)
+        SRC.SYSMESSAGE Your current form does not allow for new styles.
+        return 1
+    ELIF (<SRC.f_isGargoyle>)
+        SRC.SYSMESSAGE A hairstylist cannot style your horns!
+        return 1
+    ENDIF
+    SDIALOG d_hairstylist
 
 [EOF]

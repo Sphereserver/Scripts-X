@@ -27,10 +27,10 @@ SUBSECTION=Leather
 DESCRIPTION=Leather Sleeves of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={31 37}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={31 37}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_leather_gorget_invulnerability]
 ID=i_leather_gorget
@@ -43,10 +43,10 @@ SUBSECTION=Leather
 DESCRIPTION=Leather Gorget of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={31 37}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={31 37}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_leather_leggings_invulnerability]
 ID=i_leather_leggings
@@ -59,10 +59,10 @@ SUBSECTION=Leather
 DESCRIPTION=Leather Leggings of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={31 37}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={31 37}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_leather_tunic_invulnerability]
 ID=i_leather_tunic
@@ -75,10 +75,10 @@ SUBSECTION=Leather
 DESCRIPTION=Leather Tunic of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={31 37}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={31 37}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_leather_gloves_invulnerability]
 ID=i_leather_gloves
@@ -91,10 +91,10 @@ SUBSECTION=Leather
 DESCRIPTION=Leather Gloves of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={31 37}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={31 37}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_leather_cap_invulnerability]
 ID=i_leather_cap
@@ -107,10 +107,10 @@ SUBSECTION=Leather
 DESCRIPTION=Leather Cap of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={31 37}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={31 37}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_leather_shorts_invulnerability]
 ID=i_armor_female_shorts
@@ -123,10 +123,10 @@ SUBSECTION=Leather
 DESCRIPTION=Leather Shorts of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={31 37}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={31 37}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_leather_armor_invulnerability_female]
 ID=i_armor_female_leather
@@ -139,10 +139,10 @@ SUBSECTION=Leather
 DESCRIPTION=Leather Armor of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={31 37}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={31 37}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_leather_skirt_invulnerability]
 ID=i_armor_female_skirt
@@ -155,10 +155,10 @@ SUBSECTION=Leather
 DESCRIPTION=Leather Skirt of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={31 37}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={31 37}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_leather_bustier_invulnerability]
 ID=i_armor_female_bustier
@@ -171,10 +171,10 @@ SUBSECTION=Leather
 DESCRIPTION=Leather Bustier of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={31 37}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={31 37}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_studded_sleeves_invulnerability]
 ID=i_studded_sleeves
@@ -187,10 +187,10 @@ SUBSECTION=Studded
 DESCRIPTION=Studded Sleeves of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={36 44}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={36 44}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_studded_gloves_invulnerability]
 ID=i_studded_gloves
@@ -203,10 +203,10 @@ SUBSECTION=Studded
 DESCRIPTION=Studded Gloves of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={36 44}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={36 44}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_studded_gorget_invulnerability]
 ID=i_studded_gorget
@@ -219,10 +219,10 @@ SUBSECTION=Studded
 DESCRIPTION=Studded Gorget of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={36 44}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={36 44}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_studded_leggings_invulnerability]
 ID=i_studded_leggings
@@ -235,10 +235,10 @@ SUBSECTION=Studded
 DESCRIPTION=Studded Leggings of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={36 44}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={36 44}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_studded_tunic_invulnerability]
 ID=i_studded_tunic
@@ -251,10 +251,10 @@ SUBSECTION=Studded
 DESCRIPTION=Studded Tunic of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={36 44}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={36 44}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_studded_armor_invulnerability]
 ID=i_armor_female_studded
@@ -267,10 +267,10 @@ SUBSECTION=Studded
 DESCRIPTION=Studded Armor of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={36 44}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={36 44}
+    COLOR=color_magic_invulnerability
 
 [ITEMDEF i_studded_bustier_invulnerability]
 ID=i_armor_female_bustier_studded
@@ -283,9 +283,9 @@ SUBSECTION=Studded
 DESCRIPTION=Studded Bustier of Invulnerability
 
 ON=@Create
-	MOREY=120.0
-	ATTR=attr_magic
-	HITPOINTS={36 44}
-	COLOR=color_magic_invulnerability
+    MOREY=120.0
+    ATTR=attr_magic
+    HITPOINTS={36 44}
+    COLOR=color_magic_invulnerability
 
 [EOF]

@@ -600,8 +600,8 @@ ON=@Create
    RESENERGY={50 75}
    RESFIRE={65 90}
    RESPOISON={40 60}
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 ON=@CreateLoot
    ITEM=loot_dragon
 
@@ -656,8 +656,8 @@ ON=@Create
    RESFIRE={30 40}
    RESPOISON={30 40}
 
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 
 ON=@CreateLoot
    ITEM=loot_steed_dark
@@ -724,8 +724,8 @@ ON=@Create
    RESENERGY={20 30}
    RESFIRE={30 40}
    RESPOISON={30 40}
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 
 ON=@CreateLoot
    ITEM=loot_steed_silver
@@ -1672,10 +1672,10 @@ fame=3000
 karma=-3000
 
 ON=@createloot
-	item=i_gold,{125 150}
-	item={random_fourth_circle 1 random_fifth_circle 1}
-	item=random_reagent,3
-	item=random_reagent_necro,{3 10}
+    item=i_gold,{125 150}
+    item={random_fourth_circle 1 random_fifth_circle 1}
+    item=random_reagent,3
+    item=random_reagent_necro,{3 10}
 
 [CHARDEF 095]
 DEFNAME=c_Succubus
@@ -4145,7 +4145,7 @@ CAN=mt_walk|mt_run|mt_usehands|mt_equip
 
 DAM=50,60
 ARMOR=50
-TAG.Barding.Diff=10000	//Immune to barding
+TAG.Barding.Diff=10000    //Immune to barding
 DAMCOLD=10
 DAMENERGY=10
 DAMFIRE=10
@@ -4738,26 +4738,26 @@ dam={5, 7}
 armor=28
 
 on=@create
-	npc=brain_monster
-	color=0453
-	str={96, 120}
-	dex={81, 105}
-	int={36, 60}
-	maxhits={58, 72}
-	resphysical={25, 30}
-	resfire={20, 30}
-	rescold={10, 20}
-	respoison={10, 20}
-	resenergy={20, 30}
-	magicresistance={60.0}
-	tactics={65.0}
-	wrestling={60.0}
-	fame=1500
-	karma=-1500
+    npc=brain_monster
+    color=0453
+    str={96, 120}
+    dex={81, 105}
+    int={36, 60}
+    maxhits={58, 72}
+    resphysical={25, 30}
+    resfire={20, 30}
+    rescold={10, 20}
+    respoison={10, 20}
+    resenergy={20, 30}
+    magicresistance={60.0}
+    tactics={65.0}
+    wrestling={60.0}
+    fame=1500
+    karma=-1500
 
 on=@createloot
-	item=i_gold,{125 175}
-	//item=i_zoogi_fungus,{1 6}
+    item=i_gold,{125 175}
+    //item=i_zoogi_fungus,{1 6}
 
 [chardef 806]
 defname=c_solen_warrior_black
@@ -4805,28 +4805,28 @@ RESLEVEL=3
 RESDISPDNHUE=33
 
 on=@create
-	npc=brain_monster
-	color=0453
-	str={296, 320}
-	dex={121, 145}
-	int={76, 100}
-	maxhits={151, 162}
-	resphysical={30, 40}
-	resfire={30, 35}
-	rescold={25, 35}
-	respoison={35, 40}
-	resenergy={25, 30}
-	magicresistance={70.0}
-	tactics={90.0}
-	wrestling={90.0}
-	fame=4500
-	karma=-4500
+    npc=brain_monster
+    color=0453
+    str={296, 320}
+    dex={121, 145}
+    int={76, 100}
+    maxhits={151, 162}
+    resphysical={30, 40}
+    resfire={30, 35}
+    rescold={25, 35}
+    respoison={35, 40}
+    resenergy={25, 30}
+    magicresistance={70.0}
+    tactics={90.0}
+    wrestling={90.0}
+    fame=4500
+    karma=-4500
 
 on=@createloot
-	item=i_gold,{400 500}
-	//item=i_zoogi_fungus,{5 25}
-	//item=i_crystal_ball_pet_summoning
-	//item=i_picnic_basket
+    item=i_gold,{400 500}
+    //item=i_zoogi_fungus,{5 25}
+    //item=i_crystal_ball_pet_summoning
+    //item=i_picnic_basket
 
 
 [CHARDEF 0310]
@@ -5396,8 +5396,8 @@ ON=@Create
    RESENERGY={50 60}
    RESFIRE={80 90}
    RESPOISON={70 80}
-   //BREATH.ANIM=i_fx_explode	//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode    //explosion id
+   //BREATH.TYPE=3                // Follow target
 
 ON=@CreateLoot
    ITEM=loot_wyrm_white
@@ -5446,8 +5446,8 @@ ON=@Create
    RESENERGY={60 70}
    RESFIRE={80 90}
    RESPOISON={60 70}
-   //BREATH.ANIM=i_fx_explode	//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode    //explosion id
+   //BREATH.TYPE=3                // Follow target
 
 ON=@CreateLoot
    ITEM=loot_wyrm_ancient

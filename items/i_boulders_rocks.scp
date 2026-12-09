@@ -559,29 +559,29 @@ ELIF (<DISTANCE> > 1)
  SRC.SYSMESSAGE You are too far away to use the gate.
  return 1
 ELIF (<ARGN> == 1)
- SRC.GO 719,1863,0,5 	//Eodon Moongate
+ SRC.GO 719,1863,0,5     //Eodon Moongate
 ELIF (<ARGN> == 2)
- SRC.GO 642,1721,40,5	//Barako Village
+ SRC.GO 642,1721,40,5    //Barako Village
 ELIF (<ARGN> == 3)
- SRC.GO 701,2106,40,5	//Jukari Village
+ SRC.GO 701,2106,40,5    //Jukari Village
 ELIF (<ARGN> == 4)
- SRC.GO 355,1873,0,5	//Kurak Village
+ SRC.GO 355,1873,0,5    //Kurak Village
 ELIF (<ARGN> == 5)
- SRC.GO 552,1471,40,5	//Sakkhra Village
+ SRC.GO 552,1471,40,5    //Sakkhra Village
 ELIF (<ARGN> == 6)
- SRC.GO 412,1595,40,5	//Urali Village
+ SRC.GO 412,1595,40,5    //Urali Village
 ELIF (<ARGN> == 7)
- SRC.GO 167,1800,80,5	//Barrab Village
+ SRC.GO 167,1800,80,5    //Barrab Village
 ELIF (<ARGN> == 8)
- SRC.GO 929,2016,50,5	//Shadowguard
+ SRC.GO 929,2016,50,5    //Shadowguard
 ELIF (<ARGN> == 9)
- SRC.GO 731,1603,40,5	//The great ape cave
+ SRC.GO 731,1603,40,5    //The great ape cave
 ELIF (<ARGN> == 10)
- SRC.GO 878,2105,40,5	//The Volcano
+ SRC.GO 878,2105,40,5    //The Volcano
 ELIF (<ARGN> == 11)
- SRC.GO 390,1690,40,5	//Dragon Turtle Habitat
+ SRC.GO 390,1690,40,5    //Dragon Turtle Habitat
 ELIF (<ARGN> == 12)
- SRC.GO 269,1726,80,5	//Britannian Encampment
+ SRC.GO 269,1726,80,5    //Britannian Encampment
 ENDIF
 
 [ITEMDEF 09cbc]

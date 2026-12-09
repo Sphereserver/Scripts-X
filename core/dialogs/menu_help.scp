@@ -64,28 +64,28 @@ WEIGHT=0
 LAYER=layer_special
 
 ON=@Create
-	ATTR=attr_invis|attr_decay
-	MORE1=10
-	MOREP=a_helpdesk
+    ATTR=attr_invis|attr_decay
+    MORE1=10
+    MOREP=a_helpdesk
 
 ON=@Equip
-	TIMER=1
+    TIMER=1
 
 ON=@Timer
-	// Take the effect we would like.
-	if ( <CONT> )
-		if ( <MORE1> )
-			CONT.message <eval <MORE1>>
-			MORE1 -= 1
-			TIMER=1
-			return 1
-		else
-			CONT.go <MOREP>
-		endif
-	endif
-	// normal timer fall through is to delete the item
-	remove
-	return 1
+    // Take the effect we would like.
+    if ( <CONT> )
+        if ( <MORE1> )
+            CONT.message <eval <MORE1>>
+            MORE1 -= 1
+            TIMER=1
+            return 1
+        else
+            CONT.go <MOREP>
+        endif
+    endif
+    // normal timer fall through is to delete the item
+    remove
+    return 1
 
 
 [EOF]

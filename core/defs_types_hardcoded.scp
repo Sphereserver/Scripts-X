@@ -26,24 +26,24 @@ r_darkness            t_junk
 r_light               t_junk
 r_sewers              t_junk
 //no longer used?
-r_goblin_camp				t_junk
-r_dungeon_terathan_keep		t_junk
-r_dungeon_bedlam			t_junk
-r_dungeon_blighted_grove	t_junk
-r_dungeon_citadel			t_junk
-r_dungeon_prism_of_light	t_junk
-r_dungeon_twisted_weald		t_junk
-r_orc_camp					t_junk
-r_ruins						t_junk
-r_dungeon_doom				t_junk
-r_dungeon_paroxysmus		t_junk
-r_dungeon_exodus			t_junk
-r_dungeon_khaldun			t_junk
-r_dungeon_destard			t_junk
-r_dungeon_fire				t_junk
-r_dungeon_abyss				t_junk
-r_dungeon_labyrinth			t_junk
-r_black_castle				t_junk
+r_goblin_camp                t_junk
+r_dungeon_terathan_keep        t_junk
+r_dungeon_bedlam            t_junk
+r_dungeon_blighted_grove    t_junk
+r_dungeon_citadel            t_junk
+r_dungeon_prism_of_light    t_junk
+r_dungeon_twisted_weald        t_junk
+r_orc_camp                    t_junk
+r_ruins                        t_junk
+r_dungeon_doom                t_junk
+r_dungeon_paroxysmus        t_junk
+r_dungeon_exodus            t_junk
+r_dungeon_khaldun            t_junk
+r_dungeon_destard            t_junk
+r_dungeon_fire                t_junk
+r_dungeon_abyss                t_junk
+r_dungeon_labyrinth            t_junk
+r_black_castle                t_junk
 // item types
 t_magic               t_junk
 
@@ -247,15 +247,15 @@ t_cartography           195   // cartography tool
 t_cooking               196   // cooking tool
 t_pilot                 197   // t_pilot (PacketWheelBoatMove)
 t_rope                  198   // almost the same as a ship plank, but not lockable by default.
-t_weapon_whip			199
+t_weapon_whip            199
 
 // New SphereX types starting from 300
-t_spawn_champion		300   // Champion Spawn
-t_multi_addon			301   // AddOn
+t_spawn_champion        300   // Champion Spawn
+t_multi_addon            301   // AddOn
 t_armor_chain           302
 t_armor_ring            303
 t_talisman              304
-t_armor_bone			305
+t_armor_bone            305
 
 //Add custom types after 500 to leave room for future hardcoded types
 t_forest                500   // Forest Tiles

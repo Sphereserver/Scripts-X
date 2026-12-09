@@ -77,14 +77,14 @@ Throwing=100.0
 
 ON=@ItemEquip
 if (<act.type> == t_armor && !<act.MageArmor>)
-	tag0.MeditPenalty ++
-	f_meditation_setup
+    tag0.MeditPenalty ++
+    f_meditation_setup
 endif
 
 ON=@ItemUnEquip
 if (<act.type> == t_armor && !<act.MageArmor>)
-	tag0.MeditPenalty --
-	f_meditation_setup
+    tag0.MeditPenalty --
+    f_meditation_setup
 endif
 
 [EOF]

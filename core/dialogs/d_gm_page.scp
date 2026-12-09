@@ -16,7 +16,7 @@ dhtmlgump 90 25 360 20 0 0 <DEF.CENTER><DEF.U>GM Page Menu<DEF.UE><DEF.CENTERE>
 
 page 1
 LOCAL.Max=<SERV.GMPAGES>
-IF (<LOCAL.Max> > 30)	// dialog can't be too huge or client will crash
+IF (<LOCAL.Max> > 30)    // dialog can't be too huge or client will crash
  LOCAL.Max=30
 ENDIF
 IF (<LOCAL.Max>)

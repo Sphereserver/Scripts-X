@@ -686,7 +686,7 @@ ON=@Create
 
 [ITEMDEF i_aegis]
 ID=i_shield_heater
-NAME=Aegis	//Ægis
+NAME=Aegis    //Ægis
 SelfRepair=5
 ReflectPhysicalDam=15
 IncreaseDefChance=15

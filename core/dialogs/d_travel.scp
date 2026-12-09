@@ -6,7 +6,7 @@ VERSION=X1
 
 [DIALOG d_Travel]
 // a travel dialog
-0, 0	// this is always the size.
+0, 0    // this is always the size.
 resizepic 0 0 3600 229 173
 page 0
 text 40 17 0 0
@@ -26,19 +26,19 @@ Special Places
 [DIALOG d_Travel BUTTON]
 
 ON=0
-	SYSMESSAGE=You've decided not to travel.
+    SYSMESSAGE=You've decided not to travel.
 
 ON=1 //TOWNS
-	SRC.DIALOG d_TravelTown
+    SRC.DIALOG d_TravelTown
 
 ON=2 //DUNGEONS
-	SRC.DIALOG d_TravelDung
+    SRC.DIALOG d_TravelDung
 
 ON=3  //SPECIAL PLACES
-	SRC.DIALOG d_TravelSpec
+    SRC.DIALOG d_TravelSpec
 
 [DIALOG d_TravelTown]                 //TOWNS //TOWNS  //TOWNS   //TOWNS  //TOWNS  //TOWNS //TOWNS
-0, 0	// this is always the size.
+0, 0    // this is always the size.
 resizepic 0 0 3600 215 200
 page 0
 text 40 17 0 0
@@ -70,31 +70,31 @@ Previous
 [DIALOG d_TravelTown BUTTON]
 
 ON=0
-	SYSMESSAGE=Menu Aborted
+    SYSMESSAGE=Menu Aborted
 
 ON=1 //BRITAIN
-	SRC.GO 1427,1697,0
+    SRC.GO 1427,1697,0
 
 ON=2 //SERPENTS HOLD
-	SRC.GO 3009,3363,15
+    SRC.GO 3009,3363,15
 
 ON=3 //COVE
-	SRC.GO 2264,1202,0
+    SRC.GO 2264,1202,0
 
 ON=4 //VESPER
-	SRC.GO 2892,686,0
+    SRC.GO 2892,686,0
 
 ON=5 //BUCANEER'S DEN
-	SRC.GO 2733,2160,0
+    SRC.GO 2733,2160,0
 
 ON=6//PREVIOUS
-	SRC.DIALOG d_Travel
+    SRC.DIALOG d_Travel
 
 ON=7//PAPUA
-	SRC.GO=5726,3205,-3
+    SRC.GO=5726,3205,-3
 
 [DIALOG d_TravelDung]               //DUNGEONS//DUNGEONS//DUNGEONS//NGEONS//DUNGEONS//DUNGEONS
-0, 0	// this is always the size.
+0, 0    // this is always the size.
 resizepic 0 0 3600 215 165
 page 0
 text 40 17 0 0
@@ -120,25 +120,25 @@ Previous
 [DIALOG d_TravelDung BUTTON]
 
 ON=0
-	SYSMESSAGE=Menu Aborted
+    SYSMESSAGE=Menu Aborted
 
 ON=1 //DESTARD
-	SRC.GO=1182,2639,0
+    SRC.GO=1182,2639,0
 
 ON=2 //DESPISE
-	SRC.GO=1300,1075,0
+    SRC.GO=1300,1075,0
 
 ON=3 //DECEIT
-	SRC.GO=4115,433,5
+    SRC.GO=4115,433,5
 
 ON=4 //WRONG
-	SRC.GO=2049,238,10
+    SRC.GO=2049,238,10
 
 ON=5 //PREVIOUS
-	SRC.DIALOG d_Travel
+    SRC.DIALOG d_Travel
 
 [DIALOG d_TravelSpec]              //SPECIAL PLACES
-0, 0	// this is always the size.
+0, 0    // this is always the size.
 resizepic 0 0 3600 205 225
 page 0
 text 40 17 0 0
@@ -173,35 +173,35 @@ Previous
 [DIALOG d_TravelSpec BUTTON]
 
 ON=0
-	SYSMESSAGE=Menu Aborted
+    SYSMESSAGE=Menu Aborted
 
 ON=1 //Fight Night
-	SRC.GO=1971,811,25
+    SRC.GO=1971,811,25
 
 ON=2 //Green Acres
-	SRC.GO 5434,1099,0
+    SRC.GO 5434,1099,0
 
 ON=3 //Britain Graveyard
-	SRC.GO=1384,1497,10
+    SRC.GO=1384,1497,10
 
 ON=4 //Britain Mines
-	SRC.GO=1264,1256,0
+    SRC.GO=1264,1256,0
 
 ON=5 //BATTLE ARENA
-	SRC.GO=5193,1180,0
+    SRC.GO=5193,1180,0
 
 ON=6 //SPECIAL PEOPLE
-	SRC.GO=5187,1532,0
+    SRC.GO=5187,1532,0
 
 ON=7 //STAR CHAMBER
-	SRC.GO=5146,1774,0
+    SRC.GO=5146,1774,0
 
 ON=8 //PREVIOUS
-	SRC.DIALOG d_Travel
+    SRC.DIALOG d_Travel
 
 [DIALOG d_TravelSupply]             //SUPPLY HALL
 // Sample dialog to travel to the supply hall.
-0, 0	// this is always the size.
+0, 0    // this is always the size.
 resizepic 0 0 3600 225 100
 page 0
 text 40 17 0 0
@@ -215,9 +215,9 @@ Supply Room
 [DIALOG d_TravelSupply BUTTON]
 
 ON=0
-	SYSMESSAGE=Menu Aborted
+    SYSMESSAGE=Menu Aborted
 
 ON=1 //Supply Room
-	SRC.GO=5271,1234,5
+    SRC.GO=5271,1234,5
 
 [EOF]

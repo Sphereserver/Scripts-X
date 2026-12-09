@@ -32,10 +32,10 @@ You will need to select one of these or make a custom spawner def that matches u
 3-You may want to increase these settings in sphere.ini, here's how mine look
 
 // Max NPC chars for a sector to prevent lag
-MaxComplexity=128		//32
+MaxComplexity=128        //32
 
 // Amount of items in one sector to start showing "x items too complex"
-MaxSectorComplexity=2048		//1024
+MaxSectorComplexity=2048        //1024
 
 
 4- In game add i_world_decorator and i_world_spawner
@@ -61,7 +61,7 @@ VERSION 1.0.2
 VERSION 1.0.3
 -fixed duplicate doors on felucca/trammel britain bank
 -benefactor of britain is now a t_normal type
--added uoclassic spawns for those who want an older pre T2A server	(.spawn_uoclassic command)
+-added uoclassic spawns for those who want an older pre T2A server    (.spawn_uoclassic command)
 -fixed sysmessages for signs/doors/moongates generation/removal
 
 VERSION 2.0.a

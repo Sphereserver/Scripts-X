@@ -95,9 +95,9 @@ On=1 4
    DIALOG d_SphereAdmin
 
 [DefNAME AdminSearchType]
-Admin.SearchType.1	Account
-Admin.SearchType.2	Name
-Admin.SearchType.3	Account.LastIP
-Admin.SearchType.4	Region.Name
+Admin.SearchType.1    Account
+Admin.SearchType.2    Name
+Admin.SearchType.3    Account.LastIP
+Admin.SearchType.4    Region.Name
 
 [EOF]

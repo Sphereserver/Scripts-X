@@ -7,12 +7,12 @@ VERSION=X1
 [COMMENT sphere_skillmenu]
 SphereServer has a number of hardcoded skillmenu's, this file contains the softcoded component.
 The purpose of this specific skillmenu is as follows:
-sm_blacksmith			= Triggered by DClicking a blacksmithing hammer
+sm_blacksmith            = Triggered by DClicking a blacksmithing hammer
 
 [SKILLMENU sm_blacksmith]
 Blacksmithing
 
-ON=i_ANVIL Repair	// pretty much anyone can attempt to repair.
+ON=i_ANVIL Repair    // pretty much anyone can attempt to repair.
 TEST=BLACKSMITHING 1.0
 REPAIR
 

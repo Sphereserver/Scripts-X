@@ -17,104 +17,104 @@ VERSION=X1
 ON=*prison*
 ON=*gaol*
 ON=*jail*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY Yeah, there's a prison up north and east of Yew. 'Tis like a whoppin' great fortress.
-				SAY The prison is past the High Court to the northwest. 'Tis not a tourist site, thou knowest.
-				SAY The prison is across the water from the city, northwest.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY Yeah, there's a prison up north and east of Yew. 'Tis like a whoppin' great fortress.
-				SAY The prison is past the High Court to the northwest. 'Tis not a tourist site, thou knowest.
-				SAY The prison is across the water from the city, northwest.
-			ENDDO
-		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY Indeed we have the second largest prison in the realm. Those found guilty by the High Court are destined to be imprisoned just northwest of Yew for a while.
-				SAY The prison is past the High Court to the northwest ... although it is not a common tourist site. Usually people come here for the wine.
-				SAY The prison is not so much a part of Yew, as associated with the High Court. It is across the water from the city, to the northwest.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY Indeed we have the second largest prison in the realm. Those found guilty by the High Court are destined to be imprisoned just northwest of Yew for a while.
-				SAY The prison is past the High Court to the northwest ... although it is not a common tourist site. Usually people come here for the wine.
-				SAY The prison is not so much a part of Yew, as associated with the High Court. It is across the water from the city, to the northwest.
-			ENDDO
-		ENDIF
-	ELSE
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY Indeed we have the second largest prison in the realm. Those found guilty by the High Court are destined to be imprisoned just northwest of Yew for a while.
-				SAY The prison is past the High Court to the northwest ... although it is not a common tourist site. Usually people come here for the wine.
-				SAY The prison is not so much a part of Yew, as associated with the High Court. It is across the water from the city, to the northwest.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY Indeed we have the second largest prison in the realm. Those found guilty by the High Court are destined to be imprisoned just northwest of Yew for a while.
-				SAY The prison is past the High Court to the northwest ... although it is not a common tourist site. Usually people come here for the wine.
-				SAY The prison is not so much a part of Yew, as associated with the High Court. It is across the water from the city, to the northwest.
-			ENDDO
-		ENDIF
-	ENDIF
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY Yeah, there's a prison up north and east of Yew. 'Tis like a whoppin' great fortress.
+                SAY The prison is past the High Court to the northwest. 'Tis not a tourist site, thou knowest.
+                SAY The prison is across the water from the city, northwest.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY Yeah, there's a prison up north and east of Yew. 'Tis like a whoppin' great fortress.
+                SAY The prison is past the High Court to the northwest. 'Tis not a tourist site, thou knowest.
+                SAY The prison is across the water from the city, northwest.
+            ENDDO
+        ENDIF
+    ELIF ( <SRC.KARMA.NEUTRAL> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY Indeed we have the second largest prison in the realm. Those found guilty by the High Court are destined to be imprisoned just northwest of Yew for a while.
+                SAY The prison is past the High Court to the northwest ... although it is not a common tourist site. Usually people come here for the wine.
+                SAY The prison is not so much a part of Yew, as associated with the High Court. It is across the water from the city, to the northwest.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY Indeed we have the second largest prison in the realm. Those found guilty by the High Court are destined to be imprisoned just northwest of Yew for a while.
+                SAY The prison is past the High Court to the northwest ... although it is not a common tourist site. Usually people come here for the wine.
+                SAY The prison is not so much a part of Yew, as associated with the High Court. It is across the water from the city, to the northwest.
+            ENDDO
+        ENDIF
+    ELSE
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY Indeed we have the second largest prison in the realm. Those found guilty by the High Court are destined to be imprisoned just northwest of Yew for a while.
+                SAY The prison is past the High Court to the northwest ... although it is not a common tourist site. Usually people come here for the wine.
+                SAY The prison is not so much a part of Yew, as associated with the High Court. It is across the water from the city, to the northwest.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY Indeed we have the second largest prison in the realm. Those found guilty by the High Court are destined to be imprisoned just northwest of Yew for a while.
+                SAY The prison is past the High Court to the northwest ... although it is not a common tourist site. Usually people come here for the wine.
+                SAY The prison is not so much a part of Yew, as associated with the High Court. It is across the water from the city, to the northwest.
+            ENDDO
+        ENDIF
+    ENDIF
 ON=*storehouse*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY There is a prison storehouse between the High Court and the prison.
-				SAY The storehouse is for the prison.
-				SAY Yes, the prison storehouse is betwixt the court and the prison.
-			ENDDO
-		ELSE
-			DORAND  3
-				SAY There is a prison storehouse between the High Court and the prison.
-				SAY The storehouse is for the prison.
-				SAY Yes, the prison storehouse is betwixt the court and the prison.
-			ENDDO
-		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY There is a prison storehouse between the High Court and the prison.
-				SAY The storehouse is mainly for the prison, of course. There's never been a need for the city to use those reserves, not that I know of.
-				SAY Yes, the prison storehouse is betwixt the court and the prison. They are all interconnected, of course.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY There is a prison storehouse between the High Court and the prison.
-				SAY The storehouse is mainly for the prison, of course. There's never been a need for the city to use those reserves, not that I know of.
-				SAY Yes, the prison storehouse is betwixt the court and the prison. They are all interconnected, of course.
-			ENDDO
-		ENDIF
-	ELSE
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY There is a prison storehouse between the High Court and the prison.
-				SAY The storehouse is mainly for the prison, of course. There's never been a need for the city to use those reserves, not that I know of.
-				SAY Yes, the prison storehouse is betwixt the court and the prison. They are all interconnected, of course.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY There is a prison storehouse between the High Court and the prison.
-				SAY The storehouse is mainly for the prison, of course. There's never been a need for the city to use those reserves, not that I know of.
-				SAY Yes, the prison storehouse is betwixt the court and the prison. They are all interconnected, of course.
-			ENDDO
-		ENDIF
-	ENDIF
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY There is a prison storehouse between the High Court and the prison.
+                SAY The storehouse is for the prison.
+                SAY Yes, the prison storehouse is betwixt the court and the prison.
+            ENDDO
+        ELSE
+            DORAND  3
+                SAY There is a prison storehouse between the High Court and the prison.
+                SAY The storehouse is for the prison.
+                SAY Yes, the prison storehouse is betwixt the court and the prison.
+            ENDDO
+        ENDIF
+    ELIF ( <SRC.KARMA.NEUTRAL> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY There is a prison storehouse between the High Court and the prison.
+                SAY The storehouse is mainly for the prison, of course. There's never been a need for the city to use those reserves, not that I know of.
+                SAY Yes, the prison storehouse is betwixt the court and the prison. They are all interconnected, of course.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY There is a prison storehouse between the High Court and the prison.
+                SAY The storehouse is mainly for the prison, of course. There's never been a need for the city to use those reserves, not that I know of.
+                SAY Yes, the prison storehouse is betwixt the court and the prison. They are all interconnected, of course.
+            ENDDO
+        ENDIF
+    ELSE
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY There is a prison storehouse between the High Court and the prison.
+                SAY The storehouse is mainly for the prison, of course. There's never been a need for the city to use those reserves, not that I know of.
+                SAY Yes, the prison storehouse is betwixt the court and the prison. They are all interconnected, of course.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY There is a prison storehouse between the High Court and the prison.
+                SAY The storehouse is mainly for the prison, of course. There's never been a need for the city to use those reserves, not that I know of.
+                SAY Yes, the prison storehouse is betwixt the court and the prison. They are all interconnected, of course.
+            ENDDO
+        ENDIF
+    ENDIF
 ON=*court*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY The High Court is to the west and north of town.
-				SAY If thou wishes to see the court, head west and north of town.
-				SAY The court is nearby to Yew, just across the strait from the prison. Handy, that.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY The High Court is to the west and north of town.
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY The High Court is to the west and north of town.
+                SAY If thou wishes to see the court, head west and north of town.
+                SAY The court is nearby to Yew, just across the strait from the prison. Handy, that.
+            ENDDO
+        ELSE
+            DORAND 3
+    			SAY The High Court is to the west and north of town.
 				SAY If thou wishes to see the court, head west and north of town.
 				SAY The court is nearby to Yew, just across the strait from the prison. Handy, that.
 			ENDDO

@@ -14,91 +14,91 @@ VERSION=X1
 [SPEECH TOWN_MINOC]
 
 ON=*house*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY 'Course Minoc's got houses. Everywhere's got houses.
-	  			SAY Don't need no house in Minoc. Tents is good enough for anybody.
-				SAY People only build houses if they intends to stay.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY 'Course Minoc's got houses. Everywhere's got houses.
-	  			SAY Don't need no house in Minoc. Tents is good enough for anybody.
-				SAY People only build houses if they intends to stay.
-			ENDDO
-		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 4
-				SAY Aye, people have their houses scattered throughout the town. 'Tis always best to look for a shop sign before entering.
-	  			SAY Minoc is not so large a city that we must separate the homes from the businesses. Houses are throughout the town.
-				SAY Some folks 'round these part use their houses as artist studios.
-				SAY The closer in to town the house, the nicer it is. The shabbier ones stay south, near the tents.
-			ENDDO
-		ELSE
-			DORAND 4
-				SAY Aye, people have their houses scattered throughout the town. 'Tis always best to look for a shop sign before entering.
-	  			SAY Minoc is not so large a city that we must separate the homes from the businesses. Houses are throughout the town.
-				SAY Some folks 'round these part use their houses as artist studios.
-				SAY The closer in to town the house, the nicer it is. The shabbier ones stay south, near the tents.
-			ENDDO
-		ENDIF
-	ELSE
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 4
-				SAY Aye, people have their houses scattered throughout the town. 'Tis always best to look for a shop sign before entering.
-				SAY Minoc is not so large a city that we must separate the homes from the businesses. Houses are throughout the town.
-				SAY Some folks 'round these part use their houses as artist studios.
-				SAY The closer in to town the house, the nicer it is. The shabbier ones stay south, near the tents.
-			ENDDO
-		ELSE
-			DORAND 4
-				SAY Aye, people have their houses scattered throughout the town. 'Tis always best to look for a shop sign before entering.
-				SAY Minoc is not so large a city that we must separate the homes from the businesses. Houses are throughout the town.
-				SAY Some folks 'round these part use their houses as artist studios.
-				SAY The closer in to town the house, the nicer it is. The shabbier ones stay south, near the tents.
-			ENDDO
-		ENDIF
-	ENDIF
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY 'Course Minoc's got houses. Everywhere's got houses.
+                  SAY Don't need no house in Minoc. Tents is good enough for anybody.
+                SAY People only build houses if they intends to stay.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY 'Course Minoc's got houses. Everywhere's got houses.
+                  SAY Don't need no house in Minoc. Tents is good enough for anybody.
+                SAY People only build houses if they intends to stay.
+            ENDDO
+        ENDIF
+    ELIF ( <SRC.KARMA.NEUTRAL> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 4
+                SAY Aye, people have their houses scattered throughout the town. 'Tis always best to look for a shop sign before entering.
+                  SAY Minoc is not so large a city that we must separate the homes from the businesses. Houses are throughout the town.
+                SAY Some folks 'round these part use their houses as artist studios.
+                SAY The closer in to town the house, the nicer it is. The shabbier ones stay south, near the tents.
+            ENDDO
+        ELSE
+            DORAND 4
+                SAY Aye, people have their houses scattered throughout the town. 'Tis always best to look for a shop sign before entering.
+                  SAY Minoc is not so large a city that we must separate the homes from the businesses. Houses are throughout the town.
+                SAY Some folks 'round these part use their houses as artist studios.
+                SAY The closer in to town the house, the nicer it is. The shabbier ones stay south, near the tents.
+            ENDDO
+        ENDIF
+    ELSE
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 4
+                SAY Aye, people have their houses scattered throughout the town. 'Tis always best to look for a shop sign before entering.
+                SAY Minoc is not so large a city that we must separate the homes from the businesses. Houses are throughout the town.
+                SAY Some folks 'round these part use their houses as artist studios.
+                SAY The closer in to town the house, the nicer it is. The shabbier ones stay south, near the tents.
+            ENDDO
+        ELSE
+            DORAND 4
+                SAY Aye, people have their houses scattered throughout the town. 'Tis always best to look for a shop sign before entering.
+                SAY Minoc is not so large a city that we must separate the homes from the businesses. Houses are throughout the town.
+                SAY Some folks 'round these part use their houses as artist studios.
+                SAY The closer in to town the house, the nicer it is. The shabbier ones stay south, near the tents.
+            ENDDO
+        ENDIF
+    ENDIF
 ON=*heal*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 2
-				SAY Our healer is south of the mine, a bit of a way off.
-	  			SAY Our healer is to the south of town, a bit east.
-			ENDDO
-		ELSE
-			DORAND 2
-				SAY Our healer is south of the mine, a bit of a way off.
-	  			SAY Our healer is to the south of town, a bit east.
-			ENDDO
-		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY Our healer is south of the mines.
-				SAY We have a skilled healer, just southeast of the armourer.
-				SAY Our healer's shop is in the southeastern corner of town.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY Our healer is south of the mines.
-				SAY We have a skilled healer, just southeast of the armourer.
-				SAY Our healer's shop is in the southeastern corner of town.
-			ENDDO
-		ENDIF
-	ELSE
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY Our healer is south of the mines.
-	   			SAY We have a skilled healer, just southeast of the armourer.
-				SAY Our healer's shop is in the southeastern corner of town.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY Our healer is south of the mines.
-	   			SAY We have a skilled healer, just southeast of the armourer.
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 2
+                SAY Our healer is south of the mine, a bit of a way off.
+                  SAY Our healer is to the south of town, a bit east.
+            ENDDO
+        ELSE
+            DORAND 2
+                SAY Our healer is south of the mine, a bit of a way off.
+                  SAY Our healer is to the south of town, a bit east.
+            ENDDO
+        ENDIF
+    ELIF ( <SRC.KARMA.NEUTRAL> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY Our healer is south of the mines.
+                SAY We have a skilled healer, just southeast of the armourer.
+                SAY Our healer's shop is in the southeastern corner of town.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY Our healer is south of the mines.
+                SAY We have a skilled healer, just southeast of the armourer.
+                SAY Our healer's shop is in the southeastern corner of town.
+            ENDDO
+        ENDIF
+    ELSE
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY Our healer is south of the mines.
+                   SAY We have a skilled healer, just southeast of the armourer.
+                SAY Our healer's shop is in the southeastern corner of town.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY Our healer is south of the mines.
+           		SAY We have a skilled healer, just southeast of the armourer.
 				SAY Our healer's shop is in the southeastern corner of town.
 			ENDDO
 		ENDIF

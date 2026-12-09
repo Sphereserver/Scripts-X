@@ -7,7 +7,7 @@ VERSION=X1
 [MULTIDEF 024]
 DEFNAME=m_gargoyle_ship_n
 NAME=Gargoyle Ship
-NAMELOC=1116748	//Gargoyle Ship
+NAMELOC=1116748    //Gargoyle Ship
 TYPE=t_ship
 VALUE=200000
 HEIGHT=16
@@ -60,7 +60,7 @@ COMPONENT=0848e,2,-2
 [MULTIDEF 025]
 DEFNAME=m_gargoyle_ship_e
 NAME=Gargoyle Ship
-NAMELOC=1116748	//Gargoyle Ship
+NAMELOC=1116748    //Gargoyle Ship
 TYPE=t_ship
 VALUE=200000
 HEIGHT=16
@@ -113,7 +113,7 @@ COMPONENT=085bd,2,2
 [MULTIDEF 026]
 DEFNAME=m_gargoyle_ship_s
 NAME=Gargoyle Ship
-NAMELOC=1116748	//Gargoyle Ship
+NAMELOC=1116748    //Gargoyle Ship
 TYPE=t_ship
 VALUE=200000
 HEIGHT=16
@@ -166,7 +166,7 @@ COMPONENT=0822f,-2,2
 [MULTIDEF 027]
 DEFNAME=m_gargoyle_ship_w
 NAME=Gargoyle Ship
-NAMELOC=1116748	//Gargoyle Ship
+NAMELOC=1116748    //Gargoyle Ship
 TYPE=t_ship
 VALUE=200000
 HEIGHT=16
@@ -219,7 +219,7 @@ COMPONENT=08360,-2,-2
 [MULTIDEF 028]
 DEFNAME=m_gargoyle_ship_damaged_n
 NAME=Gargoyle Ship
-NAMELOC=1116748	//Gargoyle Ship
+NAMELOC=1116748    //Gargoyle Ship
 TYPE=t_ship
 VALUE=200000
 HEIGHT=16
@@ -272,7 +272,7 @@ COMPONENT=0881a,2,-2
 [MULTIDEF 029]
 DEFNAME=m_gargoyle_ship_damaged_e
 NAME=Gargoyle Ship
-NAMELOC=1116748	//Gargoyle Ship
+NAMELOC=1116748    //Gargoyle Ship
 TYPE=t_ship
 VALUE=200000
 HEIGHT=16
@@ -325,7 +325,7 @@ COMPONENT=086ea,2,2
 [MULTIDEF 02a]
 DEFNAME=m_gargoyle_ship_damaged_s
 NAME=Gargoyle Ship
-NAMELOC=1116748	//Gargoyle Ship
+NAMELOC=1116748    //Gargoyle Ship
 TYPE=t_ship
 VALUE=200000
 HEIGHT=16
@@ -378,7 +378,7 @@ COMPONENT=04a0e,-2,2
 [MULTIDEF 02b]
 DEFNAME=m_gargoyle_ship_damaged_w
 NAME=Gargoyle Ship
-NAMELOC=1116748	//Gargoyle Ship
+NAMELOC=1116748    //Gargoyle Ship
 TYPE=t_ship
 VALUE=200000
 HEIGHT=16
@@ -431,7 +431,7 @@ COMPONENT=08a76,-2,-2
 [MULTIDEF 02c]
 DEFNAME=m_gargoyle_ship_destroyed_n
 NAME=Gargoyle Ship
-NAMELOC=1116748	//Gargoyle Ship
+NAMELOC=1116748    //Gargoyle Ship
 TYPE=t_ship
 VALUE=200000
 HEIGHT=16
@@ -484,7 +484,7 @@ COMPONENT=08cc7,2,-2
 [MULTIDEF 02d]
 DEFNAME=m_gargoyle_ship_destroyed_e
 NAME=Gargoyle Ship
-NAMELOC=1116748	//Gargoyle Ship
+NAMELOC=1116748    //Gargoyle Ship
 TYPE=t_ship
 VALUE=200000
 HEIGHT=16
@@ -536,7 +536,7 @@ COMPONENT=088ef,2,2
 [MULTIDEF 02e]
 DEFNAME=m_gargoyle_ship_destroyed_s
 NAME=Gargoyle Ship
-NAMELOC=1116748	//Gargoyle Ship
+NAMELOC=1116748    //Gargoyle Ship
 TYPE=t_ship
 VALUE=200000
 HEIGHT=16
@@ -589,7 +589,7 @@ COMPONENT=08df5,-2,2
 [MULTIDEF 02f]
 DEFNAME=m_gargoyle_ship_destroyed_w
 NAME=Gargoyle Ship
-NAMELOC=1116748	//Gargoyle Ship
+NAMELOC=1116748    //Gargoyle Ship
 TYPE=t_ship
 VALUE=200000
 HEIGHT=16

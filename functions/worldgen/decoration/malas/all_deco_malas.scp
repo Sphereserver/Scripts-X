@@ -439,7 +439,7 @@ new.p=2085 1379 -90 3
 
 ////////////////////////////DarkTides
 //a magical teleporter
-//*	DarkTidesTeleporter
+//*    DarkTidesTeleporter
 serv.newitem=01822
 new.attr=attr_static
 new.p=2105 1307 -50 3
@@ -451,7 +451,7 @@ new.attr=attr_static
 new.p=1068 458 -90 3
 //*
 //Crystal cave barrier
-//*	CrystalCaveBarrier
+//*    CrystalCaveBarrier
 serv.newitem=03967
 new.attr=attr_static
 new.p=1193 512 -90 3
@@ -469,13 +469,13 @@ new.attr=attr_static
 new.p=1197 512 -90 3
 //*
 //Kronus scroll box
-//*	KronusScrollBox
+//*    KronusScrollBox
 serv.newitem=0E80
 new.attr=attr_static
 new.p=1185 451 -90 3
 //*
 //Vault of secrets barrier
-//*	VaultOfSecretsBarrier
+//*    VaultOfSecretsBarrier
 serv.newitem=049E
 new.attr=attr_static
 new.p=1073 450 -90 3
@@ -496,7 +496,7 @@ new.attr=attr_static
 new.p=1078 452 -90 3
 //*
 //metal chest
-//*	MetalChest
+//*    MetalChest
 serv.newitem=009AB
 new.color=0499
 new.attr=attr_static
@@ -507,18 +507,18 @@ new.attr=attr_static
 new.p=1076 449 -84 3
 //*
 //Vault of secrets sign
-//*	LocalizedSign
+//*    LocalizedSign
 serv.newitem=00BD0
 new.color=0482
 new.attr=attr_static
 new.p=1079 454 -84 3
 //*
 //metal signpost
-//*	Static
+//*    Static
 //serv.newitem=00B9E
 //*
 //crate
-//*	MediumCrate
+//*    MediumCrate
 serv.newitem=00E3E
 new.attr=attr_static
 new.p=1185 450 -90 3
@@ -536,7 +536,7 @@ new.attr=attr_static
 new.p=1185 454 -87 3
 //*
 //crate
-//*	MediumCrate
+//*    MediumCrate
 serv.newitem=00E3F
 new.attr=attr_static
 new.p=1185 448 -90 3
@@ -554,7 +554,7 @@ new.attr=attr_static
 new.p=1194 448 -90 3
 //*
 //metal chest
-//*	MetalGoldenChest
+//*    MetalGoldenChest
 serv.newitem=00E40
 new.color=0835
 new.attr=attr_static
@@ -569,7 +569,7 @@ new.attr=attr_static
 new.p=1184 443 -86 3
 //*
 //metal chest
-//*	MetalGoldenChest
+//*    MetalGoldenChest
 serv.newitem=00E41
 new.color=0835
 new.attr=attr_static
@@ -592,26 +592,26 @@ new.attr=attr_static
 new.p=1194 438 -90 3
 //*
 //metal chest
-//*	MetalGoldenChest
+//*    MetalGoldenChest
 serv.newitem=00E40
 new.attr=attr_static
 new.p=1184 444 -90 3
 //*
 //metal chest
-//*	MetalGoldenChest
+//*    MetalGoldenChest
 serv.newitem=00E40
 new.color=0849
 new.attr=attr_static
 new.p=1184 443 -90 3
 //*
 //bookcase
-//*	FullBookcase
+//*    FullBookcase
 serv.newitem=00A9A
 new.attr=attr_static
 new.p=1185 440 -90 3
 //*
 //crate
-//*	LargeCrate
+//*    LargeCrate
 serv.newitem=00E3D
 new.attr=attr_static
 new.p=1186 439 -90 3
@@ -641,7 +641,7 @@ new.attr=attr_static
 new.p=1186 453 -90 3
 //*
 //metal chest
-//*	MetalGoldenChest
+//*    MetalGoldenChest
 serv.newitem=00E41
 new.color=0849
 new.attr=attr_static
@@ -652,49 +652,49 @@ new.attr=attr_static
 new.p=1190 437 -90 3
 //*
 //metal chest
-//*	MetalGoldenChest
+//*    MetalGoldenChest
 serv.newitem=00E41
 new.color=0482
 new.attr=attr_static
 new.p=1189 437 -86 3
 //*
 //small fish
-//*	Static
+//*    Static
 serv.newitem=00DD9
 new.attr=attr_static
 new.p=1192 438 -90 3
 //*
 //bookcase
-//*	FullBookcase
+//*    FullBookcase
 serv.newitem=00A97
 new.attr=attr_static
 new.p=1197 437 -90 3
 ///////////////////////////////end fark tides
 //doom
-//*	//pedestal
+//*    //pedestal
 serv.newitem=01F2A
 new.attr=attr_static
 new.p=467 92 -1 3
 //*
-//*	//alchemical symbol
+//*    //alchemical symbol
 serv.newitem=0181D
 new.color=0482
 new.attr=attr_static
 new.p=468 92 -1 3
 //*
-//*	//alchemical symbol
+//*    //alchemical symbol
 serv.newitem=01821
 new.color=03FD
 new.attr=attr_static
 new.p=469 92 -1 3
 //*
-//*	//alchemical symbol
+//*    //alchemical symbol
 serv.newitem=01825
 new.color=066D
 new.attr=attr_static
 new.p=470 92 -1 3
 //*
-//*	//metal door
+//*    //metal door
 serv.newitem=0067D
 new.attr=attr_static
 new.p=269 74 -1 3
@@ -708,7 +708,7 @@ serv.newitem= 0067D
 new.attr=attr_static
 new.p=344 15 -1 3
 //*
-//*	//metal door
+//*    //metal door
 serv.newitem=0067F
 new.attr=attr_static
 new.p=269 73 -1 3
@@ -722,7 +722,7 @@ serv.newitem= 0067F
 new.attr=attr_static
 new.p=344 14 -1 3
 //*
-//*	//metal door
+//*    //metal door
 serv.newitem=00675
 new.attr=attr_static
 new.p=308 88 -1 3
@@ -730,24 +730,24 @@ serv.newitem=00675
 new.attr=attr_static
 new.p=2115 1309 -24 3
 //*
-//*	//metal door
+//*    //metal door
 serv.newitem=00677
 new.attr=attr_static
 new.p=309 88 -1 3
 //*
-//*	//lever
+//*    //lever
 serv.newitem=0108C
 new.color=083E
 new.attr=attr_static
 new.p=307 143 5 3
 //*
-//*	//lever
+//*    //lever
 serv.newitem=01095
 new.color=083F
 new.attr=attr_static
 new.p=308 143 5 3
 //*
-//*	//lever
+//*    //lever
 serv.newitem=01095
 new.color=0843
 new.attr=attr_static
@@ -757,19 +757,19 @@ new.color=0843
 new.attr=attr_static
 new.p=308 146 8 3
 //*
-//*	//lever
+//*    //lever
 serv.newitem=01093
 new.color=0845
 new.attr=attr_static
 new.p=310 143 5 3
 //*
-//*	//lever
+//*    //lever
 serv.newitem=0108C
 new.color=083D
 new.attr=attr_static
 new.p=307 144 5 3
 //*
-//*	//lever
+//*    //lever
 serv.newitem=0108E
 new.color=083E
 new.attr=attr_static
@@ -779,25 +779,25 @@ new.color=083E
 new.attr=attr_static
 new.p=311 144 9 3
 //*
-//*	//lever
+//*    //lever
 serv.newitem=01093
 new.color=0835
 new.attr=attr_static
 new.p=309 146 8 3
 //*
-//*	//lever
+//*    //lever
 serv.newitem=01093
 new.color=083B
 new.attr=attr_static
 new.p=310 146 8 3
 //*
-//*	//lever
+//*    //lever
 serv.newitem=0108C
 new.color=0845
 new.attr=attr_static
 new.p=311 145 9 3
 //*
-//*	//crumbling floor
+//*    //crumbling floor
 serv.newitem=011C5
 new.color=0455
 new.attr=attr_static
@@ -815,19 +815,19 @@ new.color=0455
 new.attr=attr_static
 new.p=2340 1264 -110 3
 //*
-//*	//metal door
+//*    //metal door
 serv.newitem=00681
 new.color=0455
 new.attr=attr_static
 new.p=2333 1269 -110 3
 //*
-//*	//metal door
+//*    //metal door
 serv.newitem=0067F
 new.color=0455
 new.attr=attr_static
 new.p=2333 1268 -110 3
 //*
-//*	//floor spikes
+//*    //floor spikes
 serv.newitem=011A0
 new.attr=attr_static
 new.p=378 140 1 3
@@ -844,17 +844,17 @@ serv.newitem= 011A0
 new.attr=attr_static
 new.p=385 138 -2 3
 //*
-//*	//iron gate
+//*    //iron gate
 serv.newitem=0082C
 new.attr=attr_static
 new.p=351 40 -1 3
 //*
-//*	//switch
+//*    //switch
 serv.newitem=0108F
 new.attr=attr_static
 new.p=351 47 10 3
 //*
-//*	//skinning knife
+//*    //skinning knife
 serv.newitem=00EC4
 new.attr=attr_static
 new.p=445 15 5 3
@@ -868,7 +868,7 @@ serv.newitem= 00EC4
 new.attr=attr_static
 new.p=452 16 5 3
 //*
-//*	//skinning knife
+//*    //skinning knife
 serv.newitem=00EC5
 new.attr=attr_static
 new.p=444 16 5 3
@@ -879,7 +879,7 @@ serv.newitem= 00EC5
 new.attr=attr_static
 new.p=449 16 6 3
 //*
-//*	//floor spikes
+//*    //floor spikes
 serv.newitem=0119A
 new.attr=attr_static
 new.p=379 139 0 3
@@ -893,7 +893,7 @@ serv.newitem= 0119A
 new.attr=attr_static
 new.p=386 144 -1 3
 //*
-//*	//empty tub
+//*    //empty tub
 serv.newitem=00E83
 new.attr=attr_static
 new.p=385 28 -1 3
@@ -901,7 +901,7 @@ serv.newitem= 00E83
 new.attr=attr_static
 new.p=387 28 -1 3
 //*
-//*	//iron gate
+//*    //iron gate
 serv.newitem=0084C
 new.attr=attr_static
 new.p=391 29 -1 3
@@ -1019,7 +1019,7 @@ new.p=415 703 1 3
 
 //luna
 //wooden door
-//*	DarkWoodDoor
+//*    DarkWoodDoor
 serv.newitem=006AD
 new.attr=attr_static
 new.p=989 519 -30 3
@@ -1028,7 +1028,7 @@ new.attr=attr_static
 new.p=999 527 -50 3
 //*
 //wooden door
-//*	DarkWoodDoor
+//*    DarkWoodDoor
 serv.newitem=006AF
 new.attr=attr_static
 new.p=999 512 -50 3
@@ -1037,7 +1037,7 @@ new.attr=attr_static
 new.p=989 518 -30 3
 //*
 //wooden door
-//*	DarkWoodDoor
+//*    DarkWoodDoor
 serv.newitem=006A7
 new.attr=attr_static
 new.p=991 522 -30 3
@@ -1055,13 +1055,13 @@ new.attr=attr_static
 new.p=1002 522 -30 3
 //*
 //backpack
-//*	Backpack
+//*    Backpack
 serv.newitem=00E75
 new.attr=attr_static
 new.p=992 509 -47 3
 //*
 //bookcase
-//*	LibraryBookcase
+//*    LibraryBookcase
 serv.newitem=00A9B
 new.attr=attr_static
 new.p=950 493 -30 3
@@ -1088,7 +1088,7 @@ new.attr=attr_static
 new.p=1004 523 -50 3
 //*
 //wooden shelf
-//*	EmptyBookcase
+//*    EmptyBookcase
 serv.newitem=00A9E
 new.color=047E
 new.attr=attr_static
@@ -1151,14 +1151,14 @@ new.attr=attr_static
 new.p=1024 500 -50 3
 //*
 //empty tub
-//*	Static
+//*    Static
 serv.newitem=00E83
 new.color=047E
 new.attr=attr_static
 new.p=947 497 -70 3
 //*
 //barrel
-//*	Barrel
+//*    Barrel
 serv.newitem=00FAE
 new.color=047E
 new.attr=attr_static
@@ -1181,7 +1181,7 @@ new.attr=attr_static
 new.p=1028 542 -70 3
 //*
 //wooden shelf
-//*	EmptyBookcase
+//*    EmptyBookcase
 serv.newitem=00A9D
 new.color=047E
 new.attr=attr_static
@@ -1200,7 +1200,7 @@ new.attr=attr_static
 new.p=1026 538 -30 3
 //*
 //forge
-//*	SmallForgeAddon
+//*    SmallForgeAddon
 serv.newitem=00FB1
 new.attr=attr_static
 new.p=974 509 -50 3
@@ -1209,7 +1209,7 @@ new.attr=attr_static
 new.p=977 509 -50 3
 //*
 //anvil
-//*	AnvilSouthAddon
+//*    AnvilSouthAddon
 serv.newitem=00FB0
 new.attr=attr_static
 new.p=975 509 -50 3
@@ -1218,31 +1218,31 @@ new.attr=attr_static
 new.p=976 509 -50 3
 //*
 //anvil
-//*	AnvilEastAddon
+//*    AnvilEastAddon
 serv.newitem=00FAF
 new.attr=attr_static
 new.p=973 513 -50 3
 //*
 //bellows
-//*	Static
+//*    Static
 serv.newitem=01986
 new.attr=attr_static
 new.p=973 514 -50 3
 //*
 //forge
-//*	Static
+//*    Static
 serv.newitem=0198A
 new.attr=attr_static
 new.p=973 515 -50 3
 //*
 //forge
-//*	Static
+//*    Static
 serv.newitem=0198E
 new.attr=attr_static
 new.p=973 516 -50 3
 //*
 //metal chest
-//*	MetalChest
+//*    MetalChest
 serv.newitem=009AB
 new.color=047E
 new.attr=attr_static
@@ -1261,7 +1261,7 @@ new.attr=attr_static
 new.p=1004 509 -30 3
 //*
 //metal chest
-//*	Metalchest
+//*    Metalchest
 serv.newitem=00E7C
 new.color=047E
 new.attr=attr_static
@@ -1276,19 +1276,19 @@ new.attr=attr_static
 new.p=985 523 -50 3
 //*
 //dresser
-//*	Static
+//*    Static
 serv.newitem=00A3D
 new.attr=attr_static
 new.p=987 525 -30 3
 //*
 //dresser
-//*	Static
+//*    Static
 serv.newitem=00A3C
 new.attr=attr_static
 new.p=988 525 -30 3
 //*
 //armoire
-//*	Armoire
+//*    Armoire
 serv.newitem=00A4F
 new.attr=attr_static
 new.p=999 523 -30 3
@@ -1297,13 +1297,13 @@ new.attr=attr_static
 new.p=1001 523 -30 3
 //*
 //chest of drawers
-//*	Drawer
+//*    Drawer
 serv.newitem=00A34
 new.attr=attr_static
 new.p=996 530 -30 3
 //*
 //bookcase
-//*	LibraryBookcase
+//*    LibraryBookcase
 serv.newitem=00A99
 new.attr=attr_static
 new.p=1000 524 -50 3
@@ -1318,7 +1318,7 @@ new.attr=attr_static
 new.p=1000 530 -50 3
 //*
 //barrel
-//*	Barrel
+//*    Barrel
 serv.newitem=00E77
 new.color=047E
 new.attr=attr_static
@@ -1341,19 +1341,19 @@ new.attr=attr_static
 new.p=1023 538 -70 3
 //*
 //spinning wheel
-//*	SpinningWheelSouthAddon
+//*    SpinningWheelSouthAddon
 serv.newitem=01015
 new.attr=attr_static
 new.p=973 530 -50 3
 //*
 //upright loom
-//*	LoomSouthAddon
+//*    LoomSouthAddon
 serv.newitem=01065
 new.attr=attr_static
 new.p=975 523 -50 3
 //*
 //wooden door
-//*	DarkWoodDoor
+//*    DarkWoodDoor
 serv.newitem=006AB
 new.attr=attr_static
 new.p=978 517 -50 3
@@ -1362,25 +1362,25 @@ new.attr=attr_static
 new.p=994 516 -30 3
 //*
 //wooden door
-//*	DarkWoodDoor
+//*    DarkWoodDoor
 serv.newitem=006B3
 new.attr=attr_static
 new.p=980 527 -50 3
 //*
 //wooden door
-//*	DarkWoodDoor
+//*    DarkWoodDoor
 serv.newitem=006B1
 new.attr=attr_static
 new.p=980 512 -50 3
 //*
 //wooden door
-//*	LightWoodDoor
+//*    LightWoodDoor
 serv.newitem=006D5
 new.attr=attr_static
 new.p=926 642 -90 3
 //*
 //Shrine of Wisdom
-//*	AnkhNorth
+//*    AnkhNorth
 serv.newitem=004
 new.color=047E
 new.type=t_shrine
@@ -1393,7 +1393,7 @@ new.type=t_shrine
 new.attr=attr_static
 new.p=976 508 -30 3
 //*
-//*	ShrineOfWisdomAddon
+//*    ShrineOfWisdomAddon
 serv.newitem=014C3
 new.attr=attr_static
 new.p=975 509 -30 3
@@ -1408,31 +1408,31 @@ new.attr=attr_static
 new.p=975 510 -30 3
 //*
 //Bakery
-//*	LocalizedSign
+//*    LocalizedSign
 serv.newitem=00BA3
 new.attr=attr_static
 new.p=962 633 -90 3
 //*
 //Tavern
-//*	LocalizedSign
+//*    LocalizedSign
 serv.newitem=00BC3
 new.attr=attr_static
 new.p=962 641 -90 3
 //*
 //wooden door
-//*	LightWoodDoor
+//*    LightWoodDoor
 serv.newitem=006D7
 new.attr=attr_static
 new.p=927 642 -90 3
 //*
 //wooden gate
-//*	LightWoodGate
+//*    LightWoodGate
 serv.newitem=00843
 new.attr=attr_static
 new.p=952 637 -90 3
 //*
 //wooden door
-//*	LightWoodDoor
+//*    LightWoodDoor
 serv.newitem=006DD
 new.attr=attr_static
 new.p=928 637 -90 3

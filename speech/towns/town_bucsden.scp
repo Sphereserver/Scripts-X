@@ -16,43 +16,43 @@ VERSION=X1
 ON=*tanner*
 ON=*hide*
 ON=*fur*
-	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY Yeah, we have a tanner.
-	  			SAY Tanner used to have his stinking pisspot boiler right near hear. Stomped on him a bit and he moved.
-				SAY Do I look like thy friend? Bother someone else.
-			ENDDO
-		ELSE
-			DORAND  3
-				SAY Yeah, we have a tanner.
-				SAY Tanner used to have his stinking pisspot boiler right near hear. Stomped on him a bit and he moved.
-				SAY Do I look like thy friend? Bother someone else.
-			ENDDO
-		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY Aye, we have a tanner. He's in the center o' town.
-				SAY The tanner set up shop south of the healer.
-				SAY Thou canst buy and sell hides or furs to the tanner, most days. The shop is in the eastern side of things.
-			ENDDO
-		ELSE
-			DORAND 3
-				SAY Aye, we have a tanner. He's in the center o' town.
-				SAY The tanner set up shop south of the healer.
-				SAY Thou canst buy and sell hides or furs to the tanner, most days. The shop is in the eastern side of things.
-			ENDDO
-		ENDIF
-	ELSE
-		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-			DORAND 3
-				SAY Aye, we have a tanner. He's in the center o' town.
-				SAY The tanner set up shop south of the healer.
-				SAY Thou canst buy and sell hides or furs to the tanner, most days.
-			ENDDO
-		ELSE
-			DORAND 3
+    IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY Yeah, we have a tanner.
+                  SAY Tanner used to have his stinking pisspot boiler right near hear. Stomped on him a bit and he moved.
+                SAY Do I look like thy friend? Bother someone else.
+            ENDDO
+        ELSE
+            DORAND  3
+                SAY Yeah, we have a tanner.
+                SAY Tanner used to have his stinking pisspot boiler right near hear. Stomped on him a bit and he moved.
+                SAY Do I look like thy friend? Bother someone else.
+            ENDDO
+        ENDIF
+    ELIF ( <SRC.KARMA.NEUTRAL> )
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY Aye, we have a tanner. He's in the center o' town.
+                SAY The tanner set up shop south of the healer.
+                SAY Thou canst buy and sell hides or furs to the tanner, most days. The shop is in the eastern side of things.
+            ENDDO
+        ELSE
+            DORAND 3
+                SAY Aye, we have a tanner. He's in the center o' town.
+                SAY The tanner set up shop south of the healer.
+                SAY Thou canst buy and sell hides or furs to the tanner, most days. The shop is in the eastern side of things.
+            ENDDO
+        ENDIF
+    ELSE
+        IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            DORAND 3
+                SAY Aye, we have a tanner. He's in the center o' town.
+                SAY The tanner set up shop south of the healer.
+                SAY Thou canst buy and sell hides or furs to the tanner, most days.
+            ENDDO
+        ELSE
+            DORAND 3
 				SAY Aye, we have a tanner. He's in the center o' town.
 				SAY The tanner set up shop south of the healer.
 				SAY Thou canst buy and sell hides or furs to the tanner, most days.

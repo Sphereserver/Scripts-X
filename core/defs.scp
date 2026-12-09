@@ -5,15 +5,15 @@
 VERSION=X1
 
 [DEFNAME HARDCODED]
-defaultitem	i_gold  // If we cannot create the item, make it this.
-defaultchar	c_man   // If we cannot create the char, make it this.
-defaultseed	i_gold  // When we make a seed, make it look like this.
-defaultmsg	i_gold  // When we make a bulletin board post, use this item.
-guards		{ c_guard 1 c_guard_f 1 }
-deffood		{ i_fruit_grapes 1 i_ham 1 i_cheese_cut 1 i_muffin 1 i_fish_cut_cooked 1 i_ribs_cooked 1 i_bird_cooked 1 i_sausages 1 i_fruit_apple 1 i_fruit_peach 1 }
+defaultitem    i_gold  // If we cannot create the item, make it this.
+defaultchar    c_man   // If we cannot create the char, make it this.
+defaultseed    i_gold  // When we make a seed, make it look like this.
+defaultmsg    i_gold  // When we make a bulletin board post, use this item.
+guards        { c_guard 1 c_guard_f 1 }
+deffood        { i_fruit_grapes 1 i_ham 1 i_cheese_cut 1 i_muffin 1 i_fish_cut_cooked 1 i_ribs_cooked 1 i_bird_cooked 1 i_sausages 1 i_fruit_apple 1 i_fruit_peach 1 }
 
 //These ones can have multiple words seperated by a ','
-guardcall	GUARD,GUARDS
+guardcall    GUARD,GUARDS
 
 // "magic"  values
 link_invalid 04fffffff
@@ -41,38 +41,38 @@ brain_berserk          9
 brain_dragon           10
 
 [DEFNAME NPCBrainNames]
-NPCBrain.0	brain_none
-NPCBrain.1	brain_animal
-NPCBrain.2	brain_human
-NPCBrain.3	brain_healer
-NPCBrain.4	brain_guard
-NPCBrain.5	brain_banker
-NPCBrain.6	brain_vendor
-NPCBrain.7	brain_animal_trainer
-NPCBrain.8	brain_monster
-NPCBrain.9	brain_berserk
-NPCBrain.10	brain_dragon
+NPCBrain.0    brain_none
+NPCBrain.1    brain_animal
+NPCBrain.2    brain_human
+NPCBrain.3    brain_healer
+NPCBrain.4    brain_guard
+NPCBrain.5    brain_banker
+NPCBrain.6    brain_vendor
+NPCBrain.7    brain_animal_trainer
+NPCBrain.8    brain_monster
+NPCBrain.9    brain_berserk
+NPCBrain.10    brain_dragon
 
 [DEFNAME region_flags]
-region_antimagic_all			0000001   // all magic banned here.
-region_antimagic_recall_in		0000002   // teleport,recall in to this, and mark
-region_antimagic_recall_out		0000004   // can't recall out of here.
-region_antimagic_gate			0000008
-region_antimagic_teleport		0000010   // can't teleport into here.
-region_antimagic_damage			0000020   // just no bad magic here
-region_flag_ship				0000040   // this is a ship region. ship commands
-region_flag_nobuilding			0000080   // no building in this area
-region_flag_house			    0000100   // this is a house region
-region_flag_announce			0000200   // announce to all who enter.
-region_flag_insta_logout		0000400   // instant log out is allowed here (hotel).
-region_flag_underground			0000800   // dungeon type area (no weather, and not necessarily a dungeon).
-region_flag_nodecay				0001000   // things on the ground don't decay here.
-region_flag_safe				0002000   // this region is safe from all harm.
-region_flag_guarded				0004000   // try tag.guardowner
-region_flag_no_pvp				0008000   // players cannot directly harm each other here.
-region_flag_arena				0010000   // pvp is allowed, no murder or criminal acts are taken in count.
-region_flag_nomining			0020000   // Can't use mining in this region.
-region_flag_walk_noblockheight	0040000   // Ignore char height for walkchecks inside this area.
+region_antimagic_all            0000001   // all magic banned here.
+region_antimagic_recall_in        0000002   // teleport,recall in to this, and mark
+region_antimagic_recall_out        0000004   // can't recall out of here.
+region_antimagic_gate            0000008
+region_antimagic_teleport        0000010   // can't teleport into here.
+region_antimagic_damage            0000020   // just no bad magic here
+region_flag_ship                0000040   // this is a ship region. ship commands
+region_flag_nobuilding            0000080   // no building in this area
+region_flag_house                0000100   // this is a house region
+region_flag_announce            0000200   // announce to all who enter.
+region_flag_insta_logout        0000400   // instant log out is allowed here (hotel).
+region_flag_underground            0000800   // dungeon type area (no weather, and not necessarily a dungeon).
+region_flag_nodecay                0001000   // things on the ground don't decay here.
+region_flag_safe                0002000   // this region is safe from all harm.
+region_flag_guarded                0004000   // try tag.guardowner
+region_flag_no_pvp                0008000   // players cannot directly harm each other here.
+region_flag_arena                0010000   // pvp is allowed, no murder or criminal acts are taken in count.
+region_flag_nomining            0020000   // Can't use mining in this region.
+region_flag_walk_noblockheight    0040000   // Ignore char height for walkchecks inside this area.
 //
 region_flag_inherit_parent_events 0100000 // This region (areadef/roomdef) inherits EVENTS from the region it's contained in
 region_flag_inherit_parent_flags  0200000 // This region (areadef/roomdef) inherits FLAGS from the region it's contained in
@@ -111,7 +111,7 @@ spellflag_damage           08000000   // kinda harm but deals damage to the targ
 spellflag_bless            010000000  // Benefitial spells like Bless,Agility,etc.
 spellflag_curse            020000000  // Curses just like Weaken,Purge Magic,Curse,etc.
 spellflag_heal             040000000  // spell used to heal hitpoints
-spellflag_tick			   080000000  // A spell is going to tick and causing an effect.
+spellflag_tick               080000000  // A spell is going to tick and causing an effect.
 
 [DEFNAME mem_flags]
 memory_sawcrime      00001   // i saw them commit a crime or i was attacked criminally. i can call the guards on them.
@@ -163,11 +163,11 @@ statf_ridden            040000000   // this is the horse. (don't display me) i a
 statf_onhorse           080000000   // mounted on horseback.
 
 [DEFNAME speedmode_defs]
-speedmode_normal		    0
-speedmode_double		    1
-speedmode_always_walk	  2
-speedmode_mixed		      3
-speedmode_still		      4
+speedmode_normal            0
+speedmode_double            1
+speedmode_always_walk      2
+speedmode_mixed              3
+speedmode_still              4
 
 [DEFNAME attr_flags]
 // apply to items
@@ -202,7 +202,7 @@ attr_opened             008000000 //Is door opened?
 attr_shardbound         010000000 //Unused: No info.
 attr_accountbound       020000000 //Unused: No info.
 attr_characterbound     040000000 //Unused: No info.
-attr_canuse_paralyzed	080000000 //Can item usable while paralyzed?
+attr_canuse_paralyzed    080000000 //Can item usable while paralyzed?
 attr_cannotrepair       0400000000000 //Item cannot be repair
 //attr_factionitem        080000000000000 //Unused.
 //attr_vvvitem            0100000000000000 //Unused.
@@ -228,12 +228,12 @@ mt_nodclicklos    004000   // when dclicking sth., ignore LOS checks
 mt_nodclickdist   008000   // when dclicking sth., ignore distance checks
 mt_nonmover       010000   // Stay in place, no move at all
 mt_noblockheight  020000   // Do not consider char's height when checking if it can move to a point
-mt_statue		  040000   // statue: char incapable of any action and stands still in an animation frame (TAG.STATUE_ANIM and TAG.STATUE_FRAME)
+mt_statue          040000   // statue: char incapable of any action and stands still in an animation frame (TAG.STATUE_ANIM and TAG.STATUE_FRAME)
 mt_nonselectable  080000   // Can't be selected/targeted (useful for chars with mt_statue which need to act as an item)
 
 [DEFNAME sector_flags]
-secf_nosleep	01 //sector will never sleep, this flag take over secf_instasleep
-secf_instasleep	02 //sector will sleep as soon as there is no active client inside
+secf_nosleep    01 //sector will never sleep, this flag take over secf_instasleep
+secf_instasleep    02 //sector will sleep as soon as there is no active client inside
 
 [DEFNAME alignments]
 // ranges of karma ?
@@ -316,39 +316,39 @@ layer_flag_bandage          53   // bandages go here for healing
 layer_auction               54   // layer for script purposes to equip container on character (like auction system)
 
 //Necromancy
-LAYER_SPELL_Blood_Oath		55
-LAYER_SPELL_Curse_Weapon	56
-LAYER_SPELL_Corpse_Skin		57
-LAYER_SPELL_Evil_Omen		58
-LAYER_SPELL_Pain_Spike		59
-LAYER_SPELL_Mind_Rot		60
-LAYER_SPELL_Strangle		61
+LAYER_SPELL_Blood_Oath        55
+LAYER_SPELL_Curse_Weapon    56
+LAYER_SPELL_Corpse_Skin        57
+LAYER_SPELL_Evil_Omen        58
+LAYER_SPELL_Pain_Spike        59
+LAYER_SPELL_Mind_Rot        60
+LAYER_SPELL_Strangle        61
 
 //Chivalry
-LAYER_SPELL_Consecrate_Weapon	62
-LAYER_SPELL_Divine_Fury			63
-LAYER_SPELL_Enemy_Of_One		64
+LAYER_SPELL_Consecrate_Weapon    62
+LAYER_SPELL_Divine_Fury            63
+LAYER_SPELL_Enemy_Of_One        64
 
 //SpellWeaving
-LAYER_SPELL_Attunement			65
-LAYER_SPELL_Gift_Of_Renewal		66
-LAYER_SPELL_Immolating_Weapon	67
-LAYER_SPELL_Thunderstorm		68
-LAYER_SPELL_Arcane_Empowerment	69
-LAYER_SPELL_Ethereal_Voyage		70
-LAYER_SPELL_Gift_Of_Life		71
-LAYER_SPELL_Dryad_Allure		72
-LAYER_SPELL_Essence_Of_Wind		73
+LAYER_SPELL_Attunement            65
+LAYER_SPELL_Gift_Of_Renewal        66
+LAYER_SPELL_Immolating_Weapon    67
+LAYER_SPELL_Thunderstorm        68
+LAYER_SPELL_Arcane_Empowerment    69
+LAYER_SPELL_Ethereal_Voyage        70
+LAYER_SPELL_Gift_Of_Life        71
+LAYER_SPELL_Dryad_Allure        72
+LAYER_SPELL_Essence_Of_Wind        73
 
 //Mysticism
-LAYER_SPELL_Enchant				74
-LAYER_SPELL_Sleep				75
-LAYER_SPELL_Bombard				76
-LAYER_SPELL_Spell_Plague		77
-LAYER_SPELL_Nether_Cyclone		78
+LAYER_SPELL_Enchant                74
+LAYER_SPELL_Sleep                75
+LAYER_SPELL_Bombard                76
+LAYER_SPELL_Spell_Plague        77
+LAYER_SPELL_Nether_Cyclone        78
 
 //Individual Spell Layers
-LAYER_SPELL_Mana_Drain			79
+LAYER_SPELL_Mana_Drain            79
 LAYER_SPELL_Explosion           80
 
 LAYER_STORAGE 81 // New Storage layer, can equip t_container and t_container_locked.
@@ -376,39 +376,39 @@ dam_pierce              00800   // damage done with spear and such.
 dam_nodisturb           02000   // victim won't be disturbed
 dam_noreveal            04000   // damage that does not reveal the attacker.
 dam_nounparalyze        08000   // victim won't be unparalyzed
-dam_fixed               010000	// damage will not be recalculated with default checks, lowering it because of armor, resistances...
-dam_breath				020000	// damage source is from the NPC Breath action (brain_dragon only).
-dam_thrown				040000	// damage source is from the NPC Throw action, not to be confused with the Throwing skill.
-dam_reactive   			080000  // Damage reflected by Reactive Armor spell.
+dam_fixed               010000    // damage will not be recalculated with default checks, lowering it because of armor, resistances...
+dam_breath                020000    // damage source is from the NPC Breath action (brain_dragon only).
+dam_thrown                040000    // damage source is from the NPC Throw action, not to be confused with the Throwing skill.
+dam_reactive               080000  // Damage reflected by Reactive Armor spell.
 
 [DEFNAME can_i_flags]
-can_i_door				000001		// is a door uflag4_door
-can_i_water				000002		// need to swim in it. uflag1_water
-can_i_platform			000004		// we can walk on top of it. (even tho the item itself might block) uflag2_platform
-can_i_block				000008		// need to walk thru walls or fly over. uflag1_block
-can_i_climb				000010		// step up on it, uflag2_climbable
-can_i_fire				000020		// is a fire. ussually blocks as well. uflag1_damage
-can_i_roof				000040		// we are under a roof. can't rain on us. uflag4_roof
-can_i_hover				000080		// we are hovering. uflag4_hoverover
-can_i_pile				000100		// can item be piled uflag2_stackable (*.mul)
-can_i_dye				000200		// can item be dyed uflag3_cloth? (sort of)
-can_i_flip				000400		// will flip by default.
-can_i_light				000800		// uflag3_light
-can_i_repair			001000		// is it repairable (difficulty based on value)
-can_i_replicate			002000		// things like arrows are pretty much all the same.
-can_i_dcignorelos		004000		// when dclicked, ignore los checks
-can_i_dcignoredist		008000		// when dclicked, ignore distance checks
-can_i_blocklos			010000		// blocks los, but not walking through. Works only if ADVANCEDLOS is enabled.
-can_i_exceptional		020000		// can items be exceptional
-can_i_makersmark		040000		// can items hold makers mark
-can_i_retaincolor		080000		// can items retain material colors
-can_i_enchant			0100000		// can items be enchanted (runic)
-can_i_imbue				0200000		// can items be imbued (imbuing)
-can_i_recycle			0400000		// Can be recycled
-can_i_reforge			0800000		// Can be Runic Reforged.
-can_i_forcedc			01000000	// Items with this flag will not perform any check before @DClick trigger.
-can_i_damageable		02000000	// Display item health bar on HS clients >= 7.0.30.0 (MORE1L = cur hitpoints / MORE1H = max hitpoints)
-can_i_blocklos_height	04000000	// Blocks LOS without blocking walkchecks, but only if the item is too high for the viewer. Works only if ADVANCEDLOS is enabled.
+can_i_door                000001        // is a door uflag4_door
+can_i_water                000002        // need to swim in it. uflag1_water
+can_i_platform            000004        // we can walk on top of it. (even tho the item itself might block) uflag2_platform
+can_i_block                000008        // need to walk thru walls or fly over. uflag1_block
+can_i_climb                000010        // step up on it, uflag2_climbable
+can_i_fire                000020        // is a fire. ussually blocks as well. uflag1_damage
+can_i_roof                000040        // we are under a roof. can't rain on us. uflag4_roof
+can_i_hover                000080        // we are hovering. uflag4_hoverover
+can_i_pile                000100        // can item be piled uflag2_stackable (*.mul)
+can_i_dye                000200        // can item be dyed uflag3_cloth? (sort of)
+can_i_flip                000400        // will flip by default.
+can_i_light                000800        // uflag3_light
+can_i_repair            001000        // is it repairable (difficulty based on value)
+can_i_replicate            002000        // things like arrows are pretty much all the same.
+can_i_dcignorelos        004000        // when dclicked, ignore los checks
+can_i_dcignoredist        008000        // when dclicked, ignore distance checks
+can_i_blocklos            010000        // blocks los, but not walking through. Works only if ADVANCEDLOS is enabled.
+can_i_exceptional        020000        // can items be exceptional
+can_i_makersmark        040000        // can items hold makers mark
+can_i_retaincolor        080000        // can items retain material colors
+can_i_enchant            0100000        // can items be enchanted (runic)
+can_i_imbue                0200000        // can items be imbued (imbuing)
+can_i_recycle            0400000        // Can be recycled
+can_i_reforge            0800000        // Can be Runic Reforged.
+can_i_forcedc            01000000    // Items with this flag will not perform any check before @DClick trigger.
+can_i_damageable        02000000    // Display item health bar on HS clients >= 7.0.30.0 (MORE1L = cur hitpoints / MORE1H = max hitpoints)
+can_i_blocklos_height    04000000    // Blocks LOS without blocking walkchecks, but only if the item is too high for the viewer. Works only if ADVANCEDLOS is enabled.
 can_i_equiponcast       08000000    // Allow items to stay equipped while EquippedCast disabled in sphere.ini.
 can_i_scriptedmore      020000000   // This item doesn't use an hardcoded behavior, so its MORE value might be used for custom stuff.
 can_i_timer_contained   040000000   // This item (if not "sleeping") can have a timer even if inside a container (overrides global default behavior).
@@ -470,23 +470,23 @@ RDS_SE          4
 RDS_ML          5
 RDS_KR          6
 RDS_SA          7
-RDS_HS			8
-RDS_TOL			9
+RDS_HS            8
+RDS_TOL            9
 
 [DEFNAME talkmode_type]
 // When client or server send a speech packet these have a type
 // You can use them to send a packet or to check ARGN1 in the global speech hook
-talkmode_say        0   // Normal text.						(client <-> server)
-talkmode_system     1   // Display as [system] prompt.		(client <-  server)
-talkmode_emote      2   // *smiles* at object.				(client  -> server) (client shortcut: :+space)
-talkmode_item       6   // Text labeling an item. Preceeded by "You see"	(client <-  server)
-talkmode_noscroll   7   // As a status msg. Does not scroll		(client <-  server)
-talkmode_whisper    8   // Only those close can hear.			(client  -> server) (client shortcut: ;+space)
-talkmode_yell       9   // Can be heard 2 screens away.		(client  -> server) (client shortcut: !+space)
-talkmode_spell      10  // Used by spells					(client <-  server)
-talkmode_guild      13  // Used by guild chat				(client  -> server) (client shortcut: \)
-talkmode_alliance   14  // Used by alliance chat			(client  -> server) (client shortcut: shift+\)
-talkmode_command	15	// GM command prompt
+talkmode_say        0   // Normal text.                        (client <-> server)
+talkmode_system     1   // Display as [system] prompt.        (client <-  server)
+talkmode_emote      2   // *smiles* at object.                (client  -> server) (client shortcut: :+space)
+talkmode_item       6   // Text labeling an item. Preceeded by "You see"    (client <-  server)
+talkmode_noscroll   7   // As a status msg. Does not scroll        (client <-  server)
+talkmode_whisper    8   // Only those close can hear.            (client  -> server) (client shortcut: ;+space)
+talkmode_yell       9   // Can be heard 2 screens away.        (client  -> server) (client shortcut: !+space)
+talkmode_spell      10  // Used by spells                    (client <-  server)
+talkmode_guild      13  // Used by guild chat                (client  -> server) (client shortcut: \)
+talkmode_alliance   14  // Used by alliance chat            (client  -> server) (client shortcut: shift+\)
+talkmode_command    15    // GM command prompt
 
 [DEFNAME skill_flags]
 // These flags are used in SKILL definitions
@@ -500,21 +500,21 @@ SKF_NOMINDIST     0040   // you can mine, fish, chop, hack on the same point you
 SKF_NOANIM        0080   // don't show hardcoded anim for this skill
 SKF_NOSFX         0100   // don't play hardcoded sound for this skill
 SKF_RANGED        0200   // considered a ranged skill (combine with SKF_FIGHT)
-SKF_GATHER		  0400	 // Gathering skill.
-SKF_DISABLED	  0800   // This skill cannot be used at all.
+SKF_GATHER          0400     // Gathering skill.
+SKF_DISABLED      0800   // This skill cannot be used at all.
 
 [DEFNAME skill_titles]
 // Skill ranges for the titles
-SKILLTITLE_NEOPHYTE		300	// this skill lever or higher applies this skilltitle (until a greater one is reached)
-SKILLTITLE_NOVICE		400
-SKILLTITLE_APPRENTICE	500
-SKILLTITLE_JOURNEYMAN	600
-SKILLTITLE_EXPERT		700
-SKILLTITLE_ADEPT		800
-SKILLTITLE_MASTER		900
-SKILLTITLE_GRANDMASTER	1000
-SKILLTITLE_ELDER		1100	// This works with the normal skills and Bushido/Ninjitsu too.
-SKILLTITLE_LEGENDARY	1200	// Same here
+SKILLTITLE_NEOPHYTE        300    // this skill lever or higher applies this skilltitle (until a greater one is reached)
+SKILLTITLE_NOVICE        400
+SKILLTITLE_APPRENTICE    500
+SKILLTITLE_JOURNEYMAN    600
+SKILLTITLE_EXPERT        700
+SKILLTITLE_ADEPT        800
+SKILLTITLE_MASTER        900
+SKILLTITLE_GRANDMASTER    1000
+SKILLTITLE_ELDER        1100    // This works with the normal skills and Bushido/Ninjitsu too.
+SKILLTITLE_LEGENDARY    1200    // Same here
 
 [DEFNAME los_flags]
 los_nb_local_terrain   00001   // Terrain inside a region I am standing in does not block LOS
@@ -578,51 +578,51 @@ noto_invul           7
 // Uses new internal variable CANUSE. Script for this is in the addon's folder in the script pack.
 // Used on items for checks or npcs (mounts, golems, etc)
 [DEFNAME canuse_flags]
-can_u_all			0
-can_u_male			01
-can_u_female		02
-can_u_human			04
-can_u_elf			08
-can_u_gargoyle		010
-can_u_none			020
+can_u_all            0
+can_u_male            01
+can_u_female        02
+can_u_human            04
+can_u_elf            08
+can_u_gargoyle        010
+can_u_none            020
 
 [DEFNAME can_o_flags]
 // "Can" flags working for both chars and items
-can_o_nosleep 		010000000
+can_o_nosleep         010000000
 
 [DEFNAME swing_types]
-swing_equipping		0	// we are recoiling our weapon.
-swing_ready			1	// we can swing at any time.
-swing_swinging		2	// we are swinging our weapon.
+swing_equipping        0    // we are recoiling our weapon.
+swing_ready            1    // we can swing at any time.
+swing_swinging        2    // we are swinging our weapon.
 
 [DEFNAME theme_packs]
-theme_gothic		1
-theme_rustic		2
+theme_gothic        1
+theme_rustic        2
 
 // Waypoint types used by MAPWAYPOINT function (enhanced clients only)
 [DEFNAME mapwaypoint_types]
-mapwaypoint_remove				0
-mapwaypoint_corpse				1
-mapwaypoint_partymember			2
-mapwaypoint_questgiver			4
-mapwaypoint_newplayerquest		5
-mapwaypoint_healer				6
-mapwaypoint_shrine				11
-mapwaypoint_moongate			12
-mapwaypoint_greendot			14
-mapwaypoint_greendot_flashing	15
+mapwaypoint_remove                0
+mapwaypoint_corpse                1
+mapwaypoint_partymember            2
+mapwaypoint_questgiver            4
+mapwaypoint_newplayerquest        5
+mapwaypoint_healer                6
+mapwaypoint_shrine                11
+mapwaypoint_moongate            12
+mapwaypoint_greendot            14
+mapwaypoint_greendot_flashing    15
 
 [DEFNAME house_types]
-house_private	0
-house_public	1
-house_guild		2
+house_private    0
+house_public    1
+house_guild        2
 
 [DEFNAME house_transfer_types]
-transfer_nothing	= 0		// Do not transfer any item to the Moving Crate, the crate will still be moved if uid is given.
-transfer_lockdowns	= 01	// Transfer LockDowns
-transfer_addon		= 02	// Transfer Addons
-transfer_all		= 04	// Transfer LockDowns, Addons and every other item found inside a house that is not a component of it.
-transfer_secured	= 08	// Transfer Secured Containers.
+transfer_nothing    = 0        // Do not transfer any item to the Moving Crate, the crate will still be moved if uid is given.
+transfer_lockdowns    = 01    // Transfer LockDowns
+transfer_addon        = 02    // Transfer Addons
+transfer_all        = 04    // Transfer LockDowns, Addons and every other item found inside a house that is not a component of it.
+transfer_secured    = 08    // Transfer Secured Containers.
 
 [DEFNAME serv_resource_types]
 RES_ACCOUNT           = 1   // Define an account instance.
@@ -685,7 +685,7 @@ RES_WORLDSCRIPT       = 57  // Something to load into a script.
 RES_WORLDVARS         = 58
 RES_WS                = 59  // =WORLDSCRIPT
 //--
-RESTYPE_BIT_SHIFT	= 20
+RESTYPE_BIT_SHIFT    = 20
 
 [DEFNAME serv_log_utility]
 //Example: SERV.LOG @CTCOL_RED,LOGL_EVENT,LOGM_NOCONTEXT|LOGM_KILLS message
@@ -695,7 +695,7 @@ LOGL_CRIT  = 02 // critical. might not continue.
 LOGL_ERROR = 03 // non-fatal errors. can continue.
 LOGL_WARN  = 04 // strange.
 LOGL_EVENT = 05 // Misc major events.
-LOGL_DEPRECATED	= 6 // Deprecations, use different approach.
+LOGL_DEPRECATED    = 6 // Deprecations, use different approach.
 LOGL_QTY   = 0F // first 4 bits = binary 1111 = dec 15 = hex 0xF
 
 // --log Flags

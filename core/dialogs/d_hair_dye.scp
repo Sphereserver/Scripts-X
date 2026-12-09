@@ -58,26 +58,26 @@ WHILE !(<isempty <DEF.Hair.Dye.<SRC.CTAG0.Hairstylist.Dye.Palette>.<eval <LOCAL.
 ENDWHILE
 
 [DEFNAME HairDyes]
-Hair.Dye.Normal.1		1602, 1627	//Brown
-Hair.Dye.Normal.2		1628, 1654	//Chestnut
-Hair.Dye.Normal.3		1502, 1533	//Auburn
-Hair.Dye.Normal.4		1302, 1333	//Blue
-Hair.Dye.Normal.5		1402, 1433	//Green
-Hair.Dye.Normal.6		1202, 1225	//Red
-Hair.Dye.Normal.7		2402, 2430	//Light
-Hair.Dye.Normal.8		2213, 2218	//Blonde
-Hair.Dye.Normal.9		1102, 1109	//Black
-Hair.Dye.Normal.10		1110, 1117	//Beige
-Hair.Dye.Normal.11		1118, 1133	//Golden
-Hair.Dye.Normal.12		1134, 1149	//Dark Brown
+Hair.Dye.Normal.1        1602, 1627    //Brown
+Hair.Dye.Normal.2        1628, 1654    //Chestnut
+Hair.Dye.Normal.3        1502, 1533    //Auburn
+Hair.Dye.Normal.4        1302, 1333    //Blue
+Hair.Dye.Normal.5        1402, 1433    //Green
+Hair.Dye.Normal.6        1202, 1225    //Red
+Hair.Dye.Normal.7        2402, 2430    //Light
+Hair.Dye.Normal.8        2213, 2218    //Blonde
+Hair.Dye.Normal.9        1102, 1109    //Black
+Hair.Dye.Normal.10        1110, 1117    //Beige
+Hair.Dye.Normal.11        1118, 1133    //Golden
+Hair.Dye.Normal.12        1134, 1149    //Dark Brown
 
-Hair.Dye.Bright.1		12, 21		//Purple
-Hair.Dye.Bright.2		32, 36		//Red
-Hair.Dye.Bright.3		38, 45		//Orange
-Hair.Dye.Bright.4		54, 56		//Yellow
-Hair.Dye.Bright.5		62, 71		//Green
-Hair.Dye.Bright.6		81, 82		//Light Green
-Hair.Dye.Bright.7		89, 90		//Blue
-Hair.Dye.Bright.8		1153, 1154	//White
+Hair.Dye.Bright.1        12, 21        //Purple
+Hair.Dye.Bright.2        32, 36        //Red
+Hair.Dye.Bright.3        38, 45        //Orange
+Hair.Dye.Bright.4        54, 56        //Yellow
+Hair.Dye.Bright.5        62, 71        //Green
+Hair.Dye.Bright.6        81, 82        //Light Green
+Hair.Dye.Bright.7        89, 90        //Blue
+Hair.Dye.Bright.8        1153, 1154    //White
 
 [EOF]

@@ -1856,7 +1856,7 @@ DESCRIPTION=Table (Bamboo)
 DUPELIST=011d7,011d8,011d9,011da,011db
 
 ON=@CREATE
-	ATTR=attr_move_always
+    ATTR=attr_move_always
 
 [ITEMDEF 011d7]
 //bamboo table

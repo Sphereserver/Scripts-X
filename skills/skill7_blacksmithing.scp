@@ -21,10 +21,10 @@ ADV_RATE=2.5,50.0,200.0
 VALUES=1,20,100
 
 ON=@Fail
-	SRC.SYSMESSAGE You have failed to make anything
+    SRC.SYSMESSAGE You have failed to make anything
 
 ON=@Abort
-	SRC.SYSMESSAGE You fail to complete the item.
+    SRC.SYSMESSAGE You fail to complete the item.
 
 
 [EOF]

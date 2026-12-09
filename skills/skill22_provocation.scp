@@ -20,10 +20,10 @@ BONUS_STATS=5
 ADV_RATE=2.5,50.0,200.0
 
 ON=@Fail
-	SRC.SYSMESSAGE Your music fails to incite enough anger.
+    SRC.SYSMESSAGE Your music fails to incite enough anger.
 
 ON=@Abort
-	SRC.SYSMESSAGE You decide not to incite anything for now.
+    SRC.SYSMESSAGE You decide not to incite anything for now.
 
 
 [EOF]

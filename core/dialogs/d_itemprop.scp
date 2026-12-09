@@ -113,75 +113,75 @@ ENDIF
 dcroppedtext 360 95 125 20 1000 <fval <WEIGHT>> <ARGS>
 
 IF (<ISARMOR>)
-	dtext 250 135 193 Property of armor
+    dtext 250 135 193 Property of armor
 
-	IF (<SERV.CombatFlags> & 08)	//COMBATF_ELEMENTAL_ENGINE
-		button 250 155 4005 4007 1 0 120
-		dtext 285 155 903 ResPhysical
-		dcroppedtext 360 155 125 20 1000 <RESPHYSICAL>%
+    IF (<SERV.CombatFlags> & 08)    //COMBATF_ELEMENTAL_ENGINE
+        button 250 155 4005 4007 1 0 120
+        dtext 285 155 903 ResPhysical
+        dcroppedtext 360 155 125 20 1000 <RESPHYSICAL>%
 
-		button 250 175 4005 4007 1 0 121
-		dtext 285 175 333 ResFire
-		dcroppedtext 360 175 125 20 1000 <RESFIRE>%
+        button 250 175 4005 4007 1 0 121
+        dtext 285 175 333 ResFire
+        dcroppedtext 360 175 125 20 1000 <RESFIRE>%
 
-		button 250 195 4005 4007 1 0 122
-		dtext 285 195 393 ResCold
-		dcroppedtext 360 195 125 20 1000 <RESCOLD>%
+        button 250 195 4005 4007 1 0 122
+        dtext 285 195 393 ResCold
+        dcroppedtext 360 195 125 20 1000 <RESCOLD>%
 
-		button 250 215 4005 4007 1 0 123
-		dtext 285 215 363 ResPoison
-		dcroppedtext 360 215 125 20 1000 <RESPOISON>%
+        button 250 215 4005 4007 1 0 123
+        dtext 285 215 363 ResPoison
+        dcroppedtext 360 215 125 20 1000 <RESPOISON>%
 
-		button 250 235 4005 4007 1 0 124
-		dtext 285 235 323 ResEnergy
-		dcroppedtext 360 235 125 20 1000 <RESENERGY>%
-	ELSE
-		button 250 155 4005 4007 1 0 125
-		dtext 285 155 0c1 Armor
-		dcroppedtext 360 155 125 20 1000 <ARMOR>
+        button 250 235 4005 4007 1 0 124
+        dtext 285 235 323 ResEnergy
+        dcroppedtext 360 235 125 20 1000 <RESENERGY>%
+    ELSE
+        button 250 155 4005 4007 1 0 125
+        dtext 285 155 0c1 Armor
+        dcroppedtext 360 155 125 20 1000 <ARMOR>
 
-		button 250 175 4005 4007 1 0 126
-		dtext 285 175 0c1 ModAR
-		dcroppedtext 360 175 125 20 1000 <MODAR>
-	ENDIF
+        button 250 175 4005 4007 1 0 126
+        dtext 285 175 0c1 ModAR
+        dcroppedtext 360 175 125 20 1000 <MODAR>
+    ENDIF
 ENDIF
 
 IF (<ISWEAPON>)
-	dtext 250 135 193 Property of weapon
+    dtext 250 135 193 Property of weapon
 
-	button 250 155 4005 4007 1 0 130
-	dtext 285 155 0c1 Range
-	dcroppedtext 360 155 125 20 1000 <RANGE>
+    button 250 155 4005 4007 1 0 130
+    dtext 285 155 0c1 Range
+    dcroppedtext 360 155 125 20 1000 <RANGE>
 
-	button 250 175 4020 4022 0 0 0
-	dtext 285 175 0c1 Speed
-	dcroppedtext 360 175 125 20 1000 <SPEED>
+    button 250 175 4020 4022 0 0 0
+    dtext 285 175 0c1 Speed
+    dcroppedtext 360 175 125 20 1000 <SPEED>
 
-	button 250 195 4005 4007 1 0 131
-	dtext 285 195 0c1 Dam
-	dcroppedtext 360 195 125 20 1000 <DAM>
+    button 250 195 4005 4007 1 0 131
+    dtext 285 195 0c1 Dam
+    dcroppedtext 360 195 125 20 1000 <DAM>
 
-	IF (<SERV.CombatFlags> & 08)	//COMBATF_ELEMENTAL_ENGINE
-		button 250 215 4005 4007 1 0 132
-		dtext 285 215 903 DamPhysical
-		dcroppedtext 360 215 125 20 1000 <DAMPHYSICAL>%
+    IF (<SERV.CombatFlags> & 08)    //COMBATF_ELEMENTAL_ENGINE
+        button 250 215 4005 4007 1 0 132
+        dtext 285 215 903 DamPhysical
+        dcroppedtext 360 215 125 20 1000 <DAMPHYSICAL>%
 
-		button 250 235 4005 4007 1 0 133
-		dtext 285 235 333 DamFire
-		dcroppedtext 360 235 125 20 1000 <DAMFIRE>%
+        button 250 235 4005 4007 1 0 133
+        dtext 285 235 333 DamFire
+        dcroppedtext 360 235 125 20 1000 <DAMFIRE>%
 
-		button 250 255 4005 4007 1 0 134
-		dtext 285 255 393 DamCold
-		dcroppedtext 360 255 125 20 1000 <DAMCOLD>%
+        button 250 255 4005 4007 1 0 134
+        dtext 285 255 393 DamCold
+        dcroppedtext 360 255 125 20 1000 <DAMCOLD>%
 
-		button 250 275 4005 4007 1 0 135
-		dtext 285 275 363 DamPoison
-		dcroppedtext 360 275 125 20 1000 <DAMPOISON>%
+        button 250 275 4005 4007 1 0 135
+        dtext 285 275 363 DamPoison
+        dcroppedtext 360 275 125 20 1000 <DAMPOISON>%
 
-		button 250 295 4005 4007 1 0 136
-		dtext 285 295 323 DamEnergy
-		dcroppedtext 360 295 125 20 1000 <DAMENERGY>%
-	ENDIF
+        button 250 295 4005 4007 1 0 136
+        dtext 285 295 323 DamEnergy
+        dcroppedtext 360 295 125 20 1000 <DAMENERGY>%
+    ENDIF
 ENDIF
 
 page 2 //Props
@@ -224,9 +224,9 @@ checkbox 215 60 210 211 <QVAL <EVAL <SRC.TARG.ATTR>&08000 > 0 ? 1:0> 15 // Stati
 dtext 245 60 995 Static
 checkbox 215 80 210 211 <QVAL <EVAL <SRC.TARG.ATTR>&080000000 > 0 ? 1:0> 16 // CanUse Paralyse
 dtext 245 80 995 Canuse Paralyzed
-checkbox 215 100 210 211 <QVAL <EVAL <SRC.TARG.ATTR>&080000	 > 0 ? 1:0> 17 // Quest Item
+checkbox 215 100 210 211 <QVAL <EVAL <SRC.TARG.ATTR>&080000     > 0 ? 1:0> 17 // Quest Item
 dtext 245 100 995 Quest Item
-checkbox 215 120 210 211 <QVAL <EVAL <SRC.TARG.ATTR>&0400000000000	 > 0 ? 1:0> 18 // Cannot repair
+checkbox 215 120 210 211 <QVAL <EVAL <SRC.TARG.ATTR>&0400000000000     > 0 ? 1:0> 18 // Cannot repair
 dtext 245 120 995 Cannot Repair
 button 350 295 4005 4007 1 0 999
 dtext 385 295 0c1 APPLY
@@ -321,104 +321,104 @@ TRYP 4 INPDLG DAMENERGY 4
 
 ON=999 //Apply props
 IF (<eval <SRC.ACCOUNT.PLEVEL>> < 4)
-	SRC.SYSMESSAGE="You are not privileged enough to do that."
-	RETURN 1
+    SRC.SYSMESSAGE="You are not privileged enough to do that."
+    RETURN 1
 ENDIF
 
 IF (<ARGCHK[0]>)
-	SRC.TARG.ATTR |= 01
+    SRC.TARG.ATTR |= 01
 ELSE
-	SRC.TARG.ATTR &=~01
+    SRC.TARG.ATTR &=~01
 ENDIF
 IF (<ARGCHK[1]>)
-	SRC.TARG.ATTR |= 02
+    SRC.TARG.ATTR |= 02
 ELSE
-	SRC.TARG.ATTR &=~ 02
+    SRC.TARG.ATTR &=~ 02
 ENDIF
 IF (<ARGCHK[2]>)
-	SRC.TARG.ATTR |= 4
+    SRC.TARG.ATTR |= 4
 ELSE
-	SRC.TARG.ATTR &=~ 04
+    SRC.TARG.ATTR &=~ 04
 ENDIF
 IF (<ARGCHK[3]>)
-	SRC.TARG.ATTR |= 08
+    SRC.TARG.ATTR |= 08
 ELSE
-	SRC.TARG.ATTR &=~ 08
+    SRC.TARG.ATTR &=~ 08
 ENDIF
 IF (<ARGCHK[4]>)
-	SRC.TARG.ATTR |= 010
+    SRC.TARG.ATTR |= 010
 ELSE
-	SRC.TARG.ATTR &=~ 010
+    SRC.TARG.ATTR &=~ 010
 ENDIF
 IF (<ARGCHK[5]>)
-	SRC.TARG.ATTR |= 020
+    SRC.TARG.ATTR |= 020
 ELSE
-	SRC.TARG.ATTR &=~ 020
+    SRC.TARG.ATTR &=~ 020
 ENDIF
 IF (<ARGCHK[6]>)
-	SRC.TARG.ATTR |= 040
+    SRC.TARG.ATTR |= 040
 ELSE
-	SRC.TARG.ATTR &=~ 040
+    SRC.TARG.ATTR &=~ 040
 ENDIF
 IF (<ARGCHK[7]>)
-	SRC.TARG.ATTR |= 080
+    SRC.TARG.ATTR |= 080
 ELSE
-	SRC.TARG.ATTR &=~ 080
+    SRC.TARG.ATTR &=~ 080
 ENDIF
 IF (<ARGCHK[8]>)
-	SRC.TARG.ATTR |= 0100
+    SRC.TARG.ATTR |= 0100
 ELSE
-	SRC.TARG.ATTR &=~ 0100
+    SRC.TARG.ATTR &=~ 0100
 ENDIF
 IF (<ARGCHK[9]>)
-	SRC.TARG.ATTR |= 0200
+    SRC.TARG.ATTR |= 0200
 ELSE
-	SRC.TARG.ATTR &=~ 0200
+    SRC.TARG.ATTR &=~ 0200
 ENDIF
 IF (<ARGCHK[10]>)
-	SRC.TARG.ATTR |= 0400
+    SRC.TARG.ATTR |= 0400
 ELSE
-	SRC.TARG.ATTR &=~ 0400
+    SRC.TARG.ATTR &=~ 0400
 ENDIF
 IF (<ARGCHK[11]>)
-	SRC.TARG.ATTR |= 0800
+    SRC.TARG.ATTR |= 0800
 ELSE
-	SRC.TARG.ATTR &=~ 0800
+    SRC.TARG.ATTR &=~ 0800
 ENDIF
 IF (<ARGCHK[12]>)
-	SRC.TARG.ATTR |= 01000
+    SRC.TARG.ATTR |= 01000
 ELSE
-	SRC.TARG.ATTR &=~ 01000
+    SRC.TARG.ATTR &=~ 01000
 ENDIF
 IF (<ARGCHK[13]>)
-	SRC.TARG.ATTR |= 02000
+    SRC.TARG.ATTR |= 02000
 ELSE
-	SRC.TARG.ATTR &=~ 02000
+    SRC.TARG.ATTR &=~ 02000
 ENDIF
 IF (<ARGCHK[14]>)
-	SRC.TARG.ATTR |= 04000
+    SRC.TARG.ATTR |= 04000
 ELSE
-	SRC.TARG.ATTR &=~ 04000
+    SRC.TARG.ATTR &=~ 04000
 ENDIF
 IF (<ARGCHK[15]>)
-	SRC.TARG.ATTR |= 08000
+    SRC.TARG.ATTR |= 08000
 ELSE
-	SRC.TARG.ATTR &=~ 08000
+    SRC.TARG.ATTR &=~ 08000
 ENDIF
 IF (<ARGCHK[16]>)
-	SRC.TARG.ATTR |= 080000000
+    SRC.TARG.ATTR |= 080000000
 ELSE
-	SRC.TARG.ATTR &=~ 080000000
+    SRC.TARG.ATTR &=~ 080000000
 ENDIF
 IF (<ARGCHK[17]>)
-	SRC.TARG.ATTR |= 080000
+    SRC.TARG.ATTR |= 080000
 ELSE
-	SRC.TARG.ATTR &=~ 080000
+    SRC.TARG.ATTR &=~ 080000
 ENDIF
 IF (<ARGCHK[18]>)
-	SRC.TARG.ATTR |= 0400000000000
+    SRC.TARG.ATTR |= 0400000000000
 ELSE
-	SRC.TARG.ATTR &=~ 0400000000000
+    SRC.TARG.ATTR &=~ 0400000000000
 ENDIF
 SRC.TARG.UPDATE
 

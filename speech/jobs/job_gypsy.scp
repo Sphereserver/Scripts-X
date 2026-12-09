@@ -18,9 +18,9 @@ SAY=I am a Gypsy.  I see all and hear all!  I may tell thee... for a price.
 ON=Bye
 ON=Goodbye
 ON=Farewell
-	SAY=If you were more free with your gold, I could tell you more.  No matter.  Goodbye.
-	BYE
-	return 1
+    SAY=If you were more free with your gold, I could tell you more.  No matter.  Goodbye.
+    BYE
+    return 1
 ON=APPRAISE
 SAY=Let me see.  Ah, yes... it's doubtful such a thing would have worth to a person of your means.
 ON=CAMP
