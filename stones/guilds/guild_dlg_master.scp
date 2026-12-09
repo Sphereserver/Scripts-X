@@ -12,7 +12,6 @@ elif (<masteruid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
 
-
 page 0
 resizepic 0 0 5054 570 400
 resizepic 10 10 3000 550 380
@@ -87,7 +86,6 @@ dhtmlgump 55 360 175 30 0 0 Return to the main menu.
 dhtmlgump 335 360 100 30 0 0 EXIT
   button 300 360 4005 4007 1 0 0 // Exit
 
-
 [dialog d_Guild_Master Button]
 ON=0 12
   If (<argn1> == 0) // Exit Gump
@@ -152,4 +150,3 @@ ON=0 12
   return 1
 
 [EOF]
-

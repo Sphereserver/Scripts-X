@@ -14,7 +14,6 @@ VERSION=X1
 		f_DTL_db_loadtomdb
 Done!
 
-
 [DEFNAME defs_DynamicTemplateLoot]
 DTL_DB_File 	databases/dynamictemplate_loot.db
 DTL_DB_Table 	DynamicTemplate_Loot
@@ -94,7 +93,6 @@ ldb.execute CREATE TABLE '<def.DTL_DB_Table>' ('defname' TEXT PRIMARY KEY, 'clas
 
 // leave the db open
 return 1
-
 
 [FUNCTION f_DTL_ldb_rebuild]
 local.file = 0			// Can be enabled for debugging

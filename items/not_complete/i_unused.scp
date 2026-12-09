@@ -12,7 +12,7 @@ Unsorted: Some info on items are add and correct but they are not sorted to the 
 
 not_complete folder contain (Not load by default in spheretables.scp)
 toDoItems: Valid item present on Muls file but not yet correctly added to scriptpack
-Unused: Item generate on tiledata but seem to be useless placeholder on MULS. 
+Unused: Item generate on tiledata but seem to be useless placeholder on MULS.
 
 [ITEMDEF 000c3]
 // default KR

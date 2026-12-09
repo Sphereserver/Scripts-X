@@ -420,8 +420,7 @@ ON=@Create
    RESFIRE=6
    RESPHYSICAL=8
    RESPOISON=6
-   
-   
+
 [ITEMDEF 0403]
 DEFNAME=i_gargish_cloth_arms_female
 NAME=Gargish female cloth arms
@@ -741,8 +740,6 @@ DUPEITEM=0409
 [ITEMDEF 04066]
 //Gargish cloth leggings
 DUPEITEM=040a
-
-
 
 [ITEMDEF 042de]
 DEFNAME=i_gargish_plate_talons
@@ -1121,4 +1118,5 @@ hitpoints={ 36 48 }
 [itemdef 0450e]
 dupeitem=0450d
 nameloc=1096550
+
 [EOF]

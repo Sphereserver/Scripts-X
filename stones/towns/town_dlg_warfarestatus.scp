@@ -18,7 +18,7 @@ endif
 
 local.towncount=<guild.count>
 
-// The gump
+// The gump.
 page 0
 resizepic 0 0 5054 550 440
 resizepic 10 10 3000 530 420
@@ -87,8 +87,6 @@ else
     local.gicurrent += 1
   ENDWHILE
 endif
-
-
 
 [dialog d_Town_WarfareStatus Button]
 ON=0

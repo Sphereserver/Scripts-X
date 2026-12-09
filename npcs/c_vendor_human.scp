@@ -5193,5 +5193,5 @@ ON=@Create
 ON=@NPCRestock
    SELL=VENDOR_S_WEAVER
    BUY=VENDOR_B_WEAVER
-   
+
 [EOF]

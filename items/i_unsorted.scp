@@ -309,8 +309,6 @@ DUPELIST=0fad
 ON=@Create
    MORE1=2
 
-
-
 [ITEMDEF 0e5c]
 DEFNAME=i_rune_glowing_1
 TYPE=t_light_lit
@@ -899,8 +897,6 @@ DUPEITEM=014F7
 [ITEMDEF 014fa]
 //rope
 DUPEITEM=014F8
-
-
 
 [ITEMDEF 01514]
 DEFNAME=i_serpent_crest
@@ -2593,8 +2589,6 @@ DUPEITEM=027a0
 //studded mempo
 DUPEITEM=027a1
 
-
-
 [ITEMDEF 02830]
 DEFNAME=i_origami_paper
 //NAME=origami paper
@@ -3904,9 +3898,6 @@ CATEGORY=Decoration - Potted Plants & Vases
 SUBSECTION=Vases & Pots
 DESCRIPTION=Gargish Bentas Vase
 
-
-
-
 [ITEMDEF 042be]
 DEFNAME=i_bowl_pewter_gargish
 NAME=large pewter bowl
@@ -3924,7 +3915,6 @@ DESCRIPTION=Book of Truth (Gargish)
 ON=@Create
    MORE1=b_principal_truth
 
-
 [ITEMDEF 04515]
 //stackable bottle (duplicate of 0e2c)
 
@@ -3934,34 +3924,41 @@ ON=@Create
 [ITEMDEF 04517]
 //stackable empty vial
 
-
 [ITEMDEF 046ae]
 //gardening scroll
+
 [ITEMDEF 046af]
 //gardening scroll
+
 [ITEMDEF 046b2]
 //gardening scroll 2
+
 [ITEMDEF 046b3]
 //gardening scroll 2
+
 [ITEMDEF 046b6]
 //sea market buoy
+
 [ITEMDEF 046b7]
 //sea market buoy
+
 [ITEMDEF 046b8]
 //sea market buoy
+
 [ITEMDEF 046b9]
 //sea market buoy
 
-
 [ITEMDEF 046fc]
 //ship wheel (standard)
+
 [ITEMDEF 046fd]
 //ship wheel (standard)
+
 [ITEMDEF 046fe]
 //ship wheel (mounted)
+
 [ITEMDEF 046ff]
 //ship wheel (mounted)
-
 
 [ITEMDEF 048e4]
 CATEGORY=Miscellaneous
@@ -4128,31 +4125,51 @@ DUPEITEM=04b82
 //Exodus Object 4
 DUPEITEM=04b83
 
-
 [ITEMDEF 04bb4]//Game Dice (1)
-[ITEMDEF 04bb5]//Game Dice (2)
-[ITEMDEF 04bb6]//Game Dice (3)
-[ITEMDEF 04bb7]//Game Dice (4)
-[ITEMDEF 04bb8]//Game Dice (5)
-[ITEMDEF 04bb9]//Game Dice (6)
-[ITEMDEF 04bba]//Game Dice (1)
-[ITEMDEF 04bbb]//Game Dice (2)
-[ITEMDEF 04bbc]//Game Dice (3)
-[ITEMDEF 04bbd]//Game Dice (4)
-[ITEMDEF 04bbe]//Game Dice (5)
-[ITEMDEF 04bbf]//Game Dice (6)
-[ITEMDEF 04bc0]//Game Dice (1)
-[ITEMDEF 04bc1]//Game Dice (2)
-[ITEMDEF 04bc2]//Game Dice (3)
-[ITEMDEF 04bc3]//Game Dice (4)
-[ITEMDEF 04bc4]//Game Dice (5)
-[ITEMDEF 04bc5]//Game Dice (6)
-[ITEMDEF 04bc6]//Poker Chips (1)
-[ITEMDEF 04bc7]//Poker Chips (2)
-[ITEMDEF 04bc8]//Poker Chips (3)
-[ITEMDEF 04bc9]//Poker Chips (4)
-[ITEMDEF 04bca]//Poker Chips (5)
 
+[ITEMDEF 04bb5]//Game Dice (2)
+
+[ITEMDEF 04bb6]//Game Dice (3)
+
+[ITEMDEF 04bb7]//Game Dice (4)
+
+[ITEMDEF 04bb8]//Game Dice (5)
+
+[ITEMDEF 04bb9]//Game Dice (6)
+
+[ITEMDEF 04bba]//Game Dice (1)
+
+[ITEMDEF 04bbb]//Game Dice (2)
+
+[ITEMDEF 04bbc]//Game Dice (3)
+
+[ITEMDEF 04bbd]//Game Dice (4)
+
+[ITEMDEF 04bbe]//Game Dice (5)
+
+[ITEMDEF 04bbf]//Game Dice (6)
+
+[ITEMDEF 04bc0]//Game Dice (1)
+
+[ITEMDEF 04bc1]//Game Dice (2)
+
+[ITEMDEF 04bc2]//Game Dice (3)
+
+[ITEMDEF 04bc3]//Game Dice (4)
+
+[ITEMDEF 04bc4]//Game Dice (5)
+
+[ITEMDEF 04bc5]//Game Dice (6)
+
+[ITEMDEF 04bc6]//Poker Chips (1)
+
+[ITEMDEF 04bc7]//Poker Chips (2)
+
+[ITEMDEF 04bc8]//Poker Chips (3)
+
+[ITEMDEF 04bc9]//Poker Chips (4)
+
+[ITEMDEF 04bca]//Poker Chips (5)
 
 [ITEMDEF 04c09]
 DEFNAME=i_gold_dust
@@ -4166,19 +4183,23 @@ CATEGORY=Resources
 SUBSECTION=Mineral
 DESCRIPTION=Gold Dust
 
-
 [ITEMDEF 04c0e]
 //Snow tile
+
 [ITEMDEF 04c0f]
+
 [ITEMDEF 04c10]
+
 [ITEMDEF 04c11]
 
 [ITEMDEF 04c12]
 //Grass tile
-[ITEMDEF 04c13]
-[ITEMDEF 04c14]
-[ITEMDEF 04c15]
 
+[ITEMDEF 04c13]
+
+[ITEMDEF 04c14]
+
+[ITEMDEF 04c15]
 
 [ITEMDEF 04c5e]
 DEFNAME=i_ship_bell
@@ -4238,10 +4259,13 @@ DESCRIPTION=Resin
 
 [ITEMDEF 063b8]
 //Sick Male Gargoyle
+
 [ITEMDEF 063b9]
 //Sick Male Gargoyle
+
 [ITEMDEF 063ba]
 //Sick Female Gargoyle
+
 [ITEMDEF 063bb]
 //Sick Female Gargoyle
 

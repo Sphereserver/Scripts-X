@@ -2,34 +2,32 @@
 // SphereServer by: SphereServer development team and Menasoft.
 // www.sphereServer.net
 //***********************************************************************************
-// Save in UTF8 encoding
-//***********************************************************************************
 // Multilanguage Region Creator
 // Created by Reflex. https://forum.spherecommunity.net/sshare.php?srt=1&uid=686
-// © 11/2024 Reworked for a multilingual system  Golfin
+// Â© 11/2024 Reworked for a multilingual system  Golfin
 //***********************************************************************************
 VERSION=X1
 
 //The script automatic find your langage and set the menu.
-//If you want to force a language, juste put Local.Lang=XXX 
+//If you want to force a language, juste put Local.Lang=XXX
 If (!strcmp(<Account.Lang>,CSY))
    Local.Lang=<Account.Lang>
 Elif (!strcmp(<Account.Lang>,DEU))
    Local.Lang=<Account.Lang>
 Elif (!strcmp(<Account.Lang>,ENG)) || (!strcmp(<Account.Lang>,ENU))
-   Local.Lang=ENG   
+   Local.Lang=ENG
 Elif (!strcmp(<Account.Lang>,FRA)) || (!strcmp(<Account.Lang>,FRB)) || (!strcmp(<Account.Lang>,FRC))
-   Local.Lang=FRA  
+   Local.Lang=FRA
 Elif (!strcmp(<Account.Lang>,ITA))
-   Local.Lang=<Account.Lang> 
+   Local.Lang=<Account.Lang>
 Elif (!strcmp(<Account.Lang>,SKY))
-   Local.Lang=<Account.Lang> 
+   Local.Lang=<Account.Lang>
 Elif (!strcmp(<Account.Lang>,TRK))
-   Local.Lang=<Account.Lang> 
+   Local.Lang=<Account.Lang>
 Elif (!strcmp(<Account.Lang>,ESP))
    Local.Lang=<Account.Lang>
 Else //All other langage
-   Local.Lang=ENG 
+   Local.Lang=ENG
 Endif
 CTag.AccountLang=<Local.Lang>
 SDialog d_Region_Record
@@ -122,7 +120,7 @@ On=6 //Area P
    Sysmessage @tcolor_orange <Def.d_Region_<Src.CTag0.AccountLang>_Target_P>
    Targetfg f_Region_Record_P
 
-On=7 //Area P   
+On=7 //Area P
    DIALOG d_Region_Record_Notice
 
 On=10 //Create
@@ -138,16 +136,16 @@ On=10 //Create
 
 [FUNCTION f_Region_Record_Area_Name]
 If <ISEMPTY <ARGS>>
-   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Enter_Name> 
+   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Enter_Name>
    DIALOG d_Region_Record
 Elseif !<ISEMPTY <STREAT <ARGS>>>
-   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_No_Space> 
+   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_No_Space>
    DIALOG d_Region_Record
 Elseif <ISNUM <ARGS>>
-   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_No_Numbers> 
+   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_No_Numbers>
    DIALOG d_Region_Record
 Elseif !<ISEMPTY <Def.<ARGS>>>
-   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Used>  
+   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Used>
    DIALOG d_Region_Record
 Else
    CTag.Region.Record.Area.Name = <ARGS>
@@ -156,10 +154,10 @@ Endif
 
 [FUNCTION f_Region_Record_Name]
 If <ISEMPTY <ARGS>>
-   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Enter_Name> 
+   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Enter_Name>
    DIALOG d_Region_Record
 Elseif !<ISEMPTY <Def.<ARGS>>>
-   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Used>  
+   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Used>
    DIALOG d_Region_Record
 Else
    CTag.Region.Record.Name = <ARGS>
@@ -168,10 +166,10 @@ Endif
 
 [FUNCTION f_Region_Record_Group]
 If <ISEMPTY <ARGS>>
-   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Enter_Group> 
+   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Enter_Group>
    DIALOG d_Region_Record
 Elseif !<ISEMPTY <Def.<ARGS>>>
-   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Used>  
+   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Used>
    DIALOG d_Region_Record
 Else
    CTag.Region.Record.Group = <ARGS>
@@ -193,21 +191,21 @@ ElseIf !<ISEMPTY <STREAT <ARGS>>>
    DIALOG d_Region_Record
    Return 1
 ElseIf <ISNUM <ARGS>>
-   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_No_Numbers> 
+   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_No_Numbers>
    DIALOG d_Region_Record
    Return 1
 ElseIf !<ISEMPTY <Def.<ARGS>>>
-   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Used>  
+   Src.Sysmessage @tcolor_red <Def.d_Region_<Src.CTag0.AccountLang>_Used>
    DIALOG d_Region_Record
    Return 1
 Else
    Src.Sysmessage @tcolor_green <Def.d_Region_<Src.CTag0.AccountLang>_Sys_Create>
 Endif
 
-File.Mode.Append	
+File.Mode.Append
 File.Mode.SetDefault
 Local.File = <File.Open scripts/maps/map_region_record.scp>
-If <Local.File>		
+If <Local.File>
    File.Writeline " "
    File.Writeline [AREADEF a_<CTag0.Region.Record.Area.Name>]
    File.Writeline EVENTS=r_default,r_default_rock,r_default_water,r_default_tree,r_default_grass

@@ -614,7 +614,7 @@ SUBSECTION=Multi Item Deeds
 DESCRIPTION=Bearskin Rug
 ON=@Create
    MORE=i_multi_rug_bearskin_w
-   
+
 [ITEMDEF i_deed_bearskin_rug_s]
 ID=i_deed
 NAME=Deed to a Bearskin Rug
@@ -634,7 +634,7 @@ SUBSECTION=Multi Item Deeds
 DESCRIPTION=Polar Bearskin Rug
 ON=@Create
    MORE=i_multi_rug_polarbear_w
-   
+
 [ITEMDEF i_deed_polarbear_rug_s]
 ID=i_deed
 NAME=Deed to a Polar Bearskin Rug
@@ -654,7 +654,7 @@ SUBSECTION=Multi Item Deeds
 DESCRIPTION=Garden Shed
 ON=@Create
    MORE=m_garden_shed_south
-   
+
 [ITEMDEF i_deed_gardenshed_east]
 ID=i_deed
 NAME=Deed to a Garden Shed

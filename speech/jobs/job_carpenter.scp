@@ -108,7 +108,7 @@ ON=*joining*
 ON=*wood*
 ON=*lumber*
 	SAY I buy and sell loose lumber.
-ON=*tool* 
+ON=*tool*
 ON=*hammer*
 ON=*nail*
 ON=*saw*

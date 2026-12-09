@@ -14,7 +14,6 @@ numbers) are not item tiles.
 For more information on how these special TYPEDEFs are used in the harvesting
 of resources, check the COMMENT section of the sphere_region.scp file.
 
-
 [TYPEDEF t_water]
 TERRAIN = 0a8	0ab
 TERRAIN = 0136	0137

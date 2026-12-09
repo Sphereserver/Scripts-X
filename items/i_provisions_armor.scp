@@ -3885,8 +3885,6 @@ ON=@Create
    RESPHYSICAL=2
    RESPOISON=4
 
-
-
 [ITEMDEF 07822]
 DEFNAME=i_tigerpelt_chest
 NAME=tiger pelt chest

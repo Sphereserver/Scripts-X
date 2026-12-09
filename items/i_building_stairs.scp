@@ -1407,7 +1407,6 @@ DUPELIST=046b1,04704,04705,04706
 //Magincia Sandstone Stairs
 DUPEITEM=046b0
 
-
 [ITEMDEF 04704]
 //Magincia Sandstone Stairs
 DUPEITEM=046b0
@@ -1420,26 +1419,32 @@ DUPEITEM=046b0
 //Magincia Sandstone Stairs (broken?)
 DUPEITEM=046b0
 
-
 [ITEMDEF 04d2a]
 //Tan Stairs
+
 [ITEMDEF 04de2]
 //Tan Stairs
+
 [ITEMDEF 04de3]
 //Tan Stairs
+
 [ITEMDEF 04de4]
 //Tan Stairs
+
 [ITEMDEF 04de5]
 //Tan Stairs
+
 [ITEMDEF 04f62]
 //Tan Stairs (blue trim)
+
 [ITEMDEF 04f63]
 //Tan Stairs (blue trim)
+
 [ITEMDEF 04f64]
 //Tan Stairs (blue trim)
+
 [ITEMDEF 04f65]
 //Tan Stairs (blue trim)
-
 
 [ITEMDEF 09ae7]
 //Jungle Stairs

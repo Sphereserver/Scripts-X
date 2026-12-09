@@ -7,12 +7,10 @@ VERSION=X1
 [DEFNAME extendedAI]
 ExtendedAI=1
 
-
 [FUNCTION f_addExtendedAIEvent]
 if (<def.ExtendedAI> == 1)
     events +<args>
 endif
-
 
 [EVENTS e_Undead]
 ON=@EnvironChange

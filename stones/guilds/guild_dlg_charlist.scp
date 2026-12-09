@@ -15,7 +15,6 @@ elif (<memberfromuid.<src.uid>.uid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
 
-
 page 0
 resizepic 0 0 5054 550 440
 resizepic 10 10 3000 530 420
@@ -129,10 +128,7 @@ while (<local.currentgump> < <local.totalprivcount>)
     local.currentgump=<local.totalprivcount>
   endif
   // ------------------------
-
 endwhile
-
-
 
 [dialog d_Guild_CharList Button]
 ON=0 2

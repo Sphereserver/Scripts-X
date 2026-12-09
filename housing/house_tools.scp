@@ -4,7 +4,6 @@
 //****************************************************************************
 VERSION=X1
 
-
 [ITEMDEF i_house_placement_tool]
 ID=014f6
 NAME=House Placement Tool
@@ -18,7 +17,6 @@ if (<topobj> != <src>)
 endif
 SDIALOG d_house_placement_tool
 return 1
-
 
 [ITEMDEF i_trashcan]
 NAME=trashcan
@@ -37,7 +35,6 @@ ON=@Dropon_Self
 src.sound=011e
 argo.remove
 return 1
-
 
 [ITEMDEF i_house_interior_decorator]
 ID=0fc1

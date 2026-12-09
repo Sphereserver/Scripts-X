@@ -22,7 +22,6 @@ variants to human, elf and gargoyle races. Example:
 If the player choose an race which has no template set, the
 default human template will be used by default.
 
-
 ///////////////////////
 // Generic templates //
 ///////////////////////

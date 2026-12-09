@@ -17,5 +17,5 @@ ON=*buy*
 		return 1
 	ENDIF
 	SDIALOG d_hairstylist
-	
+
 [EOF]

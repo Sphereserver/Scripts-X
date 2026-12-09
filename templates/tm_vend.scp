@@ -11,7 +11,6 @@ This file contains vendor buy and sell templates.
 NOTE:
 * We should NOT mix containers (SELL and BUY stuff in the same template.)
 
-
 [TEMPLATE VENDOR_S_DEED_TEMPLATE]
 CATEGORY=Vendor Templates
 SUBSECTION=Sell Templates
@@ -583,7 +582,7 @@ SELL=random_scroll_mystic,{4 24}
 SELL=random_scroll_mystic,{4 24}
 SELL=i_reag_bone,{21 206}
 SELL=i_reag_dragon_blood,{21 206}
-SELL=i_reag_daemon_bone,{21 206} 
+SELL=i_reag_daemon_bone,{21 206}
 SELL=i_reag_fertile_dirt,{21 206}
 SELL=i_spellbook_mystic,{3 27
 
@@ -597,7 +596,7 @@ BUY=random_scroll_mystic,{4 24}
 BUY=random_scroll_mystic,{4 24}
 BUY=i_reag_bone,{21 206}
 BUY=i_reag_dragon_blood,{21 206}
-BUY=i_reag_daemon_bone,{21 206} 
+BUY=i_reag_daemon_bone,{21 206}
 BUY=i_reag_fertile_dirt,{21 206}
 BUY=i_spellbook_mystic,{3 27}
 

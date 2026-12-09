@@ -4,7 +4,6 @@
 //****************************************************************************
 VERSION=X1
 
-
 [TYPEDEF t_cooking_tool]
 ON=@DClick
 if <topobj.uid> == <src.uid>

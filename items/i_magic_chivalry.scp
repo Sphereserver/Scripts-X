@@ -19,7 +19,6 @@ ON=@Create
    ATTR=attr_magic|attr_newbie
    MORE1=03ff
 
-
 [ITEMDEF 0227c]
 DEFNAME=i_scroll_cleanse_by_fire
 TYPE=t_scroll
@@ -34,7 +33,5 @@ ON=@Create
    ATTR=attr_magic
    MOREX=s_cleanse_by_fire
    //MOREY={10 20}
-
-
 
 [EOF]

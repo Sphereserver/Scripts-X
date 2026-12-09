@@ -8,7 +8,6 @@ VERSION=X1
 Ilshenar
 MAP2=2304,1600,-1,2,2	//900 sectors of size 64x64
 
-
 ////////////////////////////////////////
 // Facet
 ////////////////////////////////////////
@@ -569,7 +568,7 @@ NAME=Sorcerer's Dungeon Passage
 P=266,132,-28,2
 RECT=256,120,288,152,2
 GROUP=Sorcerer's Dungeon
-FLAGS=region_flag_underground|region_flag_nobuilding|region_antimagic_recall_in|region_antimagic_gate 
+FLAGS=region_flag_underground|region_flag_nobuilding|region_antimagic_recall_in|region_antimagic_gate
 EVENTS=r_default,r_default_rock,r_default_water,r_default_tree,r_default_grass
 
 ////////////////////////////////////////

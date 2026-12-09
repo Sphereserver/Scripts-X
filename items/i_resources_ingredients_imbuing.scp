@@ -15,7 +15,6 @@ VERSION=X1
 // Magical Residue
 // Relic Fragment
 
-
 [ITEMDEF 02db1]
 // Magical residue is the lowest level of the three core imbuing
 // ingredients. It can be obtained my unraveling weak magical items in
@@ -285,7 +284,9 @@ VALUE=100
 WEIGHT=0.1
 
 [ITEMDEF 05729]
+
 [ITEMDEF 0572a]
+
 [ITEMDEF 0572b]
 
 [ITEMDEF 0572c]
@@ -574,8 +575,5 @@ WEIGHT=0.1
 CATEGORY=Items by Professions
 SUBSECTION=Imbuing
 DESCRIPTION=Reflective Wolf Eye
-
-
-
 
 [EOF]

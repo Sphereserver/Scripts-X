@@ -465,7 +465,7 @@ ON=@Create
    COLOR=colors_blue
    ITEM=random_coin_purse
    ITEM={ i_hammer_sledge 1 i_hammer_smith 1 }
-   
+
 ON=@NPCRestock
    SELL=VENDOR_S_ARMORER_SHIELDS
    SELL=VENDOR_S_ARMORER_PLATE
@@ -3915,7 +3915,7 @@ ON=@Create
    COLOR=colors_brown
    ITEM=random_footwear_elven
    COLOR=colors_green
-   ITEM=random_robes_elven   
+   ITEM=random_robes_elven
    ITEM=random_coin_purse
    ITEM=random_weapon_staff_normal
 
@@ -3969,10 +3969,10 @@ ON=@Create
    COLOR=colors_brown
    ITEM=random_footwear_elven
    COLOR=colors_green
-   ITEM=random_robes_elven 
+   ITEM=random_robes_elven
    ITEM=random_coin_purse
    ITEM=random_weapon_staff_normal
-   
+
 ON=@NPCRestock
    SELL=VENDOR_S_SPELLWEAVER_SHOP
    BUY=VENDOR_B_SPELLWEAVER_SHOP
@@ -5136,5 +5136,5 @@ ON=@Create
 ON=@NPCRestock
    SELL=VENDOR_S_WEAVER
    BUY=VENDOR_B_WEAVER
-   
+
 [EOF]

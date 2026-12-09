@@ -4,7 +4,6 @@
 //****************************************************************************
 VERSION=X1
 
-
 [FUNCTION f_prompthandler_guildname]
 if ( !<ctag0.guild_prompthandler_guilduid> || <isempty <args>> )
   return 1

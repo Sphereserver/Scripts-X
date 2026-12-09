@@ -643,8 +643,6 @@ ON=@GetHit
 //      NEW.ATTACK
    ENDIF
 
-
-
 [CHARDEF 0135]
 DEFNAME=c_patchwork_skeleton
 NAME=Patchwork Skeleton

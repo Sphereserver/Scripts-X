@@ -88,8 +88,6 @@ else
   ENDWHILE
 endif
 
-
-
 [dialog d_Guild_WarfareStatus Button]
 ON=0
   sdialog d_Guild_Main,0

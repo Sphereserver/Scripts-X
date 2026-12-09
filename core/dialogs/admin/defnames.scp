@@ -22,7 +22,7 @@ admin_updatexflags      statf_invisible|statf_insubstantial|statf_hidden
 admin_updateflags      statf_invul|statf_freeze|statf_stone|statf_hallucinating|statf_poisoned|statf_criminal|statf_nightsight|statf_hovering
 admin_resendtooltipflags   statf_incognito
 
-Admin_GM_Function				1	// Accessing GM functions (Disable 0, Enable 1) 
+Admin_GM_Function				1	// Accessing GM functions (Disable 0, Enable 1)
 Admin_ReqPlevelSearch				4	// Plevel required to use search button
 World_Sysmessage_Color				03f	// Set color for world sysmessages (HEX format), 03f is bright green
 ATTENTION_Sysmessage_Color			044c	// Set color for ATTENTION sysmessages (HEX format), 044c is bright red - Hue.mul name "Me"

@@ -29,24 +29,24 @@ DESCRIPTION=Kaze Kemono
 
 ON=@Create
     NPC=BRAIN_MONSTER
-    
+
     STR={201, 275}
     DEX={101, 155}
     INT={101, 105}
     MAXHITS={251, 330}
-    
+
     RESPHYSICAL={50, 70}
     RESFIRE={30, 60}
     RESCOLD={30, 60}
     RESPOISON={50, 70}
     RESENERGY={60, 80}
-    
+
     MAGICRESISTANCE={110.1, 125.0}
     TACTICS={55.1, 65.0}
     WRESTLING={85.1, 95.0}
     ANATOMY={25.1, 35.0}
     MAGERY={95.1, 105.0}
-    
+
     FAME=8000
     KARMA=-8000
 
@@ -81,21 +81,21 @@ DESCRIPTION=Rai-Ju
 
 ON=@Create
     NPC=BRAIN_MONSTER
-    
+
     FAME=8000
     KARMA=-8000
-    
+
     STR={151, 225}
     DEX={81, 135}
     INT={176, 180}
     MAXHITS={201, 280}
-    
+
     RESPHYSICAL={45, 65}
     RESFIRE={70, 85}
     RESCOLD={30, 60}
     RESPOISON={50, 70}
     RESENERGY={60, 80}
-    
+
     WRESTLING={85.1, 95.0}
     TACTICS={55.1, 65.0}
     MAGICRESISTANCE={110.1, 125.0}
@@ -187,21 +187,21 @@ DESCRIPTION=Oni
 
 ON=@Create
     NPC=BRAIN_MONSTER
-    
+
     FAME=15000
     KARMA=-15000
-    
+
     STR={801, 910}
     DEX={151, 300}
     INT={171, 195}
     MAXHITS={401, 530}
-    
+
     RESPHYSICAL={65, 80}
     RESFIRE={50, 70}
     RESCOLD={35, 50}
     RESPOISON={45, 70}
     RESENERGY={45, 65}
-    
+
     EVALUATINGINTEL={100.1, 125.0}
     MAGERY={96.1, 106.0}
     ANATOMY={85.1, 95.0}
@@ -310,22 +310,22 @@ DESCRIPTION=Hiryu
 
 ON=@Create
     NPC=brain_dragon
-    
+
     FAME=18000
     KARMA=-18000
-    
+
     STR={1201, 1410}
     DEX={171, 270}
     INT={301, 325}
     MAXHITS={901, 1100}
     MAXMANA=60
-    
+
     RESPHYSICAL={55, 70}
     RESFIRE={70, 90}
     RESCOLD={15, 25}
     RESPOISON={40, 50}
     RESENERGY={40, 50}
-    
+
     ANATOMY={75.1, 80.0}
     MAGICRESISTANCE={85.1, 100.0}
     TACTICS={100.1, 110.0}
@@ -436,22 +436,22 @@ DESCRIPTION=Yomotsu, Warrior
 
 ON=@Create
     NPC=brain_monster
-    
-    FAME=4200    
+
+    FAME=4200
     KARMA=-4200
-    
+
     STR={486, 530}
     DEX={151, 165}
     INT={17, 31}
     MAXHITS={486, 530}
     MAXMANA={17, 31}
-    
+
     RESPHYSICAL={65, 85}
     RESFIRE={30, 50}
     RESCOLD={45, 65}
     RESPOISON={35, 55}
     RESENERGY={25, 50}
-    
+
     ANATOMY={85.1, 95.0}
     MAGICRESISTANCE={82.6, 90.5}
     TACTICS={95.1, 105.0}
@@ -494,14 +494,14 @@ DESCRIPTION=Bake Kitsune
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=150
     KARMA=-2150
-    
+
     STR={170 220}
     DEX={125 145}
     INT={375 425}
-    
+
     MAGICRESISTANCE={80.0 100.0}
     TACTICS={70.0 90.0}
     WRESTLING={50.0 55.0}
@@ -535,21 +535,21 @@ DESCRIPTION=Fan Dancer
 
 ON=@Create
     NPC=BRAIN_MONSTER
-    
+
     FAME=9000
     KARMA=-9000
-    
+
     STR={301, 375}
     DEX={201, 255}
     INT={21, 25}
     MAXHITS={351, 430}
-    
+
     RESPHYSICAL={40, 60}
     RESFIRE={50, 70}
     RESCOLD={50, 70}
     RESPOISON={50, 70}
     RESENERGY={40, 60}
-    
+
     MAGICRESISTANCE={100.1, 110.0}
     TACTICS={85.1, 95.0}
     WRESTLING={85.1, 95.0}
@@ -563,7 +563,7 @@ ON=@CreateLoot
     //ITEM=i_seed_bonsai
     //ITEM=i_oragami_paper
     ITEM=i_treasure_map3,R99
-    
+
 
 [CHARDEF 0f8]
 NAME=Gaman
@@ -592,21 +592,21 @@ DESCRIPTION=Gaman
 
 ON=@Create
     NPC=brain_animal
-    
+
     STR={146, 175}
     DEX={111, 150}
     INT={46, 60}
     MAXHITS={131, 160}
-    
+
     FAME=2000
     KARMA=-2000
-    
+
     RESPHYSICAL={50, 70}
     RESFIRE={30, 50}
     RESCOLD={30, 50}
     RESPOISON={40, 60}
     RESENERGY={30, 50}
-    
+
     MAGICRESISTANCE={37.6, 42.5}
     TACTICS={70.6, 83.0}
     WRESTLING={50.1, 57.5}
@@ -639,21 +639,21 @@ DESCRIPTION=Yamandon
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=22000
     KARMA=-22000
-    
+
     STR={786, 930}
     DEX={251, 365}
     INT={101, 115}
     MAXHITS={1601, 1800}
-    
+
     RESPHYSICAL={65, 85}
     RESFIRE={70, 90}
     RESCOLD={50, 70}
     RESPOISON={50, 70}
     RESENERGY={50, 70}
-    
+
     ANATOMY={115.1, 130.0}
     MAGICRESISTANCE={117.6, 132.5}
     POISONING={120.1, 140.0}
@@ -665,7 +665,7 @@ ON=@CreateLoot
     //ITEM=magic_items
     ITEM=random_jewel,6
     ITEM=i_eggs_fresh,2
-    ITEM=i_treasure_map5,R99    
+    ITEM=i_treasure_map5,R99
     //ITEM=i_seed_bonsai
 
 
@@ -696,10 +696,10 @@ DESCRIPTION=Tsuki Wolf
 
 ON=@create
     NPC=brain_monster
-    
+
     FAME=8500
     KARMA=-8500
-    
+
     STR={401, 450}
     DEX={151, 200}
     INT={66, 76}
@@ -711,7 +711,7 @@ ON=@create
     RESCOLD={50, 70}
     RESPOISON={50, 70}
     RESENERGY={50, 70}
-    
+
     ANATOMY={65.1, 72.0}
     MAGICRESISTANCE={65.1, 70.0}
     TACTICS={95.1, 110.0}
@@ -758,21 +758,21 @@ DESCRIPTION=Revenant Lion
 
 ON=@create
     NPC=brain_monster
-    
+
     FAME=4000
     KARMA=-4000
-    
+
     STR={276, 325}
     DEX={156, 175}
     INT={76, 105}
     MAXHITS={251, 280}
-    
+
     RESPHYSICAL={40, 60}
     RESFIRE={20, 30}
     RESCOLD={50, 60}
     RESPOISON={55, 65}
     RESENERGY={40, 50}
-    
+
     EVALUATINGINTEL={80.1, 90.0}
     MAGERY={80.1, 90.0}
     POISONING={120.1, 130.0}
@@ -816,21 +816,21 @@ DESCRIPTION=Lady of the Snow
 
 ON=@create
    NPC=brain_monster
-    
+
     FAME=15200
     KARMA=-15200
-    
+
     STR={276, 305}
     DEX={106, 125}
     INT={471, 495}
-    
+
     MAXHITS={596, 625}
     RESPHYSICAL={45, 55}
     RESFIRE={40, 55}
     RESCOLD={70, 90}
     RESPOISON={60, 70}
     RESENERGY={65, 85}
-    
+
     MAGERY={95.1, 110.0}
     MAGICRESISTANCE={90.1, 105.0}
     TACTICS={80.1, 100.0}
@@ -870,26 +870,26 @@ ERALIMITGEAR=4
 ERALIMITPROPS=4
 
 CATEGORY=Monsters
-SUBSECTION=Yomotsu 
+SUBSECTION=Yomotsu
 DESCRIPTION=Yomotsu, Priest
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=9000
     KARMA=-9000
-    
+
     STR={486, 530}
     DEX={101, 115}
     INT={601, 670}
     MAXHITS={486, 530}
-    
+
     RESPHYSICAL={65, 85}
     RESFIRE={30, 50}
     RESCOLD={45, 65}
     RESPOISON={35, 55}
     RESENERGY={25, 50}
-    
+
     EVALUATINGINTEL={92.6, 107.5}
     MAGERY={105.1, 115.0}
     MEDITATION={100.1, 110.0}
@@ -936,16 +936,16 @@ DESCRIPTION=Crane
 
 ON=@Create
 	NPC=brain_animal
-    
+
     KARMA=200
-    
+
     STR={26, 35}
     DEX={16, 25}
     INT={11, 15}
     MAXHITS={26, 35}
-    
+
     RESPHYSICAL={5, 5}
-    
+
     MAGICRESISTANCE={4.1, 5.0}
     TACTICS={10.1, 11.0}
     WRESTLING={10.1, 11.0}
@@ -982,21 +982,21 @@ DESCRIPTION=Yomotsu, Elder
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=12000
     KARMA=-12000
-    
+
     STR={686, 830}
     DEX={251, 365}
     INT={17, 31}
     MAXHITS={801, 900}
-    
+
     RESPHYSICAL={65, 85}
     RESFIRE={30, 50}
     RESCOLD={45, 65}
     RESPOISON={35, 55}
     RESENERGY={25, 50}
-    
+
     ANATOMY={115.1, 130.0}
     MAGICRESISTANCE={100.1, 120.0}
     TACTICS={115.1, 130.0}

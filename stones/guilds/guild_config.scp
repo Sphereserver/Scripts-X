@@ -35,7 +35,7 @@ GUILDCONFIG_ALLOWTRANSFER 		    	1
 GUILDCONFIG_MAXMEMBERS			    		100						// 0 = unlimited
 GUILDCONFIG_MAXCANDIDATES		    		100						// 0 = unlimited
 GUILDCONFIG_MINTIME_NAME		    		6048000 			// 7 Days (in tenths of a sec)
-GUILDCONFIG_MINTIME_ABBREV		    	6048000 			// 7 Days (in tenths of a sec)	
+GUILDCONFIG_MINTIME_ABBREV		    	6048000 			// 7 Days (in tenths of a sec)
 GUILDCONFIG_MINTIME_ALIGN		    		6048000 			// 7 Days (in tenths of a sec)
 GUILDCONFIG_NAME_MINLENGTH		    	8
 GUILDCONFIG_NAME_MAXLENGTH		    	40

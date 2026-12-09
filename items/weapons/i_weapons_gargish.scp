@@ -393,7 +393,7 @@ DUPELIST=04073
 Expansion=RDS_SA
 ON=@Create
    HITPOINTS={36 48}
-   
+
 [ITEMDEF 048ae]
 DEFNAME=i_gargish_cleaver
 NAME=Gargish cleaver

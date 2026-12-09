@@ -60,7 +60,7 @@ ON=bee
 		ELSE
 			DORAND 2
 				SAY Tiny monsters art they. All their goodness is left behind in the hive.
-				SAY Twas a strange god that made such a creature that bites with its backside.		
+				SAY Twas a strange god that made such a creature that bites with its backside.
 			ENDDO
 		ENDIF
 	ELIF ( <SRC.KARMA.NEUTRAL> )
@@ -126,7 +126,7 @@ ON=honey
 			ENDDO
 		ENDIF
 	ENDIF
-ON=flower 
+ON=flower
 	IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 2

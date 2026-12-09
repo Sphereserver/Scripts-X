@@ -23,21 +23,21 @@ SUBSECTION=Wild
 DESCRIPTION=Tiger, Wild
 ON=@Create
    NPC=brain_monster
-   
+
    FAME=16000
    KARMA=-16000
-   
+
    STR={500 555}
    DEX={85 125}
    INT={85 165}
    MAXHITS={350 450}
-   
+
    RESPHYSICAL={55 75}
    RESFIRE={20 40}
    RESCOLD={55 65}
    RESPOISON={30 40}
    RESENERGY={25 35}
-   
+
    WRESTLING={89.6 95.1}
    TACTICS={100.2 102.5}
    MAGICRESISTANCE={88.4 98.0}
@@ -69,21 +69,21 @@ DESCRIPTION=Dimetrosaur
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=17000
     KARMA=-17000
-    
+
     STR={525 600}
     DEX={160 190}
     INT={370 435}
     MAXHITS={5300 5400}
-    
+
     RESPHYSICAL={80 90}
     RESFIRE={60 70}
     RESCOLD={60 70}
     RESPOISON={65 75}
     RESENERGY={65 75}
-    
+
     WRESTLING={115.1 125.0}
     TACTICS={100.1 120.0}
     POISONING={85.1 95.0}
@@ -121,21 +121,21 @@ DESCRIPTION=Gallusaurus
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=8100
     KARMA=-8100
-    
+
     STR={470 520}
     DEX={150 170}
     INT={140 260}
     MAXHITS={750 790}
-    
+
     RESPHYSICAL={50 70}
     RESFIRE={20 30}
     RESCOLD={20 30}
     RESPOISON={60 70}
     RESENERGY={20 25}
-    
+
     WRESTLING={80.1 90.0}
     TACTICS={80.1 90.0}
     MAGICRESISTANCE={75.1 80.0}
@@ -170,21 +170,21 @@ DESCRIPTION=Archaeosaurus
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=8100
     KARMA=-8100
-    
+
     STR={405 421}
     DEX={301 320}
     INT={201 224}
     MAXHITS={1818 2407}
-    
+
     RESPHYSICAL={2 3}
     RESFIRE={4 5}
     RESCOLD={2 3}
     RESPOISON={3 4}
     RESENERGY=3
-    
+
     WRESTLING={91.2 105.4}
     TACTICS={92.0 107.5}
     MAGICRESISTANCE={101.5 114.7}
@@ -217,21 +217,21 @@ DESCRIPTION=Dragon, Turtle Adult
 
 ON=@Create
     NPC=brain_dragon
-    
+
     FAME=11000
     KARMA=-11000
-    
+
     STR={750 800}
     DEX={185 240}
     INT={485 560}
     MAXHITS=60000
-    
+
     RESPHYSICAL={75 80}
     RESFIRE={65 75}
     RESCOLD={70 75}
     RESPOISON=100
     RESENERGY={65 75}
-    
+
     WRESTLING={225.0 225.7}
     TACTICS={105.9 107.0}
     MAGICRESISTANCE={93.2 118.1}
@@ -263,21 +263,21 @@ DESCRIPTION=Najasaurus
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=10000
     KARMA=-10000
-    
+
     STR={230 260}
     DEX={180 220}
     INT={20 30}
     MAXHITS={800 820}
-    
+
     RESPHYSICAL={45 55}
     RESFIRE={50 60}
     RESCOLD={45 55}
     RESPOISON=100
     RESENERGY={35 45}
-    
+
     WRESTLING={80.1 90.0}
     TACTICS={80.1 90.0}
     POISONING={90.1 100.0}
@@ -312,22 +312,22 @@ DESCRIPTION=Allosaurus
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=21000
     KARMA=-21000
-    
+
     STR={700 830}
     DEX=200
     INT={130 150}
     MAXHITS=18000
     MAXMANA={40 70}
-    
+
     RESPHYSICAL={65 75}
     RESFIRE={55 65}
     RESCOLD={60 70}
     RESPOISON={90 100}
     RESENERGY={60 70}
-    
+
     WRESTLING={120.1 150.0}
     TACTICS={120.1 140.0}
     POISONING={50.1 60.0}
@@ -364,28 +364,28 @@ DESCRIPTION=Saurosaurus
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=11000
     KARMA=-11000
-    
+
     STR={802 824}
     DEX={201 220}
     INT={403 440}
     MAXHITS={1321 1468}
-    
+
     RESPHYSICAL={75 85}
     RESFIRE={80 90}
     RESCOLD={45 55}
     RESPOISON={35 45}
     RESENERGY={45 55}
-    
+
     WRESTLING={113.2 129.6}
     TACTICS={111.9 119.3}
     MAGICRESISTANCE={75.1 89.5}
     ANATOMY={55.3 59.2}
     TAMING=101.1
-    
-    
+
+
 [CHARDEF 050c]
 DEFNAME=c_anchisaur
 NAME=Anchisaur
@@ -412,21 +412,21 @@ DESCRIPTION=Anchisaur
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=8000
     KARMA=-8000
-    
+
     STR={441 511}
     DEX={166 185}
     INT={362 431}
     MAXHITS={2663 3718}
-    
+
     RESPHYSICAL={3 4}
     RESFIRE={3 4}
     RESCOLD=1
     RESPOISON={2 3}
     RESENERGY={2 3}
-    
+
     WRESTLING={95.7 114.9}
     TACTICS={95.7 114.4}
     MAGICRESISTANCE={99.7 121.1}
@@ -459,18 +459,18 @@ DESCRIPTION=Myrmidex, Larvae
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=2500
     KARMA=-2500
-    
+
     STR={79 100}
     DEX={82 95}
     INT={38 57}
     MAXHITS={446 588}
-    
+
     RESPHYSICAL={1 2}
     RESPOISON={2 3}
-    
+
     WRESTLING={50.9 64.6}
     TACTICS={35.5 50.0}
     MAGICRESISTANCE={26.6 39.1}
@@ -503,21 +503,21 @@ DESCRIPTION=Dragon, Turtle Hatchling
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=16000
     KARMA=-16000
-    
+
     STR={550 650}
     DEX={55 65}
     INT={550 650}
     MAXHITS={550 850}
-    
+
     RESPHYSICAL={65 85}
     RESFIRE={80 90}
     RESCOLD={50 55}
     RESPOISON=60
     RESENERGY={70 75}
-    
+
     WRESTLING={140.0 150.0}
     TACTICS={110.0 120.0}
     MAGICRESISTANCE={130.0 140.0}
@@ -552,20 +552,20 @@ DESCRIPTION=Gorilla, Giant
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=35000
     KARMA=-35000
-    
+
     STR={986 1185}
     DEX={177 255}
     INT={151 250}
     MAXHITS=12500
-    
+
     WRESTLING=100.0
     TACTICS=100.0
     MAGICRESISTANCE=150.0
     ANATOMY={25.1 50.0}
-    
+
     RESPHYSICAL={65 80}
     RESFIRE={60 80}
     RESCOLD={50 60}
@@ -598,16 +598,16 @@ DESCRIPTION=Tiger, Cub
 
 ON=@Create
     NPC=brain_animal
-    
-    
+
+
     KARMA=500
-    
+
     STR=100
     DEX=100
     INT=20
     MAXHITS={50 60}
     RESPHYSICAL={5 10}
-    
+
     WRESTLING=50.0
     TACTICS=40.0
     MAGICRESISTANCE=5.0
@@ -640,21 +640,21 @@ DESCRIPTION=Tyrannosaurus Rex
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=24000
     KARMA=-24000
-    
+
     STR={986 1185}
     DEX={177 255}
     INT={151 250}
     MAXHITS=15000
-    
+
     RESPHYSICAL={65 80}
     RESFIRE={60 80}
     RESCOLD={50 60}
     RESPOISON=100
     RESENERGY={40 50}
-    
+
     ANATOMY={25.1 50.0}
     WRESTLING={140.0 150.0}
     TACTICS={120.0 140.0}
@@ -684,18 +684,18 @@ ON=@Create
     NPC=brain_animal
     FAME=300
     KARMA=-300
-    
+
     STR=400
     DEX=125
     INT={60 75}
     MAXHITS=240
-    
+
     RESPHYSICAL={40 50}
     RESFIRE={30 40}
     RESCOLD={30 40}
     RESPOISON={30 40}
     RESENERGY={30 40}
-    
+
     WRESTLING={30.1 40.0}
     TACTICS={30.1 40.0}
     MAGICRESISTANCE={20.1 30.0}
@@ -729,19 +729,19 @@ DESCRIPTION=Myrmidex, Drone
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=2500
     KARMA=-2500
-    
+
     STR={76 105}
     DEX={96 136}
     INT={25 44}
     MAXHITS={460 597}
-    
+
     WRESTLING={41.1 49.8}
     TACTICS={30.1 49.0}
     MAGICRESISTANCE={30.1 43.5}
-    
+
     RESPHYSICAL={1 5}
     RESFIRE={1 5}
     RESCOLD={1 5}
@@ -773,22 +773,22 @@ DESCRIPTION=Myrmidex, Warrior
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=8000
     KARMA=-8000
-    
+
     STR={500 600}
     DEX={82 95}
     INT={130 140}
     MAXHITS={2800 3000}
     MAXMANA={40 50}
-    
+
     RESPHYSICAL={1 10}
     RESFIRE={1 10}
     RESCOLD={1 10}
     RESPOISON={1 10}
     RESENERGY={1 10}
-    
+
     WRESTLING={90.0 100.0}
     TACTICS={90.0 100.0}
     MAGICRESISTANCE={70.0 80.0}
@@ -821,21 +821,21 @@ DESCRIPTION=Myrmidex, Queen
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=35000
     KARMA=-35000
-    
+
     STR={900 1000}
     DEX=535
     INT={1000 1200}
     MAXHITS=60000
-    
+
     RESPHYSICAL={80 90}
     RESFIRE={60 70}
     RESCOLD={60 70}
     RESPOISON={80 90}
     RESENERGY={60 70}
-    
+
     WRESTLING={110.0 120.0}
     TACTICS={120.0 130.0}
     MAGICRESISTANCE={120.0 130.0}
@@ -866,21 +866,21 @@ DESCRIPTION=Zipactriotl
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=35000
     KARMA=-35000
-    
+
     STR={900 1000}
     DEX={800 850}
     INT={1400 1600}
     MAXHITS=60000
-    
+
     RESPHYSICAL={80 90}
     RESFIRE={60 70}
     RESCOLD={60 70}
     RESPOISON={50 60}
     RESENERGY={70 80}
-    
+
     WRESTLING={110.0 120.0}
     TACTICS={110.0 120.0}
     MAGICRESISTANCE={120.0 130.0}
@@ -910,21 +910,21 @@ DESCRIPTION=Kotl Automaton
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=14000
     KARMA=-14000
-    
+
     STR={800 900}
     DEX={65 75}
     INT={250 270}
     MAXHITS={820 880}
-    
+
     RESPHYSICAL={45 50}
     RESFIRE={45 50}
     RESCOLD={45 50}
     RESPOISON={45 50}
     RESENERGY={45 50}
-    
+
     WRESTLING={90.1 110.0}
     TACTICS={80.1 100.0}
     PARRYING={70.1 80.0}
@@ -959,21 +959,21 @@ DESCRIPTION=Lasher
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME=300
     KARMA=-300
-    
+
     STR=400
     DEX=125
     INT={60 75}
     MAXHITS=240
-    
+
     RESPHYSICAL={40 50}
     RESFIRE={30 40}
     RESCOLD={30 40}
     RESPOISON={30 40}
     RESENERGY={30 40}
-    
+
     WRESTLING={30.1 40.0}
     TACTICS={30.1 40.0}
     MAGICRESISTANCE={20.1 30.0}
@@ -1006,17 +1006,17 @@ DESCRIPTION=Horse, Palomino
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME=300
     KARMA=-300
-    
+
     STR={45 65}
     DEX={55 75}
     INT={5 10}
     MAXHITS={35 40}
-    
+
     RESPHYSICAL={15 20}
-    
+
     WRESTLING={30.1 40.0}
     TACTICS={30.1 40.0}
     MAGICRESISTANCE={25.1 30.0}
@@ -1049,20 +1049,20 @@ DESCRIPTION=Windrunner
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME=300
     KARMA=-300
-    
+
     STR=400
     DEX=125
     MAXHITS=240
-    
+
     RESPHYSICAL={40 50}
     RESFIRE={30 40}
     RESCOLD={30 40}
     RESPOISON={30 40}
     RESENERGY={30 40}
-    
+
     WRESTLING={30.1 40.0}
     TACTICS={30.1 40.0}
     MAGICRESISTANCE={20.1 30.0}
@@ -1097,18 +1097,18 @@ ON=@Create
     NPC=brain_monster
     //FAME=//FIXME
     //KARMA=
-    
+
     STR={1100 1300}
     DEX={150 170}
     INT={270 300}
     MAXHITS={1000 1200}
-    
+
     RESPHYSICAL={70 80}
     RESFIRE={20 40}
     RESCOLD={40 50}
     RESPOISON={35 45}
     RESENERGY={30 50}
-    
+
     WRESTLING={90.1 110.0}
     TACTICS={90.1 100.0}
     PARRYING={70.1 85.0}
@@ -1143,21 +1143,21 @@ DESCRIPTION=Tiger, Saber-tooth
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=11000
     KARMA=-11000
-    
+
     STR={500 520}
     DEX={400 420}
     INT={440 460}
     MAXHITS={360 420}
-    
+
     RESPHYSICAL={45 65}
     RESFIRE={30 40}
     RESCOLD={50 60}
     RESPOISON={25 35}
     RESENERGY={40 50}
-    
+
     WRESTLING={100.1 110.0}
     TACTICS={90.1 100.0}
     PARRYING={80.1 110.0}
@@ -1190,26 +1190,26 @@ DESCRIPTION=Drake, Platinum
 
 ON=@Create
     NPC=brain_dragon
-    
+
     FAME=5500
     KARMA=-5500
-    
+
     STR={400 430}
     DEX={130 160}
     INT={100 140}
     MAXHITS={240 260}
-    
+
     RESPHYSICAL={30 50}
     RESFIRE={30 50}
     RESCOLD={30 50}
     RESPOISON={30 50}
     RESENERGY={30 50}
-    
+
     WRESTLING={65.1 80.0}
     TACTICS={65.1 90.0}
     MAGICRESISTANCE={65.1 80.0}
     DETECTINGHIDDEN=50.6
-    TAMING=84.3            
+    TAMING=84.3
 
 
 [CHARDEF 058a]
@@ -1237,27 +1237,27 @@ DESCRIPTION=Drake, Platinum Elemental
 
 ON=@Create
     NPC=brain_dragon
-    
+
     FAME=5500
     KARMA=-5500
-    
+
     STR={400 430}
     DEX={130 160}
     INT={100 140}
     MAXHITS={240 260}
-    
+
     RESPHYSICAL={30 50}
     RESFIRE={30 50}
     RESCOLD={30 50}
     RESPOISON={30 50}
     RESENERGY={30 50}
-    
+
     WRESTLING={65.1 80.0}
     TACTICS={65.1 90.0}
     MAGICRESISTANCE={65.1 80.0}
     DETECTINGHIDDEN=50.6
     TAMING=84.3
-    
+
     SetRandomDrakeElementalDamage
 
 
@@ -1286,21 +1286,21 @@ DESCRIPTION=Drake, Crimson
 
 ON=@Create
     NPC=brain_dragon
-    
+
     FAME=5500
     KARMA=-5500
-    
+
     STR={400 430}
     DEX={130 160}
     INT={100 140}
     MAXHITS={240 260}
-    
+
     RESPHYSICAL={30 50}
     RESFIRE={30 50}
     RESCOLD={30 50}
     RESPOISON={30 50}
     RESENERGY={30 50}
-    
+
     WRESTLING={65.1 80.0}
     TACTICS={65.1 90.0}
     MAGICRESISTANCE={65.1 80.0}
@@ -1333,32 +1333,32 @@ DESCRIPTION=Drake, Crimson Elemental
 
 ON=@Create
     NPC=brain_dragon
-    
+
     FAME=5500
     KARMA=-5500
-    
+
     STR={400 430}
     DEX={130 160}
     INT={100 140}
     MAXHITS={240 260}
-    
+
     RESPHYSICAL={30 50}
     RESFIRE={30 50}
     RESCOLD={30 50}
     RESPOISON={30 50}
     RESENERGY={30 50}
-    
+
     WRESTLING={65.1 80.0}
     TACTICS={65.1 90.0}
     MAGICRESISTANCE={65.1 80.0}
     DETECTINGHIDDEN=50.6
     TAMING=84.3
-    
+
     SetRandomDrakeElementalDamage
 
 
 [FUNCTION SetRandomDrakeElementalDamage]
-//This function is used by elemental version of Platinum/Crimson Drake to generate NPCs with random elemental damage 
+//This function is used by elemental version of Platinum/Crimson Drake to generate NPCs with random elemental damage
 //PS: There's no color for physical damage because it's already the non-elemental version of these drakes
 DORAND 4
     BEGIN
@@ -1405,21 +1405,21 @@ DESCRIPTION=Drake, Stygian
 
 ON=@Create
     NPC=brain_dragon
-    
+
     FAME=5500
     KARMA=-5500
-    
+
     STR={800 830}
     DEX={85 125}
     INT={400 450}
     MAXHITS={480 510}
-    
+
     RESPHYSICAL={55 65}
     RESFIRE={60 70}
     RESCOLD={30 40}
     RESPOISON={20 30}
     RESENERGY={60 70}
-    
+
     WRESTLING={90.1 100.0}
     TACTICS={90.1 105.0}
     MAGICRESISTANCE={90.1 105.0}
@@ -1456,22 +1456,22 @@ DESCRIPTION=Drake, Stygian Elemental
 
 ON=@Create
     COLOR={0 1 0482 1 048e 1}
-    
+
     NPC=brain_dragon
     FAME=5500
     KARMA=-5500
-    
+
     STR={800 830}
     DEX={85 125}
     INT={400 450}
     MAXHITS={480 510}
-    
+
     RESPHYSICAL={55 65}
     RESFIRE={60 70}
     RESCOLD={30 40}
     RESPOISON={20 30}
     RESENERGY={60 70}
-    
+
     WRESTLING={90.1 100.0}
     TACTICS={90.1 105.0}
     MAGICRESISTANCE={90.1 105.0}
@@ -1508,18 +1508,18 @@ ON=@Create
     NPC=brain_monster
     //FAME=//FIXME
     //KARMA=
-    
+
     STR={290 330}
     DEX={180 220}
     INT={180 220}
     MAXHITS={180 220}
-    
+
     RESPHYSICAL={55 65}
     RESFIRE={25 35}
     RESCOLD={55 65}
     RESPOISON={25 35}
     RESENERGY={25 35}
-    
+
     WRESTLING={80.1 90.0}
     TACTICS={60.1 70.0}
     MAGICRESISTANCE={40.1 60.0}
@@ -1553,21 +1553,21 @@ DESCRIPTION=Mite, Frost
 
 ON=@Create
     NPC=brain_monster
-    
+
     //FAME=//FIXME
     //KARMA=
-    
+
     STR={1000 1030}
     DEX={150 180}
     INT={250 280}
     MAXHITS={800 1000}
-    
+
     RESPHYSICAL={50 65}
     RESFIRE={15 25}
     RESCOLD={85 95}
     RESPOISON={50 65}
     RESENERGY={40 55}
-    
+
     WRESTLING={100.1 120.0}
     TACTICS={100.1 110.0}
     MAGICRESISTANCE={75.1 90.0}
@@ -1603,21 +1603,21 @@ DESCRIPTION=Ossein Ram
 
 ON=@Create
     NPC=brain_monster
-    
+
     //FAME=//FIXME
     //KARMA=
-    
+
     STR={300 370}
     DEX={80 120}
     INT={110 150}
     MAXHITS={420 520}
-    
+
     RESPHYSICAL={50 60}
     RESFIRE={10 20}
     RESCOLD={40 50}
     RESPOISON={30 40}
     RESENERGY={40 50}
-    
+
     WRESTLING={80.1 90.0}
     TACTICS={80.1 90.0}
     MAGICRESISTANCE={70.1 80.0}
@@ -1652,21 +1652,21 @@ DESCRIPTION=Lion, Adult
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=11000
     KARMA=-11000
-    
+
     STR={700 720}
     DEX={200 220}
     INT={120 140}
     MAXHITS={350 370}
-    
+
     RESPHYSICAL={50 60}
     RESFIRE={30 40}
     RESCOLD={30 40}
     RESPOISON={30 40}
     RESENERGY={20 30}
-    
+
     WRESTLING={100.1 110.0}
     TACTICS={90.1 100.0}
     PARRYING={75.1 90.0}
@@ -1697,21 +1697,21 @@ DESCRIPTION=Hydros (Water)
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=20000
     KARMA=-20000
-    
+
     STR={1900 2200}
     DEX={200 280}
     INT={900 1200}
     MAXHITS=10000
-    
+
     RESPHYSICAL={80 90}
     RESFIRE={70 90}
     RESCOLD={80 95}
     RESPOISON={60 90}
     RESENERGY={80 85}
-    
+
     ANATOMY={0.0 30.0}
     DETECTINGHIDDEN=100.0
     MAGICRESISTANCE={100.0 140.0}
@@ -1745,21 +1745,21 @@ DESCRIPTION=Jack in the Box
 
 ON=@Create
     NPC=brain_monster
-    
+
     //FAME=//FIXME
     //KARMA=
-    
+
     STR={200 230}
     DEX={150 180}
     INT={700 800}
     MAXHITS=5000
-    
+
     RESPHYSICAL={50 80}
     RESFIRE={50 80}
     RESCOLD={50 80}
     RESPOISON={50 80}
     RESENERGY={50 80}
-    
+
     ANATOMY=25.0
     DETECTINGHIDDEN=100.0
     MAGICRESISTANCE=120.0
@@ -1795,21 +1795,21 @@ DESCRIPTION=Lithos (Earth)
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=20000
     KARMA=-20000
-    
+
     STR={1900 2200}
     DEX={200 280}
     INT={900 1200}
     MAXHITS=10000
-    
+
     RESPHYSICAL={70 85}
     RESFIRE={60 90}
     RESCOLD={80 95}
     RESPOISON={65 85}
     RESENERGY={80 85}
-    
+
     ANATOMY={0.0 30.0}
     DETECTINGHIDDEN=100.0
     MAGICRESISTANCE={100.0 140.0}
@@ -1842,21 +1842,21 @@ DESCRIPTION=Stratos (Air)
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=20000
     KARMA=-20000
-    
+
     STR={1900 2200}
     DEX={200 280}
     INT={900 1200}
     MAXHITS=10000
-    
+
     RESPHYSICAL={45 95}
     RESFIRE={35 90}
     RESCOLD={50 95}
     RESPOISON={30 85}
     RESENERGY={40 85}
-    
+
     ANATOMY={0.0 30.0}
     DETECTINGHIDDEN=100.0
     MAGICRESISTANCE={100.0 140.0}
@@ -1889,21 +1889,21 @@ DESCRIPTION=Pyros (Fire)
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=20000
     KARMA=-20000
-    
+
     STR={1900 2200}
     DEX={200 280}
     INT={900 1200}
     MAXHITS=10000
-    
+
     RESPHYSICAL={40 95}
     RESFIRE={35 90}
     RESCOLD={40 90}
     RESPOISON={35 85}
     RESENERGY={35 85}
-    
+
     ANATOMY={0.0 30.0}
     DETECTINGHIDDEN=100.0
     MAGICRESISTANCE={100.0 140.0}
@@ -1960,21 +1960,21 @@ DESCRIPTION=Eowmu
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME=300
     KARMA=-300
-    
+
     STR=400
     DEX=125
     INT={50 55}
     MAXHITS=240
-    
+
     RESPHYSICAL={40 50}
     RESFIRE={30 40}
     RESCOLD={30 40}
     RESPOISON={30 40}
     RESENERGY={30 40}
-    
+
     WRESTLING={30.1 40.0}
     TACTICS={30.1 40.0}
     MAGICRESISTANCE={20.1 30.0}
@@ -2006,21 +2006,21 @@ DESCRIPTION=Cat, Skeletal
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME=300
     KARMA=-300
-    
+
     STR=400
     DEX=125
     INT={50 55}
     MAXHITS=240
-    
+
     RESPHYSICAL={40 50}
     RESFIRE={30 40}
     RESCOLD={30 40}
     RESPOISON={30 40}
     RESENERGY={30 40}
-    
+
     WRESTLING={30.1 40.0}
     TACTICS={30.1 40.0}
     MAGICRESISTANCE={20.1 30.0}
@@ -2051,22 +2051,22 @@ DESCRIPTION=Khal Ankur
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=28000
     KARMA=-28000
-    
+
     STR={700 800}
     DEX={500 600}
     INT={800 900}
     MAXHITS=30000
     MAXSTAM={200 300}
-    
+
     RESPHYSICAL={80 90}
     RESFIRE={70 80}
     RESCOLD={70 80}
     RESPOISON={80 90}
     RESENERGY={80 90}
-    
+
     DETECTINGHIDDEN=100.0
     MAGICRESISTANCE=150.0
     PARRYING={60.0 80.0}
@@ -2081,73 +2081,73 @@ NAME=Krumpus
 SOUND=0680
 ICON=i_pet_krumpus
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 CATEGORY=Monsters
 SUBSECTION=miscellanous
 DESCRIPTION=Krumpus
- 
+
 ON=@Create
      NPC=brain_monster
-     
+
      FAME=5000
      KARMA=-5000
-     
+
      STR={100, 200}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={100, 200}
- 
+
 [CHARDEF 05cd]
 DEFNAME=c_krumpus_small
 NAME=Krumpus small
 SOUND=0680
 ICON=i_pet_krumpus_small
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 CATEGORY=Monsters
 SUBSECTION=miscellanous
 DESCRIPTION=Krumpus small
- 
+
 ON=@Create
      NPC=brain_monster
-     
+
      FAME=5000
      KARMA=-5000
-     
+
      STR={100, 200}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={100, 200}
- 
+
 [CHARDEF 05e6]
 DEFNAME=c_coconut_crab_mount
 NAME=Coconut crab
 SOUND=05d4
 ICON=i_pet_crab_coconut_mount
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
@@ -2158,434 +2158,434 @@ TEVENTS=e_horses
 CATEGORY=Mounts
 SUBSECTION=Domestic
 DESCRIPTION=Coconut crab
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={100, 200}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={100, 200}
- 
+
 [CHARDEF 05e7]
 DEFNAME=c_coconut_crab_small
 NAME=Coconut crab
 SOUND=05d4
 ICON=i_pet_crab_coconut_small
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 CATEGORY=Animal
 SUBSECTION=Domestic
 DESCRIPTION=Coconut crab small
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
- 
+
 [CHARDEF 05e8]
 DEFNAME=c_coconut_crab_large
 NAME=Coconut crab
 SOUND=05d4
 ICON=i_pet_crab_coconut_large
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 CATEGORY=Animal
 SUBSECTION=Domestic
 DESCRIPTION=Coconut crab
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
- 
+
 [CHARDEF 05f6]
 DEFNAME=c_war_boar_mount
 NAME=War Boar
 SOUND=snd_animals_horse1
 ICON=i_pet_war_boar_mount
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 TEVENTS=e_horses
- 
+
 CATEGORY=Mounts
 SUBSECTION=Domestic
 DESCRIPTION=War Boar
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
- 
+
 [CHARDEF 05f7]
 DEFNAME=c_capybara_mount
 NAME=Capybara
 SOUND=snd_animals_horse1
 ICON=i_pet_capybara_mount
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 TEVENTS=e_horses
- 
+
 CATEGORY=Mounts
 SUBSECTION=Domestic
 DESCRIPTION=Capybara
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
- 
+
 [CHARDEF 05f8]
 DEFNAME=c_capybara_baby
 NAME=Capybara baby
 SOUND=snd_animals_horse1
 ICON=i_pet_capybara_baby
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 CATEGORY=Animal
 SUBSECTION=Domestic
 DESCRIPTION=Capybara baby
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
- 
+
 [CHARDEF 0605]
 DEFNAME=c_rabbit_doom
 NAME=Doom Rabbit
 SOUND=snd_animals_horse1
 ICON=i_pet_rabbit_doom
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 TEVENTS=e_horses
- 
+
 CATEGORY=Animal
 SUBSECTION=Domestic
 DESCRIPTION=Doom Rabbit
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
- 
+
 [CHARDEF 0606]
 DEFNAME=c_rabbit_doom_baby
 NAME=Doom Rabbit baby
 SOUND=snd_animals_horse1
 ICON=i_pet_rabbit_doom_baby
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 CATEGORY=Animal
 SUBSECTION=Domestic
 DESCRIPTION=Doom Rabbit baby
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
- 
+
 [CHARDEF 060a]
 DEFNAME=c_dog_newfoundland
 NAME=Newfoundland Dog
 SOUND=snd_animals_horse1
 ICON=i_pet_dog_newfoundland
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 TEVENTS=e_horses
- 
+
 CATEGORY=Mounts
 SUBSECTION=Domestic
 DESCRIPTION=Newfoundland Dog
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
- 
+
 [CHARDEF 060b]
 DEFNAME=c_dog_malamut
 NAME=Alaskan Malamut Dog
 SOUND=snd_animals_horse1
 ICON=i_pet_dog_malamut
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 TEVENTS=e_horses
- 
+
 CATEGORY=Mounts
 SUBSECTION=Domestic
 DESCRIPTION=Alaskan Malamut Dog
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
- 
+
 [CHARDEF 060c]
 DEFNAME=c_dog_dane
 NAME=Great Dane Dog
 SOUND=snd_animals_horse1
 ICON=i_pet_dog_dane
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 TEVENTS=e_horses
- 
+
 CATEGORY=Mounts
 SUBSECTION=Domestic
 DESCRIPTION=Great Dane Dog
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
- 
+
 [CHARDEF 060d]
 DEFNAME=c_dog_bernard
 NAME=Bernard Dog
 SOUND=snd_animals_horse1
 ICON=i_pet_dog_bernard
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 TEVENTS=e_horses
- 
+
 CATEGORY=Mounts
 SUBSECTION=Domestic
 DESCRIPTION=Bernard Dog
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
- 
+
 [CHARDEF 060f]
 DEFNAME=c_dog_terier
 NAME=Black Terrier Dog
 SOUND=snd_animals_horse1
 ICON=i_pet_dog_terier
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 TEVENTS=e_horses
- 
+
 CATEGORY=Mounts
 SUBSECTION=Domestic
 DESCRIPTION=Black Terrier Dog
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
- 
+
 [CHARDEF 0610]
 DEFNAME=c_dog_rottweiler
 NAME=Rottweiler Dog
 SOUND=snd_animals_horse1
 ICON=i_pet_dog_rottweiler
 CAN=mt_walk|mt_run
- 
+
 DAM=3, 4
 ARMOR=9
 HEIGHT=16
- 
+
 RESOURCES=3 i_ribs_raw, 10 i_hide
 FOODTYPE=55 t_crops,55 t_fruit,55 t_grain, 64 t_grass
 DESIRES=e_horses,c_man,c_woman
 AVERSIONS=e_carnivores3
- 
+
 TEVENTS=e_horses
- 
+
 CATEGORY=Mounts
 SUBSECTION=Domestic
 DESCRIPTION=Rottweiler Dog
- 
+
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}

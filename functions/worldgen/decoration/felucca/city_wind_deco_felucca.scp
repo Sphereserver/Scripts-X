@@ -369,7 +369,7 @@ serv.newitem=09BC
 new.attr=attr_static
 new.p=5348 59 19
 //sausage
-serv.newitem=09C1 
+serv.newitem=09C1
 new.attr=attr_static
 new.p=5348 52 19
 //spoon
@@ -424,7 +424,7 @@ serv.newitem=09EB
 new.attr=attr_static
 new.p=5346 49 19
 //milk
-serv.newitem=09F0 
+serv.newitem=09F0
 new.attr=attr_static
 new.p=5180 19 31
 //cut of ribs
@@ -439,7 +439,7 @@ serv.newitem=09F4
 new.attr=attr_static
 new.p=5344 78 31
 //fork
-serv.newitem=09F5 
+serv.newitem=09F5
 new.attr=attr_static
 new.p=5342 83 31
 //knife
@@ -895,14 +895,14 @@ serv.newitem=0EFD
 new.attr=attr_static
 new.p=5307 88 15
 //Orange Potion
-serv.newitem=0F07 
+serv.newitem=0F07
 new.attr=attr_static
 new.p=5301 87 19
 //Blue Potion
-serv.newitem=0F08 
+serv.newitem=0F08
 new.attr=attr_static
 new.p=5145 65 27
-serv.newitem=0F08 
+serv.newitem=0F08
 new.attr=attr_static
 new.p=5301 87 19
 //Green Potion
@@ -970,7 +970,7 @@ serv.newitem=0F7F
 new.attr=attr_static
 new.p=5144 66 28
 //Dragon's Blood
-serv.newitem=0F82 
+serv.newitem=0F82
 new.attr=attr_static
 new.p=5292 90 23
 //Garlic
@@ -1057,11 +1057,11 @@ new.attr=attr_static
 new.p=5240 178 21
 //book
 serv.newitem=0FF4
-new.name=Talking To Wisps 
+new.name=Talking To Wisps
 new.attr=attr_static
 new.p=5239 148 19
 //book
-serv.newitem=0FF4 
+serv.newitem=0FF4
 new.name=Guide To Guilds
 new.attr=attr_static
 new.p=5240 179 21

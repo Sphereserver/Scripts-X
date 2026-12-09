@@ -316,9 +316,6 @@ ON=@Create
 //Skinning Knife
 DUPEITEM=0ec4
 
-
-
-
 [ITEMDEF 0f43]
 DEFNAME=i_hatchet
 TYPE=t_weapon_axe
@@ -646,9 +643,6 @@ DESCRIPTION=Tribal Spear
 ON=@Create
    COLOR=0 //FIXME: unknown color
    HITPOINTS=80
-
-
-
 
 [ITEMDEF 0fb4]
 DEFNAME=i_hammer_sledge
@@ -1275,9 +1269,6 @@ ON=@Create
 //two handed axe
 DUPEITEM=01442
 
-
-
-
 [ITEMDEF 026ba]
 DEFNAME=i_scythe
 NAME=scythe
@@ -1474,8 +1465,6 @@ DUPELIST=026cb
 Expansion=RDS_AOS
 ON=@Create
    HITPOINTS={36 48}
-
-
 
 [ITEMDEF 026c4]
 //scythe
@@ -1918,8 +1907,6 @@ SKILLMAKE=Alchemy 95.1
 CATEGORY=Provisions - Weapons
 SUBSECTION=Thrown
 DESCRIPTION=Egg Bomb
-
-
 
 [ITEMDEF 02d20]
 DEFNAME=i_elven_spellblade

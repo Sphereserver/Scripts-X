@@ -17,7 +17,6 @@ DUPELIST=0172d
 ON=@Create
    MOREM=1
 
-
 [ITEMDEF 09d0]
 DEFNAME=i_fruit_apple
 NAME=apple%s
@@ -55,7 +54,6 @@ DESCRIPTION=Peach
 DUPELIST=0172c
 ON=@Create
    MOREM=1
-
 
 [ITEMDEF 0c37]
 //flowers
@@ -5170,91 +5168,172 @@ DUPEITEM=039a3
 //Giant Oak Foliage
 DUPEITEM=039a3
 
-
-
 [ITEMDEF 03a9c]
+
 [ITEMDEF 03a9d]
+
 [ITEMDEF 03a9e]
+
 [ITEMDEF 03a9f]
+
 [ITEMDEF 03aa0]
+
 [ITEMDEF 03aa1]
+
 [ITEMDEF 03aa2]
+
 [ITEMDEF 03aa3]
+
 [ITEMDEF 03aa4]
+
 [ITEMDEF 03aa5]
+
 [ITEMDEF 03aa6]
+
 [ITEMDEF 03aa7]
+
 [ITEMDEF 03aa8]
+
 [ITEMDEF 03aa9]
+
 [ITEMDEF 03aaa]
+
 [ITEMDEF 03aab]
+
 [ITEMDEF 03aac]
+
 [ITEMDEF 03aad]
+
 [ITEMDEF 03aae]
+
 [ITEMDEF 03aaf]
+
 [ITEMDEF 03ab0]
+
 [ITEMDEF 03ab1]
+
 [ITEMDEF 03ab2]
+
 [ITEMDEF 03ab3]
+
 [ITEMDEF 03ab4]
+
 [ITEMDEF 03ab5]
+
 [ITEMDEF 03ab6]
+
 [ITEMDEF 03ab7]
+
 [ITEMDEF 03ab8]
+
 [ITEMDEF 03ab9]
+
 [ITEMDEF 03aba]
+
 [ITEMDEF 03abb]
+
 [ITEMDEF 03abc]
+
 [ITEMDEF 03abd]
+
 [ITEMDEF 03abe]
+
 [ITEMDEF 03abf]
+
 [ITEMDEF 03ac0]
+
 [ITEMDEF 03ac1]
+
 [ITEMDEF 03ac2]
+
 [ITEMDEF 03ac3]
+
 [ITEMDEF 03ac4]
+
 [ITEMDEF 03ac5]
+
 [ITEMDEF 03ac6]
+
 [ITEMDEF 03ac7]
+
 [ITEMDEF 03ac8]
+
 [ITEMDEF 03ac9]
+
 [ITEMDEF 03aca]
+
 [ITEMDEF 03acb]
+
 [ITEMDEF 03acc]
+
 [ITEMDEF 03acd]
+
 [ITEMDEF 03ace]
+
 [ITEMDEF 03acf]
+
 [ITEMDEF 03ad0]
+
 [ITEMDEF 03ad1]
+
 [ITEMDEF 03ad2]
+
 [ITEMDEF 03ad3]
+
 [ITEMDEF 03ad4]
+
 [ITEMDEF 03ad5]
+
 [ITEMDEF 03ad6]
+
 [ITEMDEF 03ad7]
+
 [ITEMDEF 03ad8]
+
 [ITEMDEF 03ad9]
+
 [ITEMDEF 03ada]
+
 [ITEMDEF 03adb]
+
 [ITEMDEF 03adc]
+
 [ITEMDEF 03add]
+
 [ITEMDEF 03ade]
+
 [ITEMDEF 03adf]
+
 [ITEMDEF 03ae0]
+
 [ITEMDEF 03ae1]
+
 [ITEMDEF 03ae2]
+
 [ITEMDEF 03ae3]
+
 [ITEMDEF 03ae4]
+
 [ITEMDEF 03ae5]
+
 [ITEMDEF 03ae6]
+
 [ITEMDEF 03ae7]
+
 [ITEMDEF 03ae8]
+
 [ITEMDEF 03ae9]
+
 [ITEMDEF 03aea]
+
 [ITEMDEF 03aeb]
+
 [ITEMDEF 03aec]
+
 [ITEMDEF 03aed]
+
 [ITEMDEF 03aee]
+
 [ITEMDEF 03aef]
 NAME=tree
 

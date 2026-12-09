@@ -166,7 +166,7 @@ ON=i_ring_silver <name> (<resmake>)
 MAKEITEM=i_ring_silver
 
 ON=i_bracelet_silver <name> (<resmake>)
-MAKEITEM=i_bracelet_silver 
+MAKEITEM=i_bracelet_silver
 
 [SKILLMENU sm_wood_stuff]
 Wooden Items

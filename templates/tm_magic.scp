@@ -14,7 +14,6 @@ random_stationary          { i_brazier_2 1 i_statue_stone_sm 1 }
 random_activators          { random_crystal_balls 1 random_stationary 1 }
 random_magic_related_items { random_reagent 2 random_unknown_scrolls 3 random_wearables 1 random_activators 1 }
 
-
 [DEFNAME items_scrolls]
 random_scroll          { random_scroll_magery 1 random_scroll_necro 1 random_scroll_mystic 1 }
 random_scroll_magery   { random_lower_scroll 1 random_upper_scroll 1 }
@@ -214,15 +213,12 @@ SUBSECTION=Wand Templates
 DESCRIPTION=All Magery
 ITEM={ random_wand_one 128 random_wand_two 64 random_wand_three 32 random_wand_four 16 random_wand_five 8 random_wand_six 4 random_wand_seven 2 random_wand_eight 1 }
 
-
 [TEMPLATE random_wand_magic]
 NAME=Random magic wand
 CATEGORY=Item Templates
 SUBSECTION=Wand Templates
 DESCRIPTION=All Wands
 ITEM={ random_wand_one 256 random_wand_two 128 random_wand_three 64 random_wand_four 32 random_wand_five 16 random_wand_six 8 random_wand_seven 4 random_wand_eight 2 random_wand_new 1 }
-
-
 
 [TEMPLATE bag_of_magery]
 CATEGORY=Provisions - GM Items

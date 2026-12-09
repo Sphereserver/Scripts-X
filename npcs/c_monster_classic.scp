@@ -34,7 +34,7 @@ ON=@Create
      DEX={46, 65}
      INT={46, 70}
      MAXHITS={100, 117}
-     
+
      RESPHYSICAL={30, 35}
      RESFIRE={15, 25}
      RESCOLD={15, 25}
@@ -73,21 +73,21 @@ DESCRIPTION=Ettin
 
 ON=@Create
      NPC=brain_monster
-     
+
      FAME=3000
      KARMA=-3000
-     
+
      STR={136, 165}
      DEX={56, 75}
      INT={31, 55}
      MAXHITS={82, 99}
-     
+
      RESPHYSICAL={35, 40}
      RESFIRE={15, 25}
      RESCOLD={40, 50}
      RESPOISON={15, 25}
      RESENERGY={15, 25}
-     
+
      MAGICRESISTANCE={40.1, 55.0}
      TACTICS={50.1, 70.0}
      WRESTLING={50.1, 60.0}
@@ -121,7 +121,7 @@ DESCRIPTION=Zombie
 
 ON=@Create
      NPC=brain_monster
-     
+
      BLOODCOLOR=colors_green
 
      FAME=600
@@ -168,14 +168,14 @@ DESCRIPTION=Gargoyle
 
 ON=@Create
      NPC=brain_monster
-     
+
      FAME=5000
      KARMA={-4000 -4999}
-     
+
      STR={145 175}
      DEX={76 95}
      INT={81 105}
-     
+
      PARRYING={35.0 45.0}
      MAGERY={70.0 85.0}
      MAGICRESISTANCE={70.0 85.0}
@@ -207,22 +207,20 @@ DESCRIPTION=Eagle
 
 ON=@create
      NPC=brain_animal
-     
+
      FAME=300
-     
+
      STR={31, 47}
      DEX={36, 60}
      INT={8, 20}
      MAXHITS={20, 27}
-     
 
-     
      RESPHYSICAL={20, 25}
      RESFIRE={10, 15}
      RESCOLD={20, 25}
      RESPOISON={5, 10}
      RESENERGY={5, 10}
-     
+
      MAGICRESISTANCE={15.3, 30.0}
      TACTICS={18.1, 37.0}
      WRESTLING={20.1, 30.0}
@@ -255,15 +253,15 @@ DESCRIPTION=Bird, Generic
 ON=@create
      NPC=brain_animal
      FAME=150
-     
+
      STR=10
      DEX={25, 35}
      INT=10
-     
+
      WRESTLING={4.2, 6.4}
      TACTICS={4.0, 6.0}
      MAGICRESISTANCE={4.0, 5.0}
-     
+
 
 [CHARDEF 07]
 DEFNAME=c_orc_captain
@@ -275,7 +273,7 @@ DAM=5,15
 ARMOR=34
 HEIGHT=15
 
-RESOURCES=1 i_ribs_raw 
+RESOURCES=1 i_ribs_raw
 FOODTYPE=15 t_meat_raw
 DESIRES=i_gold,spk_orc
 
@@ -342,8 +340,6 @@ ON=@Create
      DEX={26, 45}
      INT={26, 40}
      MAXHITS={94, 108}
-     
-
 
      RESPHYSICAL={15, 20}
      RESFIRE={15, 25}
@@ -411,7 +407,7 @@ ON=@CreateLoot
      ITEM=i_treasure_map4,R99
 
 [CHARDEF 0a]	//This is the  LBR graphic of the daemon that replaced the cooler sword-wielding daemon.
-DEFNAME=c_daemon_2 
+DEFNAME=c_daemon_2
 NAME=#NAMES_DAEMON
 SOUND=snd_monster_daemon1
 ICON=i_pet_daemon
@@ -432,10 +428,10 @@ DESCRIPTION=Daemon 2
 
 ON=@Create
    NPC=brain_monster
-   
+
    FAME={1500 1999}
    KARMA={-1000 -1999}
-   
+
    STR={476, 505}
    DEX={76, 95}
    INT={301, 325}
@@ -453,11 +449,11 @@ ON=@Create
    TACTICS={70.1, 80.0}
    WRESTLING={60.1, 80.0}
 
-   
+
 ON=@CreateLoot
    ITEMNEWBIE=random_weapon_sword_normal
    ITEM=loot_demon
-   
+
 [CHARDEF 0a4]
 DEFNAME=c_energy_vortex
 NAME=energy vortex
@@ -681,8 +677,6 @@ ON=@CreateLoot
      //ITEM=magic_items
      ITEM=i_treasure_map4,R99
 
-
-     
 [CHARDEF 0d]
 DEFNAME=c_elemental_air
 NAME=Air Elemental
@@ -702,25 +696,25 @@ DESCRIPTION=Elemental, Air
 
 ON=@Create
      NPC=brain_monster
-     
+
      BLOODCOLOR=colors_white
-     
+
      FAME=4500
      KARMA=-4500
-     
+
      COLOR=04001
-     
+
      STR={126, 155}
      DEX={166, 185}
      INT={101, 125}
      MAXHITS={76, 93}
-     
+
      RESPHYSICAL={35, 45}
      RESFIRE={15, 25}
      RESCOLD={10, 20}
      RESPOISON={10, 20}
      RESENERGY={25, 35}
-     
+
      EVALUATINGINTEL={60.1, 75.0}
      MAGERY={60.1, 75.0}
      MAGICRESISTANCE={60.1, 75.0}
@@ -754,23 +748,23 @@ DESCRIPTION=Elemental, Earth
 
 ON=@Create
      NPC=brain_monster
-     
+
      BLOODCOLOR=colors_brown
-     
+
      FAME=3500
      KARMA=-3500
-     
+
      STR={126, 155}
      DEX={66, 85}
      INT={71, 92}
      MAXHITS={76, 93}
-     
+
      RESPHYSICAL={30, 35}
      RESFIRE={10, 20}
      RESCOLD={10, 20}
      RESPOISON={15, 25}
      RESENERGY={15, 25}
-     
+
      MAGICRESISTANCE={50.1, 95.0}
      TACTICS={60.1, 100.0}
      WRESTLING={60.1, 100.0}
@@ -803,23 +797,23 @@ DESCRIPTION=Elemental, Fire
 
 ON=@Create
      NPC=brain_monster
-     
+
      BLOODCOLOR=colors_red
-     
+
      FAME=4500
      KARMA=-4500
-     
+
      STR={126, 155}
      DEX={166, 185}
      INT={101, 125}
      MAXHITS={76, 93}
-     
+
      RESPHYSICAL={35, 45}
      RESFIRE={60, 80}
      RESCOLD={5, 10}
      RESPOISON={30, 40}
      RESENERGY={30, 40}
-     
+
      EVALUATINGINTEL={60.1, 75.0}
      MAGERY={60.1, 75.0}
      MAGICRESISTANCE={75.2, 105.0}
@@ -868,21 +862,21 @@ ON=@Create
      NPC=brain_monster
 
      BLOODCOLOR=colors_blue
-     
+
      FAME=4500
      KARMA=-4500
-     
+
      STR={126, 155}
      DEX={66, 85}
      INT={101, 125}
      MAXHITS={76, 93}
-     
+
      RESPHYSICAL={35, 45}
      RESFIRE={10, 25}
      RESCOLD={10, 25}
      RESPOISON={60, 70}
      RESENERGY={5, 10}
-     
+
      EVALUATINGINTEL={60.1, 75.0}
      MAGERY={60.1, 75.0}
      MAGICRESISTANCE={100.1, 115.0}
@@ -1085,7 +1079,7 @@ WRESTLING={50.1, 70.0}
 ON=@CreateLoot
      ITEM=i_gold,{125 175}
      ITEM=random_reagent,4
-     ITEM=random_potion     
+     ITEM=random_potion
      ITEM=i_treasure_map4,R99
 
 
@@ -1117,23 +1111,23 @@ DESCRIPTION=Wolf, Dire
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME={1000 1499}
     KARMA={-1000 -1499}
-    
+
     STR={96 120}
     MAXHITS={58 72}
     DEX={81 105}
     MAXSTAM={81 105}
     INT={36 60}
     MAXMANA={36 60}
-    
+
     RESPHYSICAL={0 5}
     RESCOLD={5 10}
     RESENERGY={10 15}
     RESFIRE={10 20}
     RESPOISON={5 10}
-    
+
     MAGICRESISTANCE={57.0 75.0}
     TACTICS={50.0 70.0}
     TAMING={80.0 85.0}
@@ -1161,7 +1155,7 @@ DESCRIPTION=Lich
 
 ON=@Create
      NPC=brain_monster
-     
+
      BLOODCOLOR=colors_green
 
      FAME=8000
@@ -1222,23 +1216,23 @@ DESCRIPTION=Wolf, Grey
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME={500 999}
     KARMA={-800 -999}
-    
+
     STR={56 80}
     MAXHITS={34 48}
     DEX={55 75}
     MAXSTAM={55 75}
     INT={31 55}
     MAXMANA={31 55}
-    
+
     RESPHYSICAL={0 5}
     RESCOLD={20 25}
     RESENERGY={10 15}
     RESFIRE={10 15}
     RESPOISON={10 15}
-    
+
     MAGICRESISTANCE={20.0 35.0}
     TACTICS={45.0 60.0}
     TAMING={50.0 55.0}
@@ -1263,7 +1257,7 @@ DESCRIPTION=Spectre
 
 ON=@Create
      NPC=brain_monster
-     
+
      BLOODCOLOR=colors_green
 
      FAME=4000
@@ -1355,18 +1349,18 @@ DESCRIPTION=Gorilla
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=450
-     
+
      STR={53, 95}
      DEX={36, 55}
      INT={36, 60}
      MAXHITS={38, 51}
-     
+
      RESPHYSICAL={20, 25}
      RESFIRE={5, 10}
      RESCOLD={10, 15}
-     
+
      MAGICRESISTANCE={45.1, 60.0}
      TACTICS={43.3, 58.0}
      WRESTLING={43.3, 58.0}
@@ -1395,14 +1389,14 @@ DESCRIPTION=Harpy
 
 ON=@Create
      NPC=brain_monster
-     
+
      FAME={300 1000}
      KARMA={-2000 -2999}
-     
+
      STR={96 120}
      DEX={86 110}
      INT={51 75}
-     
+
      PARRYING={75.0 90.0}
      MAGICRESISTANCE={50.0 65.0}
      TACTICS={70.0 100.0}
@@ -1521,28 +1515,28 @@ SUBSECTION=Wild
 DESCRIPTION=Wolf, White
 ON=@Create
    NPC=brain_animal
-   
+
    FAME={500 999}
    KARMA={-800 -999}
-   
+
    STR={56 80}
    MAXHITS={34 48}
    DEX={56 75}
    MAXSTAM={56 75}
    INT={31 55}
    MAXMANA={31 55}
-   
+
    MAGICRESISTANCE={20.0 35.0}
    TACTICS={45.0 60.0}
    TAMING={65.0 70.0}
    WRESTLING={45.0 60.0}
-   
+
    RESPHYSICAL={0 5}
    RESCOLD={20 25}
    RESENERGY={10 15}
    RESFIRE={10 15}
    RESPOISON={10 15}
-   
+
 [CHARDEF 023]
 DEFNAME=c_lizardman_spear
 NAME=#NAMES_lizardman the Lizard Man
@@ -1662,23 +1656,23 @@ DESCRIPTION=Wolf, White Duplicate
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME={500 999}
     KARMA={-800 -999}
-    
+
     STR={56 80}
     MAXHITS={34 48}
     DEX={56 75}
     MAXSTAM={56 75}
     INT={31 55}
     MAXMANA={31 55}
-    
+
     RESPHYSICAL={0 5}
     RESCOLD={20 25}
     RESENERGY={10 15}
     RESFIRE={10 15}
     RESPOISON={10 15}
-    
+
     MAGICRESISTANCE={20.0 35.0}
     TACTICS={45.0 60.0}
     TAMING={65.0 70.0}
@@ -1707,14 +1701,14 @@ DESCRIPTION=Mongbat, Subterranean
 
 ON=@Create
      NPC=brain_monster
-     
+
      FAME={100 300}
      KARMA={-2000 -2999}
-     
+
      STR={56 80}
      DEX={61 80}
      INT={26 50}
-     
+
      PARRYING={50.0 60.0}
      MAGICRESISTANCE={15.0 30.0}
      TACTICS={35.0 50.0}
@@ -2167,20 +2161,20 @@ DESCRIPTION=Snake, Generic
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=-300
-     
+
      COLOR=colors_snake
-     
+
      STR={22, 34}
      DEX={16, 25}
      INT={6, 10}
      MAXHITS={15, 19}
-     
+
      RESPHYSICAL={15, 20}
      RESPOISON={20, 30}
-     
+
      POISONING={50.1, 70.0}
      MAGICRESISTANCE={15.1, 20.0}
      TACTICS={19.3, 34.0}
@@ -2232,7 +2226,7 @@ ON=@Create
 ON=@CreateLoot
      ITEM=i_gold,{125 175}
      ITEM=i_treasure_map1,R99
-     
+
 [CHARDEF c_troll_w_mace]
 defname=c_troll_w_mace
 id=c_troll_w_axe
@@ -2389,8 +2383,6 @@ DESCRIPTION=Skeleton, Bone Knight
 ON=@Create
      NPC=brain_monster
 
-  
-
      FAME=3000
      KARMA=-3000
 
@@ -2435,20 +2427,20 @@ DESCRIPTION=Wisp
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=4000
-     
+
      STR={196, 225}
      DEX={196, 225}
      INT={196, 225}
      MAXHITS={118, 135}
-     
+
      RESPHYSICAL={35, 45}
      RESFIRE={20, 40}
      RESCOLD={10, 30}
      RESPOISON={5, 10}
      RESENERGY={50, 70}
-     
+
      EVALUATINGINTEL={80.0}
      MAGERY={80.0}
      MAGICRESISTANCE={80.0}
@@ -2655,23 +2647,23 @@ DESCRIPTION=Cougar
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME={500 999}
     KARMA={-500 -999}
-    
+
     STR={56 80}
     MAXHITS={34 48}
     DEX={66 85}
     MAXSTAM={66 85}
     INT={26 50}
     MAXMANA={26 50}
-    
+
     RESPHYSICAL={0 5}
     RESCOLD={30 40}
     RESENERGY={20 30}
     RESFIRE={5 10}
     RESPOISON={10 20}
-    
+
     MAGICRESISTANCE={25.0 35.0}
     TACTICS={43.0 60.0}
     TAMING={50.0 55.0}
@@ -2705,25 +2697,23 @@ DESCRIPTION=Leopard
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=450
-     
+
      STR={56, 80}
      DEX={66, 85}
      INT={26, 50}
      MAXHITS={34, 48}
-     
+
      RESPHYSICAL={20, 25}
      RESFIRE={5, 10}
      RESCOLD={10, 15}
      RESPOISON={5, 10}
-     
+
      MAGICRESISTANCE={15.1, 30.0}
      TACTICS={45.1, 60.0}
      WRESTLING={45.1, 60.0}
      TAMING=41.1
-
-
 
 [CHARDEF 044]
 DEFNAME=c_gazer_elder
@@ -2749,30 +2739,30 @@ SUBSECTION=Gazers
 DESCRIPTION=Gazer, Elder
 ON=@Create
    NPC=brain_monster
-   
+
    FAME={2500 2999}
    KARMA={-2500 -2999}
-   
+
    STR={296 325}
    MAXHITS={178 195}
    DEX={86 105}
    MAXSTAM={86 105}
    INT={291 385}
    MAXMANA={291 385}
-   
+
    ANATOMY={62.0 100.0}
    EVALUATINGINTEL={90.0 105.0}
    MAGERY={90.0 105.0}
    MAGICRESISTANCE={115.0 130.0}
    TACTICS={80.0 100.0}
    WRESTLING={80.0 100.0}
-   
+
    RESPHYSICAL={0 10}
    RESCOLD={40 50}
    RESENERGY={40 50}
    RESFIRE={60 70}
    RESPOISON={40 50}
-   
+
 ON=@CreateLoot
    ITEM=loot_gazer_elder
 
@@ -2801,17 +2791,17 @@ DESCRIPTION=Gazer, Duplicate
 
 ON=@Create
    NPC=brain_monster
-   
+
    FAME={1000 2500}
    KARMA={-3000 -3999}
-   
+
    STR={100 150}
    MAXHITS={200 250}
    DEX={86 105}
    MAXSTAM={86 105}
    INT={226 250}
    MAXMANA={226 250}
-   
+
    ANATOMY={75.0 85.0}
    EVALUATINGINTEL={90.0 105.0}
    MAGERY={90.0 105.0}
@@ -2819,13 +2809,13 @@ ON=@Create
    MEDITATION={90.0 105.0}
    TACTICS={80.0 100.0}
    WRESTLING={40.0 80.0}
-   
+
    RESPHYSICAL={0 10}
    RESCOLD={10 20}
    RESENERGY={10 20}
    RESFIRE={40 50}
    RESPOISON={30 40}
-   
+
 ON=@CreateLoot
    ITEM=i_gold,{10 100}
 
@@ -2859,23 +2849,23 @@ ON=@Create
     NPC=brain_monster
 
     BLOODCOLOR=colors_green
-    
+
     FAME={3500 3999}
     KARMA={-3500 -3999}
-    
+
     STR={416 505}
     MAXHITS={250 303}
     DEX={146 165}
     MAXSTAM={146 165}
     INT={566 655}
     MAXMANA={566 655}
-    
+
     RESPHYSICAL={0 10}
     RESCOLD={50 60}
     RESENERGY={40 50}
     RESFIRE={30 40}
     RESPOISON={50 60}
-    
+
     ARCHERY={60.0 80.0}
     EVALUATINGINTEL={90.0 100.0}
     FENCING={60.0 80.0}
@@ -2887,7 +2877,7 @@ ON=@Create
     SWORDSMANSHIP={60.0 80.0}
     TACTICS={50.0 70.0}
     WRESTLING={60.0 80.0}
-    
+
 ON=@CreateLoot
     ITEM=loot_lich_lord
     ITEM=loot_ai_hard
@@ -2918,24 +2908,24 @@ DESCRIPTION=Ogre, Lord
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME=15000
     KARMA=-15000
-    
+
     STR={760 945}
     DEX={65 75}
     INT={45 70}
-    
+
     RESPHYSICAL={45 55}
     RESFIRE={30 40}
     RESCOLD={30 40}
     RESPOISON={40 50}
     RESENERGY={40 50}
-    
+
     WRESTLING={90.1 100.0}
     TACTICS={90.1 100.0}
     MAGICRESISTANCE={125.1 140.0}
-    
+
 ON=@CreateLoot
     ITEM=loot_ogre_lord
 
@@ -2961,20 +2951,20 @@ DESCRIPTION=Goat, Mountain
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
-     
+
      STR={22, 64}
      DEX={56, 75}
      INT={16, 30}
      MAXHITS={20, 33}
-     
+
      RESPHYSICAL={10, 20}
      RESFIRE={5, 10}
      RESCOLD={10, 20}
      RESPOISON={10, 15}
      RESENERGY={10, 15}
-     
+
      MAGICRESISTANCE={25.1, 30.0}
      TACTICS={29.3, 44.0}
      WRESTLING={29.3, 44.0}
@@ -3008,28 +2998,28 @@ DESCRIPTION=Snake, Giant Silver
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME={2500 2999}
     KARMA={-2500 -2999}
-    
+
     STR={261 360}
     MAXHITS={197 216}
     DEX={151 200}
     MAXSTAM={151 200}
     INT={21 40}
     MAXMANA={21 40}
-    
+
     RESPHYSICAL={0 10}
     RESCOLD={5 10}
     RESENERGY={5 10}
     RESFIRE={5 10}
     RESPOISON=100
-    
+
     MAGICRESISTANCE={95.0 100.0}
     POISONING={100.0 125.0}
     TACTICS={80.0 95.0}
     WRESTLING={85.0 100.0}
-    
+
 ON=@CreateLoot
     ITEM=loot_serpent_silver
 
@@ -3062,28 +3052,27 @@ DESCRIPTION=Wolf, Dark
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME={1000 1499}
     KARMA={-1000 -1499}
-    
+
     STR={110 130}
     MAXHITS={70 90}
     DEX={85 115}
     MAXSTAM={85 115}
     INT={36 60}
     MAXMANA={36 60}
-    
+
     RESPHYSICAL={0 5}
     RESCOLD={10 15}
     RESENERGY={10 15}
     RESFIRE={10 20}
     RESPOISON={10 15}
-    
+
     MAGICRESISTANCE={59.0 79.0}
     TACTICS={60.0 80.0}
     TAMING={85.0 95.0}
     WRESTLING={70.0 90.0}
-
 
 [CHARDEF 064]
 DEFNAME=c_wolf_silver
@@ -3113,29 +3102,27 @@ DESCRIPTION=Wolf, Silver
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME={500 999}
     KARMA={-800 -999}
-    
+
     STR={110 130}
     MAXHITS={70 90}
     DEX={85 115}
     MAXSTAM={85 115}
     INT={36 60}
     MAXMANA={36 60}
-    
+
     RESPHYSICAL={0 5}
     RESCOLD={10 15}
     RESENERGY={10 15}
     RESFIRE={10 20}
     RESPOISON={10 15}
-    
+
     MAGICRESISTANCE={59.0 79.0}
     TACTICS={60.0 80.0}
     TAMING={85.0 95.0}
     WRESTLING={70.0 90.0}
-
-
 
 //"Ore elementals:
 // Melee attacks do 25 to 40 damage per hit. It has a special type of
@@ -3172,27 +3159,27 @@ DESCRIPTION=Elemental, Agapite
 
 ON=@Create
    NPC=brain_monster
-   
+
    FAME={2500 2999}
    KARMA={-2500 -2999}
-   
+
    STR={226 255}
    MAXHITS={136 153}
    DEX={126 145}
    MAXSTAM={126 145}
    INT={71 92}
    MAXMANA={71 92}
-   
+
    MAGICRESISTANCE={50.0 95.0}
    TACTICS={60.0 100.0}
    WRESTLING={60.0 100.0}
-   
+
    RESPHYSICAL={0 10}
    RESCOLD={40 50}
    RESENERGY={10 20}
    RESFIRE={40 50}
    RESPOISON={30 40}
-   
+
 ON=@CreateLoot
    ITEM=loot_elem_ore_agapite
 
@@ -3225,27 +3212,27 @@ SUBSECTION=Elementals
 DESCRIPTION=Elemental Ore, Bronze
 ON=@Create
    NPC=brain_monster
-   
+
    FAME={2500 2999}
    KARMA={-2500 -2999}
-   
+
    STR={226 255}
    MAXHITS={136 153}
    DEX={126 145}
    MAXSTAM={126 145}
    INT={71 92}
    MAXMANA={71 92}
-   
+
    MAGICRESISTANCE={50.0 95.0}
    TACTICS={60.0 100.0}
    WRESTLING={60.0 100.0}
-   
+
    RESPHYSICAL={0 10}
    RESCOLD={10 20}
    RESENERGY={20 30}
    RESFIRE={30 40}
    RESPOISON={70 80}
-   
+
 ON=@CreateLoot
    ITEM=loot_elem_ore_bronze
 
@@ -3279,27 +3266,27 @@ DESCRIPTION=Elemental, Copper
 
 ON=@Create
    NPC=brain_monster
-   
+
    FAME={2500 2999}
    KARMA={-2500 -2999}
-   
+
    STR={226 255}
    MAXHITS={136 153}
    DEX={126 145}
    MAXSTAM={126 145}
    INT={71 92}
    MAXMANA={71 92}
-   
+
    MAGICRESISTANCE={50.0 95.0}
    TACTICS={60.0 100.0}
    WRESTLING={60.0 100.0}
-   
+
    RESPHYSICAL={0 10}
    RESCOLD={30 40}
    RESENERGY={10 20}
    RESFIRE={30 40}
    RESPOISON={20 30}
-   
+
 ON=@CreateLoot
    ITEM=loot_elem_ore_copper
 
@@ -3330,30 +3317,30 @@ DESCRIPTION=Elemental, Dull Copper
 
 ON=@Create
    NPC=brain_monster
-   
+
    FAME={2500 2999}
    KARMA={-2500 -2999}
-   
+
    STR={226 255}
    MAXHITS={136 153}
    DEX={126 145}
    MAXSTAM={126 145}
    INT={71 92}
    MAXMANA={71 92}
-   
+
    MAGICRESISTANCE={50.0 95.0}
    TACTICS={60.0 100.0}
    WRESTLING={60.0 100.0}
-   
+
    RESPHYSICAL={0 10}
    RESCOLD={10 20}
    RESENERGY={20 30}
    RESFIRE={30 40}
    RESPOISON={20 30}
-   
+
 ON=@CreateLoot
    ITEM=loot_elem_ore_copper_dull
-   
+
 ON=@Death
    // Death explosion
    SERV.NEWITEM=i_fx_explode
@@ -3396,27 +3383,27 @@ DESCRIPTION=Elemental, Shadow
 
 ON=@Create
    NPC=brain_monster
-   
+
    FAME={2500 2999}
    KARMA={-2500 -2999}
-   
+
    STR={226 255}
    MAXHITS={136 153}
    DEX={126 145}
    MAXSTAM={126 145}
    INT={71 92}
    MAXMANA={71 92}
-   
+
    MAGICRESISTANCE={100.0 125.0}
    TACTICS={60.0 100.0}
    WRESTLING={60.0 100.0}
-   
+
    RESPHYSICAL={0 10}
    RESCOLD={20 30}
    RESENERGY={30 40}
    RESFIRE={30 40}
    RESPOISON={10 20}
-   
+
 ON=@CreateLoot
    ITEM=loot_elem_ore_shadow
 
@@ -3455,7 +3442,7 @@ DESCRIPTION=Elemental, Valorite
 
 ON=@Create
    NPC=brain_monster
-   
+
    FAME={2500 2999}
    KARMA={-2500 -2999}
    STR={226 255}
@@ -3464,17 +3451,17 @@ ON=@Create
    MAXSTAM={126 145}
    INT={71 92}
    MAXMANA={71 92}
-   
+
    MAGICRESISTANCE={100.0 125.0}
    TACTICS={60.0 100.0}
    WRESTLING={60.0 100.0}
-   
+
    RESPHYSICAL={0 10}
    RESCOLD={50 60}
    RESENERGY={40 50}
    RESFIRE={50 60}
    RESPOISON={50 60}
-   
+
 ON=@CreateLoot
    ITEM=loot_elem_ore_valorite
 
@@ -3554,7 +3541,7 @@ ON=@Create
    NPC=brain_animal
    FAME={500 999}
    KARMA={-800 -999}
-   
+
    STR={76 100}
    MAXHITS={46 60}
    DEX={6 25}
@@ -3564,7 +3551,7 @@ ON=@Create
    MAGICRESISTANCE={15.0 30.0}
    TACTICS={30.0 50.0}
    TAMING={35.0 40.0}
-   
+
    WRESTLING={30.0 50.0}
    RESPHYSICAL={0 10}
    RESCOLD=0
@@ -3615,7 +3602,7 @@ ON=@Create
 
 ON=@CreateLoot
    ITEM=loot_elem_ore_gold
-	
+
 [CHARDEF 08a]
 DEFNAME=c_orc_lord
 NAME=Orc lord
@@ -3638,25 +3625,25 @@ SUBSECTION=Orcs
 DESCRIPTION=Orc, Lord
 ON=@Create
    NPC=brain_monster
-   
+
    KARMA={-2000 -2499}
    FAME={2000 2499}
-   
+
    BLOODCOLOR=colors_green
-   
+
    STR={145 215}
    MAXHITS={95 125}
    DEX={90 115}
    MAXSTAM={90 115}
    INT={60 85}
    MAXMANA={60 85}
-   
+
    RESPHYSICAL={0 10}
    RESCOLD={20 30}
    RESENERGY={30 40}
    RESFIRE={30 40}
    RESPOISON={30 40}
-   
+
    ARCHERY={40.0 50.0}
    FENCING={40.0 50.0}
    MACEFIGHTING={40.0 50.0}
@@ -3692,24 +3679,24 @@ SUBSECTION=Orcs
 DESCRIPTION=Orc, Shaman
 ON=@Create
    NPC=brain_monster
-   
+
    FAME={1500 1999}
    KARMA={-1500 -1999}
    BLOODCOLOR=colors_green
-   
+
    STR={116 150}
    MAXHITS={70 90}
    DEX={91 115}
    MAXSTAM={91 115}
    INT={161 185}
    MAXMANA={161 185}
-   
+
    RESPHYSICAL={0 10}
    RESCOLD={20 30}
    RESENERGY={30 40}
    RESFIRE={30 40}
    RESPOISON={30 40}
-   
+
    EVALUATINGINTEL={60.0 73.0}
    MAGERY={60.0 73.0}
    MAGICRESISTANCE={60.0 75.0}
@@ -3719,7 +3706,7 @@ ON=@Create
 
 ON=@CreateLoot
    ITEM=loot_orcish_mage
-   
+
 
 [CHARDEF 08e]
 DEFNAME=c_ratman_archer
@@ -3748,30 +3735,30 @@ DESCRIPTION=Ratman, Archer
 ON=@Create
    COLOR=08000|RAND(COLOR_DYE_HIGH)
    NPC=brain_monster
-   
+
    FAME={2000 2499}
    KARMA={-2000 -2499}
-   
+
    STR={146 180}
    HITPOINTS={88 108}
    DEX={101 130}
    MAXSTAM={101 130}
    INT={116 140}
    MAXMANA={116 140}
-   
+
    ANATOMY={60.0 100.0}
    ARCHERY={50.0 75.0}
    FENCING={50.0 75.0}
    MAGICRESISTANCE={65.0 90.0}
    TACTICS={50.0 75.0}
    WRESTLING={50.0 75.0}
-   
+
    RESPHYSICAL={0 15}
    RESCOLD={10 20}
    RESENERGY={10 20}
    RESFIRE={10 20}
    RESPOISON={10 20}
-   
+
 ON=@CreateLoot
    ITEM=loot_ratman_archer
 
@@ -3800,29 +3787,29 @@ DESCRIPTION=Ratman, Mage
 ON=@Create
    COLOR=08000|RAND(COLOR_DYE_HIGH)
    NPC=brain_monster
-   
+
    FAME={2000 2499}
    KARMA={-2000 -2499}
-   
+
    STR={146 180}
    HITPOINTS={88 108}
    DEX={101 130}
    MAXSTAM={101 130}
    INT={186 210}
    MAXMANA={186 210}
-   
+
    EVALUATINGINTEL={70.0 80.0}
    MAGERY={70.0 80.0}
    MAGICRESISTANCE={65.0 90.0}
    TACTICS={50.0 75.0}
    WRESTLING={50.0 75.0}
-   
+
    RESPHYSICAL={0 5}
    RESCOLD={10 20}
    RESENERGY={10 20}
    RESFIRE={10 20}
    RESPOISON={10 20}
-   
+
 ON=@CreateLoot
    ITEM=loot_ratman_mage
 
@@ -3887,17 +3874,17 @@ ON=@Create
      NPC=brain_monster
      FAME=6000
      KARMA=-6000
-     
+
      STR={251, 425}
      DEX={87, 135}
      INT={87, 155}
      MAXHITS={151, 255}
-     
+
      RESFIRE={70, 80}
      RESCOLD={40, 50}
      RESPOISON={30, 40}
      RESENERGY={15, 20}
-     
+
      MAGICRESISTANCE={60.1, 75.0}
      TACTICS={60.1, 70.0}
      WRESTLING={60.1, 70.0}
@@ -3927,23 +3914,23 @@ DESCRIPTION=Skeleton, Knight
 
 ON=@Create
    NPC=brain_monster
-   
+
    FAME={2000 2499}
    KARMA={-2000 -2499}
-   
+
    STR={196 250}
    MAXHITS={118 150}
    DEX={76 95}
    MAXSTAM={76 95}
    INT={36 60}
-   MAXMANA={36 60}  
-   
+   MAXMANA={36 60}
+
    RESPHYSICAL={0 10}
    RESCOLD={50 60}
    RESENERGY={30 40}
    RESFIRE={20 30}
    RESPOISON={20 30}
-   
+
    FENCING={60.0 85.0}
    MACEFIGHTING={60.0 85.0}
    MAGICRESISTANCE={65.0 80.0}
@@ -3951,10 +3938,10 @@ ON=@Create
    SWORDSMANSHIP={85.0 100.0}
    TACTICS={85.0 100.0}
    WRESTLING={85.0 100.0}
- 
+
 ON=@Createloot
    ITEM=loot_skeletal_knight
-   
+
 [CHARDEF 096]
 DEFNAME=c_sea_serpent
 NAME=Sea Serpent
@@ -3978,16 +3965,16 @@ DESCRIPTION=Sea Serpent
 
 ON=@Create
      NPC=brain_monster
-     
+
      FAME={2000 6000}
      KARMA={-3000 -3999}
-     
+
      COLOR=colors_blue
-     
+
      STR={165 185}
      DEX={58 85}
      INT={53 85}
-     
+
      PARRYING={65.0 75.0}
      MAGICRESISTANCE={60.0 75.0}
      TACTICS={60.0 70.0}
@@ -3996,7 +3983,6 @@ ON=@Create
 
 ON=@CreateLoot
      ITEM=loot_SEA_SERPENT
-
 
 [CHARDEF 097]
 DEFNAME=c_dolphin
@@ -4020,25 +4006,24 @@ DESCRIPTION=Dolphin
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=500
      KARMA=2000
-     
+
      STR={21, 49}
      DEX={66, 85}
      INT={96, 110}
      MAXHITS={15, 27}
-     
+
      RESPHYSICAL={15, 20}
      RESFIRE={70, 80}
      RESCOLD={25, 30}
      RESPOISON={10, 15}
      RESENERGY={10, 15}
-     
+
      MAGICRESISTANCE={15.1, 20.0}
      TACTICS={19.2, 29.0}
      WRESTLING={19.2, 29.0}
-
 
 [CHARDEF 099]
 DEFNAME=c_ghoul
@@ -4081,7 +4066,6 @@ ON=@CreateLoot
      ITEM=i_gold,{50 100}
      ITEM=random_weapon_all_normal
 
-
 [CHARDEF 09b]
 DEFNAME=c_Rotting_Corpse
 NAME=Rotting Corpse
@@ -4098,22 +4082,22 @@ DESCRIPTION=Rotting Corpse
 
 ON=@create
      NPC=brain_monster
-     
+
      FAME=6000
      KARMA=-6000
-     
+
      STR={301, 350}
      DEX=75
      INT={151, 200}
      MAXHITS=1200
      MAXSTAM=150
-     
+
      RESPHYSICAL={35, 45}
      RESFIRE={20, 30}
      RESCOLD={50, 70}
      RESPOISON={40, 50}
      RESENERGY={20, 30}
-     
+
      POISONING={ 120.0}
      MAGICRESISTANCE={250.0}
      TACTICS={100.0}
@@ -4190,24 +4174,23 @@ DESCRIPTION=Bear, Brown
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=450
-     
+
      STR={76, 100}
      DEX={26, 45}
      INT={23, 47}
      MAXHITS={46, 60}
-     
+
      RESPHYSICAL={20, 30}
      RESCOLD={15, 20}
      RESPOISON={10, 15}
-     
+
      MAGICRESISTANCE={25.1, 35.0}
      TACTICS={40.1, 60.0}
      WRESTLING={40.1, 60.0}
      TAMING=41.1
 
-     
 [CHARDEF 0c8]
 DEFNAME=c_horse_tan
 NAME=Horse
@@ -4232,23 +4215,22 @@ DESCRIPTION=Horse, Tan
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
-     
+
      RESPHYSICAL={15, 20}
-     
+
      MAGICRESISTANCE={25.1, 30.0}
      TACTICS={29.3, 44.0}
      WRESTLING={29.3, 44.0}
      TAMING=29.1
-  
-  
+
 [CHARDEF 0be]
 DEFNAME=c_steed_fire
 NAME=fire steed
@@ -4278,34 +4260,33 @@ DESCRIPTION=Fire Steed
 
 ON=@Create
     NPC=brain_dragon
-    
+
     FAME={1000 2000}
     KARMA={-4000 -5999}
-    
+
     STR={376 400}
     MAXHITS={226 240}
     DEX={91 120}
     MAXSTAM={91 120}
     INT={91 120}
     MAXMANA={291 300}
-    
+
     RESPHYSICAL={0 10}
     RESCOLD={20 30}
     RESENERGY={30 40}
     RESFIRE={70 80}
     RESPOISON={30 40}
-    
+
     MAGICRESISTANCE={100.0 120.0}
     TACTICS={95.0 105.0}
     WRESTLING={95.0 105.0}
     TAMING=106.0
     //BREATH.ANIM=i_fx_explode          //explosion id
     //BREATH.TYPE=3                     // Follow target
-    
+
 ON=@CreateLoot
     ITEM=loot_steed_fire
-    
-    
+
 [CHARDEF 0c9]
 DEFNAME=c_cat
 NAME=Cat
@@ -4327,20 +4308,19 @@ DESCRIPTION=Cat
 
 ON=@Create
      NPC=brain_animal
-     
+
      KARMA=150
-     
+
      STR=9
      DEX=35
      INT=5
      MAXHITS=6
      RESPHYSICAL={5, 10}
-     
+
      MAGICRESISTANCE={5.0}
      TACTICS={4.0}
      WRESTLING={5.0}
      HIDING={20.0}
-
 
 [CHARDEF 0ca]
 DEFNAME=c_alligator
@@ -4364,25 +4344,24 @@ DESCRIPTION=Alligator
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=600
      KARMA=-600
-     
+
      STR={76, 100}
      DEX={6, 25}
      INT={11, 20}
      MAXHITS={46, 60}
      MAXSTAM={46, 65}
-     
+
      RESPHYSICAL={25, 35}
      RESFIRE={5, 10}
      RESPOISON={5, 10}
-     
+
      MAGICRESISTANCE={25.1, 40.0}
      TACTICS={40.1, 60.0}
      WRESTLING={40.1, 60.0}
      TAMING=47.1
-
 
 [CHARDEF 0cb]
 DEFNAME=c_pig
@@ -4405,21 +4384,18 @@ DESCRIPTION=Pig
 
 ON=@Create
      FAME=150
-     
 
-     
      STR=20
      DEX=20
      INT=5
      MAXHITS=12
-     
+
      RESPHYSICAL={10, 15}
-     
+
      MAGICRESISTANCE={5.0}
      TACTICS={5.0}
      WRESTLING={5.0}
      TAMING=11.1
-
 
 [CHARDEF 0cc]
 DEFNAME=c_horse_brown_dk
@@ -4445,16 +4421,16 @@ DESCRIPTION=Horse, Dark Brown
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
      RESPHYSICAL={15, 20}
-     
+
      MAGICRESISTANCE={25.1, 30.0}
      TACTICS={29.3, 44.0}
      WRESTLING={29.3, 44.0}
@@ -4483,16 +4459,16 @@ DESCRIPTION=Rabbit
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=150
-     
+
      STR={6, 10}
      DEX={26, 38}
      INT={6, 14}
      MAXHITS={4, 6}
-     
+
      RESPHYSICAL={5, 10}
-     
+
      MAGICRESISTANCE={5.0}
      TACTICS={5.0}
      WRESTLING={5.0}
@@ -4521,15 +4497,15 @@ DESCRIPTION=Sheep, Wooly
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
-     
+
      STR=19
      DEX=25
      INT=5
      MAXHITS=12
      RESPHYSICAL={5, 10}
-     
+
      MAGICRESISTANCE={5.0}
      TACTICS={6.0}
      WRESTLING={5.0}
@@ -4558,15 +4534,15 @@ DESCRIPTION=Chicken
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=150
-     
+
      STR=5
      DEX=15
      INT=5
      MAXHITS=3
      RESPHYSICAL={1, 5}
-     
+
      MAGICRESISTANCE={4.0}
      TACTICS={5.0}
      WRESTLING={5.0}
@@ -4595,16 +4571,16 @@ DESCRIPTION=Goat, Generic
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=150
-     
+
      STR=19
      DEX=15
      INT=5
      MAXHITS=12
-     
+
      RESPHYSICAL={5, 15}
-     
+
      MAGICRESISTANCE={5.0}
      TACTICS={5.0}
      WRESTLING={5.0}
@@ -4632,18 +4608,18 @@ DESCRIPTION=Bear, Black
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=450
-     
+
      STR={76, 100}
      DEX={56, 75}
      INT={11, 14}
      MAXHITS={46, 60}
-     
+
      RESPHYSICAL={20, 25}
      RESCOLD={10, 15}
      RESPOISON={5, 10}
-     
+
      MAGICRESISTANCE={20.1, 40.0}
      TACTICS={40.1, 60.0}
      WRESTLING={40.1, 60.0}
@@ -4671,19 +4647,19 @@ DESCRIPTION=Bear, Grizzly
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=1000
-     
+
      STR={126, 155}
      DEX={81, 105}
      INT={16, 40}
      MAXHITS={76, 93}
-     
+
      RESPHYSICAL={25, 35}
      RESCOLD={15, 25}
      RESPOISON={5, 10}
      RESENERGY={5, 10}
-     
+
      MAGICRESISTANCE={25.1, 40.0}
      TACTICS={70.1, 100.0}
      WRESTLING={45.1, 70.0}
@@ -4713,12 +4689,12 @@ DESCRIPTION=Bear, Polar
 ON=@Create
      NPC=brain_animal
      FAME=1500
-     
+
      STR={116, 140}
      DEX={81, 105}
      INT={26, 50}
      MAXHITS={70, 84}
-     
+
      RESPHYSICAL={25, 35}
      RESCOLD={60, 80}
      RESPOISON={15, 25}
@@ -4753,21 +4729,21 @@ DESCRIPTION=Panther
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=450
-     
+
      COLOR=0901
-     
+
      STR={61, 85}
      DEX={86, 105}
      INT={26, 50}
      MAXHITS={37, 51}
-     
+
      RESPHYSICAL={20, 25}
      RESFIRE={5, 10}
      RESCOLD={10, 15}
      RESPOISON={5, 10}
-     
+
      MAGICRESISTANCE={15.1, 30.0}
      TACTICS={50.1, 65.0}
      WRESTLING={50.1, 65.0}
@@ -4800,26 +4776,26 @@ DESCRIPTION=Rat, Giant
 
 ON=@Create
     NPC=brain_animal
-    
+
     FAME={1 499}
     KARMA={-500 -999}
-    
+
     STR={32 74}
     MAXHITS={26 39}
     DEX={46 65}
     MAXSTAM={46 65}
     INT={16 30}
     MAXMANA={16 30}
-    
+
     RESPHYSICAL={0 5}
     RESFIRE={5 10}
     RESPOISON={25 35}
-    
+
     MAGICRESISTANCE={25.0 30.0}
     TACTICS={29.0 44.0}
     TAMING={25.0 30.0}
     WRESTLING={29.0 44.0}
-    
+
 ON=@CreateLoot
     ITEM=loot_rat_giant
 
@@ -4846,16 +4822,16 @@ DESCRIPTION=Cow, Black and White
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
-     
+
      STR=30
      DEX=15
      INT=5
      MAXHITS=18
-     
+
      RESPHYSICAL={5, 15}
-     
+
      MAGICRESISTANCE={5.5}
      TACTICS={5.5}
      WRESTLING={5.5}
@@ -4883,16 +4859,16 @@ DESCRIPTION=Dog
 
 ON=@Create
      NPC=brain_animal
-     
+
      KARMA=300
-     
+
      STR={27, 37}
      DEX={28, 43}
      INT={29, 37}
      MAXHITS={17, 22}
-     
+
      RESPHYSICAL={10, 15}
-     
+
      MAGICRESISTANCE={22.1, 47.0}
      TACTICS={19.2, 31.0}
      WRESTLING={19.2, 31.0}
@@ -4920,16 +4896,16 @@ DESCRIPTION=Llama
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
-     
+
      STR={21, 49}
      DEX={36, 55}
      INT={16, 30}
      MAXHITS={15, 27}
-     
+
      RESPHYSICAL={15, 20}
-     
+
      MAGICRESISTANCE={15.1, 20.0}
      TACTICS={19.2, 29.0}
      WRESTLING={19.2, 29.0}
@@ -4958,20 +4934,20 @@ DESCRIPTION=Walrus
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=150
-     
+
      STR={21, 29}
      DEX={46, 55}
      INT={16, 20}
      MAXHITS={14, 17}
-     
+
      RESPHYSICAL={20, 25}
      RESFIRE={5, 10}
      RESCOLD={20, 25}
      RESPOISON={5, 10}
      RESENERGY={5, 10}
-     
+
      MAGICRESISTANCE={15.1, 20.0}
      TACTICS={19.2, 29.0}
      WRESTLING={19.2, 29.0}
@@ -5001,16 +4977,16 @@ DESCRIPTION=Sheep, Shorn
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
-     
+
      STR=19
      DEX=25
      INT=5
      MAXHITS=12
-     
+
      RESPHYSICAL={5, 10}
-     
+
      MAGICRESISTANCE={5.0}
      TACTICS={6.0}
      WRESTLING={5.0}
@@ -5039,20 +5015,20 @@ DESCRIPTION=Wolf, Timber
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=450
-     
+
      STR={56, 80}
      DEX={56, 75}
      INT={11, 25}
      MAXHITS={34, 48}
-     
+
      RESPHYSICAL={15, 20}
      RESFIRE={5, 10}
      RESCOLD={10, 15}
      RESPOISON={5, 10}
      RESENERGY={5, 10}
-     
+
      MAGICRESISTANCE={27.6, 45.0}
      TACTICS={30.1, 50.0}
      WRESTLING={40.1, 60.0}
@@ -5083,16 +5059,16 @@ DESCRIPTION=Horse, Gray
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
      RESPHYSICAL={15, 20}
-     
+
      MAGICRESISTANCE={25.1, 30.0}
      TACTICS={29.3, 44.0}
      WRESTLING={29.3, 44.0}
@@ -5123,17 +5099,17 @@ DESCRIPTION=Horse, Light Brown
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
      KARMA=300
-     
+
      STR={22, 98}
      DEX={56, 75}
      INT={6, 10}
      MAXHITS={28, 45}
-     
+
      RESPHYSICAL={15, 20}
-     
+
      MAGICRESISTANCE={25.1, 30.0}
      TACTICS={29.3, 44.0}
      WRESTLING={29.3, 44.0}
@@ -5161,16 +5137,16 @@ DESCRIPTION=Cow, Brown and White
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
-     
+
      STR=30
      DEX=15
      INT=5
      MAXHITS=18
-     
+
      RESPHYSICAL={5, 15}
-     
+
      MAGICRESISTANCE={5.5}
      TACTICS={5.5}
      WRESTLING={5.5}
@@ -5199,17 +5175,17 @@ DESCRIPTION=Bull, Light Brown
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=600
-     
+
      STR={77, 111}
      DEX={56, 75}
      INT={47, 75}
      MAXHITS={50, 64}
-     
+
      RESPHYSICAL={25, 30}
      RESCOLD={10, 15}
-     
+
      MAGICRESISTANCE={17.6, 25.0}
      TACTICS={67.6, 85.0}
      WRESTLING={40.1, 57.5}
@@ -5239,17 +5215,17 @@ DESCRIPTION=Bull, Dark Brown
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=600
-     
+
      STR={77, 111}
      DEX={56, 75}
      INT={47, 75}
      MAXHITS={50, 64}
-     
+
      RESPHYSICAL={25, 30}
      RESCOLD={10, 15}
-     
+
      MAGICRESISTANCE={17.6, 25.0}
      TACTICS={67.6, 85.0}
      WRESTLING={40.1, 57.5}
@@ -5279,17 +5255,17 @@ DESCRIPTION=Great Hart
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
-     
+
      STR={41, 71}
      DEX={47, 77}
      INT={27, 57}
      MAXHITS={27, 41}
-     
+
      RESPHYSICAL={20, 25}
      RESCOLD={5, 10}
-     
+
      MAGICRESISTANCE={26.8, 44.5}
      TACTICS={29.8, 47.5}
      WRESTLING={29.8, 47.5}
@@ -5320,16 +5296,16 @@ DESCRIPTION=Hind
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
-     
+
      STR={21, 51}
      DEX={47, 77}
      INT={17, 47}
      MAXHITS={15, 29}
-     
+
      RESPHYSICAL={5, 15}
-     
+
      MAGICRESISTANCE={15.0}
      TACTICS={19.0}
      WRESTLING={26.0}
@@ -5358,18 +5334,18 @@ DESCRIPTION=Rat
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=150
      KARMA=-150
-     
+
      STR=9
      DEX=35
      INT=5
      MAXHITS=6
-     
+
      RESPHYSICAL={5, 10}
      RESPOISON={5, 10}
-     
+
      MAGICRESISTANCE={4.0}
      TACTICS={4.0}
      WRESTLING={4.0}
@@ -5401,18 +5377,18 @@ DESCRIPTION=Boar
 
 ON=@Create
      NPC=brain_animal
-     
+
      FAME=300
-     
+
      STR=25
      DEX=15
      INT=5
      MAXHITS=15
-     
+
      RESPHYSICAL={10, 15}
      RESFIRE={5, 10}
      RESPOISON={5, 10}
-     
+
      MAGICRESISTANCE={9.0}
      TACTICS={9.0}
      WRESTLING={9.0}
@@ -5443,20 +5419,20 @@ DESCRIPTION=Horse, Pack
 
 ON=@Create
      NPC=brain_animal
-     
+
      KARMA=200
-     
+
      STR={44, 120}
      DEX={36, 55}
      INT={6, 10}
      MAXHITS={61, 80}
-     
+
      RESPHYSICAL={20, 25}
      RESFIRE={10, 15}
      RESCOLD={20, 25}
      RESPOISON={10, 15}
      RESENERGY={10, 15}
-     
+
      MAGICRESISTANCE={25.1, 30.0}
      TACTICS={29.3, 44.0}
      WRESTLING={29.3, 44.0}
@@ -5484,20 +5460,20 @@ DESCRIPTION=Llama, Pack
 
 ON=@Create
      NPC=brain_animal
-     
+
      KARMA=200
-     
+
      STR={52, 80}
      DEX={36, 55}
      INT={16, 30}
      MAXHITS=50
-     
+
      RESPHYSICAL={25, 35}
      RESFIRE={10, 15}
      RESCOLD={10, 15}
      RESPOISON={10, 15}
      RESENERGY={10, 15}
-     
+
      MAGICRESISTANCE={15.1, 20.0}
      TACTICS={19.2, 29.0}
      WRESTLING={19.2, 29.0}
@@ -5534,9 +5510,9 @@ DESCRIPTION=Human, Male
 
 ON=@Create
      NPC=brain_human
-     
+
      COLOR=colors_skin
-     
+
      FENCING={15.0 38.0}
      PARRYING={15.0 38.0}
      SWORDSMANSHIP={15.0 38.0}
@@ -5577,9 +5553,9 @@ DESCRIPTION=Human, Female
 
 ON=@Create
      NPC=brain_human
-     
+
      COLOR=colors_skin
-     
+
      FENCING={15.0 38.0}
      PARRYING={15.0 38.0}
      SWORDSMANSHIP={15.0 38.0}
@@ -5607,7 +5583,7 @@ DESCRIPTION=Human Ghost, Male
 
 ON=@Create
      NPC=brain_human
-     
+
      FENCING={15.0 38.0}
      PARRYING={15.0 38.0}
      SWORDSMANSHIP={15.0 38.0}
@@ -5637,7 +5613,7 @@ DESCRIPTION=Human Ghost, Female
 
 ON=@Create
      NPC=brain_human
-     
+
      FENCING={15.0 38.0}
      PARRYING={15.0 38.0}
      SWORDSMANSHIP={15.0 38.0}
@@ -5672,7 +5648,7 @@ DESCRIPTION=Human kid, male Blond
 
 ON=@Create
      NPC=brain_human
-     
+
      FENCING={8.0 19.0}
      PARRYING={8.0 19.0}
      SWORDSMANSHIP={8.0 19.0}
@@ -5707,7 +5683,7 @@ DESCRIPTION=Human kid, male Brown
 
 ON=@Create
      NPC=brain_human
-     
+
      FENCING={8.0 19.0}
      PARRYING={8.0 19.0}
      SWORDSMANSHIP={8.0 19.0}
@@ -5742,7 +5718,7 @@ DESCRIPTION=Human kid, female Blond
 
 ON=@Create
      NPC=brain_human
-     
+
      FENCING={8.0 19.0}
      PARRYING={8.0 19.0}
      SWORDSMANSHIP={8.0 19.0}
@@ -5777,7 +5753,7 @@ DESCRIPTION=Human kid, female Brown
 
 ON=@Create
      NPC=brain_human
-     
+
      FENCING={8.0 19.0}
      PARRYING={8.0 19.0}
      SWORDSMANSHIP={8.0 19.0}
@@ -5807,7 +5783,7 @@ DESCRIPTION=Human, Invisible
 
 ON=@Create
      NPC=brain_human
-     
+
      FENCING={8.0 19.0}
      PARRYING={8.0 19.0}
      SWORDSMANSHIP={8.0 19.0}

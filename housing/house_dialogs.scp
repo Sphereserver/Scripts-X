@@ -4,7 +4,6 @@
 //****************************************************************************
 VERSION=X1
 
-
 [DIALOG d_house_placement]
 100,100
 noclose
@@ -15,7 +14,6 @@ button 110 247 4005 4007 1 0 0
 dhtmlgump 143 250 100 20 0 0 <def.bfont_hs_text1>CANCEL
 button 240 247 4005 4007 1 0 1
 dhtmlgump 273 250 100 20 0 0 <def.bfont_hs_text1>OKAY
-
 
 [DIALOG d_house_placement BUTTON]
 ON=0
@@ -1088,8 +1086,6 @@ dhtmlgump <eval <local.x>+62> <local.y> 240 20 0 0 <def.bfont_hs_text1>This hous
 local.y += 30
 button <eval <local.x>+62> <local.y> 4005 4007 1 0 1
 dhtmlgump <eval <local.x>+98> <eval <local.y>+3> 180 20 0 0 <def.bfont_hs_text1>Buy this house for <def.bfont_hs_text2><tag0.price><def.bfont_hs_text1> gp
-
-
 
 [DIALOG d_house_forsale button]
 on=1

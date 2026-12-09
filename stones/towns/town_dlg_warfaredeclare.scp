@@ -25,7 +25,7 @@ If (!<local.townlist_count>)
   return 1
 endif
 
-//Construct the dialog
+// Construct the dialog.
 page 0
 resizepic 0 0 5054 550 440
 resizepic 10 10 3000 530 420
@@ -58,10 +58,7 @@ For num 0 <eval <local.townlist_count>-1>
   else
     dhtmlgump 55 <eval (35 + ((<local.num> % 11) * 30))> 300 35 0 0 <uid.<local.currenttownuid>.Name> <qval (strlen(<uid.<local.currenttownuid>.abbrev>)) && (<DEF0.TOWNSCONFIG_TOWNSLIST_SHOWABBREV>) ? [<uid.<local.currenttownuid>.abbrev>]:>
   endif
-
 endfor
-
-
 
 [dialog d_Town_Master_Warfare_DeclareWar Button]
 ON=0 1
@@ -100,7 +97,6 @@ ON=0 1
     If (<uid.<local.selectedtown>.type> != T_STONE_TOWN)
       return 1
     endif
-
 
     If ( <guildfromuid.<local.selectedtown>.isenemy> )
         src.sysmessage @038A You're already at war with <uid.<local.selectedtown>.name>.

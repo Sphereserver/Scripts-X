@@ -15,7 +15,6 @@ This script could be improved further:
   weight when shurikens are loaded.  When this conversion is made, the load
   limit check could be eliminated...
 
-
 [DEFNAME ninja_shuriken_properties]
 ShurikenMinRange    1
 ShurikenMaxRange    10

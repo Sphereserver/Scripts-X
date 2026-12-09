@@ -19,7 +19,6 @@ DUPELIST=01048
 //globe
 DUPEITEM=01047
 
-
 [ITEMDEF 014eb]
 DEFNAME=i_map_blank
 NAME=blank map
@@ -83,8 +82,6 @@ DUPELIST=09d3d
 [ITEMDEF 09d3d]
 //wall map of eodon
 DUPEITEM=09d3c
-
-
 
 [ITEMDEF 0a833]
 // Cartography Table South (on)
@@ -285,7 +282,6 @@ IF (<SRC>)
  MORE1=<eval ((<SRC.P.X>-<LOCAL.Radius>)*010000)+(<SRC.P.Y>-<LOCAL.Radius>)>
  MORE2=<eval ((<SRC.P.X>+<LOCAL.Radius>)*010000)+(<SRC.P.Y>+<LOCAL.Radius>)>
 ENDIF
-
 
 [ITEMDEF i_map_world]
 ID=i_map_blank

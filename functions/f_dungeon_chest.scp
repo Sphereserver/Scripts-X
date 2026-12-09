@@ -14,7 +14,6 @@ for <argv[3]>
   endif
 endfor
 
-
 [function remove_dungeon_chests]
 for n 5
   forinstances i_dungeon_chest<dlocal.n>

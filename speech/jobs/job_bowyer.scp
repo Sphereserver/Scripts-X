@@ -266,7 +266,7 @@ ON=*fletching*
 		ELSE
 			DORAND 2
 				SAY Arrows must be fletched with the proper quality of feather.
-				SAY I could sell thee feathers with which to make thine own arrows. 
+				SAY I could sell thee feathers with which to make thine own arrows.
 			ENDDO
 		ENDIF
 	ELSE

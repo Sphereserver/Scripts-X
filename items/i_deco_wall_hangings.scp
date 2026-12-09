@@ -2207,8 +2207,6 @@ DUPEITEM=01ed3
 //target
 DUPEITEM=01ed3
 
-
-
 [ITEMDEF 02234]
 DEFNAME=i_trophy_dragonhead
 NAME=dragon trophy
@@ -2630,12 +2628,11 @@ DUPELIST=046bd
 //lobster trophy
 DUPEITEM=046bc
 
-
 [ITEMDEF 04a9e]
 //Machine Wall 2
+
 [ITEMDEF 04a9f]
 //Machine Wall 2
-
 
 [ITEMDEF 04b50]
 DEFNAME=i_trophy_mountboard_lg
@@ -2821,12 +2818,11 @@ DUPEITEM=04b69
 //Banner of Skara Brae
 DUPEITEM=04b6a
 
-
 [ITEMDEF 04b88]
 //Machine Wall 4
+
 [ITEMDEF 04b89]
 //Machine Wall 4
-
 
 [ITEMDEF 04b8d]
 DEFNAME=i_banner_plague
@@ -2842,7 +2838,6 @@ DUPELIST=04b8e
 [ITEMDEF 04b8e]
 //Plague Banner
 DUPEITEM=04b8d
-
 
 [ITEMDEF 04c60]
 DEFNAME=i_painting_landscape_1
@@ -3264,12 +3259,11 @@ DUPELIST=08b90
 //currency wall safe
 DUPEITEM=08b8f
 
-
 [ITEMDEF 09704]
 //Machine Wall 1
+
 [ITEMDEF 09705]
 //Machine Wall 1
-
 
 [ITEMDEF 09a26]
 DEFNAME=i_trophy_bear

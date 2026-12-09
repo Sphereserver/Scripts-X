@@ -13,8 +13,6 @@ VERSION=X1
 //	corn, lettuce, peas, potatoes, stew, soup
 //
 [SPEECH Spk_jobFURTRADER]
-
-
 ON=*job*
 ON=*work*
 ON=*what*do*do*

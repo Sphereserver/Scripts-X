@@ -2397,7 +2397,6 @@ ON=@GetHit
       SRC.UPDATE
    ENDIF
 
-
 [comment notes]
 Lord Oaks will take very little damage by any means while Silvani is alive. While it is possible to kill him without first killing Silvani, it will take a vast amount of time. Lord Oaks will
  ressurrect blue characters in the same way of an Ethereal Warrior. However, if you are blue with negative karma, he will most likely kill you upon ressurrection.
@@ -2411,8 +2410,6 @@ Lord Oaks is exclusively located in the Lost Lands of T2A, north of the Tortoise
 spawn, however, will not grant the skull of Enlightenment.
 
 A very small number of Lord Oaks corpses will contain a Dirt Patch, a highly sought after rare item. Lord Oaks and The True Harrower are the only creatures known to drop this item as loot.
-
-
 
 [CHARDEF 0b0]
 DEFNAME=c_forest_queen

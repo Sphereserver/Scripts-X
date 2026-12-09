@@ -13,7 +13,6 @@ CATEGORY=Items by Professions
 SUBSECTION=Beekeeper
 DESCRIPTION=Beehive
 
-
 [ITEMDEF 0b41]
 DEFNAME=i_trough_water
 TYPE=t_water_wash
@@ -984,8 +983,6 @@ SUBSECTION=Carpenter
 DESCRIPTION=Wood Curls
 ON=@Create
    ATTR=08012
-
-
 
 [ITEMDEF 0104b]
 DEFNAME=i_clock

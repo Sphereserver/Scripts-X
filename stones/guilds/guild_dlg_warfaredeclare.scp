@@ -58,10 +58,7 @@ For num 0 <eval <local.guildlist_count>-1>
   else
     dhtmlgump 55 <eval (35 + ((<local.num> % 11) * 30))> 300 35 0 0 <uid.<local.currentguilduid>.Name> <qval (strlen(<uid.<local.currentguilduid>.abbrev>)) && (<DEF0.GUILDCONFIG_GUILDLIST_SHOWABBREV>) ? [<uid.<local.currentguilduid>.abbrev>]:>
   endif
-
 endfor
-
-
 
 [dialog d_Guild_Master_Warfare_DeclareWar Button]
 ON=0 1

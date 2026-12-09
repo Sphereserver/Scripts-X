@@ -7,7 +7,6 @@ VERSION=X1
 [FUNCTION Page]
 SDIALOG d_gmpage_queue
 
-
 [DIALOG d_gmpage_queue]
 50,25
 
@@ -165,7 +164,7 @@ nodispose
 
 page 1
 button 23 40 2117 2118 0 2 0
-dtext 0 50 43 Message 
+dtext 0 50 43 Message
 
 page 2
 resizepic 50 25 2600 540 430

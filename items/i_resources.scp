@@ -384,7 +384,7 @@ ON=@Create
       NAME=scattered crystals
       NAME=crushed crystals
       NAME=jagged crystals
-      NAME=crystal pieces 
+      NAME=crystal pieces
    ENDDO
 
 [ITEMDEF 0223b]

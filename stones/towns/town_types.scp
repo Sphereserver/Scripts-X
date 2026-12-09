@@ -15,7 +15,6 @@ ON=@ClientToolTip
   addcliloc 1070722,Town name: <name>
 return 1
 
-
 ON=@Dclick
   If (<distance> > 2)
     src.sysmessage @038A That is too far away.

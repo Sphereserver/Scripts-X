@@ -1316,7 +1316,7 @@ COMPONENT=0b98,-6,10,7
 COMPONENT=0009,-6,9,7
 COMPONENT=i_sign_brass_2,-6,10,7
 
-// 15x* foundations  
+// 15x* foundations
 
 [MULTIDEF 0144f]
 DEFNAME=m_foundation_15x10

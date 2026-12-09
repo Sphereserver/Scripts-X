@@ -9,7 +9,6 @@ ON=@HitCheck
 call f_combat_hit <src>
 src.f_combat_gethit=<local.dam>,<argn2>
 
-
 [function f_combat_hit]			// We get the hit state.
 if (<src.IsItem>)						// This should not happen, but I cannot hit items.
 	return -1
@@ -373,8 +372,6 @@ spelleffect s_poison,<argv1>,<argv3>
 new.more2=<argv2>
 return 1
 
-
-
 [function f_combat_gethit]			// GetHit
 if (<flags>&statf_invul)
 	effect 3,14265,9,30
@@ -675,6 +672,7 @@ endfor
 local.dam -=<r<local.maxcoverage>>
 
 return <dlocal.dam>
+
 [DEFNAME body_parts]
 // These are the current hit parts.
 ARMOR_HEAD 			= 0
@@ -843,7 +841,6 @@ endif
 
 return <dlocal.Chance>
 
-
 [function CalcDamage]
 // argn1 = 0 = normal damage.
 // argn1 = 1  = random damage.
@@ -869,7 +866,6 @@ if ( <local.ret> < 0 )
 endif
 return <dlocal.ret>
 
-
 [function WeaponCalcDamage]
 local.ret=<dam.lo> + <modar>
 local.ret += <qval <argn1> == 1 ? <r<dam.hi>> : <dam.hi> >
@@ -882,28 +878,21 @@ if ( <local.ret> < 0 )
 endif
 return <dlocal.ret>
 
-
 [function GetRepairPercent]
 if ( !<MaxHits> || ( <MaxHits> < <Hits> ) )
 	return 100
 endif
 return <muldiv <hits>,100,<MaxHits> >
 
-
 [function fixedid]
 local.flags=<tdata3>
 local.flags &=~0ffffffff9c000000
 return <local.flags>
-
 
 [function IsSkillRanged]
 if !(<def0.<args>>)
 	return 0
 endif
 return <qval <args> == archery ? 1 : <qval <args> == throwing ? 1 : 0>>
-
-
-
-
 
 [EOF]

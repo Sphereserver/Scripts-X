@@ -76,8 +76,6 @@ ON=@Hit
       SRC.EQUIP <NEW>
    ENDIF
 
-
-
 [CHARDEF 060]
 //"This poisonous version of the slime resides in Paroxysmus Palace and
 // carries the skull, torso and legs, keys to access Chief Paroxysmus"

@@ -97,7 +97,6 @@ ON=@TargOn_Item
    //FIXME: wheel of cheese and pie should be carved like this
    RETURN 1
 
-
 [TYPEDEF t_plantclipping_tool]
 // This TYPEDEF works best when applied as the TYPE on a custom item
 // (typically based off i_clippers).  It lets the user manufacture plant
@@ -159,8 +158,8 @@ ON=@TargOn_Item
    ENDIF
    RETURN 1
 
-
 [TYPEDEF t_aquarium_item]
+
 [TYPEDEF t_aquarium]
 // If an item is of TYPE=t_container it can also have a TEVENTS=t_aquarium added
 // to it, in which case, it allows only t_fish and t_aquarium_item objects to be
@@ -207,7 +206,6 @@ ELSE
    TAG0.Decorations ++
 ENDIF
 TIMERF 1,RESENDTOOLTIP
-
 
 [TYPEDEF t_map_treasure]
 ON=@DClick
@@ -296,13 +294,11 @@ ON=@DClick
    ENDIF
    RETURN 1
 
-
 [TYPEDEF t_portrait_creepy]
 ON=@DClick
    FLIP
    SRC.SOUND 056a//howl
    RETURN 1
-
 
 [TYPEDEF t_mailbox]
 //FIXME: Implement keys, secure locks, pickable locks, and traps.
@@ -320,7 +316,6 @@ ON=@PickUp_Self
         update
     endif
 
-//////////////////////////
 // Dungeon Chest Typedefs
 [typedef t_dungeon_chest]
 on=@click
@@ -374,7 +369,6 @@ if (<type> != t_container_locked) 	//don't fire if the container is locked and d
   events=-t_trapped_container
 endif
 
-
 [TYPEDEF t_chicken_coop]
 // Used to raise fighting chickens!
 // FIXME: Not complete, do not use...
@@ -412,10 +406,17 @@ ON=@ContextMenuSelect
    ENDIF
 
 [TYPEDEF t_masonry_tool]
+
 [TYPEDEF t_glassblowing_tool]
+
 [TYPEDEF t_arcane_circle]
-[TYPEDEF t_weapon_throwing]//Throwing skill comes back to thrower
-[TYPEDEF t_weapon_thrown]//Throwing skill stays at target
+
+// Throwing skill comes back to thrower.
+[TYPEDEF t_weapon_throwing]
+
+// Throwing skill stays at target.
+[TYPEDEF t_weapon_thrown]
+
 [TYPEDEF t_soulforge]
 
 [EOF]

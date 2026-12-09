@@ -293,8 +293,6 @@ The following tags are armor only:
 
 MageArmor             - Values:  One or zero.
 
-
-
 [TYPEDEF ei_equipitem]
 ON=@EquipTest
 IF (<CanUse>&<def.can_u_none>)
@@ -786,6 +784,5 @@ IF (<SelfRepair>) && (<MORE1L> < <MORE1H>)
 		ENDIF
 	ENDIF
 ENDIF
-
 
 [EOF]

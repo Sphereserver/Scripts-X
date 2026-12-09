@@ -35,7 +35,7 @@ ON=2 //DUNGEONS
 	SRC.DIALOG d_TravelDung
 
 ON=3  //SPECIAL PLACES
-	SRC.DIALOG d_TravelSpec 
+	SRC.DIALOG d_TravelSpec
 
 [DIALOG d_TravelTown]                 //TOWNS //TOWNS  //TOWNS   //TOWNS  //TOWNS  //TOWNS //TOWNS
 0, 0	// this is always the size.
@@ -141,7 +141,7 @@ ON=5 //PREVIOUS
 0, 0	// this is always the size.
 resizepic 0 0 3600 205 225
 page 0
-text 40 17 0 0   
+text 40 17 0 0
 text 40 37 1152 1
 text 40 57 1152 2
 text 40 77 1152 3

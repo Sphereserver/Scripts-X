@@ -139,7 +139,7 @@ ON=Remove trashcan*
 		return 0
 	else
 		if (<ref1.tag0.trashcan>)
-			try uid.<ref1.tag0.trashcan>.remove 
+			try uid.<ref1.tag0.trashcan>.remove
 			ref1.tag.trashcan=
 		else
 			sysmessage @32,,1 You have no trashcan to remove.

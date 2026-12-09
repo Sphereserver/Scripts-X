@@ -11,7 +11,6 @@ This file contains all things relating to Necromancy, such as:
 * Scrolls
 * Spellbooks
 
-
 [ITEMDEF 02253]
 DEFNAME=i_spellbook_necromancy
 NAME=Necromancer Spellbook
@@ -28,7 +27,6 @@ DESCRIPTION=Necromancy Spellbook
 ON=@Create
    ATTR=attr_magic|attr_newbie
    //MORE1=01ffff
-
 
 [ITEMDEF 02260]
 DEFNAME=i_scroll_animate_dead
@@ -402,8 +400,6 @@ ON=@Create
    ATTR=attr_magic
    //MOREX=s_fixme
 
-
-
 [ITEMDEF i_rune_animate_dead]
 ID=i_scroll_animate_dead
 NAME=Animate Dead Rune
@@ -522,4 +518,5 @@ NAME=Exorcism Rune
 TYPE=t_spellicon
 CATEGORY=Spell Icons
 SUBSECTION=Necromancy
+
 [EOF]

@@ -12,7 +12,6 @@ from a collection, but a DEFNAME does not show up in Axis, a DEFNAME cannot
 have extra script actions done to it, etc...  Because of those limitations,
 the DEFNAMEs below will eventually be converted to templates.
 
-
 [DEFNAME items_hair]
 random_female_hair      { i_hair_short 1 i_hair_long 1 i_hair_ponytail 1 i_hair_pageboy 1 i_hair_buns 1 i_hair_curly 1 i_hair_receding 1 i_hair_2_pigtails 1 i_hair_topknot 1 }
 random_female_elf_hair  { i_hair_elven_ml 1 i_hair_long_feather 1 i_hair_short1 1 i_hair_elven_flower 1 i_hair_elven_long 1 i_hair_elven_topknot 1 i_hair_elven_braid 1 i_hair_elven_buns 1 }
@@ -72,11 +71,11 @@ random_arms_gargoyle   { i_gargish_cloth_arms_female 1 i_gargish_leather_arms_fe
 random_chests_human    i_jacket_ninja
 random_chests_gargoyle { i_gargish_cloth_chest_female 1 i_gargish_leather_chest_female 1 i_gargish_cloth_chest 1 i_gargish_leather_chest 1 }
 
-//layer_tunic 
+//layer_tunic
 random_tunics_all      { i_apron_full 1 i_sash 1 i_doublet 1 i_jester_suit 1 i_tunic 1 i_surcoat 1 i_shirt_formal 1 i_jinbaori 1 }
 random_tunics_manly    { i_sash 1 i_doublet 1 i_tunic 1 i_surcoat 1 i_shirt_formal 1 i_jinbaori 1 }
 
-//layer_robe  
+//layer_robe
 random_robes_all       { i_dress_full 1 i_dress_plain 1 i_robe 1 i_dress_gilded 1 i_robe2 1 i_dress_fancy2 1 i_dress_fancy3 1 i_dress_long 1 i_kimono_male 1 i_kimono_female2 1 i_kamishimo 1 i_hakama_shita 1 i_elven_male_robe1 1 i_elven_male_robe2 1 }
 random_robes_human     { i_dress_full 1 i_dress_plain 1 i_robe 1 i_dress_gilded 1 i_robe2 1 i_dress_fancy2 1 i_dress_fancy3 1 i_dress_long 1 i_kimono_male 1 i_kimono_female2 1 i_kamishimo 1 i_hakama_shita 1 }
 random_robes_elven     { i_elven_male_robe1 1 i_elven_male_robe2 1 }
@@ -84,7 +83,7 @@ random_robes_gargoyle  { i_gargish_robe 1 i_gargish_robe_fancy 1 }
 random_robes_manly     { i_robe 1 i_robe2 1 i_kimono_male 1 i_kamishimo 1 i_hakama_shita 1 i_elven_male_robe1 1 i_elven_male_robe2 1 }
 random_dresses         { i_dress_full 1 i_dress_plain 1 i_dress_gilded 1 i_dress_fancy2 1 i_dress_fancy3 1 i_dress_long 1 i_kimono_female2 1 }
 
-//layer_cape  
+//layer_cape
 random_capes_all       { i_cape 1 i_cape_fur 1 }
 
 //layer_talisman

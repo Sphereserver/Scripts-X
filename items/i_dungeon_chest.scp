@@ -24,8 +24,6 @@ f_dungeon_chest_additem random_weapon_all_normal,1,3,3
 f_dungeon_chest_additem random_armor_all,1,3,3
 f_dungeon_chest_additem random_clothing,1,3,3
 
-
-
 [itemdef i_dungeon_chest2]
 id=i_chest_wooden_brass
 type=t_container

@@ -10,6 +10,7 @@ VERSION=X1
 // SCRIPT DOCUMENTATION
 // --------------------
 //
+
 [defname crafting_carpentry_default]
 carpentry_marking		"1" // 1 or 0
 carpentry_firstmaterial	"1" // 1 or 0
@@ -23,7 +24,6 @@ carpentry_check_notice		""
 carpentry_chanceatmin		"50.0"
 carpentry_exceptional_bonus	"f_craft_exceptionalbonus"
 carpentry_aftercraft		""	// function called on the item AFTER you craft it (if success only).
-
 
 carpentry_category_1_name	"1044295" // Weapons and Armor
 carpentry_category_2_name	"1044296" // Blacksmithing

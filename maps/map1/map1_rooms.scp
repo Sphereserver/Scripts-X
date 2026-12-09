@@ -3,6 +3,7 @@
 // www.sphereserver.net
 //****************************************************************************
 VERSION=X1
+
 [COMMENT map1_areas.scp]
 This file (and other map files like it) define map areas (also known as
 AREADEF and ROOMDEF, and typically named a_something) using one or more

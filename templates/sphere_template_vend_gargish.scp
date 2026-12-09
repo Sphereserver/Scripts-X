@@ -11,7 +11,6 @@ This file contains vendor buy and sell templates for gargoyle ONLY items.
 NOTE:
 * We should NOT mix containers (SELL and BUY stuff in the same template.)
 
-
 [TEMPLATE VENDOR_S_GARGISH_ARMORER_LEATHER]
 CATEGORY=Vendor Templates
 SUBSECTION=Sell Templates

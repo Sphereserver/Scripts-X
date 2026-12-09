@@ -74,7 +74,7 @@ ON=@Create
 
 ON=@Equip
 	TIMER=1
-	
+
 ON=@Timer
 	// Take the effect we would like.
 	if ( <cont> )
@@ -84,7 +84,7 @@ ON=@Timer
 			TIMER=1
 			return 1
 		else
-			cont.go <morep>	
+			cont.go <morep>
 		endif
 	endif
 	// normal timer fall through is to delete the item

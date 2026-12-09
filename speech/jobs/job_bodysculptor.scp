@@ -14,5 +14,5 @@ ON=*buy*
 		return 1
 	ENDIF
 	SDIALOG d_body_sculptor
-	
+
 [EOF]

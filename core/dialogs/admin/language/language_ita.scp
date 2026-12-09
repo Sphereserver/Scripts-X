@@ -192,4 +192,5 @@ d_admin_ITA_Del_Note_Sys					"è stato cancellato."
 d_admin_ITA_Resync_Sys						"ATTENZIONE - Gli script del server verranno aggiornati! "
 d_admin_ITA_Disconnect_Sys					"ATTENZIONE - Tra 15 minuti tutti i giocatori verranno disconnessi dal server! "
 d_admin_ITA_Shutdown_Sys					"ATTENZIONE - Tra 15 minuti il ​​server verrà spento, disconnettiti dal gioco!"
+
 [Eof]

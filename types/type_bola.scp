@@ -4,12 +4,10 @@
 //****************************************************************************
 VERSION=X1
 
-
 [COMMENT typedef_t_bola]
 This script could be improved:
 - Test it correctly and traduce some langage
 - replace the hardcoded language strings with cliloc
-
 
 [TYPEDEF t_bola]
 ON=@DClick

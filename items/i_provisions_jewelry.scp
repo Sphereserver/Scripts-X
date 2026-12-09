@@ -92,9 +92,6 @@ CATEGORY=Provisions - Jewels and Jewelry
 SUBSECTION=Jewels
 DESCRIPTION=Beads
 
-
-
-
 [ITEMDEF 01096]
 DEFNAME=i_talisman
 TYPE=t_jewelry
@@ -105,7 +102,6 @@ RESOURCES=1 i_ingot_iron,1 i_wire_iron,1 i_scroll_protection
 CATEGORY=Provisions - Talismans
 SUBSECTION=Talismans
 DESCRIPTION=Talisman
-
 
 [ITEMDEF 01f05]
 //beaded necklace

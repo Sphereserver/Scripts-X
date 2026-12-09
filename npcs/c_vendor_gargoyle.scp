@@ -286,7 +286,7 @@ ON=@Create
 
    ITEM=random_coin_purse
    ITEM=i_gargish_dagger
-ON=@NPCRestock   
+ON=@NPCRestock
    SELL=VENDOR_S_DEED_TEMPLATE
    BUY=VENDOR_B_DEED_TEMPLATE
 
@@ -342,7 +342,7 @@ ON=@Create
 
    ITEM=random_coin_purse
    ITEM=i_gargish_dagger
-ON=@NPCRestock 
+ON=@NPCRestock
    SELL=VENDOR_S_DEED_TEMPLATE
    BUY=VENDOR_B_DEED_TEMPLATE
 
@@ -403,12 +403,12 @@ ON=@Create
 
    ITEM=random_coin_purse
    ITEM=random_weapon_mace_gargish
-ON=@NPCRestock   
+ON=@NPCRestock
    SELL=VENDOR_S_GARGISH_ARMORER_LEATHER
    SELL=VENDOR_S_GARGISH_ARMORER_PLATE
    SELL=VENDOR_S_GARGISH_ARMORER_SHIELDS
    SELL=VENDOR_S_GARGISH_ARMORER_STONE
-   
+
    BUY=VENDOR_S_GARGISH_ARMORER_LEATHER
    BUY=VENDOR_S_GARGISH_ARMORER_PLATE
    BUY=VENDOR_S_GARGISH_ARMORER_SHIELDS
@@ -473,7 +473,7 @@ ON=@NPCRestock
    SELL=VENDOR_S_GARGISH_ARMORER_PLATE
    SELL=VENDOR_S_GARGISH_ARMORER_SHIELDS
    SELL=VENDOR_S_GARGISH_ARMORER_STONE
-   
+
    BUY=VENDOR_S_GARGISH_ARMORER_LEATHER
    BUY=VENDOR_S_GARGISH_ARMORER_PLATE
    BUY=VENDOR_S_GARGISH_ARMORER_SHIELDS
@@ -534,7 +534,7 @@ ON=@Create
 
    ITEM=random_coin_purse
    ITEM=i_gargish_dagger
-ON=@NPCRestock   
+ON=@NPCRestock
    SELL=VENDOR_S_BAKER_TEMPLATE
    BUY=VENDOR_B_BAKER_TEMPLATE
 
@@ -2666,7 +2666,7 @@ ON=@NPCRestock
    SELL=i_log,{20 40}
    BUY=i_gargish_axe_battle,{5 10}
    BUY=i_gargish_axe,{5 10}
-  
+
 
 [CHARDEF c_lumberjack_gargoyle_f]
 ID=c_gargoyle_female
@@ -3220,7 +3220,7 @@ ON=@Create
    ITEM=random_footwear_gargoyle
    COLOR=colors_neutral
    ITEM=i_gargish_robe
-   
+
 
    ITEM=random_coin_purse
    ITEM=random_weapon_staff_gargish
@@ -3275,7 +3275,7 @@ ON=@Create
    ITEM=random_footwear_gargoyle
    COLOR=colors_neutral
    ITEM=i_gargish_robe
-   
+
 
    ITEM=random_coin_purse
    ITEM=random_weapon_staff_gargish
@@ -4998,7 +4998,5 @@ ON=@Create
 ON=@NPCRestock
    SELL=VENDOR_S_WEAVER
    BUY=VENDOR_B_WEAVER
-   
-
 
 [EOF]

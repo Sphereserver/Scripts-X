@@ -1278,19 +1278,22 @@ CATEGORY=Decoration - Dungeons and The Dead
 SUBSECTION=Graves & Gravestones
 DESCRIPTION=Gween Memorial
 DUPELIST=01186,01187,01188,01189
+
 [ITEMDEF 01186]
 //Gween Memorial
 DUPEITEM=01185
+
 [ITEMDEF 01187]
 //Gween Memorial
 DUPEITEM=01185
+
 [ITEMDEF 01188]
 //Gween Memorial
 DUPEITEM=01185
+
 [ITEMDEF 01189]
 //Gween Memorial
 DUPEITEM=01185
-
 
 [ITEMDEF 01193]
 DEFNAME=i_trap_axe_4

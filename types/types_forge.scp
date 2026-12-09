@@ -9,5 +9,4 @@ ON=@DCLICK
    TARGETF f_craft_blacksmith_smelt_targ
 RETURN 1
 
-
 [eof]

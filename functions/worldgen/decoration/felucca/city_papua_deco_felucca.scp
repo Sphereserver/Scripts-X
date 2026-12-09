@@ -165,7 +165,7 @@ new.p=5718 3205 11
 serv.newitem=06A3
 new.attr=attr_static
 new.p=5783 3161 15
-//wooden door 
+//wooden door
 serv.newitem=06E5
 new.attr=attr_static
 new.p=5698 3287 -6
@@ -177,7 +177,7 @@ new.p=5681 3286 -1
 serv.newitem=086C
 new.attr=attr_static
 new.p=5682 3286 -1
-//oven StoneOvenSouthAddon 
+//oven StoneOvenSouthAddon
 serv.newitem=0930
 new.attr=attr_static
 new.p=5747 3189 18
@@ -213,7 +213,7 @@ new.p=5781 3171 14
 serv.newitem=0A1D
 new.attr=attr_static
 new.p=5759 3165 14
-//chest of drawers  
+//chest of drawers
 serv.newitem=0A38
 new.attr=attr_static
 new.p=5809 3291 11
@@ -233,7 +233,7 @@ new.p=5757 3151 16
 serv.newitem=0A53
 new.attr=attr_static
 new.p=5723 3240 16
-//bookcase 
+//bookcase
 serv.newitem=0A97
 new.attr=attr_static
 new.p=5727 3188 9
@@ -696,7 +696,7 @@ new.p=5753 3269 15
 SERV.NEWITEM=0102B
 new.attr=attr_static
 new.p=5687 3206 17
-//upright loomLoomEastAddon  
+//upright loomLoomEastAddon
 serv.newitem=01060
 new.attr=attr_static
 new.p=5751 3271 15
@@ -756,7 +756,7 @@ new.p=5797 3270 18
 SERV.NEWITEM=0154D
 new.attr=attr_static
 new.p=5808 3264 -7
-//flour mill FlourMillEastAddon  
+//flour mill FlourMillEastAddon
 serv.newitem=01920
 new.attr=attr_static
 new.p=5755 3190 15

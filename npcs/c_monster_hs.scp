@@ -34,25 +34,25 @@ DESCRIPTION=Scalis (Osiredon)
 
 ON=@Create
     NPC=brain_monster
-    
+
     BLOODCOLOR=colors_blue
-    
+
     FAME={9500 9999}
     KARMA={-9500 -9999}
-    
+
     STR={800 825}
     MAXHITS={45000 55000}
     DEX={130 140}
     MAXSTAM={130 140}
     INT={160 170}
     MAXMANA={3500 4500}
-    
+
     RESPHYSICAL={0 5}
     RESCOLD={85 90}
     RESENERGY={80 85}
     RESFIRE={90 95}
     RESPOISON={80 85}
-    
+
     ANATOMY={35.0 40.0}
     EVALUATINGINTEL={5.0 10.0}
     MAGERY={15.0 20.0}
@@ -60,7 +60,7 @@ ON=@Create
     MEDITATION={70.0 75.0}
     TACTICS={125.0 130.0}
     WRESTLING={125.0 130.0}
-    
+
 ON=@CreateLoot
     ITEM=loot_champ_scalis
     ITEM=loot_ai_healer
@@ -103,27 +103,27 @@ DESCRIPTION=Hell Hound
 
 ON=@Create
     NPC=brain_dragon
-    
+
     FAME={3500 3999}
     KARMA={-3500 -3999}
-    
+
     STR={1200 1300}
     MAXHITS={66 125}
     DEX={180 190}
     MAXSTAM={180 190}
     INT={950 1050}
     MAXMANA={950 1050}
-    
+
     RESPHYSICAL={0 10}
     RESCOLD={40 45}
     RESENERGY={80 90}
     RESFIRE={70 80}
     RESPOISON={60 70}
-    
+
     MAGICRESISTANCE={95.0 105.0}
     TACTICS={105.0 110.0}
     WRESTLING={100.0 105.0}
-    
+
 ON=@CreateLoot
     ITEM=loot_hellhound_ancient
 
@@ -159,27 +159,27 @@ DESCRIPTION=Were Wolf
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME={2500 2999}
     KARMA={-2500 -2999}
-    
+
     STR={350 375}
     MAXHITS={220 245}
     DEX={95 105}
     MAXSTAM={105 125}
     INT={35 55}
     MAXMANA={35 55}
-    
+
     RESPHYSICAL={0 5}
     RESCOLD={45 55}
     RESENERGY={25 35}
     RESFIRE={30 40}
     RESPOISON={35 40}
-    
+
     MAGICRESISTANCE={58.0 75.0}
     TACTICS={50.0 70.0}
     WRESTLING={80.0 90.0}
-    
+
 ON=@CreateLoot
     ITEM=loot_werewolf
 
@@ -217,23 +217,23 @@ DESCRIPTION=Minotaur, Lord
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME={4500 5000}
     KARMA={-4500 -5000}
-    
+
     STR={200 250}
     MAXHITS={300 350}
     DEX={90 100}
     MAXSTAM={90 100}
     INT={100 130}
     MAXMANA={100 130}
-    
+
     RESPHYSICAL={0 10}
     RESCOLD={50 60}
     RESENERGY={10 20}
     RESFIRE={20 30}
     RESPOISON={40 50}
-    
+
     ANATOMY={90.0 100.0}
     ARCHERY={90.0 100.0}
     DETECTINGHIDDEN={90.0 100.0}
@@ -244,7 +244,7 @@ ON=@Create
     SWORDSMANSHIP={90.0 100.0}
     TACTICS={90.0 100.0}
     WRESTLING={90.0 100.0}
-    
+
 ON=@CreateLoot
     ITEM=loot_minotaur_lord
     ITEM=loot_ai_hard
@@ -278,30 +278,30 @@ DESCRIPTION=Charybdis
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME={7500 8000}
     KARMA={-7500 -8000}
-    
+
     STR={525 600}
     MAXHITS={3000 3500}
     DEX={110 135}
     MAXSTAM={110 135}
     INT={110 155}
     MAXMANA={110 155}
-    
+
     RESPHYSICAL={0 10}
     RESCOLD={45 55}
     RESENERGY={60 70}
     RESFIRE={70 80}
     RESPOISON={80 90}
-    
+
     ANATOMY={90.0 100.0}
     EVALUATINGINTEL={140.0 145.0}
     MAGERY={135.0 145.0}
     MAGICRESISTANCE={100.0 115.0}
     TACTICS={120.0 125.0}
     WRESTLING={90.0 100.0}
-    
+
 ON=@CreateLoot
     ITEM=loot_charybdis
 
@@ -327,23 +327,23 @@ DESCRIPTION=Charybdis, Tentacle
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME={7500 8000}
     KARMA={-7500 -8000}
-    
+
     STR={125 155}
     MAXHITS={105 115}
     DEX={65 85}
     MAXSTAM={65 85}
     INT={100 125}
     MAXMANA={100 125}
-    
+
     RESPHYSICAL={0 10}
     RESCOLD={10 25}
     RESENERGY={5 10}
     RESFIRE={10 25}
     RESPOISON={60 70}
-    
+
     ANATOMY={90.0 100.0}
     EVALUATINGINTEL={60.0 75.0}
     MAGERY={60.0 75.0}
@@ -380,25 +380,25 @@ DESCRIPTION=Killer Pumpkin I
 
 ON=@Create
     NPC=brain_monster
-    
+
     BLOODCOLOR=colors_orange
-    
+
     FAME={1500 1999}
     KARMA={-1500 -1999}
-    
+
     STR={145 175}
     MAXHITS={85 105}
     DEX={75 95}
     MAXSTAM={75 95}
     INT={80 105}
     MAXMANA={80 105}
-    
+
     RESPHYSICAL={0 5}
     RESCOLD={5 10}
-    
+
     RESFIRE={25 35}
     RESPOISON={15 25}
-    
+
     EVALUATINGINTEL={70.0 85.0}
     MAGERY={70.0 85.0}
     MAGICRESISTANCE={70.0 85.0}
@@ -406,7 +406,7 @@ ON=@Create
     PARRYING={50.0 70.0}
     TACTICS={50.0 70.0}
     WRESTLING={40.0 80.0}
-    
+
 ON=@CreateLoot
     ITEM={ i_mask_daemon 1 i_mask_plague 1 i_mask_clown 1 i_mask_eviljester 1 i_mask_porcelain 1 }
     ITEM=random_candy
@@ -442,25 +442,25 @@ DESCRIPTION=Killer Pumpkin II
 
 ON=@Create
     NPC=brain_monster
-    
+
     BLOODCOLOR=colors_orange
-    
+
     FAME={1500 1999}
     KARMA={-1500 -1999}
-    
+
     STR={145 175}
     MAXHITS={85 105}
     DEX={75 95}
     MAXSTAM={75 95}
     INT={80 105}
     MAXMANA={80 105}
-    
+
     RESPHYSICAL={0 5}
     RESCOLD={5 10}
-    
+
     RESFIRE={25 35}
     RESPOISON={15 25}
-    
+
     EVALUATINGINTEL={70.0 85.0}
     MAGERY={70.0 85.0}
     MAGICRESISTANCE={70.0 85.0}
@@ -468,7 +468,7 @@ ON=@Create
     PARRYING={50.0 70.0}
     TACTICS={50.0 70.0}
     WRESTLING={40.0 80.0}
-    
+
 ON=@CreateLoot
     ITEM={ i_mask_daemon 1 i_mask_plague 1 i_mask_clown 1 i_mask_eviljester 1 i_mask_porcelain 1 }
     ITEM=random_candy
@@ -507,23 +507,23 @@ DESCRIPTION=Clockwork Exodus
 
 ON=@Create
     NPC=brain_monster
-    
+
     FAME={4500 5000}
     KARMA={-4500 -5000}
-    
+
     STR={200 250}
     MAXHITS={300 350}
     DEX={90 100}
     MAXSTAM={90 100}
     INT={100 130}
     MAXMANA={100 130}
-    
+
     RESPHYSICAL={0 10}
     RESCOLD={50 60}
     RESENERGY={10 20}
     RESFIRE={20 30}
     RESPOISON={40 50}
-    
+
     ANATOMY={90.0 100.0}
     ARCHERY={90.0 100.0}
     DETECTINGHIDDEN={90.0 100.0}
@@ -534,7 +534,7 @@ ON=@Create
     SWORDSMANSHIP={90.0 100.0}
     TACTICS={90.0 100.0}
     WRESTLING={90.0 100.0}
-    
+
 ON=@CreateLoot
     ITEM=loot_ai_hard
 

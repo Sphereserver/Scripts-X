@@ -8,7 +8,6 @@ VERSION=X1
 
 This file contains custom monsters that are NOT based on human/elf bodies.
 
-
 /////////////
 // Animals //
 /////////////
@@ -1655,7 +1654,7 @@ ON=@CreateLoot
 // Swamp Dragon, it has one extra feature. It comes with a permanent set
 // of Dragon Barding applied that grants a 12% damage reduction to it's
 // rider in PvM combat."
-// The one who uses this item (i_pet_dragon_paroxysmus) will shatter it, releasing the creature 
+// The one who uses this item (i_pet_dragon_paroxysmus) will shatter it, releasing the creature
 // which will instantly bond to him/her as a pet.
 ID=c_armored_swamp_dragon
 NAME=Swamp Dragon of Paroxysmus

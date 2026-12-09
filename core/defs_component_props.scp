@@ -17,7 +17,7 @@ the ComponentProps of interest before trying to retrieve/set a property supposed
 CompProps_ItemChar				0
 CompProps_Char					1
 CompProps_Item					2
-CompProps_ItemEquippable		3 
+CompProps_ItemEquippable		3
 CompProps_ItemWeapon			4	// t_weapon_*: axe, bow, fence, mace_crook, mace_pick, mace_sharp, mace_smith, mace_staff, sword, throwing, whip, xbow
 CompProps_ItemWeaponRanged		5	// t_weapon_*: bow, xbow
 
