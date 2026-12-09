@@ -165,14 +165,14 @@ ON=@ContextMenuSelect
          DISPID=0a833
          // SOUND=
          MESSAGE @,,2 1157075 // *You switch on the apparatus*
-      ELIF (<DISPID> == 0a848)
+      elseif (<DISPID> == 0a848)
          DISPID=0a83d
          // SOUND=
          MESSAGE @,,2 1157075 // *You switch on the apparatus*
-      ELIF (<DISPID> == 0a833)
+      elseif (<DISPID> == 0a833)
          DISPID=0a847
          MESSAGE @,,2 1157074 // *You switch off the apparatus*
-      ELIF (<DISPID> == 0a83d)
+      elseif (<DISPID> == 0a83d)
          DISPID=0a848
          MESSAGE @,,2 1157074 // *You switch off the apparatus*
       ENDIF

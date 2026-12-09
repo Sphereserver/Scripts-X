@@ -31,7 +31,7 @@ ON=*occupation*
                                           SAY <SRC.LOCATION> offers rooms, if one such as thee deigns to sleep in such places.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Thou lookest like a dense type, so I shall say it slow: I. Have.Rooms. To. Rent.
@@ -79,7 +79,7 @@ ON=*sleep*
                 SAY Ye's big and could beat me to pulp. So I's tellin' truth when I say I got rooms for rent.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I suppose that thou dost not care, but I do have rooms here at the inn.
@@ -121,7 +121,7 @@ ON=*inn*
                 SAY Swear not to hurt anyone while at <SRC.LOCATION>, and I can offer thee a room.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Thou wouldst be welcome at mine inn.

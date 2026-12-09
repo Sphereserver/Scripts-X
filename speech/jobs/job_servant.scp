@@ -27,7 +27,7 @@ ON=*occupation*
                 SAY I serve the nobles of Magincia.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I am a servant of the exalted nobility of Magincia.
@@ -65,7 +65,7 @@ ON=*servant*
                 SAY It's my job to deal with outsiders, like thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I see to the needs of the nobility by making their wishes known to those who labor.
@@ -83,7 +83,7 @@ ON=*servant*
                 SAY I see to it that those unworthy ones who labor for the needs of the nobility fulfill their tasks diligently.
                 SAY I relieve the citizens of the burden of communicating with base laborers or other outsiders.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I see to it that those unworthy ones who see to the needs of the nobility fulfill their tasks diligently.
                 SAY I relieve the citizens of the burden of communicating with base laborers or other outsiders.
@@ -108,7 +108,7 @@ ON=*labor*
                 SAY I'm not a laborer. I instruct the laborers on how to do their duties.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I do no labor, of course. It is my lot to see to it that necessary work is done.
@@ -126,7 +126,7 @@ ON=*labor*
                 SAY Even one as lowly as myself need not labor. It is my lot to see that necessary work gets done by the outsiders charged with it.
                 SAY To remain fit to serve the people of Magincia, it is necessary that I keep myself pure of base labor.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY Even one as lowly as myself need do no labor in Magincia. It is my lot to see that necessary work gets done by the outsiders charged with it.
                 SAY To remain fit to serve the people of Magincia, it is necessary that I keep myself pure of base labor.

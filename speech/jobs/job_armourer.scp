@@ -31,7 +31,7 @@ ON=*occupation*
                 SAY I make, buy, and sell armor.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I've been an armourer most of my life.
@@ -73,7 +73,7 @@ ON=*Breastplate*
                 SAY Some skill and metal are all that goes into the making of armor. And the right tools, of course.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I sell breastplates at a reasonable price.  I do need to make a profit.
@@ -129,7 +129,7 @@ ON=*inventory*
                 SAY All my armor is guaranteed to limit damage to the person wearin' it.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY In need of armor, my friend?  Thou'rt come to the right place!
@@ -181,7 +181,7 @@ ON=*Armorer*
                 SAY I been armorin' people all of my adult life.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY I've been a smith for a good number of years.
@@ -235,7 +235,7 @@ ON=*protection*
                 SAY Chainmail, shields, gauntlets... thou names it, I probably have it.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 5
                 SAY I carry fine armor in my inventory.
@@ -287,7 +287,7 @@ ON=*shield*
                 SAY I'll buy and sell what armor thou got or need.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I have several different shields in stock.
@@ -331,7 +331,7 @@ ON=*skill*
                 SAY Well, for a little money, I could show thee some things thou could practice.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I've been known to teach some how to improve their skills, for a few coins.

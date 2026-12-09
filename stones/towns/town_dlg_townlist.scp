@@ -9,9 +9,9 @@ VERSION=X1
 local.listtype=<args>
 If (<local.listtype> <= 0) || (<local.listtype> > 4)
   return 1
-elif (<type> != t_stone_town)
+elseif (<type> != t_stone_town)
   return 1
-elif (<masteruid> != <src.uid>) && (!<src.isgm>)
+elseif (<masteruid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
 
@@ -26,17 +26,17 @@ If ( <local.listtype> == <def0.TOWNSDLG_LISTTYPE_G_DECLAREPEACE> )
   dhtmlgump 20 10 400 25 0 0 Select the town you wish to declare peace with.
   button 20 400 4005 4007 1 0 1
   dhtmlgump 55 400 245 30 0 0 Send the olive branch.
-elif ( <local.listtype> == <def0.TOWNSDLG_LISTTYPE_G_ACCEPTWAR> )
+elseif ( <local.listtype> == <def0.TOWNSDLG_LISTTYPE_G_ACCEPTWAR> )
   local.privtolist=<def0.STONEPRIV_THEYDECLARED>
   dhtmlgump 20 10 400 25 0 0 Select the town to accept the invitations:
   button 20 400 4005 4007 1 0 1
   dhtmlgump 55 400 245 30 0 0 Accept war invitations.
-elif ( <local.listtype> == <def0.TOWNSDLG_LISTTYPE_G_REJECTWAR> )
+elseif ( <local.listtype> == <def0.TOWNSDLG_LISTTYPE_G_REJECTWAR> )
   local.privtolist=<def0.STONEPRIV_THEYDECLARED>
   dhtmlgump 20 10 400 25 0 0 Select the town to reject their invitations:
   button 20 400 4005 4007 1 0 1
   dhtmlgump 55 400 245 30 0 0 Reject war invitations.
-elif ( <local.listtype> == <def0.TOWNSDLG_LISTTYPE_G_RESCIND> )
+elseif ( <local.listtype> == <def0.TOWNSDLG_LISTTYPE_G_RESCIND> )
   local.privtolist=<def0.STONEPRIV_WEDECLARED>
   dhtmlgump 20 10 400 25 0 0 Select the town to rescind our invitations:
   button 20 400 4005 4007 1 0 1
@@ -64,9 +64,9 @@ while ( <local.currentgump> < <local.totalprivcount> )
   local.ifisok=<guild.<local.current>.uid>
   If ( <local.privtolist> == <def0.STONEPRIV_ENEMY> )
     local.ifisok=<local.ifisok> && <guild.<local.current>.isenemy>
-  elif ( <local.privtolist> == <def0.STONEPRIV_THEYDECLARED> )
+  elseif ( <local.privtolist> == <def0.STONEPRIV_THEYDECLARED> )
     local.ifisok=<local.ifisok> && <guild.<local.current>.theywar> && !<guild.<local.current>.wewar>
-  elif ( <local.privtolist> == <def0.STONEPRIV_WEDECLARED> )
+  elseif ( <local.privtolist> == <def0.STONEPRIV_WEDECLARED> )
     local.ifisok=<local.ifisok> && <guild.<local.current>.wewar> && !<guild.<local.current>.theywar>
   endif
   // ----------------------------------
@@ -145,7 +145,7 @@ ON=0 1
     local.townuid=<guild.<local.selectedtown>.uid>
     If ( !<local.townuid> )
       return 1
-    elif ( <uid.<local.townuid>.type> != T_STONE_TOWN )
+    elseif ( <uid.<local.townuid>.type> != T_STONE_TOWN )
       return 1
     endIf
   endif
@@ -154,16 +154,16 @@ ON=0 1
     If ( <f_townsys_isatwarwith <uid>,<local.townuid>> )
       f_townsys_declarepeace <uid>,<local.townuid>,1
     endif
-  elif ( <local.listtype> == <def0.TOWNSDLG_LISTTYPE_G_ACCEPTWAR> )
+  elseif ( <local.listtype> == <def0.TOWNSDLG_LISTTYPE_G_ACCEPTWAR> )
     If ( <f_townsys_candeclarewarwith <uid>,<local.townuid>> )
       f_townsys_declarewar <uid>,<local.townuid>,1
     endif
-  elif ( <local.listtype> == <def0.TOWNSDLG_LISTTYPE_G_REJECTWAR> )
+  elseif ( <local.listtype> == <def0.TOWNSDLG_LISTTYPE_G_REJECTWAR> )
     ref1 = <local.townuid>
     If ( <ref1.townfromuid.<uid>.wewar> )
       f_townsys_declarepeace <local.townuid>,<uid>,0
     endif
-  elif ( <local.listtype> == <def0.TOWNSDLG_LISTTYPE_G_RESCIND> )
+  elseif ( <local.listtype> == <def0.TOWNSDLG_LISTTYPE_G_RESCIND> )
     If ( <guildfromuid.<local.townuid>.wewar> )
       f_townsys_declarepeace <uid>,<local.townuid>,0
     endif

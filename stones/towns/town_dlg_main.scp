@@ -8,7 +8,7 @@ VERSION=X1
 5,25
 If (<type> != t_stone_town)
   return 1
-elif (<memberfromuid.<src.uid>.uid> != <src.uid>) && (!<src.isgm>)
+elseif (<memberfromuid.<src.uid>.uid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
   local.charpriv=<QVAL <src.isgm> ? <def0.STONEPRIV_MASTER>:<memberfromuid.<src.uid>.priv>>
@@ -78,25 +78,25 @@ endif
 
 If (<argn1> == 1 )    // Declare LoyalTo Dialog
   sdialog d_Town_CharList,0,<def0.TOWNSDLG_LISTTYPE_LOYALITY>
-elif (<argn1> == 2)
+elseif (<argn1> == 2)
     if (<def0.TOWNSCONFIG_ALLOW_CHANGEABBR>)
       toggleabbreviation <src.uid>
       sdialog d_Town_Main,0,<uid>
     endif
-elif (<argn1> == 3)    // Roster List
+elseif (<argn1> == 3)    // Roster List
   sdialog d_Town_CharList,0,<def0.TOWNSDLG_LISTTYPE_ROSTER>
-elif (<argn1> == 4)    // Recruit New Member
+elseif (<argn1> == 4)    // Recruit New Member
   src.targetf f_townsys_recruitguy <uid>
   src.sysmessage Select a character to recruit
-elif (<argn1> == 5)    // Candidates list
+elseif (<argn1> == 5)    // Candidates list
   sdialog  d_Town_CharList,0,<def0.TOWNSDLG_LISTTYPE_CANDIDATES>
-elif (<argn1> == 6)    // Town charter
+elseif (<argn1> == 6)    // Town charter
   sdialog d_Town_ViewCharter,0,<uid>
-elif (<argn1> == 7)    // Resign
+elseif (<argn1> == 7)    // Resign
   resign
-elif (<argn1> == 8)    // Enemies
+elseif (<argn1> == 8)    // Enemies
   sdialog d_Town_WarfareStatus,0,<uid>
-elif (<argn1> == 9)    // Townmaster Menu
+elseif (<argn1> == 9)    // Townmaster Menu
   If (<src.isgm>) || (<masteruid> == <src.uid>)
     sdialog d_Town_Master,0
   endif

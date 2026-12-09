@@ -16,13 +16,13 @@ local.typename = <f_stonesys_gettypename <ref1.uid>>
 
 If (<argo.isitem>)
   sysmessage You cannot transfer a <local.typename> to that.
-elif (<argo.npc>)
+elseif (<argo.npc>)
   sysmessage You cannot transfer a <local.typename> to an npc.
-elif (<argo> == <ref1.masteruid>)
+elseif (<argo> == <ref1.masteruid>)
   sysmessage You are already the master of <ref1.name>.
-elif (<argo.memoryfindtype.memory_guild.link.uid> != <ref1.uid>) && (<argo.memoryfindtype.memory_town.link.uid> != <ref1.uid>)
+elseif (<argo.memoryfindtype.memory_guild.link.uid> != <ref1.uid>) && (<argo.memoryfindtype.memory_town.link.uid> != <ref1.uid>)
   sysmessage That player is not a member of the <local.typename>.
-elif (!<argo.npc>)
+elseif (!<argo.npc>)
   ref1.masteruid = <argo.uid>
   serv.log <name> (<uid>) transferred <sex his/her> <local.typename> (<ref1.name>) to <argo.name> (<argo.uid>)
   sysmessage @038A You have transfered the <local.typename> to <argo.name>.
@@ -116,9 +116,9 @@ ref1.allmembers -1,sysmessage @68,0,0 <f_stonesys_gettypename <ref1.uid>> Messag
 local.sec=<eval (<argn>-<serv.time>)/10>
 If (<eval <local.sec>/86400>)
   local.timeleft=<eval <local.sec>/86400> day(s)
-elif (<eval <local.sec>/3600>)
+elseif (<eval <local.sec>/3600>)
   local.timeleft=<eval <local.sec>/3600> hour(s)
-elif (<eval <local.sec>/60>)
+elseif (<eval <local.sec>/60>)
   local.timeleft=<eval <local.sec>/60> min(s)
 else
   local.timeleft=<eval <local.sec>> second(s).
@@ -131,9 +131,9 @@ ref1 = <argv[0]> // The stone
 
 local.typename = <DEF.STONECONFIG_TYPENAME_UNK>
 if ( !<ref1.isitem> )
-elif ( <ref1.type> == t_stone_guild )
+elseif ( <ref1.type> == t_stone_guild )
     local.typename = <DEF.STONECONFIG_TYPENAME_GUILD>
-elif ( <ref1.type> == t_stone_town )
+elseif ( <ref1.type> == t_stone_town )
     local.typename = <DEF.STONECONFIG_TYPENAME_TOWN>
 endif
 

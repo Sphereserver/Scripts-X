@@ -133,43 +133,43 @@ for 0 <eval <serv.deflist.itemdef.count>-1>
     if <local._t> == <local._t_normal>
         continue    // The type of the vast majority of unequippable items, skip it (for speed)
     // Weapon
-    elif <local._t> == <resdef.t_weapon_fence>
+    elseif <local._t> == <resdef.t_weapon_fence>
         local.c="weapon_fence"
-    elif <local._t> == <resdef.t_weapon_sword>
+    elseif <local._t> == <resdef.t_weapon_sword>
         local.c="weapon_sword"
-    elif <local._t> == <resdef.t_weapon_axe>
+    elseif <local._t> == <resdef.t_weapon_axe>
         local.c="weapon_axe"
-    elif <local._t> == <resdef.t_weapon_mace_smith>
+    elseif <local._t> == <resdef.t_weapon_mace_smith>
         local.c="weapon_mace_smith"
-    elif <local._t> == <resdef.t_weapon_mace_sharp>
+    elseif <local._t> == <resdef.t_weapon_mace_sharp>
         local.c="weapon_mace_sharp"
-    elif <local._t> == <resdef.t_weapon_mace_staff>
+    elseif <local._t> == <resdef.t_weapon_mace_staff>
         local.c="weapon_mace_staff"
-    elif <local._t> == <resdef.t_weapon_mace_crook>
+    elseif <local._t> == <resdef.t_weapon_mace_crook>
         local.c="weapon_mace_crook"
-    elif <local._t> == <resdef.t_weapon_mace_pick>
+    elseif <local._t> == <resdef.t_weapon_mace_pick>
         local.c="weapon_mace_pick"
-    elif (<local._t> == <resdef.t_weapon_bow>) || (<local._t> == <resdef.t_weapon_xbow>) || (<local._t> == <resdef.t_weapon_throwing>)
+    elseif (<local._t> == <resdef.t_weapon_bow>) || (<local._t> == <resdef.t_weapon_xbow>) || (<local._t> == <resdef.t_weapon_throwing>)
         local.c="weapon_ranged"
-    elif <local._t> == <resdef.t_weapon_thrown>
+    elseif <local._t> == <resdef.t_weapon_thrown>
         local.c="weapon_thrown"
-    elif (<local._t> == <resdef.t_weapon_whip>) || (<local._t> == <resdef.t_fish_pole>) // is it even a weapon?
+    elseif (<local._t> == <resdef.t_weapon_whip>) || (<local._t> == <resdef.t_fish_pole>) // is it even a weapon?
         local.c="weapon_other"
-    elif <local._t> == <resdef.t_wand>
+    elseif <local._t> == <resdef.t_wand>
         local.c="wand"
-    elif <local._t> == <resdef.t_musical>
+    elseif <local._t> == <resdef.t_musical>
         local.c="musical"
     // Armor
-    elif <local._t> == <resdef.t_armor>
+    elseif <local._t> == <resdef.t_armor>
         local.c="armor"
-    elif <local._t> == <resdef.t_armor_leather>
+    elseif <local._t> == <resdef.t_armor_leather>
         local.c="armor_leather"
-    elif <local._t> == <resdef.t_shield>
+    elseif <local._t> == <resdef.t_shield>
         local.c="shield"
     // Clothing
-    elif <local._t> == <resdef.t_clothing>
+    elseif <local._t> == <resdef.t_clothing>
         local.c="clothing"
-    elif <local._t> == <resdef.t_jewelry>
+    elseif <local._t> == <resdef.t_jewelry>
         local.c="jewelry"
     // Not interesting
     else
@@ -188,15 +188,15 @@ for 0 <eval <serv.deflist.itemdef.count>-1>
     // Get the Race
     if ((<local._cu>&<def.can_u_human>) && !(<local._cu>&(<def.can_u_elf>|<def.can_u_gargoyle>)))
         local.r="human"    // human only
-    elif ((<local._cu>&<def.can_u_elf>) && !(<local._cu>&(<def.can_u_human>|<def.can_u_gargoyle>)))
+    elseif ((<local._cu>&<def.can_u_elf>) && !(<local._cu>&(<def.can_u_human>|<def.can_u_gargoyle>)))
         local.r="elf"     // elf only
-    elif ((<local._cu>&<def.can_u_gargoyle>) && !(<local._cu>&(<def.can_u_human>|<def.can_u_elf>)))
+    elseif ((<local._cu>&<def.can_u_gargoyle>) && !(<local._cu>&(<def.can_u_human>|<def.can_u_elf>)))
         local.r="garg"     // garg only
-    elif ((<local._cu>&<def.can_u_elf>) && (<local._cu>&<def.can_u_gargoyle>) && !(<local._cu>&<def.can_u_human>))
+    elseif ((<local._cu>&<def.can_u_elf>) && (<local._cu>&<def.can_u_gargoyle>) && !(<local._cu>&<def.can_u_human>))
         local.r="nohuman"
-    elif ((<local._cu>&<def.can_u_human>) && (<local._cu>&<def.can_u_gargoyle>) && !(<local._cu>&<def.can_u_elf>))
+    elseif ((<local._cu>&<def.can_u_human>) && (<local._cu>&<def.can_u_gargoyle>) && !(<local._cu>&<def.can_u_elf>))
         local.r="noelf"
-    elif ((<local._cu>&<def.can_u_human>) && (<local._cu>&<def.can_u_elf>) && !(<local._cu>&<def.can_u_gargoyle>))
+    elseif ((<local._cu>&<def.can_u_human>) && (<local._cu>&<def.can_u_elf>) && !(<local._cu>&<def.can_u_gargoyle>))
         local.r="nogarg"
     else
         local.r="any"

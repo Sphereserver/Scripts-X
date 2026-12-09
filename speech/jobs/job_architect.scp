@@ -30,7 +30,7 @@ ON=*occupation*
                 SAY I design and sell buildings to rich people.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I am an architect.
@@ -73,7 +73,7 @@ ON=*material*
                 SAY The buyer picks what <SRC.SEX he/she> wants. Within reason, of course.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I tend to use materials currently available to me. Usually that means stone, plaster, wood...
@@ -117,7 +117,7 @@ ON=*architect*
                 SAY The worst thing 'bout bein' an architect is that I'm bound to answer the stupid questions of clients.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Architects are simply builders who have some skill at design.
@@ -163,7 +163,7 @@ ON=*home*
                 SAY If thou hast got the right amount of money together, then thou can have a house. 'Tis that simple. The bigger the house, the more it'll cost.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY A cottage, a house, a mansion... whatever thou dost need, and can afford, I can build for thee.

@@ -54,7 +54,7 @@ ON=skara*brae
                 SAY In Skara Brae, we like things that'll improve the mind and spirit.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 18
                 SAY Our fair city of Skara Brae is the central hub for all the westward sea expeditions.
@@ -155,7 +155,7 @@ ON=inn
                 SAY They got beds for rent at the inn.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Lookin' for a place to lay thy head? Our inn is the southernmost building on the isle.
@@ -200,7 +200,7 @@ ON=rangers
                 SAY The rangers live in the forests, mostly, but their hall is west of town.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY Thou hast a choice. There is one guild on the northwest side of town, and another just across the water to the east.
@@ -249,7 +249,7 @@ ON=supplies
                 SAY The provisioner is next to the inn.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY The provisioner is but a pebble toss from the inn. 'Tis near the southern shore.
@@ -293,7 +293,7 @@ ON=heal
                 SAY The healer is south of the blacksmith.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Our healer is close to the east dock.
@@ -337,7 +337,7 @@ ON=town*hall
                 SAY Town Hall is west of most things in Skara Brae.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Taking a tour, art thee? Town Hall is in the southwestern corner of the island.
@@ -384,7 +384,7 @@ ON=bow
                 SAY If 'tis bows thou'rt wanting, look to the center of town.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY Bows are fine weapons for rangers, and our bowyer is one of the best. Find him at the center of town, just east of Town Hall.
@@ -433,7 +433,7 @@ ON=meat
                 SAY The butcher thou'lt find just east of the tavern.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY The butcher shop is in the midst of town, betwixt the tavern and the magic shop.
@@ -478,7 +478,7 @@ ON=magic
                 SAY The mage has set up shop in the heart of town.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY There is a shop of gentle magics, and that's a fact. 'Tis very near the exact center of town.
@@ -525,7 +525,7 @@ ON=farmer
                 SAY The farmer's market is between the woodworker's shop and the beekeeper.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY This is fine country for growing food. Our farmers sell at a shop near the northern edge of town, toward the middle and just south of the theatre.
@@ -570,7 +570,7 @@ ON=ale
                 SAY Tavern? We only got the one, and 'tis on the west side of town.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY The tavern sits on the western shore. It is just north of Town Hall
@@ -615,7 +615,7 @@ ON=armour
                 SAY The armourer is to the north of town.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY The armourer is toward the center of town, but off a bit to the north-west.
@@ -659,7 +659,7 @@ ON=weapons
                 SAY Weapons? Thou'lt find that shop north of the clothes store.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Weapons can be had from the shop in the north-east corner of town.
@@ -703,7 +703,7 @@ ON=blacksmith
                 SAY The blacksmith's shop is 'twixt the clothes shop and the mage's place.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY The blacksmith can be found toward the east of town, somewhat to the center.
@@ -749,7 +749,7 @@ ON=cloth
                 SAY I always buy clothes from the place on the east side of town.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY The clothier keeps his shop on the east shore, three doors north of the dock.
@@ -794,7 +794,7 @@ ON=honey
                 SAY The Beekeeper's shop is just east of the rangers' guildhouse.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY The beekeeper has a shop toward the north of town, just south of the theatre.
@@ -838,7 +838,7 @@ ON=animal*trainer
                 SAY Most folk go to the trainer in the north west corner of town.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I've heard good things about the animal trainer who works north of town.
@@ -882,7 +882,7 @@ ON=alchem
                 SAY The alchemist keeps shop far to the north and east of town.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY The alchemist's shop is the very most northeast place in town.
@@ -926,7 +926,7 @@ ON=ship*wright
                 SAY Shipwright? Nearest the dock, o'course.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY We've a fine shipwright, close on to the southernmost dock.
@@ -970,7 +970,7 @@ ON=map
                       SAY If there ain't a mapmaker to be found at the shipwright's, then I can't help thee much.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Cartographer's are usually found sharing space with shipwrights.
@@ -1010,7 +1010,7 @@ ON=farm
                 SAY The soil's better on the mainland for farming, I'd guess.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Farmers come into town, but their crops are all a bit over on the mainland.
@@ -1054,7 +1054,7 @@ ON=theatre
                 SAY Theater? 'Tis toward the center of the upper half of the island.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Our theatre is on the northern edge of town, just a bit north and east of the beekeeper.
@@ -1099,7 +1099,7 @@ ON=woodcarver
                 SAY The shop is near the center of town, but a bit north and east.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Woodcrafter? That shop is toward the north of town, center between the weaponsmith and the farmers' shop.
@@ -1165,7 +1165,7 @@ ON=*capital*
                 SAY Britain ain't for me. I'd cut me mouth open.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 13
                 SAY Britain thou'rt askin' about? I'm told 'tis the biggest city in the land. Don't see what all t'fuss is about. The size of hereabouts is plenty big for me.
@@ -1266,7 +1266,7 @@ ON=*Trinsic*
                 SAY Trinsic? That's somewhere else, I'm pretty sure.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 12
                 SAY Trinsic? 'Tis near the Cape of Heroes, I think.
@@ -1352,7 +1352,7 @@ ON=*okllo*
                 SAY Ocllo? Sounds like the beginning of a joke!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 6
                 SAY Ocllo? Doubt I heard of it.
@@ -1429,7 +1429,7 @@ ON=*jhelom*
                 SAY I heard that in Jhelom they'd kick thee in the teeth just as soon as look at thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 18
                 SAY Jhelom? 'Tis to be found at the very most northern tip of the largest Valarian Isles.
@@ -1541,7 +1541,7 @@ ON=*nujel'm*
                 SAY Nujel'm ...? I remember somethin' someone said 'bout an island and that it was wicked.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 18
                 SAY Tis far from most things, is Nujel'm. A good thing, too!
@@ -1654,7 +1654,7 @@ ON=*moonglow*
                 SAY They got it sweet in Moonglow, thou knows. Not a real worker in the lot of 'em
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 18
                 SAY Moonglow is on the southern tip of Verity isle.
@@ -1765,7 +1765,7 @@ ON=*cove*
                 SAY Hmmm. Cove. Never been there.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 5
                 SAY Cove? I'm not sure I've ever been there.
@@ -1828,7 +1828,7 @@ ON=skara*brae
                 SAY I met a ranger from Skara Brae once.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 18
                 SAY Skara Brae is on an island due west of Britain.
@@ -1941,7 +1941,7 @@ ON=*minoc*
 				SAY There's a fair number of people who left here for Minoc. I don't know just why.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 17
 				SAY Minoc is in the northmost part of the realm, a bit to the east.
@@ -2050,7 +2050,7 @@ ON=*vesper*
 				SAY I don't even know where Vesper is.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Vesper is on the eastern coast of Britannia, to the north. It is Britannia's major trading port for the north sea
@@ -2137,7 +2137,7 @@ ON=bucs*den
 				SAY Buccaneer's Den ... unless it's named bad ... would be a pit of immorality and deceit.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 8
 				SAY Thou'rt in Buccaneer's Den.
@@ -2208,7 +2208,7 @@ ON=*magincia*
 				SAY Magincia! Lazy ... overindulged ... spoilt rotten ...richling snobs!
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND  17
 				SAY Magincia is an island city east of Britain.
@@ -2317,7 +2317,7 @@ ON=*yew*
 				SAY U. That's a stupid name for a city. They could at least add a few letters and make a word.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Yew is in the northwest region of Britannia.
@@ -2426,7 +2426,7 @@ ON=*wind*
 				SAY If there's such a place called Wind, it ain't known around here.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Wind? 'Tis simply moving air.
@@ -2486,7 +2486,7 @@ ON=serpent's*hold
 				SAY I once met a warrior who trained at Serpent's Hold. Ominous looking, 'e was.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Serpent's Hold is on the largest island just east and south of the Cape of Heroes.
@@ -2599,7 +2599,7 @@ ON=*ruler*
 				SAY Lord British could do with spending some time with the common folk, I think.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 17
 				SAY Lord British is the ruler of Britannia.
@@ -2704,7 +2704,7 @@ ON=*virtue*
 				SAY Most people strive to be virtuous.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY I know many virtuous people.
@@ -2761,7 +2761,7 @@ ON=*avatar*
 				SAY 'Avatarrgh' is what a pirate says when he's killed whilst saying: 'Ave at thee'.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Avahoo?
@@ -2818,7 +2818,7 @@ ON=*shrine*
 				SAY I don't know where shrines come from. They are good things, though. All folk know that.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY A shrine is a magical place where healing takes place

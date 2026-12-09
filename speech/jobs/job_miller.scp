@@ -82,7 +82,7 @@ ON=*grain*
             SAY 'Tis actually the seed from wheat and oat, <SRC.SEX milord/milady>. I can sell thee some, if thou wouldst like.
             SAY A finer grain makes for a lighter bread, while larger grains make a very filling bread.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM>)
+    elseif ( <COMPLEXITY.MEDIUM>)
         DORAND 3
             SAY Wheat or oat, I grind and sell both.
             SAY 'Tis actually the seed from wheat and oat, <SRC.SEX milord/milady>.

@@ -68,16 +68,16 @@ PIN=<eval <TDATA1>/2>,<eval <TDATA2>/2>   //add pin on map center
 IF (<TAG0.DirtPatch1>)
  SRC.SYSMESSAGE You are already digging treasure.
  return 0
-ELIF (<SRC.CARTOGRAPHY> < <DEF0.TreasureMap_L<TDATA3>_Cartography>)
+elseif (<SRC.CARTOGRAPHY> < <DEF0.TreasureMap_L<TDATA3>_Cartography>)
  SRC.SYSMESSAGE You did not decode this map and have no clue where to look for the treasure.
  return 0
-ELIF (<SRC.FLAGS> & statf_hovering)
+elseif (<SRC.FLAGS> & statf_hovering)
  SRC.SYSMESSAGE You cannot dig for treasure while flying!
  return 0
-ELIF (<SRC.DISTANCE <MOREX>,<MOREY>> > <SRC.TreasureMap_GetDigDistance>)
+elseif (<SRC.DISTANCE <MOREX>,<MOREY>> > <SRC.TreasureMap_GetDigDistance>)
  SRC.SYSMESSAGE You dig and dig but no treasure seems to be here.
  return 0
-ELIF (<SRC.P.M> != <MOREM>)
+elseif (<SRC.P.M> != <MOREM>)
  SRC.SYSMESSAGE You seem to be in the right place, but may be on the wrong facet!
  return 0
 ENDIF
@@ -88,7 +88,7 @@ IF (<TAG0.DiggingPos>) && STRCMP("<dTAG.DiggingPos>","<SRC.P.X><SRC.P.Y>")
  SRC.SYSMESSAGE You cannot move around while digging up treasure. You will need to start digging anew.
  TreasureMap_ClearTags
  return 1
-ELIF (<SRC.WEAPON.BASEID> != i_pickaxe)
+elseif (<SRC.WEAPON.BASEID> != i_pickaxe)
  SRC.SYSMESSAGE You must have a digging tool to dig for treasure.
  TreasureMap_ClearTags
  return 1
@@ -114,7 +114,7 @@ IF !(<REF1>)
   SRC.SYSMESSAGE The chest can't be dug up because you are standing on top of it.
   TreasureMap_ClearTags
   return 1
- ELIF !(<REF1.TreasureMap_CanFitLocation>)
+ elseif !(<REF1.TreasureMap_CanFitLocation>)
   SRC.SYSMESSAGE You have found the treasure chest but something is keeping it from being dug up.
   TreasureMap_ClearTags
   return 1
@@ -129,10 +129,10 @@ IF (<REF1.MORE1> >= 25)
  SRC.REVEAL
  REMOVE
  return 1
-ELIF (<REF1.MORE1> > 20)
+elseif (<REF1.MORE1> > 20)
  //Raise treasure chest
  REF3.NUDGEUP
-ELIF (<REF1.MORE1> == 20)
+elseif (<REF1.MORE1> == 20)
  //Create empty treasure chest
  SERV.NEWITEM i_chest_treasure
  NEW.ATTR=attr_move_never|attr_decay
@@ -142,7 +142,7 @@ ELIF (<REF1.MORE1> == 20)
  NEW.P=<MOREX>,<MOREY>,<eval <MOREZ>-5>,<MOREM>
  NEW.TAG.Level=<TDATA3>
  TAG.Treasure=<NEW>
-ELIF (<REF1.MORE1> == 10)
+elseif (<REF1.MORE1> == 10)
  //Increase dirt patch
  REF1.DISPID ++
  REF1.UPDATE
@@ -153,7 +153,7 @@ ELIF (<REF1.MORE1> == 10)
  NEW.P=<REF1.P>
  NEW.MOVE N
  TAG.DirtPatch2=<NEW>
-ELIF (<REF1.MORE1> == 5)
+elseif (<REF1.MORE1> == 5)
  //Increase dirt patch
  REF1.DISPID ++
  REF1.UPDATE
@@ -177,9 +177,9 @@ TAG.Treasure=
 [FUNCTION TreasureMap_GetDigDistance]
 IF (<MINING> >= 100.0)
  return 4
-ELIF (<MINING> >= 80.0)
+elseif (<MINING> >= 80.0)
  return 3
-ELIF (<MINING> >= 50.0)
+elseif (<MINING> >= 50.0)
  return 2
 ELSE
  return 1
@@ -188,7 +188,7 @@ ENDIF
 [FUNCTION TreasureMap_GetFacetRadius]
 IF (<MOREM> < 2)    //Felucca, Trammel
  return 600
-ELIF (<MOREM> < 5)    //Ilshenar, Malas, Tokuno Islands
+elseif (<MOREM> < 5)    //Ilshenar, Malas, Tokuno Islands
  return 300
 ELSE
  return 200        //Ter Mur
@@ -254,9 +254,9 @@ IF <REF1.ISVALID>
 ENDIF
 IF (<REGION.FLAGS> & region_flag_guarded|region_flag_safe|region_flag_underground)
  return 0
-ELIF !((<P.TYPE> == t_dirt) || (<P.TYPE> == t_grass) || (<P.TYPE> == t_forest) || (<P.TYPE> == t_jungle) || (<P.TYPE> == t_sand) || (<P.TYPE> == t_snow))
+elseif !((<P.TYPE> == t_dirt) || (<P.TYPE> == t_grass) || (<P.TYPE> == t_forest) || (<P.TYPE> == t_jungle) || (<P.TYPE> == t_sand) || (<P.TYPE> == t_snow))
  return 0
-ELIF (<ISNEARTYPE t_tree 2 0 1>) || (<ISNEARTYPE t_rock 2 0 1>) || (<ISNEARTYPE t_wall 2 0 1>)
+elseif (<ISNEARTYPE t_tree 2 0 1>) || (<ISNEARTYPE t_rock 2 0 1>) || (<ISNEARTYPE t_wall 2 0 1>)
  return 0
 ENDIF
 return 1

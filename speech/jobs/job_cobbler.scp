@@ -22,7 +22,7 @@ ON=*occupation*
             SAY I'm a cobbler.
             SAY I'm a shoe maker.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 3
             SAY I'm a cobbler.
             SAY I make shoes and boots.
@@ -54,7 +54,7 @@ ON=*cobbler*
                 SAY I can sell something to wear on thy feet.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I make and sell shoes, boots and sandals for men and ladies.
@@ -86,13 +86,13 @@ ON=*leather*
             SAY I could stand to buy some leather.
             SAY I might be willing to buy some hides.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY I buy hides with which to make my shoes.
                 SAY My supply of leather is always lacking. I could buy some from thee.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I buy hides to make my shoes from.
                 SAY My supply of leather is running short.
@@ -125,7 +125,7 @@ ON=*sandal*
                 SAY Shoes, boots or sandals, I make them all.
                 SAY Shoes, boots, sandals, whatever, I got 'em. And for a low price, thou couldst have them also.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY Shoes, boots or sandals, I make them all.
                 SAY Shoes, boots, sandals, whatever, I got 'em.
@@ -136,13 +136,13 @@ ON=*sandal*
                 SAY Shoes, boots, sandals... I got 'em.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY I have a fine stock of boots, shoes and sandals on hand.
                 SAY Heavy riding boots or comfortable sandals, I can make them all.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I have a fine stock of boots, shoes and sandals on hand.
                 SAY Heavy riding boots or dainty sandals, I can make 'em all.

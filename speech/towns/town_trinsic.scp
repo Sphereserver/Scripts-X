@@ -57,7 +57,7 @@ ON=*engineer*
                   SAY The Guild of Engineers meets in their hall in the northwest section of town.
         	ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY An 'engineer' is but a tinker with a guild membership. They meet two doors north of the inn, in the northeast section of town.
@@ -101,7 +101,7 @@ ON=*mage*
 				SAY Our mage keeps a shop in the northwest section of town.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Trinsic does have a mage, but mayhap not the sort to which thou'rt used. Battle magic is their specialty. Look to the northwest part of town to find one.
@@ -143,7 +143,7 @@ ON=*stable*
 				SAY The stables are just a pace to the west of the inn
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 2
 				SAY There are stables near the inn.
@@ -183,7 +183,7 @@ ON=*inn*
 				SAY Trinsic's inn is in the northwest corner of town.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY We've a fine inn, just to the north of the Traveler's Gate.
@@ -227,7 +227,7 @@ ON=*mayor*
 				SAY The mayor lives in the north side of town.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY We do indeed have a mayor! If thou'rt looking for him, head to the north side of town.
@@ -271,7 +271,7 @@ ON=*monast*
 				SAY The monastery is a short walk north of the baker, jeweler and healer's shops.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Not so much goes on in the monastery as one might think. It does have a nice central location in the commercial section, however.
@@ -315,7 +315,7 @@ ON=*constab*
 				SAY Shady characters are put in the Constabulary.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Any thieves or other such riffraff are incarcerated in the Constabulary, just north of the Traveler's Gate.
@@ -360,7 +360,7 @@ ON=*supplies*
 				SAY The provisioner's shop is just outside the Market Gate.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY If thou'rt needing supplies for a quest, thou needest to visit our provisioner's shop. Look to the Traveler's Gate, and it is the store to the south.
@@ -404,7 +404,7 @@ ON=*tinker*
 				SAY The tinker's shop is in the southern part of the city.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Our fair city of Trinsic is renowned for our clever tinkers. Our tinker's shop can be found in the southwest section of town.
@@ -448,7 +448,7 @@ ON=*baker*
 				SAY The baker's area is north of the residential mansions.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Our baker is in the southern part of the city, just to the south and east of the Traveler's Gate.
@@ -492,7 +492,7 @@ ON=*jeweller	*
 				SAY Our master jeweler's got a shop set up on the south side of our commercial district.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY If thou hast picked up gems in thy cleansing of foul dungeons, take them to our jeweler's shop, betwixt the healer and the bakery.
@@ -536,7 +536,7 @@ ON=*healer*
 				SAY If thou can find the baker or the jeweler, thou can find their neighbor, the healer.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY We have but one healer, and too far a walk from the training grounds, to my mind. If thou hast wounds, look to the south of the commercial district.
@@ -580,7 +580,7 @@ ON=*tavern*
 				SAY The tavern's just a bit south and east of the monastery's garden.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY The tavern has a marvelous, central location, just near the crossroads where the weaponsmithy is.
@@ -624,7 +624,7 @@ ON=*weapon*
 				SAY There's a good weaponsmith in the center of town.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Our weaponsmith is deft at repairing as well as creating. Look just one door north of the tavern.
@@ -668,7 +668,7 @@ ON=*train*
 				SAY The training salle is south of the barracks.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Thou'rt looking to train? The training salle is just inside the Soldier's Gate.
@@ -712,7 +712,7 @@ ON=*barrack*
 				SAY The barracks? From the crossroads nearest the tavern, head north.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY The paladins who live in Trinsic call the barracks home. They are in the northern part of the eastern half of town.
@@ -752,7 +752,7 @@ ON=*guild*
 				SAY The Fisher Guild is to the southeast, and the Engineer's Guild is to the northwest. The Paladins' Guild is on their island.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 1
 				SAY There's a guild or two in Trinsic. The Fisher Guild is to the southeast, and the Engineer's Guild is to the northwest. The Paladins' Guild is on their island, of course.
@@ -786,7 +786,7 @@ ON=fish*guild
 				SAY If thou'rt lookin' for the Fishers' Guild, go to the farthest part of the city to the southeast.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 2
 				SAY The Fishers' guild is just outside the gates on the east. All the better to reach the water, thou seest.
@@ -826,7 +826,7 @@ ON=engin*guild
 				SAY The tinkers all gather in their hall in the northeast corner of town.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Our Engineers' Guild is in the northwest corner of town.
@@ -870,7 +870,7 @@ ON=paladin*guild
 				SAY Paladins' Guildhouse is on the slice of Trinsic surrounded by the river.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY The paladins meet in their guildhall, found on the eastern side of their island.
@@ -914,7 +914,7 @@ ON=*shrine*
 				SAY To find the shrine, simply walk to the point most north and east of town.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY We do indeed have a shrine, friend. 'Tis on the same bit of island as the Paladins' Guildhall.
@@ -960,7 +960,7 @@ ON=*inn*
 				SAY One inn is close to the monastery, the other one's close to the Fishers' Guild.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 4
 				SAY We have two inns, one at the easternmost part of town, and one in the west, a bit to the north.
@@ -1008,7 +1008,7 @@ ON=*tailor*
 				SAY If thou'rt needing a tailor, head south and east from the tavern.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY The tailor's shop is a bit apart from the others. It is a bit south and east of the river's fork.
@@ -1052,7 +1052,7 @@ ON=*butcher*
 				SAY The butcher does business in the southeast section of town.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY The butcher's shop is in the southeast corner of Trinsic.
@@ -1096,7 +1096,7 @@ ON=fish*shop
 				SAY Our fish market is outside the city gates, on the sea side.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY There's none that has better fish than Trinsic. 'Tis a treat to be here at mealtime! I buy my fish at the market square, just south of the Fishers' Guild.
@@ -1161,7 +1161,7 @@ ON=*capital*
 				SAY Britain ain't for me. I'd cut me mouth open.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 13
 				SAY Britain thou'rt askin' about? I'm told 'tis the biggest city in the land. Don't see what all t'fuss is about. The size of hereabouts is plenty big for me.
@@ -1262,7 +1262,7 @@ ON=*Trinsic*
 				SAY Trinsic? That's somewhere else, I'm pretty sure.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 12
 				SAY Trinsic? 'Tis near the Cape of Heroes, I think.
@@ -1348,7 +1348,7 @@ ON=*okllo*
 				SAY Ocllo? Sounds like the beginning of a joke!
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 6
 				SAY Ocllo? Doubt I heard of it.
@@ -1425,7 +1425,7 @@ ON=*jhelom*
 				SAY I heard that in Jhelom they'd kick thee in the teeth just as soon as look at thee.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Jhelom? 'Tis to be found at the very most northern tip of the largest Valarian Isles.
@@ -1537,7 +1537,7 @@ ON=*nujel'm*
 				SAY Nujel'm ...? I remember somethin' someone said 'bout an island and that it was wicked.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Tis far from most things, is Nujel'm. A good thing, too!
@@ -1650,7 +1650,7 @@ ON=*moonglow*
 				SAY They got it sweet in Moonglow, thou knows. Not a real worker in the lot of 'em
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Moonglow is on the southern tip of Verity isle.
@@ -1761,7 +1761,7 @@ ON=*cove*
 				SAY Hmmm. Cove. Never been there.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Cove? I'm not sure I've ever been there.
@@ -1824,7 +1824,7 @@ ON=skara*brae
 				SAY I met a ranger from Skara Brae once.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Skara Brae is on an island due west of Britain.
@@ -1937,7 +1937,7 @@ ON=*minoc*
 				SAY There's a fair number of people who left here for Minoc. I don't know just why.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 17
 				SAY Minoc is in the northmost part of the realm, a bit to the east.
@@ -2046,7 +2046,7 @@ ON=*vesper*
 				SAY I don't even know where Vesper is.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Vesper is on the eastern coast of Britannia, to the north. It is Britannia's major trading port for the north sea
@@ -2133,7 +2133,7 @@ ON=bucs*den
 				SAY Buccaneer's Den ... unless it's named bad ... would be a pit of immorality and deceit.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 8
 				SAY Thou'rt in Buccaneer's Den.
@@ -2204,7 +2204,7 @@ ON=*magincia*
 				SAY Magincia! Lazy ... overindulged ... spoilt rotten ...richling snobs!
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND  17
 				SAY Magincia is an island city east of Britain.
@@ -2313,7 +2313,7 @@ ON=*yew*
 				SAY U. That's a stupid name for a city. They could at least add a few letters and make a word.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Yew is in the northwest region of Britannia.
@@ -2422,7 +2422,7 @@ ON=*wind*
 				SAY If there's such a place called Wind, it ain't known around here.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Wind? 'Tis simply moving air.
@@ -2482,7 +2482,7 @@ ON=serpent's*hold
 				SAY I once met a warrior who trained at Serpent's Hold. Ominous looking, 'e was.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Serpent's Hold is on the largest island just east and south of the Cape of Heroes.
@@ -2595,7 +2595,7 @@ ON=*ruler*
 				SAY Lord British could do with spending some time with the common folk, I think.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 17
 				SAY Lord British is the ruler of Britannia.
@@ -2700,7 +2700,7 @@ ON=*virtue*
 				SAY Most people strive to be virtuous.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY I know many virtuous people.
@@ -2757,7 +2757,7 @@ ON=*avatar*
 				SAY 'Avatarrgh' is what a pirate says when he's killed whilst saying: 'Ave at thee'.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Avahoo?
@@ -2814,7 +2814,7 @@ ON=*shrine*
 				SAY I don't know where shrines come from. They are good things, though. All folk know that.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY A shrine is a magical place where healing takes place

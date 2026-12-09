@@ -73,7 +73,7 @@ ON=*see you *
                     SAY Thou didst not kill me! I thank thee!
                 ENDDO
                 LEAVE
-            ELIF ( <COMPLEXITY.MEDIUM> )
+            elseif ( <COMPLEXITY.MEDIUM> )
                 DORAND 3
                     SAY Good riddance.
                     SAY Look, everyone, <SRC.NAME> did not kill me!
@@ -95,7 +95,7 @@ ON=*see you *
                     SAY Ah, decided that thou hast wasted my time long enough?
                 ENDDO
                 LEAVE
-            ELIF ( <COMPLEXITY.MEDIUM> )
+            elseif ( <COMPLEXITY.MEDIUM> )
                 DORAND 3
                     SAY Finally! Go away.
                     SAY Thank thee for ending thy interruption.
@@ -111,7 +111,7 @@ ON=*see you *
                 LEAVE
             ENDIF
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> || <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+    elseif ( <SRC.KARMA.NEUTRAL> || <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
         IF ( <SRC.FAME.INFAMOUS> || <SRC.FAME.OUTLAW> )
             IF ( <COMPLEXITY.HIGH> )
                 DORAND 3
@@ -120,7 +120,7 @@ ON=*see you *
                     SAY I thank thee for not slaying me, <SRC.NAME>.
                 ENDDO
                 LEAVE
-            ELIF ( <COMPLEXITY.MEDIUM> )
+            elseif ( <COMPLEXITY.MEDIUM> )
                 DORAND 3
                     SAY Good riddance!
                     SAY I spoke with <SRC.NAME> and I lived...!
@@ -135,7 +135,7 @@ ON=*see you *
                 ENDDO
                 LEAVE
             ENDIF
-        ELIF ( <SRC.FAME.ANONYMOUS> )
+        elseif ( <SRC.FAME.ANONYMOUS> )
             IF ( <COMPLEXITY.HIGH> )
                 DORAND 3
                     SAY Fare thee well.
@@ -143,7 +143,7 @@ ON=*see you *
                     SAY May the rest of thy day be pleasant.
                 ENDDO
                 LEAVE
-            ELIF ( <COMPLEXITY.MEDIUM> )
+            elseif ( <COMPLEXITY.MEDIUM> )
                 DORAND 3
                     SAY Farewell.
                     SAY Goodbye.
@@ -166,7 +166,7 @@ ON=*see you *
                     SAY Goodbye, <SRC.NAME>.
                 ENDDO
                 LEAVE
-            ELIF ( <COMPLEXITY.MEDIUM> )
+            elseif ( <COMPLEXITY.MEDIUM> )
                 DORAND 3
                     SAY An honor to speak with thee, <SRC.NAME>.
                     SAY Farewell, <SRC.NAME>.
@@ -199,7 +199,7 @@ ON=*go fly a kite*
                 SAY Oh, don't be so immature about it.
             ENDDO
             LEAVE
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Fine. Have a nice day.
                 SAY Same to thee.
@@ -223,7 +223,7 @@ ON=*go fly a kite*
                 SAY Very well, if thou dost not wish to speak to me, kindly do not interrupt me again.
             ENDDO
             LEAVE
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Fine. Have a nice day.
                 SAY Same to thee.
@@ -254,13 +254,13 @@ ON=*hail*
         IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
             SAY Don't get militaristic on me!
             LEAVE
-        ELIF ( <SRC.KARMA.NEUTRAL> )
+        elseif ( <SRC.KARMA.NEUTRAL> )
             SAY Hail!
-        ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+        elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
             SAY Hail <SRC.SEX milord/milady>
             IF (<SRC.BODY> == c_man)
                 SALUTE
-            ELIF (<SRC.BODY> == c_woman)
+            elseif (<SRC.BODY> == c_woman)
                 BOW
             ENDIF
         ENDIF
@@ -271,13 +271,13 @@ ON=*hail*
                 SAY Uh huh?
                 SAY Yeah, what?
             ENDDO
-        ELIF ( <SRC.KARMA.NEUTRAL> )
+        elseif ( <SRC.KARMA.NEUTRAL> )
             DORAND 3
                 SAY Hello.
                 SAY Hi.
                 SAY Greetings.
             ENDDO
-        ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> || <SRC.KARMA.FAMOUS> )
+        elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> || <SRC.KARMA.FAMOUS> )
             DORAND 3
                 SAY Hello, <SRC.SEX milord/milady>.
                 SAY Hi.
@@ -285,7 +285,7 @@ ON=*hail*
             ENDDO
             IF (<SRC.BODY> == c_man)
                 SALUTE
-            ELIF (<SRC.BODY> == c_woman)
+            elseif (<SRC.BODY> == c_woman)
                 BOW
             ENDIF
         ENDIF
@@ -301,13 +301,13 @@ ON=good*see*thee*
             SAY Uh huh?
             SAY Yeah, what?
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 3
             SAY Hello.
             SAY Hi.
             SAY Greetings.
         ENDDO
-    ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> || <SRC.KARMA.FAMOUS> )
+    elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> || <SRC.KARMA.FAMOUS> )
         DORAND 3
             SAY Hello, <SRC.SEX milord/milady>.
             SAY Hi.
@@ -315,7 +315,7 @@ ON=good*see*thee*
         ENDDO
         IF (<SRC.BODY> == c_man)
             SALUTE
-        ELIF (<SRC.BODY> == c_woman)
+        elseif (<SRC.BODY> == c_woman)
             BOW
         ENDIF
     ENDIF
@@ -329,13 +329,13 @@ ON=how*thou*
             SAY None of thy business!
             SAY Get thee away from me!
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 3
             SAY I'm doing relatively well.
             SAY Just fine.
             SAY I am well.
         ENDDO
-    ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+    elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
         DORAND 3
             SAY I am well, <SRC.SEX milord/milady>. I hope thou art the same.
             SAY Doing great!
@@ -358,7 +358,7 @@ ON=where*thou*from*
             SAY None of thy business!
             SAY I live at the bottom of the ocean! I only come here during the day!
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 5
             SAY I live here in <SRC.REGION.NAME>.
             SAY I live in <SRC.REGION.NAME>.
@@ -366,7 +366,7 @@ ON=where*thou*from*
             SAY Right here. In <SRC.REGION.NAME>.
             SAY I live in the town that thou art standing in.
         ENDDO
-    ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+    elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
         DORAND 4
             SAY I live here in <SRC.REGION.NAME>.
             SAY Here, <SRC.SEX milord/milady>.
@@ -384,7 +384,7 @@ ON=what*town is this*
             SAY Thou art a visitor of <SRC.REGION.NAME>.
             SAY If thou art lost, then know that thou art in <SRC.REGION.NAME>.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 3
             SAY Thou hast stumbled into <SRC.REGION.NAME>.
             SAY <SRC.REGION.NAME>.
@@ -409,13 +409,13 @@ ON=where*you*work*
             SAY None of thy business!
             SAY I work out of a cave! What dost thou think, imbecile!
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 3
             SAY I work here in <SRC.REGION.NAME>.
             SAY Here. In <SRC.REGION.NAME>.
             SAY I work in the town that thou art in.
         ENDDO
-    ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+    elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
         DORAND 3
             SAY I work here in <SRC.REGION.NAME>.
             SAY Here. In <SRC.REGION.NAME>, <SRC.SEX milord/milady>.
@@ -495,7 +495,7 @@ ON=get*money*
                 SAY Money can be found where thou dost look for it. If thou art too lazy to work for it, then accept what thou art given.
                 SAY Oh, well there's stealing, begging, scavenging... many ways for one such as thee to find money.
             ENDDO
-        ELIF ( <SRC.KARMA.NEUTRAL> )
+        elseif ( <SRC.KARMA.NEUTRAL> )
             DORAND 7
                 SAY There are many ways to earn thy keep, here in Britannia. I would suggest working for thy money. Thou can craft weapons, armor, clothes, furniture... many things to do. Find a shop with the tools and set to work. The raw materials should be there as well.
                 SAY Most people in Britannia earn money honestly, by using their skills to make things and sell them. If thou dost look in some of the shops, there may be the necessary raw materials and tools to make thy own items.
@@ -505,7 +505,7 @@ ON=get*money*
                 SAY If thou art serious about earning money, then look to the shops. Inside thou can find the raw materials and tools necessary to make thy own items.
                 SAY Hunting seems to be a profitable living to many. The hides, meat, feathers, and pelts that thou dost obtain can all be sold to various merchants.
             ENDDO
-        ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+        elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
             DORAND 5
                 SAY Thou could hunt for meat to sell to butchers, rid us of some of the detestable monsters that roam so freely, or even collect wood from trees to sell to carpenters. Of course thou would need an axe for that.
                 SAY If thou art interested in earning money, thou can collect raw materials to sell or use. Many shopkeepers let people use their tools, and even sometimes their left-overs to craft their own items.
@@ -514,14 +514,14 @@ ON=get*money*
                 SAY I would tell thee to look to the shopkeepers for thy money. If thou art able to craft the things that they sell, then they would more than likely buy them from thee.
             ENDDO
         ENDIF
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
             DORAND 3
                 SAY If thou dost want money, I'd expect thee to just take it. That's what thy kind usually does.
                 SAY I ain't tellin' thee nothin'. Thou would elbow in on my victim - er - customers.
                 SAY Just lift money from people whho have it. That's what thy type would do anyway.
             ENDDO
-        ELIF ( <SRC.KARMA.NEUTRAL> )
+        elseif ( <SRC.KARMA.NEUTRAL> )
             DORAND 6
                 SAY If thou dost happen upon some ore, go to the blacksmith's shop and try to craft some armor or weapons. I have heard that it just takes practice.
                 SAY If thou can get an axe, perhaps thou could cut some trees into useful boards for woodworkers. They may be willing to pay thee for tham.
@@ -530,7 +530,7 @@ ON=get*money*
                 SAY If thou art able to hunt the wild animals, sometimes thou can sell the meat that thou dost carve from them to a butcher.
                 SAY There's ore to be mined, wood to be cut, armor to be made, and lotsa other things to do. Take thy pick.
             ENDDO
-        ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+        elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
             DORAND 5
                 SAY Some will stoop to stealing or killing to get their money, so be careful where thou dost walk. Make use of thy skills. Make something and sell it to a merchant.
                 SAY The shopkeepers are usually nice enough to let thee use their leftover materials and tools. Try selling what thou dost make to others.
@@ -546,7 +546,7 @@ ON=get*money*
                 SAY If it's money thou'rt wantin', find thy own source!
                 SAY Thou can always beg for thy gold.
             ENDDO
-        ELIF ( <SRC.KARMA.NEUTRAL> )
+        elseif ( <SRC.KARMA.NEUTRAL> )
             DORAND 6
                 SAY Thou can sell feathers from birds to a bowyer. And a cook may purchase the bird itself from thee.
                 SAY Thou can always hunt. Meat, hides, and feathers an' such can all be sold to shokeepers.
@@ -555,7 +555,7 @@ ON=get*money*
                 SAY Either work an honest living and make some things or don't. Ain't no matter to me.
                 SAY I have heard that the great dungeons sometimes have great treasures.
             ENDDO
-        ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+        elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
             DORAND 5
                 SAY Hunting seems to do wonders for many bank accounts. Try selling the hides to the tanners and the meat to the butchers.
                 SAY If thou kills some monsters, thou can usually find gold. They tend to keep any that they find.
@@ -573,7 +573,7 @@ ON=*camp*
             SAY When I think I may have to sleep out of doors, I make sure that I have my bedroll and some kindling with me.
             SAY I try to not be without a bedroll and some kindling when I think I may have to camp in the wilderness.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 3
             SAY I just take a bedroll when I'm goin' out in the woods. Kindlin' thou can get from the trees, usually.
             SAY Take some kindling with thee if thou'rt wantin' to camp. Oh, and a bedroll. Yeah, that too.
@@ -595,7 +595,7 @@ ON=logoff*
             SAY Making camp, if thou art in the wilds, and paying for a room in an Inn are the ways to give thyself a rest from this world.
             SAY If thou art wanting a respite from the rigors of Britannia, then thou can make a camp or check in to an Inn, whichever is the most convenient.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 2
             SAY If thou art in need of a rest from this world, make thyself a camp, or check in to an Inn.
             SAY Thou can either camp or check in to an Inn. Either way thou art likely to find the respite thou art looking for.
@@ -614,7 +614,7 @@ ON=*bedroll*
             SAY If thou dost need a bedroll, I think a provisioner might help thee.
             SAY I think thou can find a bedroll at a provisioner's shop, if that is what thou art looking for.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 3
             SAY A bedroll can be purchased from a provisioner's shop.
             SAY A provisioner should be able to supply thee with bedrolls.
@@ -635,7 +635,7 @@ ON=*kindling*
             SAY Thou shouldst be able to get kindling from any wood thou finds. If thou has an axe, of course.
             SAY Thou can easily make thy own kindling with an axe and some wood. Or thou can purchase some from a provisioner.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 3
             SAY A provisioner can supply thee with kindling if thou dost lack the means to make thy own.
             SAY Thou wants kindling? Go chop some wood. Or buy some from the provisioner. I don't care.
@@ -665,7 +665,7 @@ ON=covetous*
             SAY Let's see... I remember the names of Shame, Wrong, Despise, and Hythloth. I've never owned a map of Britannia myself.
             SAY I seem to recall the names of a few of the dungeons... Despise, Deceit, Shame... I don't know any more.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 5
             SAY If thou art able to fight thy way through, the dungeons beneath Britannia can make thee wealthy.
             SAY Umm... I can recall two more of the dungeons, I think. Hythloth is one, and Wrong is the other.
@@ -690,7 +690,7 @@ ON=treasure*
             SAY Treasure abounds in the dungeons beneath Britannia. The creatures themselves sometimes have things on them, also.
             SAY I ain't tellin' thee where I gets my gold! 'Sides, thou couldn't survive the dungeons without knowin' how.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 3
             SAY Thou can find a good deal of treasure under Britannia. Look to the caves and what thou call dungeons.
             SAY Look to the dungeons or the monsters of Britannia if thou dost want gold and treasure.
@@ -712,7 +712,7 @@ ON=*Britannia*
                 SAY Britannia? I ask thee not to speak of this land while in my company, <SRC.SEX varlet/witch>!
                 SAY <SRC.SEX Scoundrel/Foul wench>! Thou carest not for Britannia! Thus, I ask thee to remove the name of Lord British's realm from thy mind.
             ENDDO
-        ELIF ( <SRC.FAME.ANONYMOUS> )
+        elseif ( <SRC.FAME.ANONYMOUS> )
             DORAND 3
                 SAY Ah, fair Britannia. Those who travel claim it is but one realm of many.
                 SAY I cannot speak but fondly on my homeland. Yet I would not forgo an opportunity to see other lands.
@@ -725,14 +725,14 @@ ON=*Britannia*
                 SAY I have lived in Britannia all my life, and so I thank thee for thine efforts to improve the lives of all who live here.
             ENDDO
         ENDIF
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         IF ( <SRC.FAME.INFAMOUS> || <SRC.FAME.OUTLAW> )
             DORAND 3
                 SAY Please <SRC.SEX sir/lady>, I will speak not of my feelings of my beloved homeland.
                 SAY Please forgive me, <SRC.SEX sir/lady>, but I will tell thee nothing of Britannia, for I fear what thou wilt do further.
                 SAY Hast thou not performed enough cruelty to Lord British's lands?
             ENDDO
-        ELIF ( <SRC.FAME.ANONYMOUS> )
+        elseif ( <SRC.FAME.ANONYMOUS> )
             DORAND 3
                 SAY Britannia? Truly the lands of Lord British.
                 SAY Good times or ill, I will always love my homeland,.
@@ -753,7 +753,7 @@ ON=*Britannia*
                     SAY Surely thou knows the land thou'rt destroyin'!
                     SAY And what would thou like to know about Britannia? How thou can do more to make our lives worse?
                 ENDDO
-            ELIF ( <SRC.KARMA.NEUTRAL> )
+            elseif ( <SRC.KARMA.NEUTRAL> )
                 DORAND 3
                     SAY Britannia is the very land thou'rt standin' on.
                     SAY Britannia? Why, 'tis all around thee.
@@ -766,7 +766,7 @@ ON=*Britannia*
                     SAY I would ask thee, <SRC.SEX sir/m'lady>, to pillage our land no further.
                 ENDDO
             ENDIF
-        ELIF ( <SRC.FAME.ANONYMOUS> )
+        elseif ( <SRC.FAME.ANONYMOUS> )
             DORAND 3
                 SAY Britannia?  Why, 'tis the name Lord British has claimed for the lands of 'imself and 'is subjects
                 SAY This very land is Britannia, as thou must know.
@@ -1016,7 +1016,7 @@ ON=king*
                     SAY Yes, it seems Lord British doth possess a rare gift for leadership...and I wish he would give it back.
                     SAY Wert thou not so masterful, <SRC.SEX milord/milady>, I would compare THEE to our illustrious ruler... but only a fool would confuse a fine <SRC.SEX man/soul> such as thee with Britannia'a royalty.
                 ENDDO
-            ELIF ( <SRC.FAME.ANONYMOUS> )
+            elseif ( <SRC.FAME.ANONYMOUS> )
                 DORAND 3
                     SAY Hmmm...  yes, Lord British. That's a difficult one....
                     SAY I care not for his empty promises or hollow beliefs, for they brought me nothing vain hope.
@@ -1029,20 +1029,20 @@ ON=king*
                              SAY My dear, departed mother taught me never to say ill words about another person. So I shan't.
                 ENDDO
             ENDIF
-        ELIF ( <SRC.KARMA.NEUTRAL> )
+        elseif ( <SRC.KARMA.NEUTRAL> )
             DORAND 3
                 SAY I have always find Lord British to be fair and just in his rule.
                 SAY From my liege I ask no more than a strong but gently, guiding hand. Thus far, Lord British has shown just that.
                 SAY Lord British governs as any wise ruler would -- with an even hand and a thoughtful eye.
             ENDDO
-        ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+        elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
             IF ( <SRC.FAME.INFAMOUS> || <SRC.FAME.OUTLAW> )
                 DORAND 3
                     SAY Though thou might never know such, Lord British has done much to make our land one of prosperity.
                     SAY Fear not, troubled soul. The worries that thou might have about our land will soon be made to vanish by Lord British.
                     SAY It may not be apparent to thee, <SRC.SEX milord/milady>, but Lord British's guidance has made Britannia great.
                 ENDDO
-            ELIF ( <SRC.FAME.ANONYMOUS> )
+            elseif ( <SRC.FAME.ANONYMOUS> )
                 DORAND 3
                     SAY Lord British is a kind and generous ruler.
                     SAY I do not know of another who would rule as fairly in Lord British's stead.
@@ -1056,14 +1056,14 @@ ON=king*
                 ENDDO
             ENDIF
         ENDIF
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
             IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
             DORAND 3
                 SAY Aye, Lord British does the commanding in this realm. And we puppets are to jump when he so bids it.
                 SAY Dost thou wish for me merely to repeat what surely other sheep have said before me? Well and good then -- Lord British is the finest leige I have ever been privileged to grovel before.
                 SAY Now is not the time to talk about ruler, Good <SRC.SEX Sir/Lady>.
             ENDDO
-        ELIF ( <SRC.KARMA.NEUTRAL> )
+        elseif ( <SRC.KARMA.NEUTRAL> )
             DORAND 3
                 SAY Lord British has always a fair and just ruler over this land.
                 SAY I have no qualms about the way Lord British governs us.
@@ -1084,7 +1084,7 @@ ON=king*
                         SAY Dost thou want my opinion on Lord British? I find him a lout, I do. And I'd say it to him if I could.
                                 SAY Thou wouldn't find me cryin' over 'is spilled blood.
                 ENDDO
-            ELIF ( <SRC.FAME.ANONYMOUS> )
+            elseif ( <SRC.FAME.ANONYMOUS> )
                 DORAND 3
                     SAY Lord British? I suppose the taxes he takes to fill his coffers leave us enough to live on... almost.
                     SAY I hope Lord British is pleased with all he's done for Britannia. I'll say I ain't.
@@ -1097,7 +1097,7 @@ ON=king*
                     SAY Nah, <SRC.SEX m'lord/m'lady>, I ain't tellin' my feelings 'bout our liege. Best to be quiet 'bout them things.
                 ENDDO
             ENDIF
-        ELIF ( <SRC.KARMA.NEUTRAL> )
+        elseif ( <SRC.KARMA.NEUTRAL> )
             DORAND 3
                 SAY Aye, now thou'rt speakin' of our king.
                 SAY Lord British? I like 'im.
@@ -1115,7 +1115,7 @@ ON=king*
 ON=*Weather*
     IF ( <COMPLEXITY.HIGH> )
         SAY Ah, the weather... 'Tis an interestin' thing, really. No matter what the season, no matter what enchantments are cast, our land is just about always blessed with clear and beautiful blue skies.
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         SAY Ah, the weather... Give it a minute and it'll change.
     ELSE
         SAY Ah, the weather... Who can understand such things?
@@ -1143,7 +1143,7 @@ ON=*blackthorn*
             SAY Lord Blackthorn and Lord British are still friends, or so I've heard. They just envision different futures for Britannia.
             SAY Lord Blackthorn wishes the freedom of choice in ALL things extended to everyone. Some say that he'd even sees the Orcs and Lizardmen as equals to the humans in Britannia.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 3
             SAY Blackthorn's written a book or two about himself. I haven't read them, myself, but I bet they say alot about the man.
             SAY I hear that Blackthorn and Lord British still play chess together. Kinda odd, considering their differences, I think.
@@ -1163,7 +1163,7 @@ ON=*Shamino*
             SAY The name is familiar to me... ah, yes -- I believe he is the infrequent guest of Lord British.
             SAY Not a name bandied about often, to be sure, kind <SRC.SEX sir/lady>. I suspect thou'rt refering to the oft-time companion of Lord British, himself.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 3
             SAY I am sorry, <SRC.SEX milord/milady>, I do not recognize the name.
             SAY Shamino? I beg thee pardon, <SRC.SEX milord/milady>, but the words mean nothing to me.
@@ -1183,7 +1183,7 @@ ON=*Iolo*
             SAY The name is familiar to me... ah, yes -- I believe he is the infrequent guest of Lord British.
             SAY Not a name bandied about often, to be sure, kind <SRC.SEX sir/lady>. I suspect thou'rt refering to the oft-time companion of Lord British, himself.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 3
             SAY I am sorry, <SRC.SEX milord/milady>, I do not recognize the name.
             SAY Iolo? I beg thee pardon, <SRC.SEX milord/milady>, but the words mean norhing to me.
@@ -1203,7 +1203,7 @@ ON=*Dupre*
             SAY The name is familiar to me... ah, yes -- I believe he is the infrequent guest of Lord British. Mayhaps thou wilt find him sampling the local spirits.
             SAY Not a name bandied about often, to be sure, kind <SRC.SEX sir/lady>. I suspect thou'rt refering to the oft-time fighting companion of Lord British, himself.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 3
             SAY I am sorry, <SRC.SEX milord/milady>, I do not recognize the name.
             SAY Dupre? I beg thee pardon, <SRC.SEX milord/milady>, but the words mean norhing to me.
@@ -1266,7 +1266,7 @@ ON=compassion*
             SAY Shrines to the virtues are spread around our land. 'Tis rumored that they will resurrect thee, if thou dost manage to get thyself killed.
             SAY The power of resurrection is supposedly contained within the shrines. I know not whether 'tis true or no.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 3
             SAY Rest and health can be found at the shrines.
             SAY The shrines are rumored to have the power to resurrect the dead.
@@ -1303,7 +1303,7 @@ ON= *moongates*
             SAY Thou shouldst learn to use the moongates if thou dost plan to travel far. Study the moons. The phases of the moons control the destinations of the moongates.
             SAY If thou dost use the moongates, then thou might not end up where thou had planned, unless thou hast learned how to use them correctly. The phases of the two moons are the key, thou knowest.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 3
             SAY The moongates? They are... doors to different parts of Britannia. Except the destinations of the doors change with the phases of the two moons.
             SAY Thou shouldst learn to use the moongates if thou dost plan to travel far. The key is in the phases of the moons.
@@ -1320,7 +1320,7 @@ ON= *moongates*
 ON=*moons*
     IF ( <COMPLEXITY.HIGH> )
         SAY Britannia's moons are called Trammel and Felucca. They control the destinations of the moongates.
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         SAY Our moons are called Trammel and Felucca. They control the moongates.
     ELSE
         SAY The moons are called Trammel and Felucca. Everyone knows that.

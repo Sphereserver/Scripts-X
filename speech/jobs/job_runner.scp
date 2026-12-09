@@ -32,7 +32,7 @@ ON=*Runner*
                 I.LEAVE
             ENDIF
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             IF ( RAND(2) > 1 )
                 SAY I carry messages to and from places in order to further communication.
@@ -78,7 +78,7 @@ ON=*message*
                 SAY I can't tell what the message is.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I am not allowed to relay the messages to anyone but the proper recipient.
@@ -106,7 +106,7 @@ ON=*Cashual*
             SAY Yeah, I carry for the members of the Cashual. If thou would excuse me, I gotta go.
         ENDIF
         I.LEAVE
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         SAY I sometimes carry for the members of the Cashual. I must run, now. Farewell.
         I.LEAVE
     ELSE

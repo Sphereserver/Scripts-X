@@ -16,19 +16,19 @@ VERSION=X1
 //If you want to force a language, juste put Local.Lang=XXX
 If (!strcmp(<Account.Lang>,CSY))
    Local.Lang=<Account.Lang>
-Elif (!strcmp(<Account.Lang>,DEU))
+elseif (!strcmp(<Account.Lang>,DEU))
    Local.Lang=<Account.Lang>
-Elif (!strcmp(<Account.Lang>,ENG)) || (!strcmp(<Account.Lang>,ENU))
+elseif (!strcmp(<Account.Lang>,ENG)) || (!strcmp(<Account.Lang>,ENU))
    Local.Lang=ENG
-Elif (!strcmp(<Account.Lang>,FRA)) || (!strcmp(<Account.Lang>,FRB)) || (!strcmp(<Account.Lang>,FRC))
+elseif (!strcmp(<Account.Lang>,FRA)) || (!strcmp(<Account.Lang>,FRB)) || (!strcmp(<Account.Lang>,FRC))
    Local.Lang=FRA
-Elif (!strcmp(<Account.Lang>,ITA))
+elseif (!strcmp(<Account.Lang>,ITA))
    Local.Lang=<Account.Lang>
-Elif (!strcmp(<Account.Lang>,SKY))
+elseif (!strcmp(<Account.Lang>,SKY))
    Local.Lang=<Account.Lang>
-Elif (!strcmp(<Account.Lang>,TRK))
+elseif (!strcmp(<Account.Lang>,TRK))
    Local.Lang=<Account.Lang>
-Elif (!strcmp(<Account.Lang>,ESP))
+elseif (!strcmp(<Account.Lang>,ESP))
    Local.Lang=<Account.Lang>
 Else //All other language
    Local.Lang=ENG

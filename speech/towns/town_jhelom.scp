@@ -558,7 +558,7 @@ ON=*capital*
 				SAY Britain ain't for me. I'd cut me mouth open.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 13
 				SAY Britain thou'rt askin' about? I'm told 'tis the biggest city in the land. Don't see what all t'fuss is about. The size of hereabouts is plenty big for me.
@@ -659,7 +659,7 @@ ON=*Trinsic*
 				SAY Trinsic? That's somewhere else, I'm pretty sure.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 12
 				SAY Trinsic? 'Tis near the Cape of Heroes, I think.
@@ -745,7 +745,7 @@ ON=*okllo*
 				SAY Ocllo? Sounds like the beginning of a joke!
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 6
 				SAY Ocllo? Doubt I heard of it.
@@ -822,7 +822,7 @@ ON=*jhelom*
 				SAY I heard that in Jhelom they'd kick thee in the teeth just as soon as look at thee.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Jhelom? 'Tis to be found at the very most northern tip of the largest Valarian Isles.
@@ -934,7 +934,7 @@ ON=*nujel'm*
 				SAY Nujel'm ...? I remember somethin' someone said 'bout an island and that it was wicked.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Tis far from most things, is Nujel'm. A good thing, too!
@@ -1047,7 +1047,7 @@ ON=*moonglow*
 				SAY They got it sweet in Moonglow, thou knows. Not a real worker in the lot of 'em
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Moonglow is on the southern tip of Verity isle.
@@ -1158,7 +1158,7 @@ ON=*cove*
 				SAY Hmmm. Cove. Never been there.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Cove? I'm not sure I've ever been there.
@@ -1221,7 +1221,7 @@ ON=skara*brae
 				SAY I met a ranger from Skara Brae once.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Skara Brae is on an island due west of Britain.
@@ -1334,7 +1334,7 @@ ON=*minoc*
 				SAY There's a fair number of people who left here for Minoc. I don't know just why.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 17
 				SAY Minoc is in the northmost part of the realm, a bit to the east.
@@ -1443,7 +1443,7 @@ ON=*vesper*
 				SAY I don't even know where Vesper is.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Vesper is on the eastern coast of Britannia, to the north. It is Britannia's major trading port for the north sea
@@ -1530,7 +1530,7 @@ ON=bucs*den
 				SAY Buccaneer's Den ... unless it's named bad ... would be a pit of immorality and deceit.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 8
 				SAY Thou'rt in Buccaneer's Den.
@@ -1601,7 +1601,7 @@ ON=*magincia*
 				SAY Magincia! Lazy ... overindulged ... spoilt rotten ...richling snobs!
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND  17
 				SAY Magincia is an island city east of Britain.
@@ -1710,7 +1710,7 @@ ON=*yew*
 				SAY U. That's a stupid name for a city. They could at least add a few letters and make a word.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Yew is in the northwest region of Britannia.
@@ -1819,7 +1819,7 @@ ON=*wind*
 				SAY If there's such a place called Wind, it ain't known around here.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Wind? 'Tis simply moving air.
@@ -1879,7 +1879,7 @@ ON=serpent's*hold
 				SAY I once met a warrior who trained at Serpent's Hold. Ominous looking, 'e was.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Serpent's Hold is on the largest island just east and south of the Cape of Heroes.
@@ -1992,7 +1992,7 @@ ON=*ruler*
 				SAY Lord British could do with spending some time with the common folk, I think.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 17
 				SAY Lord British is the ruler of Britannia.
@@ -2097,7 +2097,7 @@ ON=*virtue*
 				SAY Most people strive to be virtuous.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY I know many virtuous people.
@@ -2154,7 +2154,7 @@ ON=*avatar*
 				SAY 'Avatarrgh' is what a pirate says when he's killed whilst saying: 'Ave at thee'.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Avahoo?
@@ -2211,7 +2211,7 @@ ON=*shrine*
 				SAY I don't know where shrines come from. They are good things, though. All folk know that.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY A shrine is a magical place where healing takes place

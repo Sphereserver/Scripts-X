@@ -49,9 +49,9 @@ endif
 ON=@Click
 if (<TAG0.MODE> == 1)
     MESSAGE (turn)
-elif (<TAG0.MODE> == 2)
+elseif (<TAG0.MODE> == 2)
     MESSAGE (up)
-elif (<TAG0.MODE> == 3)
+elseif (<TAG0.MODE> == 3)
     MESSAGE (down)
 endif
 
@@ -60,10 +60,10 @@ REF1=<src.REGION.uid>
 if (<CONT.TOPOBJ> != <SRC>)
     SRC.SYSMESSAGE @32,,1 That must be in your pack for you to use it.
     return 1
-elif !((<ref1.isowner <src>>) || (<ref1.getcoownerpos <src>> >= 0) || (<src.isgm>))
+elseif !((<ref1.isowner <src>>) || (<ref1.getcoownerpos <src>> >= 0) || (<src.isgm>))
     SRC.SYSMESSAGE @32,,1 Only owner and co-owners can change items locations!
     return 1
-elif !(<TAG0.MODE>)
+elseif !(<TAG0.MODE>)
     SDIALOG d_house_interior_decorator
 else
     TAG.House=<REGION.UID>
@@ -90,13 +90,13 @@ else
     serv.log <SRC.REGION.UID> --- <TAG0.HOUSE> ---- <SRC.f_house_isInside>
         SRC.SYSMESSAGE @32,,1 You must be in your house to do this.
         return 1
-    elif (<ARGO.CONT>) || (<ARGO.REGION.UID> != <TAG0.HOUSE>) || !(<ARGO.f_house_isInside>)
+    elseif (<ARGO.CONT>) || (<ARGO.REGION.UID> != <TAG0.HOUSE>) || !(<ARGO.f_house_isInside>)
         SRC.SYSMESSAGE @32,,1 That must be in your house.
         return 1
-    elif !(<ARGO.isevent.ei_house_lockdown>)
+    elseif !(<ARGO.isevent.ei_house_lockdown>)
         SRC.SYSMESSAGE @32,,1 That must be locked.
         return 1
-    elif !(<ref1.owner> == <src>)
+    elseif !(<ref1.owner> == <src>)
         SRC.SYSMESSAGE @32,,1 That must be in your house.
         return 1
     else
@@ -108,14 +108,14 @@ else
                 ARGO.FLIP
             endif
             return 1
-        elif (<TAG0.MODE> == 2)
+        elseif (<TAG0.MODE> == 2)
             if (<eval <argo.p.z>-<ARGO.tag.startedz>> >= 15)
                 SRC.SYSMESSAGE @32,,1 This item can not go upper!
             else
                 ARGO.NUDGEUP
             endif
             return 1
-        elif (<TAG0.MODE> == 3)
+        elseif (<TAG0.MODE> == 3)
             if (<eval <argo.p.z>-<ARGO.tag.startedz>> <= 0)
                 SRC.SYSMESSAGE @32,,1 This item can not go lower!
             else

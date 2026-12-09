@@ -23,7 +23,7 @@ ENDFOR
 ON=1 8
 IF !(<SRC.CANSEELOS <UID>>)
  return 1
-ELIF !((<SRC.f_ishuman>) && !(<SRC.f_isfemale>)) && !((<ARGN> == 1) || (<ARGN> == 3) || (<ARGN> == 4))
+elseif !((<SRC.f_ishuman>) && !(<SRC.f_isfemale>)) && !((<ARGN> == 1) || (<ARGN> == 3) || (<ARGN> == 4))
  return 1
 ENDIF
 SRC.CTAG.Hairstylist.Dye.Palette=<QVAL ((<ARGN> == 4) || (<ARGN> == 7) || (<ARGN> == 8))? "Bright" : "Normal">
@@ -73,7 +73,7 @@ dhtmlgump 85 240 180 35 0 0 Bald (You will lose your hair color.)
 ON=1 10
 IF !(<SRC.CANSEELOS <UID>>)
  return 1
-ELIF !(<SRC.ISGM>)
+elseif !(<SRC.ISGM>)
  IF (<SRC.GOLD> < <SRC.CTAG0.Hairstylist.Price>)
   SAY You cannot afford my services for that style.
   return 1

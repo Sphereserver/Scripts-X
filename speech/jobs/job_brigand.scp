@@ -25,7 +25,7 @@ ON=*occupation*
                 ATTACK
             END
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Thou couldst say that I'm a traveling man.
@@ -66,7 +66,7 @@ ON=*brigand*
                 SAY I don't know anything about bandits.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Don't go throwing around accusations thou can't prove.
@@ -106,7 +106,7 @@ ON=*crime*
                 SAY Thou dost speak of things thou art ignorant of.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I have just as much respect for the law as the next man.
@@ -144,7 +144,7 @@ ON=*villian*
                 SAY Draw thy sword!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I'll not be accused by the likes of thee.

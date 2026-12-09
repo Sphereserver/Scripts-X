@@ -66,7 +66,7 @@ ON=*training dummies*
             SAY The Cavalry Guild has training dummies. They can be found just north of The Wayfarer's Inn.
             SAY Just south of Castle Britain is the old keep. The Warrior's Guild now calls it home. Thou can find dummies there.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 3
             SAY Thy swordsmanship can be practiced at the old keep or at the Cavalry Guild.
             SAY Thou can work on thy swordplay at the old keep, south of Lord British's castle.
@@ -243,7 +243,7 @@ ON=*bridge*
 			SAY Virtue's Pass connects to Virtue's Path, which will take thee into Lord British's Castle.
 			SAY There is the Gung-Farmer's Bridge, which leadeth across Narrows Neck.
 		ENDDO
-	ELIF ( <COMPLEXITY.MEDIUM> )
+	elseif ( <COMPLEXITY.MEDIUM> )
 		DORAND 6
 			SAY There are many bridges across the Brittany. There's the Great Northern Bridge at the north-most end, the Mage's Bridge, then the one we call Virtue's Pass. South of that there's Cypress Bridge, and the River's Gate Bridge. And, of course, the Gung-Farmer's Bridge connects Britain with the farmlands to the West.
 			SAY The bridge next to the Mage's tower is thus called the Mage's Bridge.

@@ -86,13 +86,13 @@ Wounding        |    Harm
 // Branches are checked in order, so each one already knows MOREY is not below the previous level
 if (<morey> < <def.attr_magic_level_1>)
     return 0
-elif (<morey> < <def.attr_magic_level_2>)
+elseif (<morey> < <def.attr_magic_level_2>)
     return 1
-elif (<morey> < <def.attr_magic_level_3>)
+elseif (<morey> < <def.attr_magic_level_3>)
     return 2
-elif (<morey> < <def.attr_magic_level_4>)
+elseif (<morey> < <def.attr_magic_level_4>)
     return 3
-elif (<morey> < <def.attr_magic_level_5>)
+elseif (<morey> < <def.attr_magic_level_5>)
     return 4
 endif
 return 5
@@ -124,7 +124,7 @@ if ((<isweapon>) && (<attr>&attr_magic))
     local.level = <f_magic_preaos_getlevel>
     local.clickmsgtext=+<f_magic_preaos_weapon_getbonusdam <local.level>> <name>
     local.clickmsghue=<f_magic_preaos_weapon_texthue <local.level>>    //different colors for each magic value (only for weapons)
-elif ((<isarmor>) && (<attr>&attr_magic))
+elseif ((<isarmor>) && (<attr>&attr_magic))
     local.level = <f_magic_preaos_getlevel>
     local.clickmsgtext=+<f_magic_preaos_armor_getbonusdefense <local.level>> <name>
 endif

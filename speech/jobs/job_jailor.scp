@@ -30,7 +30,7 @@ ON=*occupation*
                 SAY I'm a jailor!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 3
             SAY I'm the jailkeeper.
             SAY I'm the turnkey for this jail.
@@ -59,7 +59,7 @@ ON=*prison*
                 SAY No one's in this jail who don't deserve to be.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY No one ever escapes from my jail.
@@ -103,7 +103,7 @@ ON=*Prisoner*
                 SAY These prisoners are my little lambs and I loves 'em like a mother.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY The prisoners may not receive visitors. Off with thee!
@@ -157,7 +157,7 @@ ON=*turnkey*
                 LEAVE
             ENDIF
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             IF ( RAND( 3 ) > 1 )
                 DORAND 2

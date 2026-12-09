@@ -21,7 +21,7 @@ ON=*occupation*
                 SAY I paint. I draw.
                 SAY I'm an artist.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I'm a painter.
                 SAY I'm an artist.
@@ -33,13 +33,13 @@ ON=*occupation*
                 SAY I'm an artist.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY I am an artist.
                 SAY I create art.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I am an artist.
                 SAY I create art.
@@ -74,7 +74,7 @@ ON=*draw*
                 SAY I ain't got nothin' to show right now.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I am presently considering the subject of my next work.

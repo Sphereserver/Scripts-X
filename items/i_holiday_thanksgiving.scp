@@ -179,7 +179,7 @@ ON=@DClick
    RESENDTOOLTIP
    IF (<MORE2> <= 0)
     REMOVE
-   ELIF (<DISPID> != 04c02)
+   elseif (<DISPID> != 04c02)
     DISPID=04c02
     UPDATE
    ENDIF

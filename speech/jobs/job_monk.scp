@@ -20,7 +20,7 @@ ON=*occupation*
             SAY I'm a monk.
             SAY I am a brother at Empath Abbey.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY I'm a brother at Empath Abbey.
             SAY I seek enlightenment at Empath Abbey.
@@ -52,7 +52,7 @@ ON=*monk*
                 SAY Not everybody has the inner discipline required of a Monk.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY A monk's life consosts of hard work and quiet contemplation.
@@ -85,7 +85,7 @@ ON=*abbey*
             SAY The abbey is a house of contemplation, not a spectacle for the curious.
             SAY I'm sure the simple life of the Abbey would not interest thee.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY In the Abbey, we put aside the material to perfect the spiritual.
             SAY The Abbey welcomes all of good intent.
@@ -116,7 +116,7 @@ ON=*wine*
                 SAY I should have known that our wine would be the only thing of interest to thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY Ah, thou hast heard of our renowned wine?
             SAY If we cannot interest thee in enlightenment, we can certainly provide thee with fine wine.

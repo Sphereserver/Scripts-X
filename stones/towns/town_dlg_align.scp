@@ -8,7 +8,7 @@ VERSION=X1
 5,25
 If (<type> != t_stone_town)
   return 1
-elif (<memberfromuid.<src.uid>.uid> != <src.uid>) && (!<src.isgm>)
+elseif (<memberfromuid.<src.uid>.uid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
 

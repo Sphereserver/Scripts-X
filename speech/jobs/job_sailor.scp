@@ -13,7 +13,7 @@ VERSION=X1
 ON=*p*word*?*
     IF ( <COMPLEXITY.HIGH> )
         SAY Don't be callin' me a pirate, fool!
-    ELIF ( <COMPLEXITY.MEDIUM>)
+    elseif ( <COMPLEXITY.MEDIUM>)
         SAY Don't call me a pirate, simpleton!
     ELSE
         SAY Pirate, idiot!  Don't call me a pirate!
@@ -40,7 +40,7 @@ ON=*occupation*
                 SAY If I ain't a sailor, I don' wanna be nothin' else!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I'm a sailor, I am!  And don't be callin' me the 'P' word!
@@ -77,7 +77,7 @@ ON=*Pirate*
             SAY Don't be using language like that to an honest sailor!
             SAY Don't be calling me that!  I'm no pirate!
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Now don't go callin' an honest sailor a name like that!
@@ -105,7 +105,7 @@ ON=*Sailor*
             SAY That would be me! A sailor, I mean.
             SAY I love my life!
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Yes, I do love the smell of the sea and the movement of the deck under my feet.
@@ -148,7 +148,7 @@ ON=*sail*
                 SAY I love the sea!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 3
             SAY Where there be ships, there be happy sailors!
             SAY The places I've gone... don't remember any names, but there were some beautiful places!

@@ -9,9 +9,9 @@ VERSION=X1
 local.listtype=<args>
 If (<local.listtype> <= 0) || (<local.listtype> > 6)
   return 1
-elif (<type> != t_stone_town)
+elseif (<type> != t_stone_town)
   return 1
-elif (<memberfromuid.<src.uid>.uid> != <src.uid>) && (!<src.isgm>)
+elseif (<memberfromuid.<src.uid>.uid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
 
@@ -177,7 +177,7 @@ ON=0 2
     endif
     sdialog d_Town_Main,0
     // ---------------------------------------------
-  elif (<local.listtype> == <def0.TOWNSDLG_LISTTYPE_DISMISSMEMBER>)
+  elseif (<local.listtype> == <def0.TOWNSDLG_LISTTYPE_DISMISSMEMBER>)
     If (<argn1> == 1)
       resign <local.memberuid>
       try uid.<local.memberuid>.update
@@ -190,18 +190,18 @@ ON=0 2
       endif
     endif
     // ---------------------------------------------
-  elif (<local.listtype> == <def0.TOWNSDLG_LISTTYPE_GRANTTITLE>)
+  elseif (<local.listtype> == <def0.TOWNSDLG_LISTTYPE_GRANTTITLE>)
     If (<argn1> == 1)
       src.ctag.town_prompthandler_townuid=<uid>
       src.ctag.town_prompthandler_thisuid=<local.memberuid>
       src.promptconsole f_prompthandler_towntitle,New title (<dDEF0.TOWNSCONFIG_TITLE_MAXLENGTH> characters max):
-    elif (<src.isgm>) || (<masteruid> == <src.uid>)
+    elseif (<src.isgm>) || (<masteruid> == <src.uid>)
       sdialog d_Town_Master,0
     else
       sdialog d_Town_Main,0
     endif
     // ---------------------------------------------
-  elif (<local.listtype> == <def0.TOWNSDLG_LISTTYPE_ADMINCANDIDATES>)
+  elseif (<local.listtype> == <def0.TOWNSDLG_LISTTYPE_ADMINCANDIDATES>)
     // ---- Accept Candidates ----
     If (<memberfromuid.<local.memberuid>.ISCANDIDATE>)
       If (<argn1> == 1) //Accepted
@@ -214,7 +214,7 @@ ON=0 2
         else
           f_townsys_addchartotown <uid>,<local.memberuid>,1
         endif
-      elif (<argn1> == 2) // Rejected
+      elseif (<argn1> == 2) // Rejected
         f_townsys_removecharfromtown <uid>,<local.memberuid>
       endif
 

@@ -21,19 +21,19 @@ CTag.Dialog.Admin.MaxPage=<Eval (((<CTag0.Dialog.Admin.Clients>-1)/20)+1)>
 //If you want to force a language, just put CTag.AccountLang.Lang=XXX
 If (!strcmp(<Account.Lang>,CSY))
    Local.Lang=<Account.Lang>
-Elif (!strcmp(<Account.Lang>,DEU))
+elseif (!strcmp(<Account.Lang>,DEU))
    Local.Lang=<Account.Lang>
-Elif (!strcmp(<Account.Lang>,ENG)) || (!strcmp(<Account.Lang>,ENU))
+elseif (!strcmp(<Account.Lang>,ENG)) || (!strcmp(<Account.Lang>,ENU))
    Local.Lang=ENG
-Elif (!strcmp(<Account.Lang>,FRA)) || (!strcmp(<Account.Lang>,FRB)) || (!strcmp(<Account.Lang>,FRC))
+elseif (!strcmp(<Account.Lang>,FRA)) || (!strcmp(<Account.Lang>,FRB)) || (!strcmp(<Account.Lang>,FRC))
    Local.Lang=FRA
-Elif (!strcmp(<Account.Lang>,ITA))
+elseif (!strcmp(<Account.Lang>,ITA))
    Local.Lang=<Account.Lang>
-Elif (!strcmp(<Account.Lang>,SKY))
+elseif (!strcmp(<Account.Lang>,SKY))
    Local.Lang=<Account.Lang>
-Elif (!strcmp(<Account.Lang>,TRK))
+elseif (!strcmp(<Account.Lang>,TRK))
    Local.Lang=<Account.Lang>
-Elif (!strcmp(<Account.Lang>,ESP)) || (!strcmp(<Account.Lang>,ESN))
+elseif (!strcmp(<Account.Lang>,ESP)) || (!strcmp(<Account.Lang>,ESN))
    Local.Lang=ESP
 Else //All other langage
    Local.Lang=ENG
@@ -52,9 +52,9 @@ Src.CTag0.Dialog.Admin.C<dSrc.CTag0.Dialog.Admin.Clients>=<UID>
 If (<isOnline>)
    If (<ClientisKr>)
       Return "Kingdom Reborn Client"
-   Elif  (<ClientisEnhanced>)
+   elseif  (<ClientisEnhanced>)
       Return "Enhanced Client"
-   Elif (<Clientis3d>)
+   elseif (<Clientis3d>)
       Return "Classic Client 3D"
    Else
       Return "Classic Client 2D"
@@ -526,7 +526,7 @@ dorigin 160 16
 For x 0 57
     if (<Local.x> == 20)
         dorigin 324 16
-    Elif (<Local.x> == 40)
+    elseif (<Local.x> == 40)
         dorigin 488 16
     Endif
     DText +0 *23 0480 <serv.skill.<Local.x>.key>

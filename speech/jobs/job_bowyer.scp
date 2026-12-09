@@ -27,7 +27,7 @@ ON=*occupation*
                 SAY I make bows and arrows.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I'm a bowyer by trade.
@@ -65,7 +65,7 @@ ON=*bow*
                 SAY Dost thou want to buy a bow?
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I sell both longbows and crossbows.
@@ -103,7 +103,7 @@ ON=*arrow*
                 SAY I can supply thee with arrows.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I sell arrows and crossbow bolts.
@@ -141,7 +141,7 @@ ON=*archery*
                 SAY If thou wish to be an archer, thou wilt need a bow.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Archery is an art which requires fine equipment.
@@ -179,7 +179,7 @@ ON=*cross*
                 SAY I have small and large crossbows.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY My crossbows are well known.
@@ -218,7 +218,7 @@ ON=*shaft*
                 SAY I can sell thee boards, shafts and feathers suitable for making bows and arrows.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY If thou prefer, I can sell thee good wood to make thine own bows or arrows.
@@ -257,7 +257,7 @@ ON=*fletching*
                 SAY I sell feathers suitable to fletch an arrow.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Arrows must be fletched with the proper quality of feather.
@@ -295,7 +295,7 @@ ON=*bolt*
                 SAY I sell both bolts and the crossbows with which to use them effectively.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY My crossbow bolts never shatter. Unless, of course, thou dost happen to step on them.

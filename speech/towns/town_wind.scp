@@ -28,7 +28,7 @@ ON=*lab*
                 SAY Labs are simply quiet, out of the way places for us to develop more magical devices. One is west, near the provisioner. One is east, near the food.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Labs are places of study and discovery. We've one to the northwest of Wind, and one to the east.
@@ -72,7 +72,7 @@ ON=*inn*
                 SAY We have inns scattered about. It only takes looking.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY We do have an inn. In fact, we have three. Frankly, we have neither space nor inclination to put up visitors.
@@ -117,7 +117,7 @@ ON=*supplies*
 				SAY Thou canst purchase thy supplies from the provisioner, found south and west from the northwestern inn.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Supplies can be had from the provisioner near the lab to the west.
@@ -161,7 +161,7 @@ ON=*tailor*
 				SAY The western part of Wind has a tailor, as well as provisions and an inn.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Tailor made clothes and repairs thou canst find at the tailor's shop, east of the provisioner.
@@ -205,7 +205,7 @@ ON=*reagent*
 				SAY Our only supply of reagents are sold in the central part of Wind. Look close by the libraries, in the same general location of the healer.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND  3
 				SAY It is difficult to get some reagents ... we are a bit out of the way. What reagents there are can be had from the store in the central part of Wind.
@@ -250,7 +250,7 @@ ON=*school*
 				SAY Wind collects arcane information. Our scholars have a wealth of information to dwell upon. At their request, the libraries are apart from the labs, just to be prudent.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY I would postulate that our library is second to none in Britannia. There may be larger, yes, but none so specialized. We keep our books in the most central location.
@@ -294,7 +294,7 @@ ON=*healer*
 				SAY Our healer is skilled in methods that Britannia has not yet begun to develop. Look to the eastern half of Wind, but not so far east as the lab.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY We have a healer, of course. We've no enemies to speak of, but have chosen a treacherous country in which to live. Look in the central part of Wind, just a short walk eastward of the libraries.
@@ -339,7 +339,7 @@ ON=*eat*
 				SAY We've found that magic and food preparation are dangerous in close proximity of each other. We keep all our food and eating to the far east of town. It's safer that way.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Food is a necessity, but certainly nothing to waste time over. Our communal eating area is to the far east of Wind.
@@ -386,7 +386,7 @@ ON=*forest*
 				SAY We get our food from a nearby forest, but it takes a rare magic to get there.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY For food we eat mushrooms from the nearby forest.
@@ -451,7 +451,7 @@ ON=*capital*
 				SAY Britain ain't for me. I'd cut me mouth open.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 13
 				SAY Britain thou'rt askin' about? I'm told 'tis the biggest city in the land. Don't see what all t'fuss is about. The size of hereabouts is plenty big for me.
@@ -552,7 +552,7 @@ ON=*Trinsic*
 				SAY Trinsic? That's somewhere else, I'm pretty sure.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 12
 				SAY Trinsic? 'Tis near the Cape of Heroes, I think.
@@ -638,7 +638,7 @@ ON=*okllo*
 				SAY Ocllo? Sounds like the beginning of a joke!
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 6
 				SAY Ocllo? Doubt I heard of it.
@@ -715,7 +715,7 @@ ON=*jhelom*
 				SAY I heard that in Jhelom they'd kick thee in the teeth just as soon as look at thee.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Jhelom? 'Tis to be found at the very most northern tip of the largest Valarian Isles.
@@ -827,7 +827,7 @@ ON=*nujel'm*
 				SAY Nujel'm ...? I remember somethin' someone said 'bout an island and that it was wicked.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Tis far from most things, is Nujel'm. A good thing, too!
@@ -940,7 +940,7 @@ ON=*moonglow*
 				SAY They got it sweet in Moonglow, thou knows. Not a real worker in the lot of 'em
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Moonglow is on the southern tip of Verity isle.
@@ -1051,7 +1051,7 @@ ON=*cove*
 				SAY Hmmm. Cove. Never been there.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Cove? I'm not sure I've ever been there.
@@ -1114,7 +1114,7 @@ ON=skara*brae
 				SAY I met a ranger from Skara Brae once.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Skara Brae is on an island due west of Britain.
@@ -1227,7 +1227,7 @@ ON=*minoc*
 				SAY There's a fair number of people who left here for Minoc. I don't know just why.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 17
 				SAY Minoc is in the northmost part of the realm, a bit to the east.
@@ -1336,7 +1336,7 @@ ON=*vesper*
 				SAY I don't even know where Vesper is.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Vesper is on the eastern coast of Britannia, to the north. It is Britannia's major trading port for the north sea
@@ -1423,7 +1423,7 @@ ON=bucs*den
 				SAY Buccaneer's Den ... unless it's named bad ... would be a pit of immorality and deceit.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 8
 				SAY Thou'rt in Buccaneer's Den.
@@ -1494,7 +1494,7 @@ ON=*magincia*
 				SAY Magincia! Lazy ... overindulged ... spoilt rotten ...richling snobs!
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND  17
 				SAY Magincia is an island city east of Britain.
@@ -1603,7 +1603,7 @@ ON=*yew*
 				SAY U. That's a stupid name for a city. They could at least add a few letters and make a word.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Yew is in the northwest region of Britannia.
@@ -1712,7 +1712,7 @@ ON=*wind*
 				SAY If there's such a place called Wind, it ain't known around here.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Wind? 'Tis simply moving air.
@@ -1772,7 +1772,7 @@ ON=serpent's*hold
 				SAY I once met a warrior who trained at Serpent's Hold. Ominous looking, 'e was.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Serpent's Hold is on the largest island just east and south of the Cape of Heroes.
@@ -1885,7 +1885,7 @@ ON=*ruler*
 				SAY Lord British could do with spending some time with the common folk, I think.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 17
 				SAY Lord British is the ruler of Britannia.
@@ -1990,7 +1990,7 @@ ON=*virtue*
 				SAY Most people strive to be virtuous.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY I know many virtuous people.
@@ -2047,7 +2047,7 @@ ON=*avatar*
 				SAY 'Avatarrgh' is what a pirate says when he's killed whilst saying: 'Ave at thee'.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Avahoo?
@@ -2104,7 +2104,7 @@ ON=*shrine*
 				SAY I don't know where shrines come from. They are good things, though. All folk know that.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY A shrine is a magical place where healing takes place

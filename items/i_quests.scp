@@ -888,10 +888,10 @@ ON=@DClick
    IF (<CONT> != <SRC>)
       SRC.SYSMESSAGE This item must be equipped to be used.
       return 1
-   ELIF (<SRC.CTAG0.ShoulderParrot.Cooldown> > <SERV.TIME>)
+   elseif (<SRC.CTAG0.ShoulderParrot.Cooldown> > <SERV.TIME>)
       SRC.SYSMESSAGE Your parrot is too tired to fly right now.
       return 1
-   ELIF (<SRC.FLAGS> & statf_hovering)
+   elseif (<SRC.FLAGS> & statf_hovering)
       SRC.SYSMESSAGE Your parrot can't fly here.
       return 1
    ENDIF
@@ -1767,9 +1767,9 @@ ON=@Create
 ON=@DClick
    IF (<CONT> != <SRC.FINDLAYER.layer_pack>)
       SRC.SYSMESSAGE That must be in your pack for you to use it.
-   ELIF (<SRC.FLAGS> & statf_onhorse)
+   elseif (<SRC.FLAGS> & statf_onhorse)
       SRC.SYSMESSAGE You can't do that while riding a mount.
-   ELIF (<SRC.CTAG0.ExplodingJackOLantern.Delay> > <SERV.TIME>)
+   elseif (<SRC.CTAG0.ExplodingJackOLantern.Delay> > <SERV.TIME>)
       SRC.SYSMESSAGE You must wait before trying again.
    ELSE
       SRC.CTAG.ExplodingJackOLantern.Delay=<eval <SERV.TIME>+30>
@@ -1783,7 +1783,7 @@ ON=@TargOn_Item
 ON=@TargOn_Char
    IF (<ARGO> == <SRC>)
       SRC.SYSMESSAGE Verbal taunts might be more effective!
-   ELIF (<SRC.CANSEE <ARGO>>) && (<ARGO.FINDID.i_exploding_jack_o_lantern>)
+   elseif (<SRC.CANSEE <ARGO>>) && (<ARGO.FINDID.i_exploding_jack_o_lantern>)
       SRC.ANIM 11
       SRC.SYSMESSAGE You hit your target!
       ARGO.EFFECT 0 <DISPID> 10 0 1

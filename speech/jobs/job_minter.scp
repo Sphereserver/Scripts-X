@@ -53,7 +53,7 @@ ON=*mint!*
             SAY Of course, the coins are not stored at the mint, <SRC.SEX milord/milady>, merely stamped there.
             SAY 'Tis where I, as the minter, mint gold into currency, <SRC.SEX milord/milady>.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 3
             SAY Aye, <SRC.SEX milord/milady>, the mint is where gold ingots are turned into coins.
             SAY Of course, the coins are not stored at the mint, merely stamped there.

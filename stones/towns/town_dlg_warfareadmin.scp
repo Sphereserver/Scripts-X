@@ -8,7 +8,7 @@ VERSION=X1
 5,25
 If (<type> != t_stone_town)
   return 1
-elif (<masteruid> != <src.uid>) && (!<src.isgm>)
+elseif (<masteruid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
 
@@ -68,7 +68,7 @@ ON=0 5
     else
       sdialog d_Town_Main,0
     endif
-  elif (<argn1> == 1)
+  elseif (<argn1> == 1)
     src.ctag.town_prompthandler_townuid=<uid>
     local.townsearch_promptmessage = Declare war through search
     if ( <def0.TOWNSCONFIG_ALLOW_ALLTOWN_SEARCH> )
@@ -76,13 +76,13 @@ ON=0 5
     endif
     local.townsearch_promptmessage = <local.townsearch_promptmessage> (Min <dDEF0.TOWNSCONFIG_NSEARCH_MINLENGTH> chars) - Enter Town Name:
     try src.promptconsole f_prompthandler_towndclarewar,<local.townsearch_promptmessage>
-  elif (<argn1> == 2)
+  elseif (<argn1> == 2)
     sdialog d_Town_TownList,0,<def0.TOWNSDLG_LISTTYPE_G_DECLAREPEACE>
-  elif (<argn1> == 3)
+  elseif (<argn1> == 3)
     sdialog d_Town_TownList,0,<def0.TOWNSDLG_LISTTYPE_G_ACCEPTWAR>
-  elif (<argn1> == 4)
+  elseif (<argn1> == 4)
     sdialog d_Town_TownList,0,<def0.TOWNSDLG_LISTTYPE_G_REJECTWAR>
-  elif (<argn1> == 5)
+  elseif (<argn1> == 5)
     sdialog d_Town_TownList,0,<def0.TOWNSDLG_LISTTYPE_G_RESCIND>
   endif
 

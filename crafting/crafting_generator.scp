@@ -121,7 +121,7 @@ if <new.isweapon>
          new.<argv[5]>
       endif
    endif
-elif <new.isarmor>
+elseif <new.isarmor>
    new.hitpoints = 48
    args = <def.<local.skill>_material_<dlocal.material>_armor_res>
    new.tag0.ResPhysical = <eval <new.tag0.ResPhysical> + <argv[0]>>
@@ -187,7 +187,7 @@ if <file.open <local.topen>>
    if <ref1.isweapon>
       local.category = "Provisions - Weapons"
       local.subsection = <qval <ref1.baseid> == <ref1.id> ? "<ref1.typedef.name>" : "<serv.itemdef.<ref1.id>.name>">
-   elif <ref1.isarmor>
+   elseif <ref1.isarmor>
       local.category = "Provisions - Armor"
       if (<ref1.id> > 02773) && (<ref1.id> < 027e9)
          local.subsection = "<strarg <ref1.typedef.name>> Samurai Armor"
@@ -196,10 +196,10 @@ if <file.open <local.topen>>
       endif
       if <ref1.layer> == layer_helm
          local.subsection = "Helmets"
-      elif <ref1.layer> == layer_hand2
+      elseif <ref1.layer> == layer_hand2
          local.subsection = "Shields"
       endif
-   elif <ref1.type> == t_weapon_arrow
+   elseif <ref1.type> == t_weapon_arrow
       local.category = "Provisions - Weapons"
       local.subsection = "Ammunition"
    else

@@ -23,7 +23,7 @@ ON=*occupation*
                 SAY I am a food distribution specialist.
                 SAY I serve food to slobs like thee.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I am a waiter.
                 SAY I am a food response specialist.
@@ -35,7 +35,7 @@ ON=*occupation*
                 SAY I serve food to slobs like thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 3
             SAY I am a waitperson.
             SAY I wait on people like thee.
@@ -83,7 +83,7 @@ ON=*alcohol*
                 SAY Oh!  Thou wants food!SAY
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Thou mayest have whatever is available.
@@ -130,7 +130,7 @@ ON=*waitperson*
                 SAY That'd be me.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY That would be me.
@@ -175,7 +175,7 @@ ON=*server*
                 SAY That'd be me.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY That would be me.
@@ -194,7 +194,7 @@ ON=*server*
                 SAY The life of a server is the life I lead.
                 SAY Yes, my life is in the service patrons such as thee.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Yes, I am one of those.
                 SAY The life of a server is the life I lead.
@@ -224,7 +224,7 @@ ON=*Service*
                 SAY Yessiree!  A life of service!  That's me!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Oh, I'm sorry, I wasn't listening.

@@ -30,7 +30,7 @@ ON=*occupation*
                 SAY I work hot metal.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I've been a smith most of my life.
@@ -71,7 +71,7 @@ ON=forge
                 SAY I create maces and swords and... well, weapons!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I forge swords, axes... many different kinds of weapons. 'Tis what a eaponsmith does.
@@ -116,7 +116,7 @@ ON=sweat
                 SAY Dost thou expect a smith to be powdered and perfumed?
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Oh, pardon me!  I'm sure that I smell terrible!
@@ -159,7 +159,7 @@ ON=smith
                 SAY I work hot metal.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I've been a smith most of my life.
@@ -200,7 +200,7 @@ ON=sword
                 SAY Make thine own swords!  All it takes is skill and smithing tools.  Oh, and metal.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I sell swords at a fair price.
@@ -247,7 +247,7 @@ ON=smith
                 SAY I could sell thee many different weapons that I have made.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY I have been a weaponsmith all my life.  Don't ever plan to change.
@@ -294,7 +294,7 @@ ON=axe
                 SAY Thou can buy an axe from me.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY If thou art needing an axe, thou hast come to the right place.
@@ -339,7 +339,7 @@ ON=mace
                 SAY A mace.  What a great bludgeoning weapon!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY If thou dost need a mace, I can sell thee one.
@@ -400,7 +400,7 @@ ON=knife
                 SAY If it does damage, I've got it here.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY I will sell thee what weapon thou dost need.
@@ -451,7 +451,7 @@ ON=weapon
                 SAY I have swords, halberds, scimitars, maces... many different weapons for sale.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY I make several types of weapons.

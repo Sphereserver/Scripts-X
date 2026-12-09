@@ -27,7 +27,7 @@ ON=1
 IF (<LINK.TAG0.PLACEMENT> == i_gold)
     IF (<SRC.ISGM>)
         SRC.SYSMESSAGE @,,1 <LINK.VALUE> gold would have been withdrawn from your bank if you were not a GM.
-    ELIF (<SRC.GOLD> < <LINK.VALUE>)
+    elseif (<SRC.GOLD> < <LINK.VALUE>)
         SRC.SYSMESSAGE @,,1 You do not have the funds avaible in your bankbox to purchase this house. Try placing a smaller house, or adding gold to your bankbox.
         LINK.REMOVE
         return 1
@@ -492,7 +492,7 @@ if (!<src.isgm>)
                             local.rate=<eval <ddef.hs_property_tax>+<ddef.hs_estate_rate>>
                             local.maint=<MULDIV <dlocal.value>,<dlocal.rate>,100>
                         endif
-                    elif (<ddef.hs_estate_calc> == 2)
+                    elseif (<ddef.hs_estate_calc> == 2)
                         dhtmlgump 24 300 350 20 0 0 <def.bfont_hs_text3><def.center>Additional <def.bfont_hs_text2><qval <region.region.tag0.maintenance_override>?<region.region.dtag0.maintenance_override>:<ddef.hs_estate_rate>><def.bfont_hs_text3>% house value
                         dhtmlgump 24 320 350 20 0 0 <def.bfont_hs_text3><def.center>for each house over standard allowance (<def.bfont_hs_text2><eval <src.houses> - <ddef.hs_estate_tax>><def.bfont_hs_text3>)
                         local.overage= <eval <src.houses>-<ddef.hs_estate_tax>>
@@ -555,42 +555,42 @@ ON=0 88
     if (<argn> == 6)
             src.ctag0.list=access
             sdialog d_house_menu 6
-    elif (<argn> == 9)
+    elseif (<argn> == 9)
             src.ctag0.list=coowner
             sdialog d_house_menu 7
-    elif (<argn> == 11)
+    elseif (<argn> == 11)
             src.ctag0.list=friend
             sdialog d_house_menu 8
-    elif (<argn> == 12)
+    elseif (<argn> == 12)
             src.ctag.list=access
             sdialog d_house_menu 6
-    elif (<argn> == 13)
+    elseif (<argn> == 13)
             src.ctag0.list=ban
             sdialog d_house_menu 6
-    elif (<argn> == 14) //grant access
+    elseif (<argn> == 14) //grant access
             targetf f_house_add_list 4
-    elif (<argn> == 15)//ban
+    elseif (<argn> == 15)//ban
             targetf f_house_add_list 3
-    elif (<argn> == 16) //remove coowner
+    elseif (<argn> == 16) //remove coowner
             src.ctag0.list=coowner
             sdialog d_house_menu 17
-    elif (<argn> == 17) //add coowner
+    elseif (<argn> == 17) //add coowner
             targetf f_house_add_list 1
-    elif (<argn> == 18) //clear coowner
+    elseif (<argn> == 18) //clear coowner
             src.ctag0.list=coowner
             sdialog d_house_list_clear
-    elif (<argn> == 19) //add friend
+    elseif (<argn> == 19) //add friend
             targetf f_house_add_list 2
-    elif (<argn> == 20) //clear friend
+    elseif (<argn> == 20) //clear friend
             src.ctag0.list=friend
             sdialog d_house_list_clear
-    elif (<argn> == 21) //clear access
+    elseif (<argn> == 21) //clear access
             src.ctag0.list=access
             sdialog d_house_list_clear
-    elif (<argn> == 22) //clear bans
+    elseif (<argn> == 22) //clear bans
             src.ctag0.list=ban
             sdialog d_house_list_clear
-    elif (<argn> == 23) //private/public toggle
+    elseif (<argn> == 23) //private/public toggle
             if (<housetype> == <def.house_private>)
                 housetype=<def.house_public>
                 resendtooltip
@@ -612,13 +612,13 @@ ON=0 88
                 src.sysmessage @,,1 This propery is now private & may only be accessed by co-owners/friends & those on the access list
             endif
             sdialog d_house_menu
-    elif (<argn> == 24)//rename house
+    elseif (<argn> == 24)//rename house
             dialog d_house_rename
-    //elif (<argn> == 25) // -------------------------- reserved change sign page
-    elif (<argn> == 26)//recode doors
+    //elseif (<argn> == 25) // -------------------------- reserved change sign page
+    elseif (<argn> == 26)//recode doors
             src.targetf f_d_house_secure
             return 1
-    elif (<argn> == 27)//transfer ownership
+    elseif (<argn> == 27)//transfer ownership
             if (<tag0.demolition>)
                 src.sysmessage @32,,1 This house is scheduled for demolition and cannot be traded.
                 return 1
@@ -626,13 +626,13 @@ ON=0 88
             SRC.TARGETF f_house_transfer <UID>
             src.sysmessage @,,1 To whom do you wish to transfer full ownership of this property?
             return 1
-    elif (<argn> == 28)//demolish
+    elseif (<argn> == 28)//demolish
             sdialog d_house_demolish
             return 1
-    elif (<argn> == 29)// eject
+    elseif (<argn> == 29)// eject
             targetf f_house_eject
             return 1
-     elif (<argn> == 30)// price/take off market
+     elseif (<argn> == 30)// price/take off market
             if (<tag0.demolition>)
                 src.sysmessage @32,,1 This house is scheduled for demolition and cannot be sold.
                 return 1
@@ -671,41 +671,41 @@ ON=0 88
                     endif
                 endif
             endif
-    elif (<argn> == 31) // add 25% storage
+    elseif (<argn> == 31) // add 25% storage
             local.value=<QVAL (<value>)? <eval (<value>/8)>:<eval (<tag0.value>/8)>>
             f_house_hs_buy_storage <local.value>
             return 1
-    elif (<argn> == 32) //add 50% storage
+    elseif (<argn> == 32) //add 50% storage
             local.value=<QVAL (<value>)? <eval <value>/4>:<eval <tag0.value>/4>>
             f_house_hs_buy_storage <local.value>
             return 1
-    elif (<argn> == 33) // add 75% storage
+    elseif (<argn> == 33) // add 75% storage
             local.value=<QVAL (<value>)? <eval ((<value>/8)*3)>:<eval ((<tag0.value>/8)*3)>>
             f_house_hs_buy_storage <local.value>
             return 1
-    elif (<argn> == 34) //add 100% storage
+    elseif (<argn> == 34) //add 100% storage
             local.value=<QVAL (<value>)? <eval <value>/2>:<eval <tag0.value>/2>>
             f_house_hs_buy_storage <local.value>
             return 1
-    elif (<argn> == 35) //custom builder
+    elseif (<argn> == 35) //custom builder
             if (<tag0.demolition>)
                 src.sysmessage @32,,1 This house is scheduled for demolition and cannot be customized.
                 return 1
             endif
             if (<src.region.uid> != <region.uid>)
                 return 2
-            elif (<src.housedesign>)
+            elseif (<src.housedesign>)
                 src.sysmessage @32,,1 You are already designing <QVAL (<src.housedesign.uid> == <link.uid>)? this:another> building.
                 return 1
-            elif !(<src.isevent.e_house_customize>)
+            elseif !(<src.isevent.e_house_customize>)
                 src.events +e_house_customize
             endif
             customize
             return 1
-    elif (<argn> == 36) //sign post menu
+    elseif (<argn> == 36) //sign post menu
             link.dialog d_house_sign_post
             return 1
-    elif (<argn> == 50) //guild declaration FIX ME
+    elseif (<argn> == 50) //guild declaration FIX ME
             if (<housetype> == <def.house_guild>)
                 ref1.tag0.is_guild=
                 resendtooltip
@@ -716,17 +716,17 @@ ON=0 88
                 src.sysmessage @,,1 Target your guildstone
                 return 1
             endif
-    elif (<argn> == 53)// convert
+    elseif (<argn> == 53)// convert
             if (<tag0.demolition>)
                 src.sysmessage @32,,1 This house is scheduled for demolition and cannot be converted.
                 return 1
             endif
             f_house_swap
-    //elif (<argn> == 54)      //  ------------------------------------ unused
-    elif (<argn> == 55) //admin, value and market
+    //elseif (<argn> == 54)      //  ------------------------------------ unused
+    elseif (<argn> == 55) //admin, value and market
             dialog d_house_static_pricing
             return 1
-    elif (<argn> == 57) // relocate moving crate
+    elseif (<argn> == 57) // relocate moving crate
         if <MovingCrate>
             ref1 = <MovingCrate>
             ref1.p = <src.p>
@@ -734,11 +734,11 @@ ON=0 88
             src.update
             src.events +e_moving_crate
         endif
-    elif (<argn> == 58) //change foundation style
+    elseif (<argn> == 58) //change foundation style
 
-    elif (<argn> == 59) //create/remove hanger
+    elseif (<argn> == 59) //create/remove hanger
 
-    elif (<argn> == 75) //schedule demolition GM only
+    elseif (<argn> == 75) //schedule demolition GM only
             if !(<tag0.demolition>)
                 if (<region.tag0.forsale>)
                     region.tag.forsale=
@@ -772,7 +772,7 @@ ON=0 88
             endif
     // 83 = sign colorizer
     // 84 = property tax
-    elif (<argn> == 85)
+    elseif (<argn> == 85)
 
             local.daysleft <eval (((<link.timer>/60)/60)/24)>
             local.days <eval (<ddef.hs_can_decay>-<dlocal.daysleft>)>
@@ -790,7 +790,7 @@ ON=0 88
                                     local.rate=<eval <ddef.hs_property_tax>+<ddef.hs_estate_rate>>
                                     local.maintenance=<MULDIV <dlocal.value>,<dlocal.rate>,100>
                                 endif
-                            elif (<ddef.hs_estate_calc> == 2)
+                            elseif (<ddef.hs_estate_calc> == 2)
                                 local.overage= <eval <ref2.houses>-<ddef.hs_estate_tax>>
                                 if <region.region.tag0.maintenance_override>
                                     local.rate=<eval <region.region.dtag0.maintenance_override>*<dlocal.overage>>
@@ -846,14 +846,14 @@ ON=0 88
                 src.sysmessage @,,1 Property refreshed.
             endif
 
-    elif (<argn> == 86)
+    elseif (<argn> == 86)
         link.color=00
         dialog d_house_menu 15
         return 1
-    elif (<argn> == 87) //exempt
+    elseif (<argn> == 87) //exempt
         tag0.decay_exempt = 1
         link.attr &= ~02
-    elif (<argn> == 88) //normal
+    elseif (<argn> == 88) //normal
         tag.decay_exempt=
         link.attr |= 02
         link.timer=60*60*24*<def.hs_can_decay>
@@ -946,7 +946,7 @@ if (<def.hs_redeed_fee> && (<type> == t_multi)) // || (<type> == t_multi_custom)
     endif
     dhtmlgump 42 164 180 20 0 0 <def.bfont_hs_text1>Redeed & Bank Contents
     button 6 170 4005 4007 1 0 2
-elif (<type> == t_multi)
+elseif (<type> == t_multi)
     button 6 170 4005 4007 1 0 2
     dhtmlgump 42 164 180 20 0 0 <def.bfont_hs_text1>Redeed & Bank Contents
     local.refund=<eval <tag0.boughtstorage>+<tag0.construction>>
@@ -1012,7 +1012,7 @@ ON=2
         src.gold += <dlocal.total>
         remove
         src.sysmessage @,,1 You have been refunded <dlocal.total> gp.
-    elif (<type> == t_multi)
+    elseif (<type> == t_multi)
         local.total=<eval <value>+<tag0.boughtstorage>>
         local.redeedfee <muldiv <dlocal.total>,<ddef.hs_redeed_fee>,100>
         local.refund = <dtag0.boughtstorage>
@@ -1106,7 +1106,7 @@ if (strmatch(*Britannic Realtors*, <ref2.name>))
     if <def.hs_can_decay>
         link.timer=60*60*24*<def.hs_can_decay>
     endif
-elif (<ref2.isplayer>)
+elseif (<ref2.isplayer>)
     src.gold -= <dlocal.total>
     owner <src>
     ref2.gold += <dlocal.total>
@@ -1178,11 +1178,11 @@ dhtmlgump 24 50 152 40 0 0 <def.bfont_hs_text3>You are about to clear your <src.
 dhtmlgump 24 90 152 20 0 0 <def.bfont_hs_text3>Do you wish to proceed?
 if !(strcmpi("<src.ctag0.list>","COOWNER"))
     button 60 120 4005 4007 1 0 1
-elif !(strcmpi("<src.ctag0.list>","FRIEND"))
+elseif !(strcmpi("<src.ctag0.list>","FRIEND"))
     button 60 120 4005 4007 1 0 2
-elif !(strcmpi("<src.ctag0.list>","ACCESS"))
+elseif !(strcmpi("<src.ctag0.list>","ACCESS"))
     button 60 120 4005 4007 1 0 3
-elif !(strcmpi("<src.ctag0.list>","BAN"))
+elseif !(strcmpi("<src.ctag0.list>","BAN"))
     button 60 120 4005 4007 1 0 4
 endif
 dhtmlgump 94 123 100 20 0 0 <def.bfont_hs_text1>Confirm
@@ -1201,13 +1201,13 @@ ON=1 4
     if (<argn> == 1)//co-owner
         delcoowner -1
         src.sysmessage @,,1 Coowner list has been cleared
-    elif (<argn> == 2)//friend
+    elseif (<argn> == 2)//friend
         delfriend -1
         src.sysmessage @,,1 Friend list has been cleared
-    elif (<argn> == 3)//access
+    elseif (<argn> == 3)//access
         delaccess -1
         src.sysmessage @,,1 Access list has been cleared
-    elif (<argn> == 4)//bans
+    elseif (<argn> == 4)//bans
         delban -1
         src.sysmessage @,,1 Ban list has been cleared
     endif
@@ -1289,23 +1289,23 @@ ON=1 5
         resendtooltip 1
         src.sysmessage @,,1 Only the Owner & Co-owners may now open this <name>.
         return 1
-    elif (<argn> == 2)//co-owner only
+    elseif (<argn> == 2)//co-owner only
         tag.access <def.house_access_coowner>
         resendtooltip 1
         src.sysmessage @,,1 Only the Owner & Co-owners may now open this <name>.
         // src.sdialog d_house_secure
         return 1
-    elif (<argn> == 3)//friend only
+    elseif (<argn> == 3)//friend only
         tag.access <def.house_access_friend>
         resendtooltip 1
         src.sysmessage @,,1 Only the Owner, Co-owners & Friends of the house may now open this <name>.
         return 1
-    elif (<argn> == 4)//door guild only
+    elseif (<argn> == 4)//door guild only
         tag.access <def.house_access_guild>
         resendtooltip 1
         src.sysmessage @,,1 Only guild members may now open this <name>.
         return 1
-    elif (<argn> == 5)//door reset
+    elseif (<argn> == 5)//door reset
         tag.access <def.house_access_all>
         resendtooltip 1
         src.sysmessage @,,1 Everyone can open <name> now.

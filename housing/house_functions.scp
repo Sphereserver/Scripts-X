@@ -89,7 +89,7 @@ local.list = <argv[0]>
 dhtmlgump 88 125 220 20 0 0 <def.bfont_lslateblue><def.bfont_size7><def.center><local.list> List <<local.list><qval (strmatch(*access*,<local.list>))?es:s>> / <def0.hs_max_co_owners>
 if (strmatch(*ban*,<local.list>))
     local.fontcolor = <def.bfont_lred>
-elif (strmatch(*access*,<local.list>))
+elseif (strmatch(*access*,<local.list>))
     local.fontcolor =  <def.bfont_lgray>
 else
     local.fontcolor = <def.bfont_white>
@@ -107,7 +107,7 @@ if <<local.list><qval (strmatch(*access*,<local.list>))?es:s>>
         else
             dhtmlgump <eval <local.x>+36> <eval <local.y>+3> 120 20 0 0 <local.fontcolor><<local.list>.<local._for>.name>
         endif
-    elif ((<isowner <src>>) || (<GetCoownerPos <src>> >= 0) || (<src.isgm>)) && ((strmatch(*friend*,<local.list>)) || (strmatch(*access*,<local.list>)) || (strmatch(*ban*,<local.list>)))
+    elseif ((<isowner <src>>) || (<GetCoownerPos <src>> >= 0) || (<src.isgm>)) && ((strmatch(*friend*,<local.list>)) || (strmatch(*access*,<local.list>)) || (strmatch(*ban*,<local.list>)))
         dhtmlgump <eval <local.x>+36> <eval <local.y>+3> 120 20 0 0 <local.fontcolor><<local.list>.<local._for>.name>
         if <argv[1]>
             button <local.x> <local.y> 4017 4018 1 0 <eval (100+<local._for>)>
@@ -142,7 +142,7 @@ for 1 112
     local.y += 25
     if (<dlocal.sign> == 3087)
         local.sign = 3139
-    elif (<dlocal.sign> > 3140)
+    elseif (<dlocal.sign> > 3140)
         return
     endif
 endfor
@@ -160,22 +160,22 @@ if <ref2.isplayer>
         src.sysmessage @32,,1 <ref2.name> is the owner of this property.
         ref1.dialog d_house_menu
         return 1
-    elif (<ref1.GetCoownerPos <ref2>> >= 0)
+    elseif (<ref1.GetCoownerPos <ref2>> >= 0)
         src.sysmessage @32,,1 <ref2.name> is a co-owner of this property.
         src.sysmessage @32,,1 remove them from this list before adding them to another.
         ref1.dialog d_house_menu
         return 1
-    elif (<ref1.GetFriendPos <ref2>> >= 0)
+    elseif (<ref1.GetFriendPos <ref2>> >= 0)
         src.sysmessage @32,,1 <ref2.name> is a friend of this property.
         src.sysmessage @32,,1 remove them from this list before adding them to another.
         ref1.dialog d_house_menu
         return 1
-    elif (<ref1.GetAccessPos <ref2>> >= 0)
+    elseif (<ref1.GetAccessPos <ref2>> >= 0)
         src.sysmessage @32,,1 <ref2.name> is on the access list.
         src.sysmessage @32,,1 remove them from this list before adding them to another.
         ref1.dialog d_house_menu
         return 1
-    elif (<ref1.GetBanPos <ref2>> >= 0)
+    elseif (<ref1.GetBanPos <ref2>> >= 0)
         src.sysmessage @32,,1 <ref2.name> is on the bans list.
         src.sysmessage @32,,1 remove them from this list before adding them to another.
         ref1.dialog d_house_menu
@@ -267,9 +267,9 @@ if (<src.gold> >= <dlocal.value>)
     tag0.boughtstorage += <dlocal.value>
     if (<dlocal.value> == <QVAL (<value>)? <eval (<value>/8)>:<eval (<tag0.value>/8)>>)
         local.storage=25
-    elif (<dlocal.value> == <QVAL (<value>)? <eval <value>/4>:<eval <tag0.value>/4>>)
+    elseif (<dlocal.value> == <QVAL (<value>)? <eval <value>/4>:<eval <tag0.value>/4>>)
         local.storage=50
-    elif (<dlocal.value> == <QVAL (<value>)? <eval ((<value>/8)*3)>:<eval ((<tag0.value>/8)*3)>>)
+    elseif (<dlocal.value> == <QVAL (<value>)? <eval ((<value>/8)*3)>:<eval ((<tag0.value>/8)*3)>>)
         local.storage=75
     else
         local.storage=100
@@ -328,7 +328,7 @@ if (<ref1.GetSecuredContainerPos <argo>> >= 0) && ((<ref1.IsOwner <uid>>) || (<I
     ref1.release <argo>
     argo.tag.access=
     argo.message @,,2 501718    // No longer secure!
-elif (<argo.isitem> && <argo.region.uid> == <ref1>)
+elseif (<argo.isitem> && <argo.region.uid> == <ref1>)
     if (<ref1.GetFriendPos <uid>> >= 0) && (<argo.tag0.lockedby> != <uid>)
         sysmessage @32,,1 Friends can only unlock items if they are locked them.
         return 1
@@ -384,7 +384,7 @@ if <src> == <ref1.owner>
             dialogclose d_house_secure
             argo.sdialog d_house_secure
         endif
-    elif (<argo.f_isContainer>)
+    elseif (<argo.f_isContainer>)
         if <argo.isevent.t_house_secure>
             dialogclose d_house_secure
             argo.sdialog d_house_secure
@@ -404,13 +404,13 @@ ref2=<argo.region.uid>
 if !<argo.isplayer>
     src.sysmessage @32,,1 Invalid Target.
     return 1
-elif <argo> == <src>
+elseif <argo> == <src>
     src.sysmessage @32,,1 You cannot eject yourself from this property.
     return 1
-elif <ref1> != <ref2>
+elseif <ref1> != <ref2>
     src.sysmessage @32,,1 That person is not in your house.
     return 1
-elif (<argo.IsOwner <uid>> || (<argo.GetCoownerPos <uid>> >= 0) || (<argo.GetFriendPos <uid>> >= 0) || <argo.IsGM>)
+elseif (<argo.IsOwner <uid>> || (<argo.GetCoownerPos <uid>> >= 0) || (<argo.GetFriendPos <uid>> >= 0) || <argo.IsGM>)
     src.sysmessage @32,,1 You cannot eject this person.
     return 1
 else
@@ -471,7 +471,7 @@ ref1=<src.region.uid>
 if (<argo.uid> == <src.uid>) || (<argo.isplayer>)
     src.sysmessage @32,,1 You cannot flip that.
     return 1
-elif (<argo.link> == <ref1>)
+elseif (<argo.link> == <ref1>)
     src.sysmessage @32,,1 You cannot flip that.
     return 1
 endif
@@ -503,7 +503,7 @@ src.sysmessage @,,1 Please wait until <argo.name> accept the trade.
 if (<findtype.t_eq_trade_window.isvalid>)
     sysmessage @,,1 You already have a trade window open.
     return 1
-elif (<src.findtype.t_eq_trade_window>)
+elseif (<src.findtype.t_eq_trade_window>)
     src.sysmessage @,,1 You already have a trade window open.
     return 1
 endif
@@ -734,33 +734,33 @@ return 0
 LOCAL.TERRAIN=<SERV.MAP(<P.X>,<P.Y>,<P.M>).TERRAIN>
 if (<LOCAL.TERRAIN> >= 113) && (<LOCAL.TERRAIN> <= 140)
 	return 1
-elif (<LOCAL.TERRAIN> >= 232) && (<LOCAL.TERRAIN> <= 235)
+elseif (<LOCAL.TERRAIN> >= 232) && (<LOCAL.TERRAIN> <= 235)
 	return 1
-elif (<LOCAL.TERRAIN> >= 332) && (<LOCAL.TERRAIN> <= 335)
+elseif (<LOCAL.TERRAIN> >= 332) && (<LOCAL.TERRAIN> <= 335)
 	return 1
-elif (<LOCAL.TERRAIN> >= 353) && (<LOCAL.TERRAIN> <= 372)
+elseif (<LOCAL.TERRAIN> >= 353) && (<LOCAL.TERRAIN> <= 372)
 	return 1
-elif (<LOCAL.TERRAIN> >= 496) && (<LOCAL.TERRAIN> <= 499)
+elseif (<LOCAL.TERRAIN> >= 496) && (<LOCAL.TERRAIN> <= 499)
 	return 1
-elif (<LOCAL.TERRAIN> >= 622) && (<LOCAL.TERRAIN> <= 633)
+elseif (<LOCAL.TERRAIN> >= 622) && (<LOCAL.TERRAIN> <= 633)
 	return 1
-elif (<LOCAL.TERRAIN> >= 638) && (<LOCAL.TERRAIN> <= 641)
+elseif (<LOCAL.TERRAIN> >= 638) && (<LOCAL.TERRAIN> <= 641)
 	return 1
-elif (<LOCAL.TERRAIN> >= 804) && (<LOCAL.TERRAIN> <= 940)
+elseif (<LOCAL.TERRAIN> >= 804) && (<LOCAL.TERRAIN> <= 940)
 	return 1
-elif (<LOCAL.TERRAIN> >= 1351) && (<LOCAL.TERRAIN> <= 1366)
+elseif (<LOCAL.TERRAIN> >= 1351) && (<LOCAL.TERRAIN> <= 1366)
 	return 1
-elif (<LOCAL.TERRAIN> >= 1431) && (<LOCAL.TERRAIN> <= 1446)
+elseif (<LOCAL.TERRAIN> >= 1431) && (<LOCAL.TERRAIN> <= 1446)
 	return 1
-elif (<LOCAL.TERRAIN> >= 1966) && (<LOCAL.TERRAIN> <= 1969)
+elseif (<LOCAL.TERRAIN> >= 1966) && (<LOCAL.TERRAIN> <= 1969)
 	return 1
-elif (<LOCAL.TERRAIN> >= 1090) && (<LOCAL.TERRAIN> <= 1145)	// Sand stones
+elseif (<LOCAL.TERRAIN> >= 1090) && (<LOCAL.TERRAIN> <= 1145)	// Sand stones
 	return 1
-elif (<LOCAL.TERRAIN> >= 1281) && (<LOCAL.TERRAIN> <= 1296)	// Sand stones
+elseif (<LOCAL.TERRAIN> >= 1281) && (<LOCAL.TERRAIN> <= 1296)	// Sand stones
 	return 1
-elif (<LOCAL.TERRAIN> >= 9) && (<LOCAL.TERRAIN> <= 21)		// Furrows
+elseif (<LOCAL.TERRAIN> >= 9) && (<LOCAL.TERRAIN> <= 21)		// Furrows
 	return 1
-elif (<LOCAL.TERRAIN> >= 336) && (<LOCAL.TERRAIN> <= 348)	// Furrows
+elseif (<LOCAL.TERRAIN> >= 336) && (<LOCAL.TERRAIN> <= 348)	// Furrows
 	return 1
 else
 	return 0

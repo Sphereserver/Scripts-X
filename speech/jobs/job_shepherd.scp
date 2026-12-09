@@ -22,7 +22,7 @@ ON=*occupation*
             SAY I tend sheep.
             SAY I care for the worthless sheep around here.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY I watch over the sheep.
             SAY I keep track of all the sheep.
@@ -47,7 +47,7 @@ ON=*sheep*
                 SAY Stupid stinking animals, they are!
                 SAY I cannot tell thee how much I despise sheep.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Stupid stinking animals, they are!
                 SAY I cannot tell thee how much I despise sheep.
@@ -58,13 +58,13 @@ ON=*sheep*
                 SAY I can't tell thee how much I despise sheep.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY The sheep are stupid animals, 'tis true, but that just means they need all the more watching over.
                 SAY I think that without my care, the sheep would wander off and be killed in the wild.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY The sheep are stupid animals, 'tis true, but that just means they need all the more watching over.
                 SAY I think that without my care, the sheep would wander off and be killed in the wild.
@@ -81,7 +81,7 @@ ON=*sheep*
                 SAY Sheep don't get the credit that they deserve.  They aren't stupid, they just have a different set of priorities than other creatures.
                 SAY Sheep need very little care, really.  I can sit under a tree and just daydream...er...watch them for hours.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Sheep don't get the credit that they deserve.  They aren't stupid, they just have a different set of priorities than other creatures.
                 SAY Sheep need very little care, really.  I can sit under a tree and just daydream...er...watch them for hours.

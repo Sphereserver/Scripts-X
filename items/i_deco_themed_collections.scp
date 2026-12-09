@@ -237,7 +237,7 @@ ON=@Timer
    IF !(<ATTR> & attr_can_decay|attr_decay)
     IF (<DISPIDDEC> == 02a65) || (<DISPIDDEC> == 02a67)
      DISPID=<eval <DISPIDDEC>+1>
-    ELIF (<DISPIDDEC> == 02a66) || (<DISPIDDEC> == 02a68)
+    elseif (<DISPIDDEC> == 02a66) || (<DISPIDDEC> == 02a68)
      DISPID=<eval <DISPIDDEC>-1>
     ENDIF
     UPDATE

@@ -176,9 +176,9 @@ if <ref2.type> == t_telepad
     ref2.morez=<argv[3]>
     if <ref2.dmorez> > 60
         local.f=4th
-    elif <ref2.dmorez> > 40
+    elseif <ref2.dmorez> > 40
         local.f=3rd
-    elif <ref2.dmorez> > 20
+    elseif <ref2.dmorez> > 20
         local.f=2nd
     else
         local.f=1st

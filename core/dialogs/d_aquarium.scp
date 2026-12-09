@@ -46,7 +46,7 @@ ON=1 125
 REF1=<FINDCONT.<eval <ARGN>-1>>
 IF (<REF1.TAG0.AquariumCreature>)
    TAG0.LiveCreatures --
-ELIF (<REF1.TAG0.AquariumDecoration>)
+elseif (<REF1.TAG0.AquariumDecoration>)
    TAG0.Decorations --
 ENDIF
 REF1.BOUNCE

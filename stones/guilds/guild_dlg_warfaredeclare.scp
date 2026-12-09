@@ -9,7 +9,7 @@ VERSION=X1
 local.tosearch=<args>
 If (<type> != t_stone_guild)
   return 1
-elif (<masteruid> != <src.uid>) && (!<src.isgm>)
+elseif (<masteruid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
 
@@ -76,7 +76,7 @@ ON=0 1
 
   If (<argn1> == 0)
     sdialog d_Guild_Master_Warfare,0
-  elif (<argn1> == 1)
+  elseif (<argn1> == 1)
     CALL f_guildsys_listsplit <local.war_guildlist>
 
     If (!<local.guildlist_count>)

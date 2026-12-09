@@ -36,7 +36,7 @@ ON=*occupation*
                 SAY I am a ranger. Some say this profession is a noble one, but to me 'tis the glorified art of animal slaughter.
                 ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I am a ranger.
@@ -77,7 +77,7 @@ ON=*ranger*
                 SAY Some will tell thee that a ranger is steward to Nature. 'Tis all a fabrication - honey spooned out to those who haven't the stomach for their trade. Rangers are hunters. Killers. No more, no less.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY Rangers live off of the land. The animals and plants of Britannia are their study, with the skills of the forest they make their living.
@@ -111,7 +111,7 @@ ON=*pelt*
                 SAY If thou art able to collect a pelt or hide, thou can sell it to a tanner.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY If thou art able to collect a pelt or hide, thou can sell it to a tanner.
@@ -146,7 +146,7 @@ ON=*fish*
                 SAY Most meats thou can sell to a butcher, but thou would probably want to take fish and fowl to a cook.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY Most meats thou can sell to a butcher, but thou would probably want to take fish and fowl to a cook.
@@ -181,7 +181,7 @@ ON=*hunt*
                 SAY A successful hunter knows his prey, knows the land nearby and is a skilled archer.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY A good hunter will never go hungry. I could possibly teach thee some skills that may help thee
@@ -220,7 +220,7 @@ ON=*track*
                 SAY I can probably help improve thy tracking skills some.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY Tracking is more of an art than a science, but it begins with a thorough knowledge of the traits and habits of the creature being tracked. I can help thee with that, I think.
@@ -265,7 +265,7 @@ ON=*skill*
                 There is naught I can tell thee about any animal, that thou couldst not learn from a good book or thy own observation. I've no patience for laggards.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY Naught that I tell thee can replace thy own observation. If thou wouldst learn about animals, study them, not me.
@@ -301,7 +301,7 @@ ON=*pig*
                 SAY I am a ranger, not a farmer. I've no knowledge of domesticated animals, nor do I need any.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY If thou hast questions about domesticated animals, 'twere best thou ask a farmer. I have little understanding of them myself.
@@ -335,7 +335,7 @@ ON=*horse*
                 SAY I am a ranger, not a animal trainer. I suggest thou find one of them to answer thy questions.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY I really don't consider myself an expert on these things. I am a ranger, not an animal trainer.
@@ -396,7 +396,7 @@ ON=*zombie*
                 SAY Wise people do not make such creatures their study. Encountering them is sometimes unavoidable, but I do my best.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I try to avoid such creatures, unless they insist on aggression towards me.
@@ -433,7 +433,7 @@ ON=*sprirituality*
                 SAY There be those who insist the life of the ranger is a spiritual one. I say they are none but pathetic dreamers with naught to do all day but moon about under the trees. I bet thee gold they've never gone hungry.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY Aye, some say the life of a ranger is a spiritual one. I suppose there may be truth in that - we are out here under the sun and the trees away from the distraction of town.
@@ -466,7 +466,7 @@ ON=*skill*
                 SAY Ususually these skills are honed by many hours out in nature, but perhaps I can teach thee a tip or two.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY Perhaps we can trade a bit of coin for a bit of time practicing with me.

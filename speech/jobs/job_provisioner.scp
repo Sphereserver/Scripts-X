@@ -28,7 +28,7 @@ ON=*occupation*
                 SAY I run the general store.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I sell general provisions.
@@ -68,7 +68,7 @@ ON=*equip*
                 SAY I stock food and other supplies.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I carry supplies and provisions for travellers.
@@ -105,7 +105,7 @@ ON=*bolt*
                 SAY I have arrows and crossbow bolts for sale.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY I sell arrows and crossbow bolts.
@@ -139,7 +139,7 @@ ON=*pack*
                 SAY I have pouches, bags and back packs for sale.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY I have sturdy pouches, bags and backpacks for sale.
@@ -174,7 +174,7 @@ ON=*torch*
                 SAY SAY I can sell thee candles, torches or a lantern.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY I can sell thee candles, torches or a lantern.
@@ -207,7 +207,7 @@ ON=*food*
                 SAY Thou canst buy bread, meat and fruit here.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I have excellent trail rations.
@@ -242,7 +242,7 @@ ON=*bread*
                 SAY I have bread.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY I have good dark bread, fresh baked and guaranteed to last.
@@ -280,7 +280,7 @@ ON=*chicken*
                 SAY I can sell thee roast mutton, smoked chicken or smoked game birds.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY We have fine roasted and smoked meats.
@@ -327,7 +327,7 @@ ON=*cider*
                 SAY I have ale, wine, liquor or cider.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I sell strong drink of all types.
@@ -369,7 +369,7 @@ ON=*apple*
                 SAY I have pears and apples.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I can sell thee fresh fruit.

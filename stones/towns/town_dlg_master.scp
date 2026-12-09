@@ -8,7 +8,7 @@ VERSION=X1
 5,25
 If (<type> != t_stone_town)
   return 1
-elif (<masteruid> != <src.uid>) && (!<src.isgm>)
+elseif (<masteruid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
 
@@ -47,7 +47,7 @@ If (<def0.TOWNSCONFIG_ALLOW_CHANGEALIGN> || <src.isgm>)
     If (<f_townsys_iswarring>)
       gumppic 20 100 4020
       dhtmlgump 55 100 450 30 0 0 Change alignment. N/A DURING WARs // Town Type
-    elif (<tag0.changealign_time> <= <serv.time>)
+    elseif (<tag0.changealign_time> <= <serv.time>)
       button 20 100 4005 4007 1 0 3
       dhtmlgump 55 100 450 30 0 0 Change alignment: Currently <def0.townsconfig_align_<align>> // Town Type
     else
@@ -117,7 +117,7 @@ dhtmlgump 335 360 100 30 0 0 EXIT
 ON=0 12
   If (<argn1> == 0) // Exit Gump
     return 1
-  elif (<masteruid> != <src.uid>) && (!<src.isgm>)
+  elseif (<masteruid> != <src.uid>) && (!<src.isgm>)
     src.sdialog d_Town_Main,0
     return 1
   endif
@@ -127,32 +127,32 @@ ON=0 12
       src.ctag.town_prompthandler_townuid=<uid>
       try src.promptconsole f_prompthandler_townname,Enter new town name (min: <dDEF0.TOWNSCONFIG_NAME_MINLENGTH> max: <dDEF0.TOWNSCONFIG_NAME_MAXLENGTH>):
     endif
-  elif (<argn1> == 2)    // Town Abbrev
+  elseif (<argn1> == 2)    // Town Abbrev
     If ((<def0.TOWNSCONFIG_ALLOW_CHANGEABBR> || <src.isgm>) && (<tag0.changeabbrev_time> <= <serv.time>))
       src.ctag.town_prompthandler_townuid=<uid>
       try src.promptconsole f_prompthandler_townabbrev,Enter new town abbreviation (min: <dDEF0.TOWNSCONFIG_ABBREV_MINLENGTH> max: <dDEF0.TOWNSCONFIG_ABBREV_MAXLENGTH>):
     endif
-  elif (<argn1> == 3)    // Town Type
+  elseif (<argn1> == 3)    // Town Type
     If ((<def0.TOWNSCONFIG_ALLOW_CHANGEALIGN> || <src.isgm>) && ((!<f_townsys_iswarring>) || (<tag0.changealign_time> <= <serv.time>)))
       sdialog d_Town_ChangeAlign,0
     endif
-  elif (<argn1> == 4)    // Charter
+  elseif (<argn1> == 4)    // Charter
     sdialog d_Town_SetCharter,0,
-  elif (<argn1> == 5)    // Dismiss member
+  elseif (<argn1> == 5)    // Dismiss member
     sdialog d_Town_CharList,0,<def0.TOWNSDLG_LISTTYPE_DISMISSMEMBER>
-  elif (<argn1> == 6)    // War Menu
+  elseif (<argn1> == 6)    // War Menu
       If (<def0.TOWNSCONFIG_ALLOW_WARMENU> || <src.isgm>)
         sdialog d_Town_Master_Warfare,0
     endif
-  elif (<argn1> == 7)    // Candidate Menu
+  elseif (<argn1> == 7)    // Candidate Menu
     sdialog d_Town_CharList,0,<def0.TOWNSDLG_LISTTYPE_ADMINCANDIDATES>
-  elif (<argn1> == 8)    // Set Townmaster title
+  elseif (<argn1> == 8)    // Set Townmaster title
     src.ctag.town_prompthandler_townuid=<uid>
     src.ctag.town_prompthandler_thisuid=<src.uid>
     try src.promptconsole f_prompthandler_towntitle,New title (<dDEF0.TOWNSCONFIG_TITLE_MAXLENGTH> characters max):
-  elif (<argn1> == 9)    // Grant title
+  elseif (<argn1> == 9)    // Grant title
     sdialog d_Town_CharList,0,<def0.TOWNSDLG_LISTTYPE_GRANTTITLE>
-  elif (<argn1> == 10)    // Move stone
+  elseif (<argn1> == 10)    // Move stone
     If (<def0.TOWNSCONFIG_ALLOWTELEPORT>)
       if ( <tag0.stonesys_moveruid> )
         ref1 = <tag0.stonesys_moveruid>
@@ -168,9 +168,9 @@ ON=0 12
       src.sysmessage @038A Use the teleporting object placed in your backpack to move this townstone.
       sdialog d_Town_Master,0
     endif
-  elif (<argn1> == 11)
+  elseif (<argn1> == 11)
     sdialog d_Town_Main,0
-  elif (<argn1> == 12)
+  elseif (<argn1> == 12)
     If (<def0.TOWNSCONFIG_ALLOWTRANSFER>)
       transferstone <uid>
     endif

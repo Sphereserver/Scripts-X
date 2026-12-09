@@ -24,7 +24,7 @@ ON=*labor*
                 SAY My job? Dost THOU wish it? Thou canst have it! Being a laborer such as I am hath ruined my life and left me hopeless and in despair.
                 SAY vrgrumbfr PLOTTING sgarfifmfl BUGGEREM nrgfrafmalms LORD BRITISH ifinimirik G'ORF, THEE!
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 4
                 SAY None treat a laborer with common decency!
                 SAY I'm a laborer and 'tis miserable.
@@ -39,7 +39,7 @@ ON=*labor*
                 SAY Casey? Is't thee Casey? I know what thou did. I KNOW WHAT THOU DID.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.BELLIGERANT> )
+    elseif ( <SRC.KARMA.BELLIGERANT> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 4
                 SAY 'Tis not the best life in the world to be a laborer. My life has oft been better than 'tis now.
@@ -47,7 +47,7 @@ ON=*labor*
                 SAY To be a laborer is an unhappy life indeed--at least, 'tis so for me.
                 SAY Where's me welk? WHERE'S ME DAMN WELK!?
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 4
                 SAY The life of a laborer is not the best.
                 SAY I do a lot and get little back. Life could be worse, but...
@@ -62,7 +62,7 @@ ON=*labor*
                 SAY Get orf, thee. This town already got an idiot, an it don't needa nother.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 5
                 SAY I am a laborer, and working is how I spend my days.
@@ -71,7 +71,7 @@ ON=*labor*
                 SAY Millennium hand and shrimp!
                 SAY OODIE VOODIE BOODIE DOODIE!
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 4
                 SAY I am a laborer.
                 SAY There is nothing much to know of me, for I am just a laborer.
@@ -94,7 +94,7 @@ ON=*labor*
                 SAY I am but a laborer, yet my life is content. I rejoice in the sunshine and the song of birds, I marvel at the sky full of stars, and I welcome those whom I love into my home. Canst thou say the same?
                 SAY Oooh. Colors.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 4
                 SAY I like being a laborer.
                 SAY I am a laborer, and 'tis a good life.

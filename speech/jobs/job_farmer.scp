@@ -25,7 +25,7 @@ ON=*occupation*
             SAY I till the land to make sure the people have food, <SRC.SEX milord/milady>.
             SAY I farm, <SRC.SEX milord/milady>, merely seeking to reap the benefits of fertile soil.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM>)
+    elseif ( <COMPLEXITY.MEDIUM>)
         DORAND 3
             SAY I am a simple farmer, <SRC.SEX milord/milady>. I raise crops.
             SAY I till the land to make sure the people have food, <SRC.SEX milord/milady>.
@@ -47,7 +47,7 @@ ON=*farm*
             SAY I work long days to see to it that my crops survive.
             SAY My crops feed the people of britannia.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM>)
+    elseif ( <COMPLEXITY.MEDIUM>)
         DORAND 3
             SAY I raise many different crops, <SRC.SEX milord/milady>.
             SAY My crops help to feed the people of this land.
@@ -68,7 +68,7 @@ ON=*rodents*
             SAY I wouldst rather not discuss my trials with thee, good <SRC.SEX sir/lady>.
             SAY I cannot but decry the creatures that have ravaged my crops. Please, gentle <SRC.SEX sir/lady>, speak not of the vermin.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM>)
+    elseif ( <COMPLEXITY.MEDIUM>)
         DORAND 3
             SAY Curse them! I have not the patience for insect or rat!
             SAY 'Tis a veritable plague, I tell thee! Rats and insects ravage my tomatoes and potatoes, while rabbits devour my cabbage and carrots. What will I have for sale, save grain for the baker?

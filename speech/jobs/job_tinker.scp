@@ -21,7 +21,7 @@ ON=*occupation*
             SAY I'm a tinker.
             SAY I'm a clockmaker.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I'm a tinker.
@@ -39,7 +39,7 @@ ON=*occupation*
                 SAY I craft precision machinery.
                 SAY I build sextants, clocks and similar instruments.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I craft precision machinery.
                 SAY I build sextants, clocks and similar instruments.
@@ -64,7 +64,7 @@ ON=*tinker*
                 SAY I make clockwork and suchlike.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I build and repair clocks and similar machinery.
@@ -82,7 +82,7 @@ ON=*tinker*
                 SAY Tinker is perhaps the best word, but I find it trivializes what I do.
                 SAY I build precision machinery.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY Tinker is such a common word. I find it trivializes what I do.
                 SAY I build precision machinery. What does a tinker do? Tink? Tinkle?.
@@ -103,7 +103,7 @@ ON=*device*
             SAY I make clocks and sextants, and buy and sell used ones.
             SAY Clocks, sextants... I can make or fix all kinds of things like that.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY I do my best business in clocks and sextants.
             SAY I make clocks and sextants, and also buy and repair used ones.
@@ -130,7 +130,7 @@ ON=*spring*
         ELSE
             SAY I can sell thee gears, springs and other parts, if thou wish't.
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             SAY I have some extra gears, springs and such that I could, perhaps, part with.
         ELSE
@@ -148,7 +148,7 @@ ON=*wood*
 ON=*lumber*
     IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
         SAY I could use some extra wood, to make frames out of.
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         SAY If thou has some lumber for sale, I could perhaps use some.
     ELSE
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
@@ -165,7 +165,7 @@ ON=*skill*
             SAY It will take a steady hand and a sure eye to be a tinker. If thou art willing to learn, then I can help thee.
             SAY It would be a pleasure to teach thee, if thou art ready to learn.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM>)
+    elseif ( <COMPLEXITY.MEDIUM>)
         DORAND 4
             SAY I could take a few minutes to teach thee some tricks of the trade.
             SAY It takes years of practice to reach my level of skill, but perhaps something could be learned in a short time.

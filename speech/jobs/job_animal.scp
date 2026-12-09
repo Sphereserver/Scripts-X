@@ -34,7 +34,7 @@ ON=*trainer*
                 SAY Need a hard-workin' horse, dog or cat? I'll sell thee one or train thine.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY I train animals.
@@ -96,7 +96,7 @@ ON=*animal*
                 SAY Any trainer will vouch - thou can't reason with a horse or dog. They understand pain and pleasure, but that's it.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY I can break horses to saddle, train guard dogs, and even turn cats into better mousers.
@@ -145,7 +145,7 @@ ON=*saddle*
                 SAY Saddles will get thee nowhere with these beasts.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I train my horses so that they prefer to be ridden bareback. 'Tis less trouble in the long run.
@@ -190,7 +190,7 @@ ON=*whip*
                 SAY A whip's a useful thing, I'm tellin' thee. Sorry I can't help, though. No one seems to want to sell 'em.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Oh, thou dost not need a whip for thine animals. 'Tis too harsh a punishment!
@@ -229,7 +229,7 @@ ON=*dog*
                 SAY An unmannered dog is a curse on its master.
                 SAY All of my dogs know to fear their masters.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 4
                 SAY I show my curs who's boss.
                 SAY My guard dogs will rip an intruder's throat right out.
@@ -244,7 +244,7 @@ ON=*dog*
                 SAY All my dogs know to fear their masters.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY I train strong working dogs, not little house pets.
@@ -297,7 +297,7 @@ ON=*cat*
                 SAY Cats? I keep 'em only because people keep askin' me for 'em. Dunno what they want 'em for ...
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY One can't really train a cat. One can simply try to convince it that it wants to do things in a certain way.
@@ -346,7 +346,7 @@ ON=*horse*
                 SAY I haven't met a horse I couldn't break.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY A well-trained horse can be a fine animal. There is truly no creature more useful to man.

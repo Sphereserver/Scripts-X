@@ -8,7 +8,7 @@ VERSION=X1
 5,25
 If (<type> != t_stone_guild)
   return 1
-elif (<memberfromuid.<src.uid>.uid> != <src.uid>) && (!<src.isgm>)
+elseif (<memberfromuid.<src.uid>.uid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
   local.charpriv=<QVAL <src.isgm> ? <def0.STONEPRIV_MASTER>:<memberfromuid.<src.uid>.priv>>
@@ -76,23 +76,23 @@ endif
 
 If (<argn1> == 1 )    // Declare LoyalTo Dialog
   sdialog d_Guild_CharList,0,<def0.GUILDDLG_LISTTYPE_LOYALITY>
-elif (<argn1> == 2)    // Abbreviation Switch
+elseif (<argn1> == 2)    // Abbreviation Switch
   toggleabbreviation <src.uid>
   sdialog d_Guild_Main,0,<uid>
-elif (<argn1> == 3)    // Roster List
+elseif (<argn1> == 3)    // Roster List
   sdialog d_Guild_CharList,0,<def0.GUILDDLG_LISTTYPE_ROSTER>
-elif (<argn1> == 4)    // Recruit New Member
+elseif (<argn1> == 4)    // Recruit New Member
   src.targetf f_guildsys_recruitguy <uid>
   src.sysmessage Select a character to recruit
-elif (<argn1> == 5)    // Candidates list
+elseif (<argn1> == 5)    // Candidates list
   sdialog  d_Guild_CharList,0,<def0.GUILDDLG_LISTTYPE_CANDIDATES>
-elif (<argn1> == 6)    // Guild charter
+elseif (<argn1> == 6)    // Guild charter
   sdialog d_Guild_ViewCharter,0,<uid>
-elif (<argn1> == 7)    // Resign
+elseif (<argn1> == 7)    // Resign
   resign
-elif (<argn1> == 8)    // Enemies
+elseif (<argn1> == 8)    // Enemies
   sdialog d_Guild_WarfareStatus,0,<uid>
-elif (<argn1> == 9)    // Guildmaster Menu
+elseif (<argn1> == 9)    // Guildmaster Menu
   If (<src.isgm>) || (<masteruid> == <src.uid>)
     sdialog d_Guild_Master,0
   endif

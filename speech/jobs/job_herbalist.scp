@@ -22,7 +22,7 @@ ON=*occupation*
             SAY I'm an herbalist.
             SAY I sell herbs.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY I grow and dry herbs and flowers.
@@ -40,7 +40,7 @@ ON=*occupation*
                 SAY I supply dry herbs and flowers for cooks or others who may have need for them.
                 SAY I cultivate and preserve many common and exotic herbs and flowers.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I grow and sell dry herbs and flowers.
                 SAY I cultivate and preserve many exotic herbs and flowers.
@@ -70,7 +70,7 @@ ON=*poison*
                 SAY I know the taste of some poisons.  I might be - um - convinced to teach thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY If thou dost want to learn, I might be persuaded to teach thee some alchemy skills. Thou wouldst need to pay me, of course.
@@ -106,7 +106,7 @@ ON=*flower*
 ON=*onion*
     IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
         SAY I sell dried herbs, dried flowers and dried onions.
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             SAY I always try to have bundles of herbs, flowers and onions dried and ready for sale.
         ELSE

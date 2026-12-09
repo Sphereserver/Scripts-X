@@ -28,7 +28,7 @@ ON=*copper*
                 SAY I would be much happier if I had more coin.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I would not object if thou gavest me the sum of thy Guards.
@@ -74,7 +74,7 @@ ON=*hide*
                 SAY Oh yes, I know many things! Things that could help thee in thy journeys. Things I am loath to show thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY If thou dost want to learn, I might be persuaded to teach thee about such things that would help thee in the cities. I would expect payment, thou knowest.
@@ -122,7 +122,7 @@ ON=Lord*Britsh*fork
                 SAY I think Lord British is far to enamoured with the idea of MINE.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY Supping with his Lordship one night, I pocketed his fork, quite by accident.
@@ -161,7 +161,7 @@ ON=*soldiers*
                     SAY The Town Guards be no more than brutish louts. They retain not an inkling of sense about them. Thou shouldst have no difficulty evading them.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Call the Guards if thou must. My day hath been ruined already.
@@ -206,7 +206,7 @@ ON=*theif*
                      SAY I have not the time to answer the accusations of some traveller.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Aye, a fair number of thieves are in <SRC.PLACE>. Thou shouldst be more cautious, <SRC.SEX Mi'lord/Mi'lady>. Thou canst never identify them 'til too late.

@@ -29,7 +29,7 @@ ON=*steed*
                 SAY Away with thee! Thou ain't gettin' no horse from my farm!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY I have some horses here that I could sell to thee.

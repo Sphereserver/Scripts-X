@@ -19,7 +19,7 @@ ON=*profession*
 ON=*occupation*
     IF ( <COMPLEXITY.HIGH> )
         SAY I am the realtor for this town. If thou desires a domicile of thy own, I can help thee.
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         SAY I am the realtor for this town. If thou desires a villa of thy own, I can help thee.
     ELSE
         SAY I'm the realtor for this town. If thou wants a house of thy own, I can help thee.
@@ -33,7 +33,7 @@ ON=*domicile*
             SAY I can sell thee a house. 'Tis thy own choice where to build it
             SAY I have some houses I could sell thee.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY There are many places in Britannia that a person could build a house.
             SAY 'Tis nice to have thine own place.
@@ -59,7 +59,7 @@ ON=*build*
                 SAY I don't know nothin' about where a house should be built. Find a place, man!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Don't try to build on a hill, I'll tell thee that!

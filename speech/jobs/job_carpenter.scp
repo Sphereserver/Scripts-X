@@ -24,7 +24,7 @@ ON=*occupation*
             SAY I'm a carpenter.
             SAY I'm a carpenter and woodcarver.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY I'm the carpenter here.
             SAY I'm do fine carpentry and woodworking.
@@ -57,7 +57,7 @@ ON=*skill*
                 SAY Well, for a little money, I could show thee some things to practice. But the more thou dost practice, the better thou'lt be.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I've been known to teach some how to improve their skills, for a few coins.
@@ -94,7 +94,7 @@ ON=*joining*
             SAY I make furniture and do woodworking for houses.
             SAY I do carpentry of all kinds.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY I both make furniture and do woodwork for houses.
             SAY If it's done with wood, I can do it.
@@ -120,7 +120,7 @@ ON=*plane*
                 SAY I have some extra tools I could sell. Tools, skill and wood are all that it takes to be thine own carpenter.
                 SAY If it's woodworking tools thou dost need, I might have some available.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I have some extra tools I could sell.
                 SAY If it's woodworking tools thou need, I might have some available. Thou couldst improve thy own skills with them.
@@ -131,13 +131,13 @@ ON=*plane*
                 SAY If it's woodworking tools thou need, I might have some available.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY I wouldn't mind selling some of my old tools. Add to them the right skill, and thou couldst do thine own woodworking
                 SAY I have a fine set of tools I'd like to sell.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I wouldn't mind selling some of my old tools.
                 SAY I have a fine set of tools I'd like to sell. Become thine own carpenter.  Al it takes is some skill.  Thou couldst practice and improve that.
@@ -154,7 +154,7 @@ ON=*plane*
                 SAY I'm willing to part with some of my extra tools. With the right skill, thou couldst do thine own woodworking.
                 SAY I can provide thee with the tools of my trade.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I'm willing to part with some of my extra tools.
                 SAY I can provide thee with the tools of my trade. The skill comes with practice.

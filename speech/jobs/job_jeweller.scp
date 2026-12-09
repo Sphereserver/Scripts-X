@@ -27,7 +27,7 @@ ON=*occupation*
                 SAY I make jewelry.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I'm the jeweler.
@@ -70,7 +70,7 @@ ON=*value*
                 SAY I could teach thee the value of jewels and how to tell for thyself what they're worth.  I might be - um - persuaded to show thee a thing or two.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY If thou dost want to learn, I might be persuaded to teach thee some appraisal skills. Thou wouldst need to pay me, of course.
@@ -114,7 +114,7 @@ ON=*jewel*
                 SAY I will sell thee new jewelry or buy thy gems and jewels.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY My jewelry is most eye-catching.
@@ -162,7 +162,7 @@ ON=*silver*
                 SAY I'm looking for gold, silver, emeralds, sapphires, star sapphires, rubies, citrines, amethysts, tourmalines, amber or diamonds.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY If thou hast any gold, silver or loose gems, I might be interested in taking them off thy hands.
@@ -201,7 +201,7 @@ ON=*bead*
                 SAY I sell necklaces, bracelets, earrings, rings or beads.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
     SAY I sell necklaces, bracelets, earrings, rings or beads
     ELSE
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )

@@ -86,7 +86,7 @@ IF !(<LINK.UID>) || (<CONT.FLAGS> & statf_war)
  CONT.SYSMESSAGE Follow: off
  REMOVE
  return 0
-ELIF STRCMP("'<CONT.P>'","'<LINK.P>'")
+elseif STRCMP("'<CONT.P>'","'<LINK.P>'")
  CONT.FACE <LINK>
  CONT.P=<LINK.P>
  CONT.UPDATE

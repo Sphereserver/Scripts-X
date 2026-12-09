@@ -23,7 +23,7 @@ ON=*occupation*
                 SAY I'm a gamer by trade.  The cards and dice are my partners.
                 SAY I play the odds.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I don't know about a job, but what I do is play the odds.
                 SAY I gamble.
@@ -34,7 +34,7 @@ ON=*occupation*
                 SAY I gamble.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I'm a gamesman.
@@ -77,7 +77,7 @@ ON=*peek*
                 SAY I could teach thee a few things that may be o' use. Not for free, of course.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY If thou dost want to learn, I might be persuaded to teach thee about surviving in the city.
@@ -119,13 +119,13 @@ ON=*gamble*
                 SAY Sure I gamble. What's it to thee?
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY Gambling is only a vice if thou art inexperienced at it.
                 SAY Life is a gamble, and gambling is my life.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Gambling is only a vice if thou'rt no good at it.
                 SAY Life is a gamble, and gambling is my life.
@@ -162,7 +162,7 @@ ON=*game*
                 SAY If thou knows where I might find a game, speak up. Otherwise, begone.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY There's always a game going on somewhere, if one knows where to look.
@@ -196,7 +196,7 @@ ON=*cheat*
             SAY I ain't no cheat!
             ATTACK
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             SAY I'll not be called a cheat by such as thee.
         ELSE

@@ -8,7 +8,7 @@ VERSION=X1
 5,25
 If (<type> != t_stone_guild)
   return 1
-elif (<masteruid> != <src.uid>) && (!<src.isgm>)
+elseif (<masteruid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
 
@@ -67,7 +67,7 @@ ON=0 5
     else
       sdialog d_Guild_Main,0
     endif
-  elif (<argn1> == 1)
+  elseif (<argn1> == 1)
     src.ctag.guild_prompthandler_guilduid=<uid>
     local.guildsearch_promptmessage = Declare war through search
     if ( <def0.GUILDCONFIG_ALLOW_ALLGUILD_SEARCH> )
@@ -75,13 +75,13 @@ ON=0 5
     endif
     local.guildsearch_promptmessage = <local.guildsearch_promptmessage> (Min <dDEF0.GUILDCONFIG_NSEARCH_MINLENGTH> chars) - Enter Guild Name:
     try src.promptconsole f_prompthandler_guilddclarewar,<local.guildsearch_promptmessage>
-  elif (<argn1> == 2)
+  elseif (<argn1> == 2)
     sdialog d_Guild_GuildList,0,<def0.GUILDDLG_LISTTYPE_G_DECLAREPEACE>
-  elif (<argn1> == 3)
+  elseif (<argn1> == 3)
     sdialog d_Guild_GuildList,0,<def0.GUILDDLG_LISTTYPE_G_ACCEPTWAR>
-  elif (<argn1> == 4)
+  elseif (<argn1> == 4)
     sdialog d_Guild_GuildList,0,<def0.GUILDDLG_LISTTYPE_G_REJECTWAR>
-  elif (<argn1> == 5)
+  elseif (<argn1> == 5)
     sdialog d_Guild_GuildList,0,<def0.GUILDDLG_LISTTYPE_G_RESCIND>
   endif
 

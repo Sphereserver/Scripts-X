@@ -198,7 +198,7 @@ ELSE
    IF !(<ARGO.TAG0.AquariumDecoration>)
       SRC.SYSMESSAGE The aquarium can not hold that item.
       return 1
-   ELIF (<RESCOUNT> >= 125)
+   elseif (<RESCOUNT> >= 125)
       SRC.SYSMESSAGE The decoration will not fit in the aquarium.
       return 1
    ENDIF
@@ -212,10 +212,10 @@ ON=@DClick
 IF (<TOPOBJ> != <SRC>)
  SRC.SYSMESSAGE <DEFMSG.reach_fail>
  return 1
-ELIF !(<MORE1>)
+elseif !(<MORE1>)
  TreasureMap_Decode
  return 1
-ELIF (<TreasureMap_CanDig>)
+elseif (<TreasureMap_CanDig>)
  TreasureMap_Dig
  return 1
 ENDIF
@@ -225,15 +225,15 @@ return 0
 ON=@ClientToolTip
 IF (<MOREM> == 0)
  SRC.ADDCLILOC 1041502    //for somewhere in Felucca
-ELIF (<MOREM> == 1)
+elseif (<MOREM> == 1)
  SRC.ADDCLILOC 1041503    //for somewhere in Trammel
-ELIF (<MOREM> == 2)
+elseif (<MOREM> == 2)
  SRC.ADDCLILOC 1060850    //for somewhere in Ilshenar
-ELIF (<MOREM> == 3)
+elseif (<MOREM> == 3)
  SRC.ADDCLILOC 1060851    //for somewhere in Malas
-ELIF (<MOREM> == 4)
+elseif (<MOREM> == 4)
  SRC.ADDCLILOC 1115645    //for somewhere in Tokuno Islands
-ELIF (<MOREM> == 5)
+elseif (<MOREM> == 5)
  SRC.ADDCLILOC 1115646    //for somewhere in Ter Mur
 ENDIF
 
@@ -247,11 +247,11 @@ ENDIF
 ON=@ContextMenuSelect
 IF (<TOPOBJ> != <SRC>)
  return 1
-ELIF (<ARGN> == 120)
+elseif (<ARGN> == 120)
  IF !(<MORE1>)
   TreasureMap_Decode
  ENDIF
-ELIF (<ARGN> == 121)
+elseif (<ARGN> == 121)
  IF (<TreasureMap_CanDig>)
   TreasureMap_Dig
  ENDIF
@@ -266,26 +266,26 @@ ON=@DClick
          SRC.SOUND 0557//"Help meeee"
          SRC.SOUND 0558//"Let me downn"
       ENDDO
-   ELIF (<DEFNAME> == i_mounted_pixie_2)//orange male voice
+   elseif (<DEFNAME> == i_mounted_pixie_2)//orange male voice
       DORAND 4
          SRC.SOUND 0559//"Oh man, come on! I am beggin you!"
          SRC.SOUND 055a//"Lemme out!"
          SRC.SOUND 055b//"Ph-phleasseeee!"
          SRC.SOUND 055c//"Help me!"
       ENDDO
-   ELIF (<DEFNAME> == i_mounted_pixie_3)//blue
+   elseif (<DEFNAME> == i_mounted_pixie_3)//blue
       DORAND 3
          SRC.SOUND 055d//"Let me down!"
          SRC.SOUND 055e//"Phhleeaseeeeee!"
          SRC.SOUND 055f//"Halp meee!"
       ENDDO
-   ELIF (<DEFNAME> == i_mounted_pixie_4)//light green
+   elseif (<DEFNAME> == i_mounted_pixie_4)//light green
       DORAND 3
          SRC.SOUND 0560//"Help meeeeee!"
          SRC.SOUND 0561//"Let me down!"
          SRC.SOUND 0562//"Phhleeaseeeeee!"
       ENDDO
-   ELIF (<DEFNAME> == i_mounted_pixie_5)//pink
+   elseif (<DEFNAME> == i_mounted_pixie_5)//pink
       DORAND 3
          SRC.SOUND 0563//"Let me down"
          SRC.SOUND 0564//"Pleaseeee"

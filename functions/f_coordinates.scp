@@ -73,31 +73,31 @@ IF (<REF1.DIR> == 0)
     IF (<LOCAL.DX> == 0) && (<LOCAL.DY> > 0)
         RETURN 1
     ENDIF
-ELIF (<REF1.DIR> == 1)
+elseif (<REF1.DIR> == 1)
     IF (<LOCAL.DX> == -<LOCAL.DY>) && (<LOCAL.DX> < 0)
         RETURN 1
     ENDIF
-ELIF (<REF1.DIR> == 2)
+elseif (<REF1.DIR> == 2)
     IF (<LOCAL.DY> == 0) && (<LOCAL.DX> < 0)
         RETURN 1
     ENDIF
-ELIF (<REF1.DIR> == 3)
+elseif (<REF1.DIR> == 3)
     IF (<LOCAL.DX> == <LOCAL.DY>) && (<LOCAL.DX> < 0)
         RETURN 1
     ENDIF
-ELIF (<REF1.DIR> == 4)
+elseif (<REF1.DIR> == 4)
     IF (<LOCAL.DX> == 0) && (<LOCAL.DY> < 0)
         RETURN 1
     ENDIF
-ELIF (<REF1.DIR> == 5)
+elseif (<REF1.DIR> == 5)
     IF (<LOCAL.DX> == -<LOCAL.DY>) && (<LOCAL.DX> > 0)
         RETURN 1
     ENDIF
-ELIF (<REF1.DIR> == 6)
+elseif (<REF1.DIR> == 6)
     IF (<LOCAL.DY> == 0) && (<LOCAL.DX> > 0)
         RETURN 1
     ENDIF
-ELIF (<REF1.DIR> == 7)
+elseif (<REF1.DIR> == 7)
     IF (<LOCAL.DX> == <LOCAL.DY>) && (<LOCAL.DX> > 0)
         RETURN 1
     ENDIF

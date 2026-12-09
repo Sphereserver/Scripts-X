@@ -30,7 +30,7 @@ ON=*occupation*
                 SAY I keep criminals from wrecking up my bar.  So watch yourself.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I run this tavern.
@@ -75,7 +75,7 @@ ON=tavern
                 SAY I work hard to keep my customers happy.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I keep this tavern clean and in business.
@@ -127,7 +127,7 @@ ON=beer
                           SAY Thou'rt a scruffy <SRC.SEX fellow/lass>. Aye, I sell drink fit for such as thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY <args>. Aye, I sell it. Lookee here, life is a pig's arse and me, I sell %0. Ain't no justice, I tell ye.
@@ -178,7 +178,7 @@ ON=waitress
                           SAY Don't touch her, she may bite.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY If thou harmest or even lookest sideways at my barmaids, I'll call the guards.
@@ -224,7 +224,7 @@ ON=dinner
                       SAY Indeed, I will sell thee %0. If 'twould improve my lot in life, I'd sell thee the business!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I can sell thee %0.
@@ -263,7 +263,7 @@ ON=speciality
                 SAY Oh Yes! Also, a Honey Ale, a Brown Ale, a Spiced Ale, and an Oktoberfest. Of course cant guarantee that they are all stocked.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY That they are. We have an Amber Ale, a Smoked Porter, a Stout. Hmm.. Ask me again to remind myself.
@@ -302,7 +302,7 @@ ON=amber
                 SAY The Amber is brewed with the famous Yew hops and grains from nearby Yew farms.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Ahh, yes, one of my favorites. The Amber is from Yew and is a fine ale.
@@ -341,7 +341,7 @@ ON=smoked
                 SAY A great dark beer with a smokey after taste.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY The Smoked Porter? A fine beer indeed.
@@ -380,7 +380,7 @@ ON=honey
                 SAY A light ale with a great honey after taste. Great for after an intense battle.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY The Honey Ale? One of my favorites. Brewed in Vesper with its resident honey.
@@ -419,7 +419,7 @@ ON=brown
                 SAY Brewed in Brittania with Brittanian hops and grains from its local farms.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Did you say the Brown Ale? A fine ale with just a hint of darkness.
@@ -458,7 +458,7 @@ ON=spiced
                 SAY The Spiced Ale is favored mostly around the holiday seasons, but good anytime.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY The Spiced Ale originated in Trinsic. Spiced with cinnamon, ginger, and other secret ingredients.
@@ -497,7 +497,7 @@ ON=stout
                 SAY The Stout Ale is an acquired taste but is very smooth going down.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Hmm. Well the Stout is the darkest of my ales. Made with grains that have been roasted for a longer time.
@@ -536,7 +536,7 @@ ON=oktoberfest
                 SAY The Oktoberfest hops and grains can only be located on the island north of the town of Jhelom.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY The Oktoberfest? Ahh yes, another great dark ale. It is brewed in Jhelom.

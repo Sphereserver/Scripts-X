@@ -37,7 +37,7 @@ ON=*occupation*
                 I.ATTACK
             ENDIF
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Job? A job is what regular sailors have.
@@ -58,7 +58,7 @@ ON=*occupation*
                 SAY I relieve the economically enhanced citizens of their...Arrhh...heavy loads.
                 SAY I fill mine own pockets, is what I do!
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Job? Oh. Yes!  I am errr... a sailor!  Yeah, that's it!
                 SAY I relieve the economically enhanced citizens of their...er...heavy loads.
@@ -91,7 +91,7 @@ ON=*Matey*
             ENDDO
             I.ATTACK
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Now don't go callin' me, a simple honest sailor, a name like that!
@@ -128,7 +128,7 @@ ON=*Sailor*
                 SAY I'm more than a sailor, mate!
                 SAY Don't have to justify myself to anyone!  Not a soul!
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Argh!  A pirate's life is a happy life!
                 SAY I'm more than a sailor, mate!
@@ -141,7 +141,7 @@ ON=*Sailor*
                 SAY Don't gotta justify myself to anyone!  Not a soul!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Ah!  A pirate's life is a happy life!
@@ -176,7 +176,7 @@ ON=*captain*?*
                 SAY I sailed with the best!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I've sailed with the best captains on the sea!  'Course, they're all dead, now.  Or in prison.

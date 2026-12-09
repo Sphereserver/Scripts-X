@@ -20,7 +20,7 @@ ON=*occupation*
             SAY I'm the mayor here, and I'd advise thee to remember that.
             SAY I am, of course, the mayor of this town.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY I'm the mayor.
             SAY I'm the mayor here.
@@ -38,13 +38,13 @@ ON=*mayor*
             SAY There's only one mayor here, and that would be me!
             SAY We don't tolerate nonsense in these parts, and I've got my eye on thee.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY By the grace of Lord British, I have been made mayor here.
                 SAY As mayor, I think my primary job is to lend an ear to the populace.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY By the grace of Lord British, I have been made mayor here.
                 SAY As mayor, I think my main job is being here for the people.

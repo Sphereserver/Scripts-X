@@ -24,7 +24,7 @@ ON=*good*see*thee*
                 SAY HELLO! HELLO! I hear ye, foul vermin.
                 SAY Hello, a dozen times; Hello! Gads.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 3
                 SAY Was that thee, or a parrot, <SRC.NAME>?
                 SAY Get to thy point, <SRC.SEX man/lady>!
@@ -46,7 +46,7 @@ ON=*good*see*thee*
                     SAY Is it me, or art thou repetitive?
                     SAY And hello to thee, again.
                 ENDDO
-            ELIF ( <COMPLEXITY.MEDIUM>)
+            elseif ( <COMPLEXITY.MEDIUM>)
                 DORAND 4
                     SAY Hello again. My, what a friendly <SRC.SEX fellow/lady>.
                     SAY Hee-hee. Hello. Thou art a rascal.
@@ -60,7 +60,7 @@ ON=*good*see*thee*
                     SAY Thou art broing.
                 ENDDO
             ENDIF
-        ELIF ( <SRC.FAME.INFAMOUS> || <SRC.FAME.OUTLAW> )
+        elseif ( <SRC.FAME.INFAMOUS> || <SRC.FAME.OUTLAW> )
             IF ( <COMPLEXITY.HIGH> )
                 DORAND 4
                     SAY How did thou become so notorious repeating thyself?
@@ -68,7 +68,7 @@ ON=*good*see*thee*
                     SAY <SRC.NAME>, repeating thyself gets thee nowhere.
                     SAY And to thee, hello and hello again.
                 ENDDO
-            ELIF ( <COMPLEXITY.MEDIUM>)
+            elseif ( <COMPLEXITY.MEDIUM>)
                 DORAND 4
                     SAY I greet thee a thousand times.
                     SAY Yes, <SRC.SEX Sire/Lady>, hello. I heard thee.
@@ -91,7 +91,7 @@ ON=*good*see*thee*
                     SAY <SRC.NAME>, repeating thyself gets thee nowhere.
                     SAY And to thee, hello and hello again.
                 ENDDO
-            ELIF (<COMPLEXITY.MEDIUM>)
+            elseif (<COMPLEXITY.MEDIUM>)
                 DORAND 4
                     SAY I'd think a renown <SRC.SEX rogue/lady>'d too busy for repeatin' thyself.
                     SAY Yes, I heard thou.

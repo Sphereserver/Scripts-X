@@ -29,9 +29,9 @@ If (<obj.masteruid> != <uid>) && (!<isgm>)
 endif
 
 If ((<local.guildLENGTH> < <def0.GUILDCONFIG_NAME_MINLENGTH>) || (<local.guildLENGTH> > <def0.GUILDCONFIG_NAME_MAXLENGTH>))
-elif ( <obj.tag0.changename_time> >= <serv.time> )
-elif ( strregex([^A-Za-z0-9\s]+,<local.guildname>) == 1)
-elif ( <f_guildsys_isnameused <local.guild>,<local.guildname>> )
+elseif ( <obj.tag0.changename_time> >= <serv.time> )
+elseif ( strregex([^A-Za-z0-9\s]+,<local.guildname>) == 1)
+elseif ( <f_guildsys_isnameused <local.guild>,<local.guildname>> )
 else
   // Change the name
   f_guildsys_sendsmsg <obj.uid>,The guild's name has changed to <local.guildname>
@@ -72,9 +72,9 @@ if ( (<obj.masteruid> != <uid>) && (!<isgm>) )
 endif
 
 if ((<local.guildLENGTH> < <def0.GUILDCONFIG_ABBREV_MINLENGTH>) || (<local.guildLENGTH> > <def0.GUILDCONFIG_ABBREV_MAXLENGTH>))
-elif ( <obj.tag0.changeabbrev_time> >= <serv.time> )
-elif ( strregex([^A-Za-z0-9]+,<local.guildabbrev>) == 1 )
-elif ( <f_guildsys_isabbrevused <local.guild>,<local.guildabbrev>> )
+elseif ( <obj.tag0.changeabbrev_time> >= <serv.time> )
+elseif ( strregex([^A-Za-z0-9]+,<local.guildabbrev>) == 1 )
+elseif ( <f_guildsys_isabbrevused <local.guild>,<local.guildabbrev>> )
 else
   // Change the abbrev
   f_guildsys_sendsmsg <obj.uid>,The guild abbreviation has changed to <local.guildabbrev>
@@ -104,7 +104,7 @@ ctag.guild_prompthandler_thisuid=
 
 If (<local.guild> == 0)
   return 1
-elif (<uid.<local.guild>.type> != T_STONE_GUILD)
+elseif (<uid.<local.guild>.type> != T_STONE_GUILD)
   return 1
 endif
 
@@ -116,8 +116,8 @@ if (<obj.masteruid> != <uid>) && (!<isgm>)
 endif
 
 If ( <local.titlelength> > <def0.GUILDCONFIG_TITLE_MAXLENGTH> )
-elif ( <obj.memberfromuid.<local.thisuid>.uid> != <local.thisuid> )
-elif ( strregex([^A-Za-z0-9\s]+,<local.title>) == 1 )
+elseif ( <obj.memberfromuid.<local.thisuid>.uid> != <local.thisuid> )
+elseif ( strregex([^A-Za-z0-9\s]+,<local.title>) == 1 )
 else
   // Change the title
   sysmessage Title for <uid.<local.thisuid>.name> changed to: <local.title>
@@ -142,7 +142,7 @@ ctag.guild_prompthandler_guilduid=
 
 If (<local.guild> == 0)
   return 1
-elif (<uid.<local.guild>.type> != T_STONE_GUILD )
+elseif (<uid.<local.guild>.type> != T_STONE_GUILD )
   return 1
 endif
 
@@ -154,7 +154,7 @@ if ( (<obj.masteruid> != <uid>) && (!<isgm>) )
 endif
 
 If ((<local.guildLENGTH> < <def0.GUILDCONFIG_NSEARCH_MINLENGTH>) || (<local.guildLENGTH> > <def0.GUILDCONFIG_NAME_MAXLENGTH>))
-elif ( strregex([^A-Za-z0-9\s]+,<local.guildtext>) == 1 )
+elseif ( strregex([^A-Za-z0-9\s]+,<local.guildtext>) == 1 )
 else
   // Go for dialog
   trysrc <uid> obj.sdialog d_Guild_Master_Warfare_DeclareWar,0,<local.guildtext>

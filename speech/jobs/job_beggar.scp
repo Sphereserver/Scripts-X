@@ -26,7 +26,7 @@ ON=*occupation*
                 SAY I, um ... don't do well with employment
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY I'm between jobs at the moment. But if thou couldst find it in thine heart to help out a soul in need, I'm sure that my luck will change!
@@ -59,7 +59,7 @@ ON=coin
                 SAY 'Twould be nice to have some gold of mine own!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Gold? Gold? Didst thou say gold? Couldst thou give gold?!
@@ -95,7 +95,7 @@ ON=beggar
                 SAY I just do what I can to get by. Wouldst thou like to help?
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY I don't beg! I simply ask. There's a difference.
@@ -129,7 +129,7 @@ ON=help
                 SAY Wouldst thou please give - to help me live?
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY Just a little money would help get me back on my feet.

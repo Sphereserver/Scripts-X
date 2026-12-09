@@ -17,7 +17,7 @@ ON=Hello*
 ON=Hail*
     IF ( <SRC.KARMA> >= 0 )
         SAY=Ah! Hello, <SRC.NAME>!  Dost thou require my autograph?
-    ELIF ( <SRC.KARMA> >= -1000 )
+    elseif ( <SRC.KARMA> >= -1000 )
         SAY=Good day fellow! Dost thou require my autograph?
     ELSE
         SAY=Please just leave me be! I've done you no harm.
@@ -77,7 +77,7 @@ ON=*clothe*
             SAY Buy thy clothes from a tailor, <SRC.SEX milord/milady>.
             SAY A tailor can supply thee with clothes.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 2
             SAY A good tailor can sell thee clothes.
             SAY If thou art needing clothes, look to a tailor.

@@ -100,9 +100,9 @@ ON=3
 REF1=<SERV.GMPAGE.<SRC.CTAG0.Dialog.GMPage.Selected>.HANDLED>
 IF (<REF1> == <SRC>)
  SERV.GMPAGE.<SRC.CTAG0.Dialog.GMPage.Selected>.HANDLED 0
-ELIF (<SRC.GMPAGEP>)
+elseif (<SRC.GMPAGEP>)
  SRC.SYSMESSAGE @035 You are already handling another GM page.
-ELIF !(<REF1>)
+elseif !(<REF1>)
  SERV.GMPAGE.<SRC.CTAG0.Dialog.GMPage.Selected>.HANDLED <SRC>
 ENDIF
 SRC.CTAG.Dialog.GMPage.Response=""<ARGTXT[0]>""
@@ -143,12 +143,12 @@ IF (<SERV.CLIENTS>)
    IF !(<isempty <REF1.CTAG.Dialog.GMPage.Selected>>)
     IF (<REF1.CTAG0.Dialog.GMPage.Selected> > <ARGS>)
      REF1.CTAG0.Dialog.GMPage.Selected --
-    ELIF (<REF1.CTAG0.Dialog.GMPage.Selected> == <ARGS>)
+    elseif (<REF1.CTAG0.Dialog.GMPage.Selected> == <ARGS>)
      REF1.SYSMESSAGE @035 GM page cleared from queue
      REF1.CTAG.Dialog.GMPage.Selected=
      REF1.SDIALOG d_gmpage_queue
     ENDIF
-   ELIF (<REF1.ISDIALOGOPEN.d_gmpage_queue>)
+   elseif (<REF1.ISDIALOGOPEN.d_gmpage_queue>)
     REF1.DIALOGCLOSE d_gmpage_queue
     REF1.SDIALOG d_gmpage_queue
    ENDIF

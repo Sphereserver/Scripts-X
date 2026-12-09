@@ -28,7 +28,7 @@ ON=*occupation*
                 SAY I am a weapons trainer, <SRC.SEX sir/lady>.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I train men and women in the use of weapons.
@@ -73,7 +73,7 @@ ON=*weapon*
                 SAY Please, just leave me alone. I have no time for thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY If thou dost want to learn, I might be persuaded to teach thee some combat tactics. Thou wouldst certainly need to pay me, of course.
@@ -124,7 +124,7 @@ ON=*hammer*
                 SAY Any weapon that thou wouldst want to practice, I can train thee in... for a price.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I am a master of all weapon types and styles.

@@ -55,7 +55,7 @@ ON=*where*monks*
             SAY To find the Abbey, head northeast from Yew.
             SAY The monks of Empath Abbey are to be found near Yew, if my memory serves me.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM>)
+    elseif ( <COMPLEXITY.MEDIUM>)
         DORAND 3
             SAY Ah! Thou art speaking of Empath Abbey, <SRC.SEX milord/milady>. I believe that it can be found just outside of Yew.
             SAY Head northeast from Yew to find Empath Abbey.
@@ -79,7 +79,7 @@ ON=*song*
             SAY What, thou dost desire music? Well, thou shalt have to wait.
             SAY I'm sorry, but I don't have the time to play for thee now. Maybe another time.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM>)
+    elseif ( <COMPLEXITY.MEDIUM>)
         DORAND 3
             SAY I am indeed a bard, but I fear that for now I cannot play for thee.
             SAY What, thou dost desire music? Well, thou shalt have to wait.

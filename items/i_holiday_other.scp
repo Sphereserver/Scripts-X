@@ -20,7 +20,7 @@ ON=@Timer
       DISPID=<eval <DISPIDDEC>+2>
       UPDATEX
       return 1
-   ELIF !(<ATTR> & attr_decay)
+   elseif !(<ATTR> & attr_decay)
       TIMER=3600
       return 1
    ENDIF

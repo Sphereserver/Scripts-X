@@ -1974,22 +1974,22 @@ ON=@ContextMenuSelect
       ENDIF
       IF (<TAG0.GumpID> == 0689)
          ARGS="Happy Holidays"
-      ELIF (<TAG0.GumpID> == 068a)
+      elseif (<TAG0.GumpID> == 068a)
          ARGS="Merry Christmas"
-      ELIF (<TAG0.GumpID> == 068b)
+      elseif (<TAG0.GumpID> == 068b)
          ARGS="Season's Greetings"
-      ELIF (<TAG0.GumpID> == 068c)
+      elseif (<TAG0.GumpID> == 068c)
          ARGS="Happy Hanukkah"
       ENDIF
       SRC.SYSMESSAGE The sign text has been set to: <ARGS>
-   ELIF (<ARGN> == 102)
+   elseif (<ARGN> == 102)
       IF (<DISPID> == i_candlelit_holiday_sign_east)
          DISPID=i_candlelit_holiday_sign_east_lit
-      ELIF (<DISPID> == i_candlelit_holiday_sign_east_lit)
+      elseif (<DISPID> == i_candlelit_holiday_sign_east_lit)
          DISPID=i_candlelit_holiday_sign_east
-      ELIF (<DISPID> == i_candlelit_holiday_sign_south)
+      elseif (<DISPID> == i_candlelit_holiday_sign_south)
          DISPID=i_candlelit_holiday_sign_south_lit
-      ELIF (<DISPID> == i_candlelit_holiday_sign_south_lit)
+      elseif (<DISPID> == i_candlelit_holiday_sign_south_lit)
          DISPID=i_candlelit_holiday_sign_south
       ENDIF
       UPDATE

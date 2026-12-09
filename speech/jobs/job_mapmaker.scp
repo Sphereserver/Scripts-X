@@ -25,7 +25,7 @@ ON=*occupation*
                 SAY I am a mapmaker. Anyone can do it, really - just buy a blank map, and get thee to the spot thou wouldst set down, and map it. Takes a bit of work to become a master at it, mind.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY I am a mapmaker. Wouldst thou like to learn to make maps? In theory, 'tis simple - find a blank map, go to the spot thou wouldst map, and map it. In practice, of course, this requires a bit of skill ...
@@ -62,7 +62,7 @@ ON=make*maps
                 SAY Please, just leave me alone. I have no time for thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY If thou dost want to learn, I might be - um - persuaded to teach thee to make maps.
@@ -107,7 +107,7 @@ ON=*vellum*
                 SAY I can sell thee a blank map. Or find one elsewhere, I suppose. Matters not to me.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY Thou canst purchase a blank map from me, shouldst thou desire one. I believe I have some about.
@@ -143,7 +143,7 @@ ON=*map*
                 SAY If there be others in thy party, thou canst make a map and give it them, or use a map to discuss where you're going. Tends to cut down on arguments.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY A map is a very useful object - one can use it to chart a course to sail by, for example.
@@ -184,7 +184,7 @@ ON=chart*course
                 SAY Thou plottest thy course by sticking pins in a map to mark the places where thou wouldst go. Of course, thou dost need a good map, first. And a ship.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY To plot a course, thou stickst pins in a map to mark points on thy route. Thou canst then show this to a tiller, that he or she will know where to steer thy ship.
@@ -216,7 +216,7 @@ ON=*sextant*
                 SAY Art interested in purchasing a sextant? With it, thou canst determine where in Britannia thou'rt standing. No traveler should be without one, methinks.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY Ahh, the sextant. 'Tis a marvelous invention, is it not? To know thy location with pinpoint accuracy! I believe I may have one I could sell thee, if thou'rt interested.

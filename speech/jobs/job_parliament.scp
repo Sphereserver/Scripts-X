@@ -20,7 +20,7 @@ ON=*occupation*
             SAY I'm a Parliamentarian.
             SAY I sit in Parliament.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY I represent Magincia in its Parliament.
             SAY I am a member of Parliament.
@@ -44,7 +44,7 @@ ON=*parliament*
                 SAY I don't have time to talk about Parliamentary matters with thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ((<COMPLEXITY.HIGH>) || (<COMPLEXITY.MEDIUM>))
             DORAND 2
                 SAY Parliament exists to advise Lord British on the concerns of the noble Magincian people.

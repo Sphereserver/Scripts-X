@@ -26,7 +26,7 @@ ON=*prisoner*
             ENDDO
             I.LEAVE
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             IF ( RAND( 4 ) > 2 )
                 DORAND 2
@@ -79,7 +79,7 @@ ON=*prison*
             SAY Don't bother me!
         ENDDO
         I.LEAVE
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 3
             SAY I can't afford bail.
             SAY I'll be out soon enough.
@@ -106,7 +106,7 @@ ON=*escape*
                 SAY Escape? HAH! Ain't no chance!
                 SAY I can make my own way out of here, thank thee!
             ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I don't think that escape is an option.

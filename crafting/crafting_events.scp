@@ -24,42 +24,42 @@ if <local.skillmenu> == sm_blacksmith
     craftskill Blacksmithing
     return 1
     endif
-elif <local.skillmenu> == sm_alchemy
+elseif <local.skillmenu> == sm_alchemy
     if <def0.scp.NewCrafting_Alchemy> == 1
     craftskill Alchemy
     return 1
     endif
-elif <local.skillmenu> == sm_bowcraft
+elseif <local.skillmenu> == sm_bowcraft
     if <def0.scp.NewCrafting_Bowcraft> == 1
     craftskill Bowcraft
     return 1
     endif
-elif <local.skillmenu> == sm_cartography
+elseif <local.skillmenu> == sm_cartography
     if <def0.scp.NewCrafting_Cartography> == 1
     craftskill Cartography
     return 1
     endif
-elif <local.skillmenu> == sm_carpentry
+elseif <local.skillmenu> == sm_carpentry
     if <def0.scp.NewCrafting_Carpentry> == 1
     craftskill Carpentry
     return 1
     endif
-elif (<local.skillmenu> == sm_tailor_leather) || (<local.skillmenu> == sm_tailor_cloth)
+elseif (<local.skillmenu> == sm_tailor_leather) || (<local.skillmenu> == sm_tailor_cloth)
     if <def0.scp.NewCrafting_Tailoring> == 1
     craftskill Tailoring
     return 1
     endif
-elif <local.skillmenu> == sm_tinker
+elseif <local.skillmenu> == sm_tinker
     if <def0.scp.NewCrafting_Tinkering> == 1
     craftskill Tinkering
     return 1
     endif
-elif <local.skillmenu> == sm_inscription
+elseif <local.skillmenu> == sm_inscription
     if <def0.scp.NewCrafting_Inscription> == 1
     craftskill Inscription
     return 1
     endif
-elif <local.skillmenu> == sm_cooking
+elseif <local.skillmenu> == sm_cooking
     if <def0.scp.NewCrafting_Cooking> == 1
     craftskill Cooking
     return 1
@@ -117,7 +117,7 @@ if <ref2.craft_exceptionalchance> > <r>
    if <<serv.skill.<action>.key>> >= 100.0
       if <ctag0.craft.mark> == 2
          ref2.dialog d_craft_prompt
-      elif <ctag0.craft.mark> == 1
+      elseif <ctag0.craft.mark> == 1
          ref2.tag.craftedby = <qval (<fame> < 10000) ? "<name>":"<sex Lord/Lady> <name>">
          ctag.craft.message = <def.scp.craft_msg_excepmark>
       endif

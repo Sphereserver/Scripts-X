@@ -17,7 +17,7 @@ if (<link.isitem>)
             message "guildstone teleporter"
         message <link.name> <qval (<eval strlen(<link.abbrev>)>) ? [<link.abbrev>]:>
         return 1
-    elif (<link.type> == T_STONE_TOWN )
+    elseif (<link.type> == T_STONE_TOWN )
           message "townstone teleporter"
         message <link.name>
         return 1
@@ -34,7 +34,7 @@ if (<link.isitem>)
             addcliloc 1041054
         addcliloc 1070722, <link.name> <qval (<eval strlen(<link.abbrev>)>) ? [<link.abbrev>]:>
         return 1
-    elif (<link.type> == T_STONE_TOWN )
+    elseif (<link.type> == T_STONE_TOWN )
           addcliloc 1070722,townstone teleporter
         addcliloc 1070722,<link.name>
         return 1

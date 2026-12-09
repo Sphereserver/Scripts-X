@@ -1310,7 +1310,7 @@ ON=@Timer
     TIMER=4
     UPDATE
     return 1
-   ELIF (<TYPE> == t_anim_active)
+   elseif (<TYPE> == t_anim_active)
     ATTR &= ~attr_move_never
    ENDIF
 
@@ -1367,7 +1367,7 @@ ON=@Timer
     TIMER=4
     UPDATE
     return 1
-   ELIF (<TYPE> == t_anim_active)
+   elseif (<TYPE> == t_anim_active)
     ATTR &= ~attr_move_never
    ENDIF
 

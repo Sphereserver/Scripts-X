@@ -27,7 +27,7 @@ ON=*occupation*
                 SAY I'm a starvin' artist. I sculpt.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY I'm a sculptor.
@@ -60,7 +60,7 @@ on=*carv*
                 SAY Give it any fancy name thou dost like, it is still taking a chisel to rock.
                 SAY I'll carve whatever the customer wants.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY Give it any fancy name thou dost like, it's still taking a chisel to a rock.
                 SAY I'll carve whatever the customer wants.
@@ -71,13 +71,13 @@ on=*carv*
                 SAY I'll carve whatever the customer wants.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY I can create anything from a carved brick to a monument.
                 SAY Paint and canvas are fine, but I prefer art I can take a hammer to.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I can carve anything from a brick to a monument.
                 SAY Paint and canvas are fine, but I prefer art I can take a hammer to.
@@ -114,7 +114,7 @@ ON=*statue*
                 SAY I can do statues. Big or little. Whatever thou would like.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I'm presently considering the subject of my next statue.

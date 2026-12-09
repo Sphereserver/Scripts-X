@@ -742,11 +742,11 @@ ON=@DClick
    //Toggle animation
    IF (<DISPID> == i_sign_bar)
     DISPID=i_sign_bar_anim
-   ELIF (<DISPID> == i_sign_bar_anim)
+   elseif (<DISPID> == i_sign_bar_anim)
     DISPID=i_sign_bar
-   ELIF (<DISPID> == i_sign_bar2)
+   elseif (<DISPID> == i_sign_bar2)
     DISPID=i_sign_bar2_anim
-   ELIF (<DISPID> == i_sign_bar2_anim)
+   elseif (<DISPID> == i_sign_bar2_anim)
     DISPID=i_sign_bar2
    ENDIF
    UPDATE
@@ -771,11 +771,11 @@ ON=@DClick
    //Toggle animation
    IF (<DISPID> == i_sign_bar)
     DISPID=i_sign_bar_anim
-   ELIF (<DISPID> == i_sign_bar_anim)
+   elseif (<DISPID> == i_sign_bar_anim)
     DISPID=i_sign_bar
-   ELIF (<DISPID> == i_sign_bar2)
+   elseif (<DISPID> == i_sign_bar2)
     DISPID=i_sign_bar2_anim
-   ELIF (<DISPID> == i_sign_bar2_anim)
+   elseif (<DISPID> == i_sign_bar2_anim)
     DISPID=i_sign_bar2
    ENDIF
    UPDATE
@@ -1194,12 +1194,12 @@ DUPEITEM=0a12c
 
 IF (<SERV.RTIME.FORMAT %H> == 0)    //Midnight
    gumppic 0 0 0686
-ELIF (<SERV.RTIME.FORMAT %H> <= 4)    //Middle of the night
+elseif (<SERV.RTIME.FORMAT %H> <= 4)    //Middle of the night
    gumppic 0 0 0680
-ELIF (<SERV.RTIME.FORMAT %H> <= 16)    //Daylight
+elseif (<SERV.RTIME.FORMAT %H> <= 16)    //Daylight
    gumppic 0 0 067e
    LOCAL.Daylight=1
-ELIF (<SERV.RTIME.FORMAT %H> <= 20)    //Evening
+elseif (<SERV.RTIME.FORMAT %H> <= 20)    //Evening
    gumppic 0 0 067f
 ELSE                    //Late at night
    gumppic 0 0 0684
@@ -1238,28 +1238,28 @@ dhtmlgump 371 651 30 20 0 0 <DEF.L1>basefont color="#d6d6ad"<DEF.R1>DEC<DEF.BFON
 //TO-DO: Add all missing coords
 IF (<LOCAL.Daylight>)
    SRC.SYSMESSAGE You won't have much luck seeing the night sky during the day...
-ELIF ((<TAG0.RA> == 5) && (<TAG0.DEC> == 488))
+elseif ((<TAG0.RA> == 5) && (<TAG0.DEC> == 488))
    gumppic 260 260 <R068d,0693>
    SRC.SYSMESSAGE You peer into the heavens and see...a comet!
-ELIF ((<TAG0.RA> == 8) && (<TAG0.DEC> == 312))
+elseif ((<TAG0.RA> == 8) && (<TAG0.DEC> == 312))
    gumppic 180 180 <R069f,06a6>
    SRC.SYSMESSAGE You peer into the heavens and see...Felucca!
-ELIF ((<TAG0.RA> == 11) && (<TAG0.DEC> == 466))
+elseif ((<TAG0.RA> == 11) && (<TAG0.DEC> == 466))
    gumppic 180 160 <R06bd,06cd>
    SRC.SYSMESSAGE You peer into the heavens and see...a planet!
    return 0
-ELIF ((<TAG0.RA> == 14) && (<TAG0.DEC> == 664))
+elseif ((<TAG0.RA> == 14) && (<TAG0.DEC> == 664))
    gumppic 150 130 <R06af,06bc>
    SRC.SYSMESSAGE You peer into the heavens and see...a galaxy!
-ELIF ((<TAG0.RA> == 15) && (<TAG0.DEC> == 790))
+elseif ((<TAG0.RA> == 15) && (<TAG0.DEC> == 790))
    FOR 10
       gumppic <R150,450> <R150,450> <R0668,067d>
    ENDFOR
    SRC.SYSMESSAGE You peer into the heavens and see...a constellation!
-ELIF ((<TAG0.RA> == 16) && (<TAG0.DEC> == 624))
+elseif ((<TAG0.RA> == 16) && (<TAG0.DEC> == 624))
    gumppic 180 180 <R06a7,06ae>
    SRC.SYSMESSAGE You peer into the heavens and see...Trammel!
-ELIF ((<TAG0.RA> == 20) && (<TAG0.DEC> == 332) && (<SERV.RTIME.FORMAT %m> == 12))
+elseif ((<TAG0.RA> == 20) && (<TAG0.DEC> == 332) && (<SERV.RTIME.FORMAT %m> == 12))
    // OSI easter egg: Santa Claus can be seen here at Christmas (december)
    gumppic 100 260 06d7
    SRC.SYSMESSAGE You peer into the heavens and see...something very odd in a far away realm!
@@ -1273,43 +1273,43 @@ IF (<ARGN> == 1)
    IF (<eval <TAG0.RA> + 10> <= 24)
       TAG0.RA += 10
    ENDIF
-ELIF (<ARGN> == 2)
+elseif (<ARGN> == 2)
    IF (<eval <TAG0.RA> - 10> >= 0)
       TAG0.RA -= 10
    ENDIF
-ELIF (<ARGN> == 3)
+elseif (<ARGN> == 3)
    IF (<eval <TAG0.RA> + 1> <= 24)
       TAG0.RA += 1
    ENDIF
-ELIF (<ARGN> == 4)
+elseif (<ARGN> == 4)
    IF (<eval <TAG0.RA> - 1> >= 0)
       TAG0.RA -= 1
    ENDIF
-ELIF (<ARGN> == 5)
+elseif (<ARGN> == 5)
    IF (<eval <TAG0.DEC> + 100> <= 900)
       TAG0.DEC += 100
    ENDIF
-ELIF (<ARGN> == 6)
+elseif (<ARGN> == 6)
    IF (<eval <TAG0.DEC> - 100> >= 0)
       TAG0.DEC -= 100
    ENDIF
-ELIF (<ARGN> == 7)
+elseif (<ARGN> == 7)
    IF (<eval <TAG0.DEC> + 10> <= 900)
       TAG0.DEC += 10
    ENDIF
-ELIF (<ARGN> == 8)
+elseif (<ARGN> == 8)
    IF (<eval <TAG0.DEC> - 10> >= 0)
       TAG0.DEC -= 10
    ENDIF
-ELIF (<ARGN> == 9)
+elseif (<ARGN> == 9)
    IF (<eval <TAG0.DEC> + 2> <= 900)
       TAG0.DEC += 2
    ENDIF
-ELIF (<ARGN> == 10)
+elseif (<ARGN> == 10)
    IF (<eval <TAG0.DEC> - 2> >= 0)
       TAG0.DEC -= 2
    ENDIF
-ELIF (<ARGN> == 11)
+elseif (<ARGN> == 11)
    TAG.RA=
    TAG.DEC=
 ENDIF

@@ -4057,11 +4057,11 @@ ON=@Create
 ON=@DClick
    IF (<DISPID> == i_pie_safe)
       DISPID=0a29c
-   ELIF (<DISPID> == 0a29c)
+   elseif (<DISPID> == 0a29c)
       DISPID=i_pie_safe
-   ELIF (<DISPID> == 0a29d)
+   elseif (<DISPID> == 0a29d)
       DISPID=0a29e
-   ELIF (<DISPID> == 0a29e)
+   elseif (<DISPID> == 0a29e)
       DISPID=0a29d
    ENDIF
    UPDATE
@@ -4093,11 +4093,11 @@ ON=@Create
 ON=@DClick
    IF (<DISPID> == i_china_cabinet)
       DISPID=0a2a0
-   ELIF (<DISPID> == 0a2a0)
+   elseif (<DISPID> == 0a2a0)
       DISPID=i_china_cabinet
-   ELIF (<DISPID> == 0a2a1)
+   elseif (<DISPID> == 0a2a1)
       DISPID=0a2a2
-   ELIF (<DISPID> == 0a2a2)
+   elseif (<DISPID> == 0a2a2)
       DISPID=0a2a1
    ENDIF
    UPDATE

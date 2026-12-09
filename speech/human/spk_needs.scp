@@ -61,7 +61,7 @@ ON=*What is wrong*
                     LEAVE
                 ENDIF
             ENDIF
-        ELIF ( strlen(<needname>))
+        elseif ( strlen(<needname>))
             IF ( <SRC.FAME.ANONYMOUS> )
                 IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
                     DORAND 7
@@ -84,7 +84,7 @@ ON=*What is wrong*
                         SAY Bring me <needname> if thou'rt able.
                     ENDDO
                 ENDIF
-            ELIF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+            elseif ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
                 DORAND 7
                     SAY I have found myself in short supply of <needname>.  If thou dost happen upon some, I ask thee to please bring it here.
                     SAY My <needname> supply is lacking!  If thou wouldst help, I would deeply appreciate it!
@@ -106,7 +106,7 @@ ON=*What is wrong*
                 ENDDO
             ENDIF
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <SRC.FAME.INFAMOUS> || <SRC.FAME.OUTLAW> )
             IF ( <COMPLEXITY.HIGH> )
                 IF ( RAND( 7 ) > 3 && strlen(<needname>))
@@ -124,7 +124,7 @@ ON=*What is wrong*
                     ENDDO
                     LEAVE
                 ENDIF
-            ELIF ( <COMPLEXITY.MEDIUM>)
+            elseif ( <COMPLEXITY.MEDIUM>)
                 IF ( RAND( 7 ) > 3 && strlen(<needname>))
                     DORAND 4
                         SAY I'm doing well enough, thank thee!
@@ -157,7 +157,7 @@ ON=*What is wrong*
                     LEAVE
                 ENDIF
             ENDIF
-        ELIF ( <SRC.FAME.ANONYMOUS> )
+        elseif ( <SRC.FAME.ANONYMOUS> )
             IF ( strlen(<needname>))
                 IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
                     DORAND 7
@@ -194,7 +194,7 @@ ON=*What is wrong*
                         SAY I'm fine.  Do not bother thyself with my petty life, <SRC.SEX milord/milady>
                     ENDDO
                 ENDIF
-            ELIF ( <COMPLEXITY.MEDIUM>)
+            elseif ( <COMPLEXITY.MEDIUM>)
                 DORAND 7
                     SAY I seem to be doing well enough, now, thank thee <SRC.SEX milord/milady>.
                     SAY I want for nothing!
@@ -233,7 +233,7 @@ ON=*What is wrong*
                     ENDDO
                     LEAVE
                 ENDIF
-            ELIF ( <COMPLEXITY.MEDIUM>)
+            elseif ( <COMPLEXITY.MEDIUM>)
                 IF ( RAND( 6 ) > 3 )
                     DORAND 3
                         SAY Nothing, thank thee.
@@ -264,7 +264,7 @@ ON=*What is wrong*
                     LEAVE
                 ENDIF
             ENDIF
-        ELIF ( <SRC.FAME.ANONYMOUS> )
+        elseif ( <SRC.FAME.ANONYMOUS> )
             IF ( <COMPLEXITY.HIGH> )
                 DORAND 7
                     SAY I am doing particularly well, just now, with what I have.
@@ -275,7 +275,7 @@ ON=*What is wrong*
                     SAY Things seem to be going quite well, thank thee. I don't need anything that I'm aware of.
                     SAY I'm doing quite well enough! Thy help is unnecessary. But thank thee.
                 ENDDO
-            ELIF ( <COMPLEXITY.MEDIUM>)
+            elseif ( <COMPLEXITY.MEDIUM>)
                 DORAND 7
                     SAY I am doing particularly well, just now. Don't need a thing.
                     SAY I'm doing very well with what I have, thank thee.
@@ -307,7 +307,7 @@ ON=*What is wrong*
                     SAY Things seem to be going quite well with what I have.  Quite well indeed!
                     SAY I'm faring quite well with what I have, thank thee!
                 ENDDO
-            ELIF ( <COMPLEXITY.MEDIUM>)
+            elseif ( <COMPLEXITY.MEDIUM>)
                 DORAND 7
                     SAY I am doing particularly well, just now, <SRC.SEX milord/milady>
                     SAY I am doing very well just now, thank thee. I need nothing.
@@ -347,7 +347,7 @@ ON=*thou fare*
                     SAY I need <needname>.
                     SAY Not well!  There is a shortage of <needname>.
                 ENDDO
-            ELIF ( <COMPLEXITY.MEDIUM>)
+            elseif ( <COMPLEXITY.MEDIUM>)
                 DORAND 6
                     SAY Horrible!  I am in dire need of <needname>.
                     SAY Miserable!  My supply of <needname> has run out!
@@ -366,7 +366,7 @@ ON=*thou fare*
                     SAY Not good!  We're short o' <needname>.
                 ENDDO
             ENDIF
-        ELIF ( <SRC.FAME.ANONYMOUS> )
+        elseif ( <SRC.FAME.ANONYMOUS> )
             IF ( <COMPLEXITY.HIGH> )
                 DORAND 5
                     SAY I am not well, unfortunately!  I am out of <needname>.
@@ -375,7 +375,7 @@ ON=*thou fare*
                     SAY I could use <needname>.
                     SAY Not well at all! <needname> is in short supply.
                 ENDDO
-            ELIF ( <COMPLEXITY.MEDIUM>)
+            elseif ( <COMPLEXITY.MEDIUM>)
                 DORAND 5
                     SAY I am not well, unfortunately!  I am out of <needname>.
                     SAY I am not well at all!
@@ -401,7 +401,7 @@ ON=*thou fare*
                     SAY I could use <needname> <SRC.SEX sir/milady>. Thy help would be wonderful!
                     SAY Not well at all! <needname> is in very short supply. With thy help, this problem might be remedied.
                 ENDDO
-            ELIF ( <COMPLEXITY.MEDIUM>)
+            elseif ( <COMPLEXITY.MEDIUM>)
                 DORAND 5
                     SAY I am not well at all, I fear!  My <needname> is gone.
                     SAY I am not well, <SRC.SEX milord/milady>!
@@ -419,7 +419,7 @@ ON=*thou fare*
                 ENDDO
             ENDIF
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <SRC.FAME.INFAMOUS> || <SRC.FAME.OUTLAW> )
             IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
                 DORAND 8
@@ -444,7 +444,7 @@ ON=*thou fare*
                     SAY I'm good.
                 ENDDO
             ENDIF
-        ELIF ( <SRC.FAME.ANONYMOUS> )
+        elseif ( <SRC.FAME.ANONYMOUS> )
             IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
                 DORAND 5
                     SAY I am well, fortunately.
@@ -471,7 +471,7 @@ ON=*thou fare*
                     SAY Only half so well as thee!
                     SAY Doing just fine, <SRC.SEX milord/milady>.
                 ENDDO
-            ELIF ( <COMPLEXITY.MEDIUM>)
+            elseif ( <COMPLEXITY.MEDIUM>)
                 DORAND 5
                     SAY I am well.  Nothing plagues me at the moment.
                     SAY I am well enough, <SRC.SEX milord/milady>!
@@ -520,7 +520,7 @@ ON=*thou fare*
                     LEAVE
                 ENDIF
             ENDIF
-        ELIF ( <SRC.FAME.ANONYMOUS> )
+        elseif ( <SRC.FAME.ANONYMOUS> )
             DORAND 6
                 SAY I am very good, fortunately.
                 SAY I am very well, fortunately.

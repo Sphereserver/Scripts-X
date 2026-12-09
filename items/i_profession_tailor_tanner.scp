@@ -702,7 +702,7 @@ DESCRIPTION=AutoLoom (Off)
 ON=@Dclick
     if !<canseelos> || <distance> > 2
         src.sysmessage @,,1 You can't reach the autoloom.
-    elif <type> != t_normal
+    elseif <type> != t_normal
         src.sysmessage @,,1 The autoloom is currently in use.
     else
         src.message @,,1 Select material to process
@@ -712,13 +712,13 @@ ON=@Dclick
 ON=@Targon_Item
     if !<canseelos> || <distance> > 2
         src.sysmessage @,,1 You can't reach the autoloom.
-    elif <argo.topobj> != <src>
+    elseif <argo.topobj> != <src>
         src.sysmessage @,,1 The material must be in your backpack.
-    elif <type> != t_normal
+    elseif <type> != t_normal
         src.sysmessage @,,1 The autoloom is currently in use.
-    elif !(<argo.baseid> == i_cotton || <argo.baseid> == i_wool || <argo.baseid> == i_flax_bundle)
+    elseif !(<argo.baseid> == i_cotton || <argo.baseid> == i_wool || <argo.baseid> == i_flax_bundle)
         src.sysmessage @,,2 1159852 // The autoloom only works on cotton, wool, and flax.
-    elif <argo.amount> < 5
+    elseif <argo.amount> < 5
         src.sysmessage @,,2 1159853 // The autoloom requires at least 5 resources to begin processing. Target a pile of at least 5 cotton, wool, or flax.
     else
         src.consume=5 <argo.baseid>

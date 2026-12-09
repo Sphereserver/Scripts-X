@@ -18,7 +18,7 @@ ON=*bake*
                 SAY I'm a baker.
                 SAY I bake bread and pastries. Dost thou want to buy some?
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY If thou art looking for bread, this is the place.
                 SAY I'm the baker. What dost thou want?
@@ -29,13 +29,13 @@ ON=*bake*
                 SAY I'm the baker. What's thou want?
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY I'm a baker. May I help thee?
                 SAY This is my bakery.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I bake bread and fine pastries.
                 SAY Yes, I'm the baker. How might I help thee?
@@ -46,13 +46,13 @@ ON=*bake*
                 SAY Yes, I'm the baker. How can I help thee?
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+    elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY I am the baker. How may I serve thee?
                 SAY    I'm a baker of delicious fresh loaves and wonderful pies!
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I'm a baker and my father was a baker before me.
                 SAY Baking! Ah, how I love it!
@@ -78,13 +78,13 @@ ON=*what*doing*
                 SAY I bake bread and pastries. Want to buy some?
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY I'm a baker. May I help thee?
                 SAY Oh, just baking. This is my bakery.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I'm a baker. May I help thee?
                 SAY This is my bakery.
@@ -101,7 +101,7 @@ ON=*what*doing*
                 SAY Doing what I do best! Baking delicious foods.
                 SAY I'm a baker of delicious fresh loaves and wonderful pies!
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I am the baker. How may I serve thee?
                 SAY I'm a baker of delicious fresh loaves and wonderful pies!
@@ -123,7 +123,7 @@ ON=*loaf*
                 SAY Dost thou plan to buy some bread?
                 SAY I can sell thee bread.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Dost thou plan to buy some bread?
                 SAY I can sell thee bread.
@@ -134,14 +134,14 @@ ON=*loaf*
                 SAY I can sell thee bread.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 3
                 SAY I just baked some nice, fresh bread.
                 SAY I'd be happy to sell thee some bread.
                 SAY There's more to making a good loaf of bread than just heating up dough.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I just baked some nice, fresh bread.
                 SAY I'd be happy to sell thee some bread.
@@ -154,14 +154,14 @@ ON=*loaf*
                 SAY There's more to making a good loaf of bread than just heatin' up dough.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+    elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 3
                 SAY My bread is fresh and piping hot!
                 SAY Wilt thou honor me by buying one of my humble loaves?
                 SAY Flour to dough, dough to bread ... that's the magic of what I do.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY My bread is fresh and piping hot!
                 SAY Wilt thou honor me by buying one of my humble loaves?
@@ -182,7 +182,7 @@ ON=*pie*
                 SAY Dost thou want to buy a pie?
                 SAY I have meat pies, fruit pies and vegetable pies.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Dost thou want to buy a pie?
                 SAY I have meat pies, fruit pies and vegetable pies.
@@ -193,14 +193,14 @@ ON=*pie*
                 SAY I got meat pies, fruit pies and vegetable pies.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 3
                 SAY Wouldst thou like a lovely fresh-baked pie?
                 SAY I have meat pies, fruit pies and vegetable pies.
                 SAY A good pie needs dough, fillings and love.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Wouldst thou like a lovely fresh-baked pie?
                 SAY I have meat pies, fruit pies and vegetable pies.
@@ -213,14 +213,14 @@ ON=*pie*
                 SAY A good pie needs dough, fillings and love.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+    elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 3
                 SAY I pride myself on the quality of my pies.
                 SAY I have meat pies, fruit pies and vegetable pies.
                 SAY Good dough and fresh fillings are the keys to a great pie.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I pride myself on the quality of my pies.
                 SAY I have meat pies, fruit pies and vegetable pies.
@@ -240,7 +240,7 @@ ON=*dough*
             SAY I make my own dough.
             SAY Not much dough to be made in these parts.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY I make all my dough by hand.
             SAY It takes a certain touch to make good dough. It's not just flour and water.
@@ -264,33 +264,33 @@ ON=*egg*
 ON=*milk*
     IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
         SAY I could use a bit more flour, honey, eggs or milk.
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         SAY I could use a new supplier for flour, honey, eggs or milk.
-    ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+    elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
         SAY I'm always looking for a source of good flour, honey, eggs or milk.
     ENDIF
 ON=*cake*
     IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
         SAY I have cakes for sale.
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         SAY I have fine, freshly baked cakes.
-    ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+    elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
         SAY I have lovely sweet cakes for sale.
     ENDIF
 ON=*muffin*
     IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
         SAY I have muffins for sale.
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         SAY I have warm, fresh muffins for sale.
-    ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+    elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
         SAY My hot muffins are famous!
     ENDIF
 ON=*pastr*
     IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
         SAY I sell bread, pies, cakes and muffins.
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         SAY I sell bread, pies, cakes and muffins.
-    ELIF ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+    elseif ( <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
         SAY I sell only the finest bread, pies, cakes and muffins.
     ENDIF
 

@@ -54,7 +54,7 @@ ON=@ClientToolTip
     endif
     if <link.tag0.demolition>
         addcliloc 1070722, Demolition Scheduled in <QVAL (<eval <timer>/86400> < 1)? <eval (<timer>%86400)/3600> hours and <eval ((<timer>%86400)%3600)/60> minutes.:<eval <timer>/86400> days>
-    elif <link.region.tag0.forsale>
+    elseif <link.region.tag0.forsale>
         addcliloc 1070722, FOR SALE <link.dtag0.price>gp
     endif
     addcliloc 1042971,<link.name>
@@ -190,11 +190,11 @@ ON=@ContextMenuSelect
 ON=@Click
     if (<tag0.access> == house_access_owner)
         message @,,1 Owner Only
-    elif (<tag0.access> == house_access_coowner)
+    elseif (<tag0.access> == house_access_coowner)
         message @,,1 Co-Owners Only
-    elif (<tag0.access> == house_access_friend)
+    elseif (<tag0.access> == house_access_friend)
         message @,,1 Friends Only
-    elif (<tag0.access> == house_access_guild)
+    elseif (<tag0.access> == house_access_guild)
         message @,,1 [<uid.<tag0.is_guild>.abbrev>] Members Only
     endif
     message @,,1 <name>
@@ -203,11 +203,11 @@ ON=@Click
 ON=@ClientToolTip
     if (<tag0.access> == house_access_owner)
         addcliloc 1060658,Access,<def.bfont_lyellow>Owner Only<def.bfont_white>
-    elif (<tag0.access> == house_access_coowner)
+    elseif (<tag0.access> == house_access_coowner)
         addcliloc 1060658,Access,<def.bfont_lyellow>Co-Owners<def.bfont_white>
-    elif (<tag0.access> == house_access_friend)
+    elseif (<tag0.access> == house_access_friend)
         addcliloc 1060658,Access,<def.bfont_lyellow>Friends<def.bfont_white>
-    elif (<tag0.access> == house_access_guild)
+    elseif (<tag0.access> == house_access_guild)
         ref1=<tag.is_guild>
         if <ref1.isvalid>
             addcliloc 1114773,<def.bfont_lyellow>[<ref1.abbrev>]<def.bfont_white>,Guild Members Only
@@ -285,11 +285,11 @@ ON=@Clienttooltip
     addcliloc 501644
     if (<tag0.access> == house_access_owner)
         addcliloc 1060658,Access,<def.bfont_lyellow>Owner Only<def.bfont_white>
-    elif (<tag0.access> == house_access_coowner)
+    elseif (<tag0.access> == house_access_coowner)
         addcliloc 1060658,Access,<def.bfont_lyellow>Co-Owners<def.bfont_white>
-    elif (<tag0.access> == house_access_friend)
+    elseif (<tag0.access> == house_access_friend)
         addcliloc 1060658,Access,<def.bfont_lyellow>Friends<def.bfont_white>
-    elif (<tag0.access> == house_access_guild)
+    elseif (<tag0.access> == house_access_guild)
         ref1=<tag.is_guild>
         if <ref1.isvalid>
             addcliloc 1114773,<def.bfont_lyellow>[<ref1.abbrev>]<def.bfont_white>,Guild Members Only
@@ -311,7 +311,7 @@ ON=@ContextMenuSelect
     if <argn> == 700
         dialogclose d_house_secure
         sdialog d_house_secure
-    elif <argn> == 701
+    elseif <argn> == 701
         ref1=<region.uid>
         ref1.release <uid>
         message @,,2 501718    // No longer secure!
@@ -345,11 +345,11 @@ ON=@PickUp_Self
 ON=@Click
     if (<tag0.access> == house_access_owner)
         message @,,1 Owner Only
-    elif (<tag0.access> == house_access_coowner)
+    elseif (<tag0.access> == house_access_coowner)
         message @,,1 Co-Owners Only
-    elif (<tag0.access> == house_access_friend)
+    elseif (<tag0.access> == house_access_friend)
         message @,,1 Friends Only
-    elif (<tag0.access> == house_access_guild)
+    elseif (<tag0.access> == house_access_guild)
         message @,,1 [<uid.<tag0.is_guild>.abbrev>] Members Only
     endif
     message @,,1 <name>
@@ -358,11 +358,11 @@ ON=@Click
 ON=@ClientToolTip
     if (<tag0.access> == house_access_owner)
         addcliloc 1060658,Access,<def.bfont_lyellow>Owner Only<def.bfont_white>
-    elif (<tag0.access> == house_access_coowner)
+    elseif (<tag0.access> == house_access_coowner)
         addcliloc 1060658,Access,<def.bfont_lyellow>Co-Owners<def.bfont_white>
-    elif (<tag0.access> == house_access_friend)
+    elseif (<tag0.access> == house_access_friend)
         addcliloc 1060658,Access,<def.bfont_lyellow>Friends<def.bfont_white>
-    elif (<tag0.access> == house_access_guild)
+    elseif (<tag0.access> == house_access_guild)
         ref1=<tag.is_guild>
         if <ref1.isvalid>
             addcliloc 1114773,<def.bfont_lyellow>[<ref1.abbrev>]<def.bfont_white>,Guild Members Only
@@ -442,7 +442,7 @@ IF !(<SRC.ISGM>)
     IF (<SRC.TAG0.House.PlacementDelay> > <SERV.TIME>)
       SRC.SYSMESSAGE @,,1 Number of days until you can place another house: <eval (<SRC.TAG0.House.PlacementDelay>-<SERV.TIME>)/864000>
       return 1
-    ELIF !(<DEF0.PLACEMENT_ILSHENAR_FACET>) && (<SRC.TARGP.M> == 2)
+    elseif !(<DEF0.PLACEMENT_ILSHENAR_FACET>) && (<SRC.TARGP.M> == 2)
       SRC.SYSMESSAGE @,,1 Housing cannot be created in this area.
       TRIGGER @TargOn_Cancel
       return 1
@@ -478,7 +478,7 @@ if <src.isplayer>
         if <ref1.housetype> == <def.house_private>
             if (<ref1.isowner <src>>) || (<ref1.getcoownerpos <src>> >= 0) || (<ref1.getfriendpos <src>> >= 0) || (<ref1.GetAccessPos <src>> >= 0) || (<src.isgm>)
                 return 0
-            elif (<ref1.housetype> == <def.house_guild>)
+            elseif (<ref1.housetype> == <def.house_guild>)
                 if (<src.guild> == <ref1.tag0.is_guild>)
                     return 0
                 else
@@ -616,7 +616,7 @@ ON=@HouseDesignCommit
 	SYSMESSAGE @,,1 Your new house design has been committed.
 	IF (<LOCAL.CURCOST> == 0)
 		SYSMESSAGE @,,1 As the new design costs the same as the previous one, no gold has been taken out of your account.
-	ELIF (<LOCAL.CURCOST> < 0)
+	elseif (<LOCAL.CURCOST> < 0)
 		LOCAL.CURCOST = <EVAL (0 - <LOCAL.CURCOST>)>
 		GOLD += <LOCAL.CURCOST>
 		SYSMESSAGE @,,1 As the new design is cheaper than the previous one, <dLOCAL.CURCOST> gold has been returned to you.

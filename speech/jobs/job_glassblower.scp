@@ -30,7 +30,7 @@ ON=*occupation*
                 SAY I make glass things.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY I'm a glassblower.
             SAY I work with glass.
@@ -59,13 +59,13 @@ ON=*vessels*
             SAY I make vials and jars.
             SAY I blow glass. An' keep thy comments to thyself.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY My glass work is known the world over!
                 SAY I have glassware for sale.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I have vials and jars for sale.
                 SAY Most of my day to day business is vials and jars.

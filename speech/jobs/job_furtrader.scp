@@ -26,7 +26,7 @@ ON=*occupation*
                 SAY I sell furs and fleece.
                 SAY Thou dost want furs, I'll sell 'em to thee.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I sell furs and fleece.
                 SAY Thou want furs, I'll sell 'em to thee.
@@ -37,13 +37,13 @@ ON=*occupation*
                 SAY Want furs? I'll sell 'em to thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY Skins, furs, fleece ... if it comes off the back of a creature, I'll sell it to thee.
                 SAY My trade is selling pelts of all sorts.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Skins, furs, fleece ... if'n it come off t' back of a critter, I'll sell it to thee.
                 SAY Me trade is selling pelts of all sorts.
@@ -60,7 +60,7 @@ ON=*occupation*
                 SAY 'Tis a free life for me, tho' I use fur trading as an excuse to stay free of the cities.
                 SAY I sell furs and meet interesting people, mostly. Pleased to know thee.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY It's a free life for me, tho' I use fur trading as an excuse to stay free of t' cities.
                 SAY I sell furs and meet interestin' people, mostly. Pleased ta know thee.
@@ -83,7 +83,7 @@ ON=*pelt*
                 SAY Thou dost want some? I've got some.
                 SAY I sell furs, and  it ain't bad for whence they came.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Thou want some? I've got some.
                 SAY I sell furs, and 'taint bad for whence they came.
@@ -94,13 +94,13 @@ ON=*pelt*
                 SAY I sell furs, and 'taint bad for where they're comin' from.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY Weather's turning chill. Thou'll be wantin' warm furs.
                 SAY My furs'll warm thy back, thy bedroll and thy whole outlook on life.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Weather's turnin' chill. Thou'll be wantin' warm furs.
                 SAY Me furs'll warm yer back, yer bedroll and yer outlook on life.
@@ -117,7 +117,7 @@ ON=*pelt*
                 SAY Warm in body, warm in heart, thou knowest. Buy an extra one and thou wilt have a pillow finer than a king's.
                 SAY I can tell by the look in thine eye that thou hast spent too long sleeping on twigs and rocks. I can sell thee warm days and soft nights.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Warm in body, warm in heart, thou knowest. Buy an extra one an' thou wilt have a pillow finer than a king's.
                 SAY I can tell by the look in thine eye that thou hast spent too long sleeping on twigs and rocks. I can sell thee warm days and soft nights.
@@ -142,7 +142,7 @@ ON=*creature*
                 SAY Thou shouldst know something about the creatures that thou art likely to spend time with when thou art outdoors. Could be of use to thee.
                 SAY I could teach thee to know the creatures of the woods. And thou couldst learn a bit about camping from me. I know things that could help thee, I do.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I can teach thee some things about animals. Could help thee when thou art out in the wild.
                 SAY Thou shouldst know something about the creatures that thou art likely to spend time with when thou art outdoors. Could be of use to thee.
@@ -155,14 +155,14 @@ ON=*creature*
                 SAY I could teach thee 'bout the animals in the wild. And thou could stand to learn a bit 'bout campin', too. I know things that'd help thee, I do.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 3
                 SAY If thou dost want to learn, I might be persuaded to teach thee about camping in the wild.
                 SAY If thou dost need help with thy camping skills, just ask me to teach thee and if I can, I will.
                 SAY I can teach thee about the animals in the forest and how to know more about them, if thou art willing.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY If thou dost want to learn, I might be persuaded to teach thee about camping in the wild.
                 SAY If thou dost need help with thy camping skills, just ask me to teach thee and if I can, I will.
@@ -182,7 +182,7 @@ ON=*creature*
                 SAY Thou can always learn new things, my friend. I could show thee some things, for instance, about the wilderness that could help thee.
                 SAY I can teach thee things that could help thee in the wild. I would need thee to pay me for my time, however.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I'd be happy for thee to learn what I know about living in the wilderness.
                 SAY Thou can always learn new things, my friend. I could show thee some things, for instance, about the wilderness that could help thee.
@@ -227,7 +227,7 @@ ON=*soup*
                 SAY If thou'rt offerin', I'm buyin'.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I've had naught but dried meat and berries for a week. I'll buy what thou art offering.

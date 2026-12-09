@@ -69,7 +69,7 @@ TAG.name
 TAGCOUNT
 ;
 [TOTALCONNECTTIME | Gets the total number of minutes that the account has been connected for. ]
-TOTALCONNECTTIME 
+TOTALCONNECTTIME
 ;
 [ACCOUNT | Gets or sets the account that the character belongs to. ]
 ACCOUNT
@@ -802,7 +802,7 @@ WEIGHT
 WHERE
 ;
 [Z | Gets the Z position of the character. ]
-Z 
+Z
 ;
 [SKILLCLASS | Gets or sets the player's skillclass. ]
 SKILLCLASS
@@ -1189,7 +1189,7 @@ ROW.NUMROWS
 ROW.n.col_index
 ;
 [ROW | Returns the value of the column named col_name in the nth row. (zero-based) ]
-ROW.n.col_name 
+ROW.n.col_name
 ;
 [CLOSE | Closes the currently open file. ]
 CLOSE
@@ -1258,7 +1258,7 @@ WRITE text
 WRITECHR ascii_value
 ;
 [WRITELINE | Writes text to the currently open file, with newline character(s) on the end. ]
-WRITELINE text 
+WRITELINE text
 ;
 [ACCOUNT | Gets the name of the account that sent the page. ]
 ACCOUNT
@@ -1276,7 +1276,7 @@ REASON
 STATUS
 ;
 [TIME | Gets the time since the page was originally sent in seconds. ]
-TIME 
+TIME
 ;
 [CONT | Gets or sets the character or container item that the object is inside. ]
 CONT
@@ -1625,7 +1625,7 @@ USEITEM
 WEIGHT
 ;
 [Z | Gets the Z position of the item. ]
-Z 
+Z
 ;
 [REGION | Gets the region that contains the map point. ]
 REGION
@@ -1674,7 +1674,7 @@ X
 Y
 ;
 [Z | Gets the Z coordinate of the location. ]
-Z 
+Z
 ;
 [MASTER | Gets the party master, the character who originally formed the party. ]
 MASTER
@@ -1731,7 +1731,7 @@ TAGAT.index.VAL
 TAGCOUNT
 ;
 [TAGLIST | Displays a list of all TAGs to SRC. ]
-TAGLIST 
+TAGLIST
 ;
 [AMOUNT | Gets or sets the initial amount of the resource available when it spawns. Accepts multiple values to build a weighted range of difficulty values. ]
 AMOUNT
@@ -1749,7 +1749,7 @@ REAPAMOUNT
 REGEN
 ;
 [SKILL | Gets or sets the difficulty of gathering the resource. Accepts multiple values to build a weighted range of difficulty values. ]
-SKILL 
+SKILL
 ;
 [REGION | For regions linked to a multi, gets the region that contains the multi region. Only valid for reading values. ]
 REGION
@@ -1803,7 +1803,7 @@ TAGLIST
 TYPE
 ;
 [UID | Gets the region's unique ID in the world. ]
-UID 
+UID
 ;
 [ALLCLIENTS | Executes command on all clients inside the room boundaries. ]
 ALLCLIENTS command
@@ -1821,7 +1821,7 @@ RECT
 RECT.n
 ;
 [UID | Gets the room's unique ID in the world. ]
-UID 
+UID
 ;
 [ALLCHARS | Executes command on all characters inside the sector. ]
 ALLCHARS command
@@ -1893,7 +1893,7 @@ SEASON
 SNOW
 ;
 [WEATHER | Gets or sets the current weather in the sector. ]
-WEATHER 
+WEATHER
 ;
 [ACCOUNT | Gets the nth account on the server. (zero-based) ]
 SERV.ACCOUNT.n
@@ -2144,7 +2144,7 @@ SERV.UNBLOCKIP address
 SERV.VARLIST LOG
 ;
 [VERSION | Returns the SphereServer version. ]
-SERV.VERSION 
+SERV.VERSION
 ;
 [COMP | Gets the number of components defined in the ITEMDEF. ]
 COMP
@@ -2472,7 +2472,7 @@ RESTEST item_list
 PRICE
 ;
 [QUALITY | Gets or sets the quality of the item. ]
-QUALITY 
+QUALITY
 ;
 [DB | Gets the server's database object. ]
 DB
@@ -2626,7 +2626,7 @@ SYSSPAWN command, arg1, arg2...
 UVAL expression
 ;
 [VAR | Gets or sets the value of a VAR. ]
-VAR.name 
+VAR.name
 ;
 [BEGIN | Groups a set of lines together, for use with DORAND and DOSWITCH statements. ]
 BEGIN
@@ -2705,14 +2705,14 @@ ENDFOR
 ;
 [IF | Executes the block of code if condition is true. ]
 IF condition
-ELIF
+ELSEIF
 
 ENDIF
 ;
 [WHILE | Loops through the block of code whilst condition is true. ]
 WHILE condition
 
-ENDWHILE 
+ENDWHILE
 ;
 [ARGO | Gets or sets a reference to a character or item. ]
 ARGO
@@ -2751,7 +2751,7 @@ RETURN value
 TRY command
 ;
 [TRYSRV | Executes command, with the SERV object as SRC. ]
-TRYSRV command 
+TRYSRV command
 ;
 [COS | Returns the cosine of value. ]
 COS(value)
@@ -2811,7 +2811,7 @@ STRREGEX(pattern, text)
 SQRT(value)
 ;
 [TAN | Returns the tangent of value. ]
-TAN(value) 
+TAN(value)
 ;
 ;
 [button | Places a button on to the page ]
@@ -2920,7 +2920,7 @@ ARGN1
 ARGTXT
 ;
 [ARGTXT | Returns the submitted text for the text field with the specified ID. ]
-ARGTXT[id]] 
+ARGTXT[id]]
 ;
 ;-------------TRIGGERS------------------------------
 ;
@@ -3441,4 +3441,4 @@ ON=@Select
 ON=@Start
 ;
 [@Success | Fires when a character successfully casts the spell. ]
-ON=@Success 
+ON=@Success

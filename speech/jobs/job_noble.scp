@@ -29,7 +29,7 @@ ON=*occupation*
                 SAY My bloodline IS my job!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Mine servants doth oversee the workers. How couldst thou imagine that I wouldst dirty mine own hands so.
@@ -76,7 +76,7 @@ ON=*important*
                 SAY 'Tis probably not prudent of me to speak of mine wealth and importance before thee. Thou might get ideas.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Thou wouldst be most impressed by mine family's wealth and influence.
@@ -122,7 +122,7 @@ ON=art*thou*well
                 SAY Quite well, wouldst thou like to view mine new purchases? My clothes were just tailored this morning. And thy own?
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY A most glorious accomplishment for mine house. Mine newest frock hath been made by the finest tailors around. The silk was imported. Hast thou been able to purchase any silk lately?
@@ -161,7 +161,7 @@ ON=*blue-blood*
                 SAY I have much better people to talk with than thee.  Farewell.  Or as well as thou art able!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Look here, 'tis improper to go barking about one's lineage or wealth!

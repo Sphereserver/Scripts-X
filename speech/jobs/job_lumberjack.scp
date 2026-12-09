@@ -23,7 +23,7 @@ ON=*occupation*
          SAY I'm a lumberjack.
          SAY I'm a lumberjack and woodcarver.
       ENDDO
-   ELIF ( <SRC.KARMA.NEUTRAL> )
+   elseif ( <SRC.KARMA.NEUTRAL> )
       DORAND 2
          SAY I'm the lumberjack here.
          SAY I chop trees and sell lumber.
@@ -56,7 +56,7 @@ ON=*skill*
             SAY Well, for a little money, I could show thee some things to practice. But the more thou dost practice, the better thou'lt be.
          ENDDO
       ENDIF
-   ELIF ( <SRC.KARMA.NEUTRAL> )
+   elseif ( <SRC.KARMA.NEUTRAL> )
       IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
          DORAND 3
             SAY I've been known to teach some how to improve their skills, for a few coins.
@@ -92,7 +92,7 @@ ON=*tree*
          SAY I like the sound of a sturdy axe splitting wood.
          SAY I do enjoy the chopping of wood.
       ENDDO
-   ELIF ( <SRC.KARMA.NEUTRAL> )
+   elseif ( <SRC.KARMA.NEUTRAL> )
       DORAND 2
          SAY I can chop tree's like my father.
          SAY If it's a tree that needs chopping then I can do it.
@@ -115,7 +115,7 @@ ON=*hatchet*
             SAY I have some extra tools I could sell. Tools, skill and wood are all that it takes to be thine own lumberjack.
             SAY If it's chopping tools thou dost need, I might have some available.
          ENDDO
-      ELIF ( <COMPLEXITY.MEDIUM> )
+      elseif ( <COMPLEXITY.MEDIUM> )
          DORAND 2
             SAY I have some extra tools I could sell.
             SAY If it's chopping tools thou need, I might have some available. Thou couldst improve thy own skills with them.
@@ -126,13 +126,13 @@ ON=*hatchet*
             SAY If it's woodcutting tools thou need, I might have some available.
          ENDDO
       ENDIF
-   ELIF ( <SRC.KARMA.NEUTRAL> )
+   elseif ( <SRC.KARMA.NEUTRAL> )
       IF ( <COMPLEXITY.HIGH> )
          DORAND 2
             SAY I wouldn't mind selling some of my old tools. Add to them the right skill, and thou couldst do thine own lumberjacking.
             SAY I have a fine set of tools I'd like to sell.
          ENDDO
-      ELIF ( <COMPLEXITY.MEDIUM> )
+      elseif ( <COMPLEXITY.MEDIUM> )
          DORAND 2
             SAY I wouldn't mind selling some of my old tools.
             SAY I have a fine set of tools I'd like to sell. Become thine own lumberjack.  Al it takes is some skill.  Thou couldst practice and improve that.
@@ -149,7 +149,7 @@ ON=*hatchet*
             SAY I'm willing to part with some of my extra tools. With the right skill, thou couldst do thine own lumberjacking.
             SAY I can provide thee with the tools of my trade.
          ENDDO
-      ELIF ( <COMPLEXITY.MEDIUM> )
+      elseif ( <COMPLEXITY.MEDIUM> )
          DORAND 2
             SAY I'm willing to part with some of my extra tools.
             SAY I can provide thee with the tools of my trade. The skill comes with practice.

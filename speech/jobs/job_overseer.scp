@@ -38,7 +38,7 @@ ON=*law*
                 SAY There really ain't no rules.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I see that the pit is maintained, and that contestants eviscerate each other in a lawful and orderly fashion.
@@ -70,7 +70,7 @@ ON=*fight*
             SAY Why brawl on the street when thou can do it legally in the pit?
             SAY If thou dost have a score to settle, the pit is the only place to settle it without running afoul of the law.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 2
             SAY Why brawl on the street?  Do it legally in the pit!
             SAY If thou dost have a score to settle, the pit is the only place to settle it without breaking the law.
@@ -94,7 +94,7 @@ ON=*pit*
                 SAY If thou wants to know what thou'rt made of, the pit's the place to find out.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Not only does the pit let contestants prove their worth, but it's instructive and entertaining for spectators as well.

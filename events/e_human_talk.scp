@@ -17,7 +17,7 @@ ON=@NPCHearGreeting
                 SAY What dost thou want from me, dog?
                 SAY Off with thee!
             ENDDO
-        ELIF ( <SRC.KARMA.NEUTRAL> )
+        elseif ( <SRC.KARMA.NEUTRAL> )
             IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
                 DORAND 7
                     SAY Might I help thee?
@@ -60,7 +60,7 @@ ON=@NPCHearGreeting
                 ENDDO
             ENDIF
         ENDIF
-    ELIF ( <SRC.FAME.ANONYMOUS> )
+    elseif ( <SRC.FAME.ANONYMOUS> )
         IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
             IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
                 DORAND 5
@@ -79,7 +79,7 @@ ON=@NPCHearGreeting
                     SAY What's thou want?
                 ENDDO
             ENDIF
-        ELIF ( <SRC.KARMA.NEUTRAL> )
+        elseif ( <SRC.KARMA.NEUTRAL> )
             IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
                 DORAND 7
                     SAY Greetings.  What might I do for thee?
@@ -141,7 +141,7 @@ ON=@NPCHearGreeting
                     SAY What's thou want of my low self?
                 ENDDO
             ENDIF
-        ELIF ( <SRC.KARMA.NEUTRAL> )
+        elseif ( <SRC.KARMA.NEUTRAL> )
             IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
                 DORAND 6
                     SAY Greetings.  What might I do for thee, <SRC.SEX milord/milady>?
@@ -199,7 +199,7 @@ ON=@NPCHearUnknown
 					SAY 'Tis not my life full enough of inconveniences? Must I also deal with the awkward importunings of the likes of thee?
 					SAY It revolts me how petty lordlings and puffed-up peacocks disturb me with their callow chatter. Begone.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY I don't care if thou art a dangerous powerful <SRC.SEX man/woman>. Please leave me alone.
 					SAY All high and mighty, are we? Why dost thou not wander off, eh?
@@ -212,14 +212,14 @@ ON=@NPCHearUnknown
 					SAY Thou art quite stuck on thyself.
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.OUTLAW> )
+		elseif ( <SRC.FAME.OUTLAW> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY My time is valuable enough to me without thy pratings wasting it.
 					SAY If thou wert capable of talking sense, perhaps thou wouldst.
 					SAY The rumors that reached me of thy small measure of fame failed to include how annoying thou art.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Make sense, or leave.
 					SAY I had heard of thee, but thy annoying nature wasn't mentioned.
@@ -232,14 +232,14 @@ ON=@NPCHearUnknown
 					SAY Gosh, thou art annoying.
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY I know not who thou art, but annoying is a right good term for thee.
 					SAY To put it politely, given the miserable state of the world today, GO AWAY.
 					SAY 'Tis said that one of the burdens we of high intelligence bear is the pestering of folk such as thee: the idle questioners of no consequence.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Who art thou anyway?
 					SAY Go away.
@@ -252,14 +252,14 @@ ON=@NPCHearUnknown
 					SAY Go shovel stables or something.
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.KNOWN> )
+		elseif ( <SRC.FAME.KNOWN> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY Not to puncture thy small bubble of self-importance, but I have work to do.
 					SAY I do not care who thou art--thou art tiring.
 					SAY I cannot understand thee, which I did not expect from one of thy small reputation.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY I know thou fanciest thyself a public figure, but some of us have work to do.
 					SAY I don't care who thou art, I have better things to spend my time upon.
@@ -279,7 +279,7 @@ ON=@NPCHearUnknown
 					SAY For one of the greats of this land, thou makest remarkably little sense.
 					SAY Noble <SRC.SEX lord/lady> of whatever it is thou art, know this: my life is a miserable cesspool, and right now the honor of thy asking me a question makes me merely the noblest toad there. It also maketh of thee the noblest leech.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Goodness, a high and mighty <SRC.SEX lord/lady> talking to ME. I suppose thou thinkest I have no work to do.
 					SAY For a fancy <SRC.SEX lord/lady>, thou makest little sense.
@@ -293,7 +293,7 @@ ON=@NPCHearUnknown
 				ENDDO
 			ENDIF
 		ENDIF
-	ELIF ( <SRC.KARMA.BELLIGERANT> )
+	elseif ( <SRC.KARMA.BELLIGERANT> )
 		IF ( <SRC.FAME.INFAMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
@@ -301,7 +301,7 @@ ON=@NPCHearUnknown
 					SAY Please do not hurt me! Life is hard enough without the whims of the likes of thee.
 					SAY I don't know what it is thou seekest from me. I am but a humble wretch whose life is a disaster.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY See here, today hath not been a good day for me. I beg thee, <SRC.SEX sir/ma'am>, try to make more sense.
 					SAY Please don't hurt me! Life is hard enough.
@@ -314,14 +314,14 @@ ON=@NPCHearUnknown
 					SAY I'm nobody, right? Leave me alone, please?
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.OUTLAW> )
+		elseif ( <SRC.FAME.OUTLAW> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY Thou art unsavory, much like my life.
 					SAY I fear that I do not understand thee.
 					SAY I hear what thou sayest, but do not understand. Then again, everything seems that way to me these days.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY I fear I don't understand thee.
 					SAY Thou art that person I have been hearing rumors about! Sort of unsavory, not quite the model citizen? Is that thee?
@@ -334,14 +334,14 @@ ON=@NPCHearUnknown
 					SAY Yes? No? I don't understand.
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY My life is bad, and thy face worse. Go away
 					SAY If I asked thee to go away, wouldst thou forgive my ill-temper on the grounds that I do not know thee?
 					SAY I am not here for thy pleasure. Kindly begin to make sense.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Today is the WORST day I have seen. Please bother me not.
 					SAY Mind thee, I do not know who thou art, so if I tell thee to go away, do not take it amiss.
@@ -354,14 +354,14 @@ ON=@NPCHearUnknown
 					SAY I don't understand.
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.KNOWN> )
+		elseif ( <SRC.FAME.KNOWN> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY Ah, forgive me, but I fail to understand what thou meanest. I am much distracted by my pitiful life these days.
 					SAY Enough about thy wants. When shall folk like thee, of some meager reputation, begin to heed the needs of those such as I?
 					SAY Thou hast some reputation in these parts. A shame that thou talkest so little sense.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Sorry, but I do not quite follow. My life these days is terrible and my attention wanders.
 					SAY Enough about what thou wantest! When will it ever be about people like me?
@@ -374,14 +374,14 @@ ON=@NPCHearUnknown
 					SAY I know thee! Thou art... umm... <SRC.SEX whatsisface/whatserface>!
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.FAMOUS> )
+		elseif ( <SRC.FAME.FAMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY I know nothing, nothing, nothing.
 					SAY Forgive me, if it please thee. I am weary, and fail to understand what thou sayest.
 					SAY And I suppose my petty problems are beneath one such as thou?
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY I know nothing, <SRC.SEX milord/milady>.
 					SAY I'm sorry, I am tired and do not understand thee.
@@ -395,7 +395,7 @@ ON=@NPCHearUnknown
 				ENDDO
 			ENDIF
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <SRC.FAME.INFAMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
@@ -403,7 +403,7 @@ ON=@NPCHearUnknown
 					SAY I do not understand thee--I am sure it must be my fault, however.
 					SAY Begging thy pardon, but I fail to understand what it is that thou wantest.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Do not hurt me! I can't help thee!,
 					SAY I, ahh, can't help thee, with this at least, thou seest, I, ahh, oh, please... I can grovel, wouldst thou like to see me grovel?
@@ -416,14 +416,14 @@ ON=@NPCHearUnknown
 					SAY Please, my old grandmother, she'd miss me if thou slit my throat!
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.OUTLAW> )
+		elseif ( <SRC.FAME.OUTLAW> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY I wish I could answer thee, so that thou wouldst leave me alone.
 					SAY Excuse my incomprehension, oh mighty terrorizer of small children, but I did not understand thee, and would find life more pleasant without thy ilk nearby.
 					SAY I am sorry, but I do not always understand the utterances of petty criminals.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY If I knew, I would tell thee so as to be left alone.
 					SAY Life would be better if people like thee were not around.
@@ -436,14 +436,14 @@ ON=@NPCHearUnknown
 					SAY Thou'rt a bad'un, aren't ye?
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY Forgive me, but I do not understand.
 					SAY Excuse me? Forgive my lack of comprehension.
 					SAY If I look perplexed, 'tis because I am.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Sorry, I don't know what thou talkest about.
 					SAY I'd scratch my head, but I's told it ain't polite.
@@ -456,14 +456,14 @@ ON=@NPCHearUnknown
 					SAY What?
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.KNOWN> )
+		elseif ( <SRC.FAME.KNOWN> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY Accept my apologies, <SRC.SEX sir/milady>, for my lack of comprehension.
 					SAY If 'twere in my capabilities to help thee, I surely would.
 					SAY I cannot fathom what 'tis that thou wishest.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Forgive me, but... what?
 					SAY If I could help thee with that, I would.
@@ -476,14 +476,14 @@ ON=@NPCHearUnknown
 					SAY Ye lost me, not that it's hard.
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.FAMOUS> )
+		elseif ( <SRC.FAME.FAMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY Begging thy pardon, but in my awe at seeing thee actually here before me, I neglected to listen closely to what thou spoke.
 					SAY Sadly, I must report that I know nothing of what thou speakest.
 					SAY Help me to understand thee, for I know not what thou seekest.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Thou art amazing, didst thou know that? A truly magnificent person.
 					SAY Oh... I know nothing about that.
@@ -497,7 +497,7 @@ ON=@NPCHearUnknown
 				ENDDO
 			ENDIF
 		ENDIF
-	ELIF ( <SRC.KARMA.KINDLY> )
+	elseif ( <SRC.KARMA.KINDLY> )
 		IF ( <SRC.FAME.INFAMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
@@ -505,7 +505,7 @@ ON=@NPCHearUnknown
 					SAY I wish I could help thee, but I cannot. Please believe me
 					SAY Even for one of thy dread reputation, I cannot answer what I do not know.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Don't hurt me! I know noting of what thou sayest!,
 					SAY I wish I could help thee, believe me.
@@ -518,14 +518,14 @@ ON=@NPCHearUnknown
 					SAY I hear ye eat little children. Does they taste good?
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.OUTLAW> )
+		elseif ( <SRC.FAME.OUTLAW> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY Poor <SRC.SEX fellow/lass>, I fear I cannot help thee.
 					SAY I do not understand--and best thee not harass me for my lack of understanding.
 					SAY And why would a hooligan like thou wish to know that? In any case, I do not know.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Thou art rather pitiable. Sorry, but I cannot help thee.
 					SAY 'Twould go ill with thee wert thou to harass me because I cannot answer.
@@ -538,14 +538,14 @@ ON=@NPCHearUnknown
 					SAY Does bad guys like to ask about that stuff?
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY Sorry, friend, I fail to follow what thou sayest.
 					SAY I do not understand.
 					SAY Forgive me--I do not quite follow.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Sorry, I don't follow.
 					SAY Eh? I don't understand.
@@ -558,14 +558,14 @@ ON=@NPCHearUnknown
 					SAY Er, aye, whatever. Nice talking to ye.
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.KNOWN> )
+		elseif ( <SRC.FAME.KNOWN> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY Alas, I know nothing about that.
 					SAY 'Twere it within my abilities to aid thee, I would.
 					SAY I do not understand thee--doubtless not thy fault, of course.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Oh, no, I know nothing about that.
 					SAY If I could, I would help thee.
@@ -578,14 +578,14 @@ ON=@NPCHearUnknown
 					SAY Argh! I's so stupid. I ALMOST understood what ye were on about.
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.FAMOUS> )
+		elseif ( <SRC.FAME.FAMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY 'Tis indeed a great honor to speak with thee!,
 					SAY I fear that thy words go straight over my head, <SRC.SEX milord/milady>.
 					SAY I shall have a tale to tell my children now! That I met thee, spoke with thee, and even failed to answer thy brilliant inquiries and subtle comments! They shall never believe me, alas.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY This is such an honor, to talk to thee!,
 					SAY Oh my, that went right over my head.
@@ -599,7 +599,7 @@ ON=@NPCHearUnknown
 				ENDDO
 			ENDIF
 		ENDIF
-	ELIF ( <SRC.KARMA.GOODHEARTED> )
+	elseif ( <SRC.KARMA.GOODHEARTED> )
 		IF ( <SRC.FAME.INFAMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
@@ -607,7 +607,7 @@ ON=@NPCHearUnknown
 					SAY Even if I knew, would I tell such as thee, scoundrel?
 					SAY To think I have met thee, the infamous <SRC.NAME>.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY Even if thou art a cruel and frightening person, thou wouldst not harm me for not knowing... wouldst thou?
 					SAY Why would I tell scum like thee, if I knew?
@@ -620,14 +620,14 @@ ON=@NPCHearUnknown
 					SAY Where's the horns? I thought ye had horns growin' out of yer head.
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.OUTLAW> )
+		elseif ( <SRC.FAME.OUTLAW> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY And if I knew, would it cause thee to reform thy ways?
 					SAY How typical of a petty criminal to speak so nonsensically.
 					SAY Poor <SRC.NAME>, thy life has led thee astray, and thou makest no sense now.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY If I know, wouldst thou return to the path of the virtuous?
 					SAY Smalltime criminals usually make no sense.
@@ -640,14 +640,14 @@ ON=@NPCHearUnknown
 					SAY Erm, what ye said made no sense.
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY Terribly sorry, friend, but I fear I do not understand what thou askest.
 					SAY I fail to grasp thy meaning, friend.
 					SAY My apologies, but thy meaning escapes me.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY I am very sorry, friend, but I don't understand thee.
 					SAY I don't know what thou art talking about.
@@ -660,14 +660,14 @@ ON=@NPCHearUnknown
 					SAY Sorry, I don't get yer drift.
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.KNOWN> )
+		elseif ( <SRC.FAME.KNOWN> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY 'Twould be a pleasure to assist thee, but alas, I cannot.
 					SAY Unfortunately, <SRC.SEX sir/milady>, I know nothing of that.
 					SAY I do not understand. Couldst thou clarify?
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY I would love to help thee, but I can't.
 					SAY I know nothing of that, <SRC.SEX milord/milady>.
@@ -680,14 +680,14 @@ ON=@NPCHearUnknown
 					SAY Yer such a nice person. Sorry I canna help ye.
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.FAMOUS> )
+		elseif ( <SRC.FAME.FAMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY Help me to understand thee, <SRC.SEX milord/milady>. One of thy caliber should not go unassisted.
 					SAY Thou art as kind and wondrous as they say. Sadly, I cannot help thee on this matter as I know not whereof thou speakest.
 					SAY If only we had more such as thee! I regret that I know nothing of what thou sayest.
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM> )
+			elseif ( <COMPLEXITY.MEDIUM> )
 				DORAND 3
 					SAY I could not let a person like thee go by unassisted... help me understand what 'tis thou seekest.
 					SAY I know nothing of that. But thou art as wonderful as thy reputation has it.
@@ -740,7 +740,7 @@ ON=@NPCSeeNewPlayer
 			ENDIF
 			ACTION=107 // NPCACT_TALK_FOLLOW
 		ENDIF
-	ELIF ( <COMPLEXITY.MEDIUM> )
+	elseif ( <COMPLEXITY.MEDIUM> )
 		IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
 			DORAND 3
 				SAY Be quiet, mine head hurts.
@@ -756,7 +756,7 @@ ON=@NPCSeeNewPlayer
 					SAY Thou'rt a dangerous <SRC.SEX man/woman> to talk to.
 					SAY Thou wishest to speak to me? Please, harm me not...
 				ENDDO
-			ELIF ( <SRC.FAME.ANONYMOUS> )
+			elseif ( <SRC.FAME.ANONYMOUS> )
 				DORAND 4
 					SAY Thou wishest to speak with me?
 					SAY Thou hast mine attention.
@@ -775,14 +775,14 @@ ON=@NPCSeeNewPlayer
 			ENDIF
 			ACTION=107 // NPCACT_TALK_FOLLOW
 		ENDIF
-	ELIF ( <COMPLEXITY.LOW> )
+	elseif ( <COMPLEXITY.LOW> )
 		IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
 			DORAND 3
 				SAY Go 'way.
 				SAY I ain't wantin' to talk to thee.
 				SAY Thou'rt rude.
 			ENDDO
-		ELIF ( <SRC.KARMA.NEUTRAL> || <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
+		elseif ( <SRC.KARMA.NEUTRAL> || <SRC.KARMA.KINDLY> || <SRC.KARMA.GOODHEARTED> )
 			IF ( <SRC.FAME.INFAMOUS> || <SRC.FAME.OUTLAW> )
 				DORAND 4
 					SAY Don't hurt me.
@@ -790,7 +790,7 @@ ON=@NPCSeeNewPlayer
 					SAY Thou wants to talk to me? Umm...
 					SAY Thou'rt talkin' to me?
 				ENDDO
-			ELIF ( <SRC.FAME.ANONYMOUS> )
+			elseif ( <SRC.FAME.ANONYMOUS> )
 				DORAND 4
 					SAY Hmm?
 					SAY Aye?
@@ -832,7 +832,7 @@ ON=@PersonalSpace
 					SAY Thou'rt too close!
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 				DORAND 4
 					SAY Dost thou try to provoke me?
@@ -865,7 +865,7 @@ ON=@PersonalSpace
 				ENDDO
 			ENDIF
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <SRC.FAME.INFAMOUS> || <SRC.FAME.OUTLAW> )
 			IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 				DORAND 4
@@ -882,7 +882,7 @@ ON=@PersonalSpace
 					SAY I don' want no trouble, but step back!
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 				DORAND 5
 					SAY Wherefore dost thou press me so closely?
@@ -938,7 +938,7 @@ ON=@PersonalSpace
 					SAY Step back a bit.
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 				DORAND 4
 					SAY Friend, why standest thou so close?
@@ -989,7 +989,7 @@ ON=@NPCAcceptItem
 				SAY 'Tis appreciated.
 				SAY 'Tis a welcome thing.
 			ENDDO
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			DORAND 7
 				SAY I will accept it from thee. Thanks.
 				SAY I will make good use of it.
@@ -1010,14 +1010,14 @@ ON=@NPCAcceptItem
 				SAY It will certainly help me. Thanks.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <SRC.FAME.INFAMOUS> || <SRC.FAME.OUTLAW> )
 			DORAND 3
 				SAY Thank thee.
 				SAY I accept.
 				SAY I will take it, then.
 			ENDDO
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			DORAND 5
 				SAY Tis very generous of thee.
 				SAY Tis generous of thee.
@@ -1032,7 +1032,7 @@ ON=@NPCAcceptItem
 					SAY I shall be happy to take it!  Thank thee!
 					SAY May a light follow thee in the dark!
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM>)
+			elseif ( <COMPLEXITY.MEDIUM>)
 				DORAND 3
 					SAY Thou art a kind <SRC.SEX man/lady>!
 					SAY I shall be happy to take it!  Thank thee!
@@ -1054,7 +1054,7 @@ ON=@NPCAcceptItem
 					SAY 'Tis good to see thee doing right.
 					SAY I knew that thy generosity would show through!
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM>)
+			elseif ( <COMPLEXITY.MEDIUM>)
 				DORAND 3
 					SAY Why, I thank thee!
 					SAY 'Tis good to see thee doing aright.
@@ -1067,14 +1067,14 @@ ON=@NPCAcceptItem
 					SAY I knew that thy goodness would show itself!
 				ENDDO
 			ENDIF
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			IF ( <COMPLEXITY.HIGH> )
 				DORAND 3
 					SAY 'Tis gracious of thee!
 					SAY I humbly accept. Thank thee.
 					SAY Thank thee, kind <SRC.SEX sir/lady>!
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM>)
+			elseif ( <COMPLEXITY.MEDIUM>)
 				DORAND 3
 					SAY 'Tis gracious of thee!
 					SAY I humbly accept. Thank thee, kind <SRC.SEX sir/lady>.
@@ -1094,7 +1094,7 @@ ON=@NPCAcceptItem
 					SAY Thank thee <SRC.NAME>! Thank thee!
 					SAY 'Tis greatly appreciated!
 				ENDDO
-			ELIF ( <COMPLEXITY.MEDIUM>)
+			elseif ( <COMPLEXITY.MEDIUM>)
 				DORAND 3
 					SAY This from <SRC.NAME>? Thank thee!
 					SAY Thank thee <SRC.NAME>! Thank thee very much!
@@ -1123,7 +1123,7 @@ ON=@npcSeeWantItem
 				SAY Come here, my pretty.
 				SAY Well here's something!
 			ENDDO
-		ELIF ( <COMPLEXITY.MEDIUM> )
+		elseif ( <COMPLEXITY.MEDIUM> )
 			DORAND 6
 				SAY Well, well, what have we here?
 				SAY Ah, this will be useful.
@@ -1141,7 +1141,7 @@ ON=@npcSeeWantItem
 				SAY A most fortunate discovery!
 			ENDDO
 		ENDIF
-	ELIF ( <KARMA.NEUTRAL> )
+	elseif ( <KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> )
 			DORAND 6
 				SAY Mine!
@@ -1151,7 +1151,7 @@ ON=@npcSeeWantItem
 				SAY Come here, my pretty.
 				SAY Here's something!
 			ENDDO
-		ELIF ( <COMPLEXITY.MEDIUM> )
+		elseif ( <COMPLEXITY.MEDIUM> )
 			DORAND 6
 				SAY Well, well, what have we here?
 				SAY Ah, this will be useful.
@@ -1178,7 +1178,7 @@ ON=@npcSeeWantItem
 				SAY Come here, my pretty.
 				SAY At last!
 			ENDDO
-		ELIF ( <COMPLEXITY.MEDIUM> )
+		elseif ( <COMPLEXITY.MEDIUM> )
 			DORAND 6
 				SAY Well, well, what have we here?
 				SAY Ah, this will be useful.
@@ -1210,7 +1210,7 @@ ON=@NPCRefuseItem
 				SAY Thanks, but no.
 				SAY I don't want that!
 			ENDDO
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			DORAND 3
 				SAY I don't want it.
 				SAY I can't use that!
@@ -1223,14 +1223,14 @@ ON=@NPCRefuseItem
 				SAY I don't need that.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <SRC.FAME.INFAMOUS> || <SRC.FAME.OUTLAW> )
 			DORAND 3
 				SAY Thank thee. Don't need any.
 				SAY I don't want it. Sorry.
 				SAY I don't have a use for it. Thanks, though.
 			ENDDO
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			DORAND 3
 				SAY Tis very generous of thee, but I don't need it.
 				SAY I can't take it. Sorry.
@@ -1250,7 +1250,7 @@ ON=@NPCRefuseItem
 				SAY 'Tis a shame I have no use for it. Keep it.
 				SAY If only I needed it! I don't.
 			ENDDO
-		ELIF ( <SRC.FAME.ANONYMOUS> )
+		elseif ( <SRC.FAME.ANONYMOUS> )
 			DORAND 3
 				SAY 'Tis kind of thee, but I have no use for it.
 				SAY Thank thee, but no.

@@ -595,11 +595,11 @@ ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == 09a38)
          DISPID=09a48
-      ELIF (<DISPID> == 09a40)
+      elseif (<DISPID> == 09a40)
          DISPID=09a49
-      ELIF (<DISPID> == i_sewing_machine)
+      elseif (<DISPID> == i_sewing_machine)
          DISPID=09a38
-      ELIF (<DISPID> == 09a49)
+      elseif (<DISPID> == 09a49)
          DISPID=09a40
       ENDIF
       UPDATE
@@ -748,7 +748,7 @@ ON=@Dclick
    IF (<DISPID> == i_coral_the_owl)
       LOCAL.DISP = 09aa5
       DISPID=09a9b
-   ELIF (<DISPID> == 09aa6)
+   elseif (<DISPID> == 09aa6)
       LOCAL.DISP = 09aa6
       DISPID = 09aa0
    ENDIF
@@ -778,11 +778,11 @@ ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == 09a81)
          DISPID=09aa8
-      ELIF (<DISPID> == 09a89)
+      elseif (<DISPID> == 09a89)
          DISPID=09aa9
-      ELIF (<DISPID> == i_smithing_press)
+      elseif (<DISPID> == i_smithing_press)
          DISPID=09a81
-      ELIF (<DISPID> == 09aa9)
+      elseif (<DISPID> == 09aa9)
          DISPID=09a89
       ENDIF
       UPDATE
@@ -819,11 +819,11 @@ ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_spinning_lathe)
          DISPID=09c1b
-      ELIF (<DISPID> == 09c1b)
+      elseif (<DISPID> == 09c1b)
          DISPID=09c1a
-      ELIF (<DISPID> == 09c24)
+      elseif (<DISPID> == 09c24)
          DISPID=09c25
-      ELIF (<DISPID> == 09c25)
+      elseif (<DISPID> == 09c25)
          DISPID=09c24
       ENDIF
       UPDATE
@@ -901,11 +901,11 @@ ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_fletching_station)
          DISPID=09c2f
-      ELIF (<DISPID> == 09c2f)
+      elseif (<DISPID> == 09c2f)
          DISPID=09c2e
-      ELIF (<DISPID> == 09c38)
+      elseif (<DISPID> == 09c38)
          DISPID=09c39
-      ELIF (<DISPID> == 09c39)
+      elseif (<DISPID> == 09c39)
          DISPID=09c38
       ENDIF
       UPDATE
@@ -1020,11 +1020,11 @@ ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_alchemy_station)
          DISPID=09d84
-      ELIF (<DISPID> == 09d84)
+      elseif (<DISPID> == 09d84)
          DISPID=09d83
-      ELIF (<DISPID> == 09d8e)
+      elseif (<DISPID> == 09d8e)
          DISPID=09d8f
-      ELIF (<DISPID> == 09d8f)
+      elseif (<DISPID> == 09d8f)
          DISPID=09d8e
       ENDIF
       UPDATE
@@ -1116,12 +1116,12 @@ ON=@ContextMenuSelect
       IF (<DISPID> == i_bbq_smoker)
          SOUND=02B
          DISPID=09d99
-      ELIF (<DISPID> == 09d99)
+      elseif (<DISPID> == 09d99)
          DISPID=09d98
-      ELIF (<DISPID> == 09d9e)
+      elseif (<DISPID> == 09d9e)
          SOUND=02B
          DISPID=09d9f
-      ELIF (<DISPID> == 09d9f)
+      elseif (<DISPID> == 09d9f)
          DISPID=09d9e
       ENDIF
       UPDATE
@@ -1192,12 +1192,12 @@ ON=@ContextMenuSelect
       IF (<DISPID> == i_enchanted_writing_desk)
          // SOUND=
          DISPID=09feb
-      ELIF (<DISPID> == 09feb)
+      elseif (<DISPID> == 09feb)
          DISPID=09fea
-      ELIF (<DISPID> == 09ff1)
+      elseif (<DISPID> == 09ff1)
          // SOUND=
          DISPID=09ff2
-      ELIF (<DISPID> == 09ff2)
+      elseif (<DISPID> == 09ff2)
          DISPID=09ff1
       ENDIF
       UPDATE
@@ -1655,7 +1655,7 @@ ON=@ClientTooltip
 ON=@DClick
    IF (<TOPOBJ> != <SRC>)
       SRC.SYSMESSAGE This item must be in your backpack to be used.
-   ELIF (<USESCUR> <= 0)
+   elseif (<USESCUR> <= 0)
       SRC.SYSMESSAGE There are no charges left on this embroidery tool.
    ELSE
       TARGET Select an object to embroider
@@ -1664,7 +1664,7 @@ ON=@DClick
 ON=@TargOn_Item
    IF (<ARGO.TOPOBJ> != <SRC>)
       SRC.SYSMESSAGE The selected item is not accessible to engrave.
-   ELIF (<ARGO.TYPE> != t_clothing)
+   elseif (<ARGO.TYPE> != t_clothing)
       SRC.SYSMESSAGE The selected item cannot be embroidered by this tool.
    ELSE
       SRC.CTAG.EngravingTool=<UID>
@@ -1685,7 +1685,7 @@ CTAG.EngravingItem=
 IF (<ISEMPTY <ARGS>>)
     SYSMESSAGE The name entered was empty.
     return 1
-ELIF <EVAL STRLEN(<ARGS>)> > 20
+elseif <EVAL STRLEN(<ARGS>)> > 20
   SYSMESSAGE That name is too long (20 chars max).
   return 1
 ENDIF
@@ -1728,14 +1728,14 @@ ON=@ContextMenuSelect
       IF (<DISPID> == 0a212)
          DISPID=0a213
          MESSAGE @,,2 1157072 // *You douse the fire*
-      ELIF (<DISPID> == 0a213)
+      elseif (<DISPID> == 0a213)
          DISPID=0a212
          SOUND=02B
          MESSAGE @,,2 1157073 // *You ignite the fire*
-      ELIF (<DISPID> == 0a21a)
+      elseif (<DISPID> == 0a21a)
          DISPID=0a21b
          MESSAGE @,,2 1157072
-      ELIF (<DISPID> == 0a21b)
+      elseif (<DISPID> == 0a21b)
          DISPID=0a21a
          SOUND=02B
          MESSAGE @,,2 1157073
@@ -1809,14 +1809,14 @@ ON=@ContextMenuSelect
       IF (<DISPID> == 0a277)
          DISPID=0a278
          MESSAGE @,,2 1157074 // *You switch off the apparatus*
-      ELIF (<DISPID> == 0a278)
+      elseif (<DISPID> == 0a278)
          DISPID=0a277
          // SOUND=
          MESSAGE @,,2 1157075 // *You switch on the apparatus*
-      ELIF (<DISPID> == 0a27e)
+      elseif (<DISPID> == 0a27e)
          DISPID=0a27f
          MESSAGE @,,2 1157074
-      ELIF (<DISPID> == 0a27f)
+      elseif (<DISPID> == 0a27f)
          DISPID=0a27e
          // SOUND=
          MESSAGE @,,2 1157075

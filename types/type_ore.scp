@@ -11,7 +11,7 @@ if <def0.scp.OSIOreFormula> < 1
 endif
 if <cont> != <src.findlayer.21>
    src.sysmessage <def.scp.craft_smelt_notinpack>
-elif <src.mining> >= <eval <skillmake.1.value>-100>
+elseif <src.mining> >= <eval <skillmake.1.value>-100>
    if <src.isneartype t_forge 2>
       args = <src.isneartype.p t_forge 2>
       forclients 18

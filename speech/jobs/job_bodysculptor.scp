@@ -9,7 +9,7 @@ ON=*buy*
     IF (<SRC.f_isGargoyle>)
         SRC.SYSMESSAGE Gargoyles cannot use the services of a body sculptor.
         return 1
-    ELIF !((<SRC.CLIENTISKR>) || (<SRC.CLIENTISENHANCED>))
+    elseif !((<SRC.CLIENTISKR>) || (<SRC.CLIENTISENHANCED>))
         SRC.SYSMESSAGE Your legacy self looks too good to change.
         return 1
     ENDIF

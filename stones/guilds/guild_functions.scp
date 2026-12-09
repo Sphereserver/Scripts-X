@@ -9,19 +9,19 @@ ref1 = <args>
 
 If (<ref1.type> != t_stone_guild)
   return 1
-elif ((<ref1.masteruid> != <uid>) && (<ref1.memberfromuid.<uid>.priv> != <def0.STONEPRIV_MEMBER>) && (!<isgm>))
+elseif ((<ref1.masteruid> != <uid>) && (<ref1.memberfromuid.<uid>.priv> != <def0.STONEPRIV_MEMBER>) && (!<isgm>))
   sysmessage @038a Only guild members can recruit new players.
   return 1
-elif (<argo.isItem>)
+elseif (<argo.isItem>)
   sysmessage @038a You may only recruit players into the guild.
   return 1
-elif (!<argo.isPlayer>)
+elseif (!<argo.isPlayer>)
   sysmessage @038a You may only recruit players into the guild.
   return 1
-elif (<ref1.Distance <argo>> > <def.STONECONFIG_MISC_RECRUIT_MAXDISTANCE>)
+elseif (<ref1.Distance <argo>> > <def.STONECONFIG_MISC_RECRUIT_MAXDISTANCE>)
   sysmessage @038a <argo.name> is too far away to be recruited.
   return 1
-elif (<argo.flags>&<def.statf_dead>)
+elseif (<argo.flags>&<def.statf_dead>)
   sysmessage @038A Only the living may be recruited.
   return 1
 endif
@@ -185,7 +185,7 @@ while (<local.search_uid>)
         local.returndata .= ,<local.search_uid>
       endif
       local.search_found += 1
-    elif (strregex(<local.textsearch>*,<uid.<local.search_uid>.name>))
+    elseif (strregex(<local.textsearch>*,<uid.<local.search_uid>.name>))
       If (!<local.returndata>)
         local.returndata=<local.search_uid>
       else

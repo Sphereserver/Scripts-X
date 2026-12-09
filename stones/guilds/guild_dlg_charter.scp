@@ -8,7 +8,7 @@ VERSION=X1
 5,25
 If (<type> != t_stone_guild)
   return 1
-elif (<memberfromuid.<src.uid>.uid> != <src.uid>) && (!<src.isgm>)
+elseif (<memberfromuid.<src.uid>.uid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
   local.charpriv=<QVAL <src.isgm> ? <def0.STONEPRIV_MASTER>:<memberfromuid.<src.uid>.priv>>
@@ -57,7 +57,7 @@ dhtmlgump 55 200 300 20 0 0 Visit the guild website :
 ON=0 1
   If (<argn1> == 0)    // Exit Gump
     sdialog d_Guild_Main,0
-  elif (<argn1> == 1)    // Website
+  elseif (<argn1> == 1)    // Website
     local.website=<webpage>
     If (<eval Strlen(<local.website>)> <= 3) // A website cant be that small
      local.website=<serv.url>
@@ -72,7 +72,7 @@ ON=0 1
 110, 70
 If (<type> != t_stone_guild)
   return 1
-elif (<masteruid> != <src.uid>) && (!<src.isgm>)
+elseif (<masteruid> != <src.uid>) && (!<src.isgm>)
   return 1
 endif
 

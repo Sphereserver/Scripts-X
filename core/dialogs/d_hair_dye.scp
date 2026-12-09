@@ -35,7 +35,7 @@ ENDWHILE
 ON=1 2500
 IF !(<SRC.CANSEELOS <UID>>)
  return 1
-ELIF !(<SRC.ISGM>)
+elseif !(<SRC.ISGM>)
  IF (<SRC.GOLD> < <SRC.CTAG0.Hairstylist.Price>)
   SAY You cannot afford my services for that style.
   return 1

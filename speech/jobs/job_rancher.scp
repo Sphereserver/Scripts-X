@@ -20,7 +20,7 @@ ON=*occupation*
             SAY I'm a rancher.
             SAY I have a ranch.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY I'm a cattle rancher.
             SAY I own a ranch.
@@ -38,7 +38,7 @@ ON=*ranch*
                 SAY I'm not hiring any extra hands right now.
                 SAY I ranch because it's private. I don't have to answer anybody's silly questions.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I'm not hiring any extra hands right now.
                 SAY I ranch because it's private. I don't have to answer silly questions.
@@ -49,13 +49,13 @@ ON=*ranch*
                 SAY I ranch 'cause it's private. I don't have to answer no silly questions.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY It is a fine piece of land. It has good grass that fattens my cows.
                 SAY Ranching can be a hard life, but it suits me fine.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY It is a fine piece of land. It has good grass that fattens my cows.
                 SAY Ranching is a hard life, but it suits me.
@@ -72,7 +72,7 @@ ON=*ranch*
                 SAY I have a small ranch.
                 SAY My ranch is doing well this year, but I don't think I need any extra hands.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I have a small ranch.  But it's mine.
                 SAY My ranch is doing well this year, but I don't think I need any extra hands.
@@ -92,7 +92,7 @@ ON=*cow*
         ELSE
             SAY I got a buyer for my cattle.
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             SAY I don't have any extra cattle to spare.
         ELSE

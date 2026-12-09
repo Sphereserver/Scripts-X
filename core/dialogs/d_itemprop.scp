@@ -107,7 +107,7 @@ dtext 285 95 0c1 Weight
 
 IF (<AMOUNT> > 1)
  ARGS = "(<fval <BASEWEIGHT>> x <AMOUNT>)"
-ELIF (<WEIGHT> != <BASEWEIGHT>)
+elseif (<WEIGHT> != <BASEWEIGHT>)
  ARGS = "(<fval <BASEWEIGHT>> + <fval <WEIGHT>-<BASEWEIGHT>>)"
 ENDIF
 dcroppedtext 360 95 125 20 1000 <fval <WEIGHT>> <ARGS>

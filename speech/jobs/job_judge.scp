@@ -19,7 +19,7 @@ ON=*profession*
 ON=*occupation*
     IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
         SAY I'm a judge of the High Court.
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         SAY I'm a judge of the High Court of Britannia.
     ELSE
         IF ( <COMPLEXITY.HIGH> )
@@ -41,7 +41,7 @@ ON=*judge*
                 SAY If thou don't know what a judge does, I expect thou shalt find out soon enough.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
                 SAY My fellow judges and I interpret the laws of Lord British for the people.
                 SAY A judge must know the whole law of the land.
@@ -58,7 +58,7 @@ ON=*court*
             SAY Let the miscreant fear the just wrath of the High Court!
             SAY The court exists to punish the guilty and expose the dishonest.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY The High Court is the final word on Britannian justice.
             SAY The High Court ensures that the law applies equally everywhere in Britannia.

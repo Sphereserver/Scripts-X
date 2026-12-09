@@ -21,7 +21,7 @@ ON=*occupation*
             SAY I'm a shipwright.
             SAY I build ships.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I'm a shipwright.
@@ -39,7 +39,7 @@ ON=*occupation*
                 SAY I'm a shipwright.
                 SAY I build ships to explore the oceans of Britannia.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I'm a shipwright.
                 SAY I build ships to sail the oceans of Britannia.
@@ -61,7 +61,7 @@ ON=*sail*
                 SAY People don't seem to get it... don't put my ships in rivers. They're OCEAN-GOING ships. An' don't set 'em in the water near rocks, either. Sure way to lose a new boat.
                 SAY I can build any sort of ship for those that can afford it.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 3
                 SAY I build many kinds of ships, and I'm very busy, so go away.
                 SAY I tell folks over and over... don't launch a ship near rocks or in rivers. They get stuck that way.
@@ -74,7 +74,7 @@ ON=*sail*
                 SAY I can build any sort of ship for them that can afford it. Just so's they don't launch it in a river. Easy way to get a ship stuck.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             IF ( RAND( 3 ) > 2 )
                 DORAND 2
@@ -85,7 +85,7 @@ ON=*sail*
                 SAY Ship making does keep one busy, so if thou will excuse me...
                 I.LEAVE
             ENDIF
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             IF ( RAND( 3 ) > 2 )
                 DORAND 2
                     SAY I've worked on ships that have gone everywhere in the known world.
@@ -113,7 +113,7 @@ ON=*sail*
                 SAY It would behoove thee to avoid rivers and rocky areas when thou dost launch a new vessel. Keep that in mind.
                 SAY Most of my ships are made for the kingdom or a rich noble.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 3
                 SAY I can build any kind of ship found on the sea.
                 SAY Try to remember to launch only where thou art certain it's safe. And NEVER launch in a river!
@@ -134,7 +134,7 @@ ON=*Sextant*
             SAY Provisioners tend to carry sextants, I believe.
             SAY Look to a provisioner for a sextant.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 3
             SAY Look for a sextant in a provisioner's shop. Not here.
             SAY Sextants are sold by the provisioner.
@@ -156,7 +156,7 @@ ON=*Boat*
                 SAY Boat? BAH!
                 I.LEAVE
             ENDIF
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             IF ( RAND( 2 ) > 1 )
                 SAY Dost thou not know the difference between a ship and a boat, fool?
             ELSE
@@ -171,7 +171,7 @@ ON=*Boat*
                 I.LEAVE
             ENDIF
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I don't build boats, I build ships.

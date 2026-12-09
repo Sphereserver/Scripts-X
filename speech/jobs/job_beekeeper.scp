@@ -23,7 +23,7 @@ ON=*occupation*
             SAY I'm a beekeeper.
             SAY I gather honey ... and bee stings.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I'm a beekeeper.
@@ -63,7 +63,7 @@ ON=bee
                 SAY Twas a strange god that made such a creature that bites with its backside.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY If they fear thee not, they'lt harm thee not.
@@ -101,7 +101,7 @@ ON=honey
                 SAY I sell it to the city-folk. Plain bread is too common for them.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY There's nothing better to sweeten a day.
@@ -139,7 +139,7 @@ ON=flower
                 SAY I always need flowers.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY It would make my day easier if I could buy some flowers from thee.

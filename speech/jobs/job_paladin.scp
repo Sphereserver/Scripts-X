@@ -31,7 +31,7 @@ ON=*occupation*
                 SAY I am known as a Paladin.  Whether 'tis a title or job is not for me to decide.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I have pledged my life to serve Honor!
@@ -79,7 +79,7 @@ ON=what*do*do
                 SAY I assist those who need my help.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 6
                 SAY I am a Paladin!
@@ -134,7 +134,7 @@ ON=*provisions*
                 SAY Look to a provisioner, for thy adventuring needs.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Provisioners will supply thee with torches, lanterns, backpacks, arrows, and more.
@@ -212,7 +212,7 @@ ON=*gauntlet*
                 SAY Try a weaponsmith if thou art wanting to buy or sell weapons.  An armourer would sell armor.  A blacksmith might sell both, if thou'rt lucky.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY All manner of weapons and armor can be bought from one of the many smiths around Britannia.
@@ -257,7 +257,7 @@ ON=*honour*
                 SAY I have pledged myself to uphold Honor where ever I may be!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY My life is pledged in the defense of Honor!
@@ -298,7 +298,7 @@ ON=*skill*
                 SAY Aye, I can help thee learn to improve thy martial skills, if thou might donate so that I can carry on the work of Virtue.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY If thou will donate to the cause of Virtue, I can teach thee what thou wishes concerning the martial skills.

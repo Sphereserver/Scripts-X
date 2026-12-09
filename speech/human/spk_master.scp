@@ -18,7 +18,7 @@ ON=*guild*
                 SAY I am the master of this guild.
                 SAY The secrets of this guild are not open to outsiders.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I am the master of this guild.
                 SAY The secrets of this guild are not open to outsiders.
@@ -29,13 +29,13 @@ ON=*guild*
                 SAY The secrets of this guild aren't open to outsiders.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY I am the master of my guild.
                 SAY If thou hast guild business, thou may bring it to me. I am the guildmaster.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I am the master of my guild.
                 SAY If thou hast guild business, thou may bring it to me. I am the guildmaster.
@@ -52,7 +52,7 @@ ON=*guild*
                 SAY My brothers in this guild have seen fit to make me guildmaster.
                 SAY If thou dost wish to join the guild, thou must demonstrate thy skills to me, its master.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY My brothers in this guild have seen fit to make me guildmaster.
                 SAY If thou wish to join the guild, thou must demonstrate thy skills to me, its master.
@@ -77,7 +77,7 @@ ON=*master*
                 SAY I'm the guildmaster, and I'm real busy.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY I am the master. Dost thou have business with the guild?
             SAY As guild master, I consider the applications of new members.
@@ -98,7 +98,7 @@ ON=*master*
 ON=*join*
     IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT>)
         SAY We have no room in this guild for the unskilled, but if thou dost think thou art good enough, I will consider thy application.
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         SAY I must personally approve all new members of the guild.
     ELSE
         SAY We welcome new members, but before I can allow thee into the guild, thy skills must be proven.

@@ -37,7 +37,7 @@ ON=*occupation*
                 SAY I am a student of the alchemical arts.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I am an alchemist.
@@ -70,7 +70,7 @@ ON=*alchem*
                 SAY I sell potions; I don't sell answers to idle questions.
                 SAY Years I've spent experimenting and learning the things I practice. I could not tell thee my secrets. 'Tis not to be learned in a day.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY The secrets of alchemy are secret because we do not discuss them with outsiders. Good day.
                 SAY I sell potions; I don't sell answers to idle questions.
@@ -81,14 +81,14 @@ ON=*alchem*
                 SAY I sell potions, not answers to questions.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 3
                 SAY I'm afraid that I cannot discuss the details of my art with the uninitiated.
                 SAY Yes, I'm an alchemist. No, I cannot turn lead into gold.
                 SAY I've spent far too many years gaining the knowledge that is so important to an alchemist... I shall not divulge it to thee here and now.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I'm afraid that I cannot discuss the details of my art with the uninitiated.
                 SAY Yes, I'm an alchemist. No, I can't turn lead into gold.
@@ -127,7 +127,7 @@ ON=*secret*
                 SAY Art thou serious? I won't share my secrets with thee!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I cannot discuss the secrets of alchemy!  Please, do not ask again!
@@ -165,7 +165,7 @@ ON=*mage*
         ELSE
             SAY I don't do magic. I'm an alchemist!
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Eh, magic? 'Tis fine for some, but I prefer a higher art.
@@ -207,7 +207,7 @@ ON=*vial*
         ELSE
             SAY I could sell thee a mortar and pestle, or some unused vials.
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I have an unused mortar and pestle I could part with, and also some empty vials I could sell.
@@ -248,7 +248,7 @@ ON=*potion*
                     SAY 'Course I got potions. All the potions thou could want!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 10
                     SAY I brew potions of all known types, potency unconditionally guaranteed.
@@ -447,7 +447,7 @@ ON=*reagents*
                 SAY I don't sell reagents, but I sometimes buy them.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
             DORAND 2
                 SAY Reagents are essential to alchemy. Dost thou have any thou could, perhaps, part with?
                 SAY If thou art selling reagents, perhaps we can make a deal.

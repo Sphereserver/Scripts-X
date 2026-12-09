@@ -27,7 +27,7 @@ ON=*occupation*
                 SAY I'm a servant of the great gods of Ocllo!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I am a humble servant of the Gods.
@@ -65,7 +65,7 @@ ON=*priest*
                 SAY I'm a priest of the true gods.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I serve the gods and teach their ways to the people.
@@ -103,7 +103,7 @@ ON=*god*
                 SAY Other gods are nothing to the true gods.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY The gods created all of Ocllo.
@@ -141,7 +141,7 @@ ON=*Ocllo*
                 SAY Ocllo is where all civilized people live.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Ocllo is our name for civilization.
@@ -180,7 +180,7 @@ ON=*huansuytin*
                 SAY Huansuytin is the whole civilized world.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY Ocllo and Huansuytin are one.
@@ -209,7 +209,7 @@ ON=*huansuytin*
 ON=*Arpana*
     IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
         SAY The Arpana are the first caste, but we priests are the ones that really run things.
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         SAY The Arpana are the children of the gods.
     ELSE
         SAY In the beginning, the gods made Ocllo, and set the Arpana to rule there over lesser castes.

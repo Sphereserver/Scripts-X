@@ -125,9 +125,9 @@ endif
 [FUNCTION admin_getclienttype]
 if (<clientiskr>)
  return "Kingdom Reborn Client"
-elif  (<clientisenhanced>)
+elseif  (<clientisenhanced>)
  return "Enhanced Client"
-elif (<clientis3d>)
+elseif (<clientis3d>)
  return "Classic Client 3D"
 else
  return "Classic Client 2D"

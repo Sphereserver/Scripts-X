@@ -89,7 +89,7 @@ ON=*account*
             SAY If thou dost need to withdraw money from thy account, just say withdraw and the amount that thou dost need.
             SAY To find thy balance, ask for a statement or for thy balance.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM> )
+    elseif ( <COMPLEXITY.MEDIUM> )
         DORAND 2
             SAY If thou dost need some of thy money, just ask to withdraw whatever amount thou needs.
             SAY To check how much money thou dost have in thy account, ask for a statement or for thy balance.

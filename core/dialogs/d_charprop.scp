@@ -529,39 +529,39 @@ CharFlag.32    "Mounted on horseback"
 [FUNCTION GetCharActionName]
 IF ((<ACTION> >= skill_anatomy) && (<ACTION> <= skill_throwing))    //1 ~ 57
  return <DEFMSG.skillact_using> <SERV.SKILL.<eval <ACTION> & 0ff>.KEY>
-ELIF (<ACTION> == 100)
+elseif (<ACTION> == 100)
  return <DEFMSG.skillact_following>
-ELIF (<ACTION> == 101)
+elseif (<ACTION> == 101)
  return <DEFMSG.skillact_staying>
-ELIF (<ACTION> == 102)
+elseif (<ACTION> == 102)
  return <DEFMSG.skillact_goingto>
-ELIF (<ACTION> == 103)
+elseif (<ACTION> == 103)
  return <DEFMSG.skillact_wandering>
-ELIF (<ACTION> == 104)
+elseif (<ACTION> == 104)
  return <DEFMSG.skillact_looking>
-ELIF (<ACTION> == 105)
+elseif (<ACTION> == 105)
  return <DEFMSG.skillact_fleeing>
-ELIF (<ACTION> == 106)
+elseif (<ACTION> == 106)
  return <DEFMSG.skillact_talking>
-ELIF (<ACTION> == 107)
+elseif (<ACTION> == 107)
  return <DEFMSG.skillact_talkfollow>
-ELIF (<ACTION> == 108)
+elseif (<ACTION> == 108)
  return <DEFMSG.skillact_guarding>
-ELIF (<ACTION> == 109)
+elseif (<ACTION> == 109)
  return <DEFMSG.skillact_goinghome>
-ELIF (<ACTION> == 110)
+elseif (<ACTION> == 110)
  return <DEFMSG.skillact_breathing>
-ELIF (<ACTION> == 111)
+elseif (<ACTION> == 111)
  return <DEFMSG.skillact_ridden>
-ELIF (<ACTION> == 112)
+elseif (<ACTION> == 112)
  return <DEFMSG.skillact_throwing>
-ELIF (<ACTION> == 113)
+elseif (<ACTION> == 113)
  return <DEFMSG.skillact_training>
-ELIF (<ACTION> == 114)
+elseif (<ACTION> == 114)
  return <DEFMSG.skillact_napping>
-ELIF (<ACTION> == 115)
+elseif (<ACTION> == 115)
  return <DEFMSG.skillact_searchingfood>
-ELIF (<ACTION> == 116)
+elseif (<ACTION> == 116)
  return <DEFMSG.skillact_runningto>
 ELSE
  return Waiting//<DEFMSG.skillact_idling>

@@ -38,7 +38,7 @@ ON=*I*sale*
                             SAY I trust not aught that ye sell, given thy reputation.
                             SAY Thou wouldst doubtless try to cheat me, wert thou trying to sell me aught.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I am not a fence, so sell me not thy stolen goods.
                             SAY Thou'rt untrustworthy--anything thou sellest must be bad.
@@ -62,7 +62,7 @@ ON=*I*sale*
                             SAY I am a <JOB>. I could purchase those things that I supply.
                 SAY If thou dost wish to sell something to me, hand it over and I shall determine its value. Otherwise thou art welcome to buy some of my items.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 7
                 SAY I may be interested in what thou have-let me see it. Otherwise thou art welcome to buy my goods.
                             SAY I could be interested in purchasing what thou has to add to my stock. Hand it to me and I shall decide its worth.
@@ -97,7 +97,7 @@ ON=*wares*
                     SAY Thou'rt more like to steal than to buy supplies, but nonetheless I can offer thee what I sell.
                     SAY Life is bad enough that I have no qualms about selling my stock to a known <SRC.SEX scoundrel/hussy>.
                 ENDDO
-            ELIF ( <COMPLEXITY.MEDIUM> )
+            elseif ( <COMPLEXITY.MEDIUM> )
                 DORAND 3
                     SAY 'Twould be just my ill-luck if thou were to steal from me.
                     SAY Prithee, steal not! I can sell thee supplies.
@@ -117,7 +117,7 @@ ON=*wares*
                                    SAY If thou needest supplies, why art thou not looking to steal them? I can sell them to thee if thou dost behave.
                                    SAY I trust thee not, but will offer to sell thee supplies.
                 ENDDO
-            ELIF ( <COMPLEXITY.MEDIUM> )
+            elseif ( <COMPLEXITY.MEDIUM> )
                 DORAND 3
                     SAY Prithee, harm me not! I am but a merchant of supplies!
                                    SAY Thou'rt speaking of buying, yes? Not of stealing?
@@ -139,7 +139,7 @@ ON=*wares*
                                    SAY If thou'rt willing to interact with one as miserable as I, thou canst buy supplies from me.
                                    SAY I can sell thee supplies. 'Tis hardly a hardship--not at all like the rest of my hopeless life.
                 ENDDO
-            ELIF ( <COMPLEXITY.MEDIUM> )
+            elseif ( <COMPLEXITY.MEDIUM> )
                 DORAND 3
                     SAY Thou meanest one such as thee dost not have everything thou needest already?
                                    SAY If thou wilt buy from one such as me, I have much to sell.
@@ -159,7 +159,7 @@ ON=*wares*
                                    SAY If thou seekest supplies, thou canst buy from me.
                                    SAY If thou seekest to buy, I can sell to thee.
                 ENDDO
-            ELIF ( <COMPLEXITY.MEDIUM> )
+            elseif ( <COMPLEXITY.MEDIUM> )
                 DORAND 3
                     SAY Thou mayst purchase supplies from me.
                                    SAY I would gladly sell to thee of my many wares.

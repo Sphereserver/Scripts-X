@@ -24,7 +24,7 @@ ON=*occupation*
             SAY Healin's what I do.
             SAY Healing.
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I heal those who are hurt.
@@ -72,7 +72,7 @@ ON=*injured*
                 SAY Some spells heal.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY My master can sell thee items to heal thyself.
@@ -119,7 +119,7 @@ ON=*anatomy*
                 SAY Please, just leave me alone.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY If thou dost want to learn, I might be persuaded to teach thee about first aid. I could teach thee, also, about the human anatomy. Thou wouldst need to pay me, of course.
@@ -167,7 +167,7 @@ ON=*injured*
                 SAY My master can sell bandages or a potion to heal thy wounds. Collecting herbs and reagents is about all I can do, though.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Art thou hurt? A well prepared traveller buys them before <SRC.SEX his/her> journey.
@@ -212,7 +212,7 @@ ON=*poison*
                 SAY Curin's not as easy as one might think.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Curing poison is a commonly-practiced skill.
@@ -261,7 +261,7 @@ ON=*resurrection*
                 SAY I got the power to resurrect. Find me if thou'rt in need.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY If thou dost lose thy physical self, do what thou can to find a healer, and he or she shall help thee.
@@ -303,7 +303,7 @@ ON=*buy*
                 SAY My master sells potions and healing scrolls.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY My master sells healing items.
@@ -346,7 +346,7 @@ ON=*potions*
                 SAY My master got potions that canst heal thy wounds.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I believe my master's potions to be the best around.
@@ -390,7 +390,7 @@ ON=healing*scrolls
                 SAY My master got healing scrolls.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Healing scrolls will soothe thy wounds.
@@ -434,7 +434,7 @@ ON=*shrines*
                 SAY I know little about shrines.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY The shrine mayest resurrects those who are dead.
@@ -478,7 +478,7 @@ ON=*items*
                 SAY Items? Oh, yeah, my master got healing scrolls and some healing potions.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Why, my master sells potions and healing scrolls.
@@ -522,7 +522,7 @@ ON=*master*
                 SAY SAY I am apprenticed to the healer in <SRC.TOWN>.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY My master is the healer in <SRC.TOWN>.

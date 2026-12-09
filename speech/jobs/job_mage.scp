@@ -34,7 +34,7 @@ ON=art
                 SAY <SRC.MYNAME> mage extraordinaire, <SRC.SEX Mi'lord/Mi'lady>.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I am a wizard, my dear <SRC.SEX sir/lady>, a weaver of spells.
@@ -84,7 +84,7 @@ ON=*relvinian*
                 SAY It is said that somewhere in Relvinian's maze is the power to summon daemons, but I would not bet my life on it.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 6
                 SAY Relivinian was a mage driven mad by the Daemons he attempted to control. He became so afraid that others were attempting to steal his research that he fled Britain and drew upon his powers to create a magical maze pulled from all areas of the world to protect himself from watchful eyes.
@@ -142,7 +142,7 @@ ON=where*monks
                 SAY Empath Abbey is found in the northwest area of Britannia.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Hmm. Empath Abbey can be found just outside of Yew. To the northeast of that city, to be specific.
@@ -188,7 +188,7 @@ ON=*abilities*
                 SAY Please, I ask thee to just leave me alone. I have little time for thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY If thou dost want to learn, I might be persuaded to teach thee some of the arcane arts. Thou wouldst certainly need to pay me, of course.
@@ -237,7 +237,7 @@ ON=*spells*
                 SAY Mayhaps thou has a particular spell in mind? I can explain the use of some of the simpler spells.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 4
                 SAY Well, <SRC.SEX sir/dear lady>, I know many, many spells. I can tell thee about some basic spells if thou dost have questions.
@@ -286,7 +286,7 @@ ON=*cast*
                 SAY Spellcasting is a delicate process, involving the use of reagents, spell books, and words of power.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Casting spells takes more than the understanding of the magics involved. Certain ingredients, called reagents, must be mixed together to muster the supernatural forces of the ether.
@@ -332,7 +332,7 @@ ON=*ingredients*
                 SAY Finding and choosing the best reagents for a particular spell can be difficult, which is a major reason for the importance of a spell book. In addition, choosing inferior reagents for a spell couldst increase the chance of the spell failing... or even working contrary to the wishes of the caster.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY There are many different types of reagents. In fact, to some degree, nearly any material can be used to bring forth power. However, some ingredients are better than others,and still others possess such a minute modicum of power that it would take enough of that material to fill an entire house before the desired effect coulst be achieved.
@@ -376,7 +376,7 @@ ON=*guild*
                 SAY Mages are like any other artisan. Well, SOMEWHAT like any other artisan. By that I mean, of course, that we find benefits in sharing knowledge and resource, just like members of any of the mundane  crafts.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Aye, <SRC.SEX sir/dear lady>, we do often find that working together and exchanging information about the arcane arts is quite beneficial to all parties involved. There is quite a lot to learn -- more than canst be gleaned during a single lifetime.
@@ -421,7 +421,7 @@ ON=words*of*power
                 SAY By combining these words of power, a mage can manipulate and build upon previous knowledge to form new or stronger forms of magic.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Words of power are the syllables that are combined to express the name of a particular spell.
@@ -466,7 +466,7 @@ ON=spell*books
                 SAY Some extremists have speculated that spell books are not required components of casting a spell. However, I have yet to meet anyone who couldst demonstrate such a theory.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Spell books are much like books of recipes... save that the results of preparing a spell are far, far different than what a cook might serve.
@@ -511,7 +511,7 @@ ON=*arcane*
                 SAY The art of the arcane is one of mystical power, dear <SRC.SEX sir/lady>, of magic.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Well, in the world of mundane information, arcane merely means mysterious. However, in MY world, the mystical world, arcane refers to the lesser known  magical arts.
@@ -556,7 +556,7 @@ ON=*ether*
                 SAY Ether? 'Tis an inexplicable force. Why, even the most sagacious and learned of wizards canst not hope to comprehend fully what either IS.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I cannot explain it in simple terms, my friend. Suffice it to say that ether is merely an invisible manifestation of supernatural will.
@@ -600,7 +600,7 @@ ON=*Moonglow*
                 SAY Moonglow is a veritable plethora of knowledge, especially regarding magic and the mytical world.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Ah, yes, Lord British's haven for those wishing to master the arcane.
@@ -644,7 +644,7 @@ ON=Wis*Uus
                 SAY Those words can lift thine eyes above thy head, and see the land around thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY That spell can be of use when thou art in need of a bird's-eye-view.
@@ -688,7 +688,7 @@ ON=Uus*Jux
                 SAY Ah! A spell to make one clumsier! It can be useful!
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Ah, yes! Thou canst trip up thy opponents and make tem easier to hit!
@@ -732,7 +732,7 @@ ON=In*Mani*Ylem
                 SAY The ability to create food from the ether is one that sets a mage apart from the common people.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Why, 'tis a spell to create food to fill one's plate.
@@ -776,7 +776,7 @@ ON=Rel*Wis
                 SAY The stupid-spell! With some skill, thy opponents won't know enough anymore to curse thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Why, 'tis the spell that can create morons!
@@ -826,7 +826,7 @@ ON=In*Mani
                 SAY Thou dost refer to the spell of healing.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 6
                 SAY Healer, heal thyself!
@@ -888,7 +888,7 @@ ON=In*Lor
                 SAY Thou dost speak of the magics involved in fabricating an object of luminescence.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 6
                 SAY Why, 'tis the spell that illuminates an area.
@@ -944,7 +944,7 @@ ON=In*Por*Ylem
                 SAY A useful spell for combat!.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Strike at thine enemies from a distance!
@@ -988,7 +988,7 @@ ON=Des*Mani
                 SAY Makes the warrior as weak as a baby.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Yes, thou can use that spell to temporarily weaken thy opponent.

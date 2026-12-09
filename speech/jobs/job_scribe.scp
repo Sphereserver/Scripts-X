@@ -27,13 +27,13 @@ ON=*occupation*
                 SAY I'm an 'umble and poor scribe.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY I'm a humble scrivener <SRC.SEX sir/madam>.
                 SAY I copy documents, and sometimes scribe the words of individuals.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I'm a lowly scrivner <SRC.SEX sir/madam>.
                 SAY I copy documents, and sometimes write speeches.
@@ -50,7 +50,7 @@ ON=*occupation*
                 SAY I am a scribe.
                 SAY I'm a humble scrivener <SRC.SEX sir/madam>.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY I am a scribe.
                 SAY I'm a lowly scrivner <SRC.SEX sir/madam>.
@@ -66,7 +66,7 @@ ON=*ink*
 ON=*scroll*
     IF ( <SRC.KARMA.WICKED> || <SRC.KARMA.BELLIGERANT> )
         SAY If thou hast need of ink or blank scrolls, I can sell thee some.
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             SAY I have more ink and blank scrolls than I need just now, if thou wouldst like to buy some.
         ELSE
@@ -82,7 +82,7 @@ ON=*oppressor*
         ELSE
             SAY Thou'rt obviously not intelligent enough to understand elementary politics.
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         SAY Hast thou been talking to those other scribes?
     ELSE
         SAY Thou hast been talking to those other scribes, haven't thou?
@@ -93,7 +93,7 @@ ON=*scribe*
             SAY Yes, I'm a scribe, and if thou will excuse me, I'm very busy.
             SAY Scribe, ha! Drudge is more like it. Or slave. But not for long!
         ENDDO
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         DORAND 2
             SAY I see to the official correspondence of nobles and officials.
             SAY I provide quick and reliable copying and transcription.

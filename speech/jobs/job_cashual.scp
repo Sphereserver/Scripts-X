@@ -29,7 +29,7 @@ ON=*occupation*
                 SAY I'm a cashual. An outlander like thee wouldn't understand what that means.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I'm a cashual, a student of arcane arts.
@@ -67,7 +67,7 @@ ON=*cashual*
                 SAY I am not given to discussing the secrets of the Cashual with barbarians.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY We Cashuals are regarded as wonder workers by the simple folk.
@@ -107,7 +107,7 @@ ON=*skill*
                 SAY Well, for a little compensation, I could show thee some things to practice to improve thy skills, but I doubt thou wouldst ever be a master of my art.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I've been known to teach a select few how to improve their skills, for a few coins.
@@ -150,7 +150,7 @@ ON=*magic*
                 SAY I have heard that there are some outlanders who pretend to have mastered some of the Cashual's art.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I think that magic is the outlander term for my art.
@@ -187,7 +187,7 @@ ON=*book*
                 SAY I could sell thee a book for recording the formulae of my art, or spells as thou calls them. I doubt it would do thee much good, though.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY Spell book? A quaint term, but I could prepare one for thee.
@@ -220,7 +220,7 @@ ON=*scroll*
                 SAY I can both brew potions and scribe scrolls of power.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY Of course both the brewing of potions and the inscription of scrolls lies within my art.
@@ -252,7 +252,7 @@ ON=*reagent*
                 SAY I am always willing to sell the elements which thou callest reagents.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
                 SAY Reagents? If I understand thee aright, I both buy and sell them.

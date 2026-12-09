@@ -29,7 +29,7 @@ ON=*occupation*
                 SAY If thou needs to buy gloves, or a pouch or a backpack, I should have 'em here in stock.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I am a tanner in this fine town.
@@ -75,14 +75,14 @@ ON=*pouch*
                 SAY I've made all sorts of leather things.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 3
                 SAY I work hard to produce quality work.  My things should last.
                 SAY Gloves to protect thy hands and a pack to protect thy possessions.
                 SAY Thou can't expect to get very far with nothing to hold thy possessions.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM> )
+        elseif ( <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY I work hard to produce quality work.  My things should last awhile.
                 SAY Gloves to protect thy hands and a pack to protect thy possessions.
@@ -126,7 +126,7 @@ ON=*fur*
                 SAY I could buy some cut hides or fur.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I could possibly be convinced to buy some from thee.

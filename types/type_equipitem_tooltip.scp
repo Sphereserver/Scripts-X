@@ -33,12 +33,12 @@ IF (<Rarity>)
 ENDIF
 IF ((<canuse>&<def.can_u_gargoyle>) && !(<canuse>&(<def.can_u_human>|<def.can_u_elf>)))
     ADDCLILOC 1111709 //"Gargoyles Only"
-ELIF ((<canuse>&<def.can_u_elf>) && !(<canuse>&(<def.can_u_human>|<def.can_u_gargoyle>)))
+elseif ((<canuse>&<def.can_u_elf>) && !(<canuse>&(<def.can_u_human>|<def.can_u_gargoyle>)))
     ADDCLILOC 1075086 // "Elves only"
 // Not used by OSI?
-//ELIF ((<canuse>&<def.can_u_human>) && (<canuse>&<def.can_u_gargoyle>) && !(<canuse>&<def.can_u_elf>))
+//elseif ((<canuse>&<def.can_u_human>) && (<canuse>&<def.can_u_gargoyle>) && !(<canuse>&<def.can_u_elf>))
 //    ADDCLILOC 1154651 // Exclude Elves Only
-//ELIF ((<canuse>&<def.can_u_human>) && (<canuse>&<def.can_u_elf>) && !(<canuse>&<def.can_u_gargoyle>))
+//elseif ((<canuse>&<def.can_u_human>) && (<canuse>&<def.can_u_elf>) && !(<canuse>&<def.can_u_gargoyle>))
 //    ADDCLILOC 1154649 // Exclude Gargoyles Only
 ENDIF
 IF (<ATTR>&<def.attr_stolen>)
@@ -89,20 +89,20 @@ IF (<HasComponentProps <DEF.CompProps_ItemWeapon>>)
     ENDIF
     IF (<UseBestWeaponSkill>)
         ADDCLILOC 1060400 // use best weapon skill
-    ELIF (<TAG0.OVERRIDE_SKILL>)
+    elseif (<TAG0.OVERRIDE_SKILL>)
         IF (<TAG.OVERRIDE_SKILL> < 58)
             ADDCLILOC <EVAL 1044059 + <dTAG.OVERRIDE_SKILL>>
         ENDIF
     ELSE
         IF (<SKILL> == 42)//Swordsmanship
             ADDCLILOC 1061172 // skill required: swordsmanship
-        ELIF (<SKILL> == 41)//Macefighting
+        elseif (<SKILL> == 41)//Macefighting
             ADDCLILOC 1061173 // skill required: mace fighting
-        ELIF (<SKILL> == 42)//Fencing
+        elseif (<SKILL> == 42)//Fencing
             ADDCLILOC 1061174 // skill required: fencing
-        ELIF (<SKILL> == 31)//Archery
+        elseif (<SKILL> == 31)//Archery
             ADDCLILOC 1061175 // skill required: archery
-        ELIF (<SKILL> == 57)//Throwing
+        elseif (<SKILL> == 57)//Throwing
             ADDCLILOC 1112075 // skill required: throwing
         ENDIF
     ENDIF

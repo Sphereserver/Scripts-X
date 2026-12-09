@@ -95,7 +95,7 @@ ON=@DClick
     ENDIF
     DISPID=<eval <DISPIDDEC>+1>
     TIMERF 2,DISPID=<eval <DISPIDDEC>+5>
-   ELIF (<DISPID> == i_golden_easter_goose_south_open) || (<DISPID> == i_golden_easter_goose_east_open)
+   elseif (<DISPID> == i_golden_easter_goose_south_open) || (<DISPID> == i_golden_easter_goose_east_open)
     DISPID=<eval <DISPIDDEC>-1>
     TIMERF 2,DISPID=<eval <DISPIDDEC>-5>
    ENDIF

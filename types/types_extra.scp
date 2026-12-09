@@ -93,7 +93,7 @@ ON=@Step
       // They have have killed more than 10 players
       SRC.MESSAGE Welcome back to life, o Murderous One.
       SRC.RESURRECT
-   ELIF !(<SRC.FLAGS> & <DEF.statf_dead>)
+   elseif !(<SRC.FLAGS> & <DEF.statf_dead>)
       // Since they are not dead, just give them full HP
       SRC.MESSAGE You feel energized!
       SRC.HITS=<SRC.MAXHITS>

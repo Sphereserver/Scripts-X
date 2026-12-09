@@ -65,7 +65,7 @@ ON=@DClick
    IF (<TOPOBJ> != <SRC>) || (<CONT.TYPE> != t_eq_bank_box)
     SRC.SYSMESSAGE That must be in your bank box to use it.
     return 1
-   ELIF (<SERV.FeatureTOL> & 02)    //FEATURE_TOL_VIRTUALGOLD
+   elseif (<SERV.FeatureTOL> & 02)    //FEATURE_TOL_VIRTUALGOLD
     SRC.VIRTUALGOLD += <MORE>
    ELSE
     SRC.GOLD += <MORE>

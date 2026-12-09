@@ -27,7 +27,7 @@ ON=*occupation*
                 SAY I'm a student of things that're beyond thee.
             ENDDO
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 2
                 SAY I study ancient times and ancient tomes.
@@ -73,7 +73,7 @@ ON=*knowledge*
             SAY I read books to gain wisdom from others... to learn things that men before me have learned.
             SAY Wisdom and knowledge can be gained from the written words of others.
         ENDDO
-    ELIF ( <COMPLEXITY.MEDIUM>)
+    elseif ( <COMPLEXITY.MEDIUM>)
         DORAND 2
             SAY I read books to learn things that others have learned. Books can tell much about thy world.
             SAY Wisdom and knowledge can be gained from the written words of others.
@@ -93,7 +93,7 @@ ON=*scholar*
                 SAY I have little taste for discourse with the ignorant. Good day.
                 I.LEAVE
             ENDIF
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             IF ( RAND( 2 ) > 1 )
                 SAY A scholar is one who reads books. It would not be surprising if thou art unfamiliar with the concept.
             ELSE
@@ -108,13 +108,13 @@ ON=*scholar*
                 I.LEAVE
             ENDIF
         ENDIF
-    ELIF ( <SRC.KARMA.NEUTRAL> )
+    elseif ( <SRC.KARMA.NEUTRAL> )
         IF ( <COMPLEXITY.HIGH> )
             DORAND 2
                 SAY A true scholar studies whatever wisdom can be found.
                 SAY I have set myself to master the lore of all arts and sciences.
             ENDDO
-        ELIF ( <COMPLEXITY.MEDIUM>)
+        elseif ( <COMPLEXITY.MEDIUM>)
             DORAND 2
                 SAY A true scholar studies whatever wisdom he can find.
                 SAY I have set myself to master the lore of all arts and sciences.
