@@ -330,7 +330,7 @@ MULTIREGION=-3,-3,4,4
 //************************
 // Pure custom multis, MULTIREGION=0,0,0,0 is just fine. It will automatically union the items.
 
-[ITEMDEF m_cage]
+[MULTIDEF m_cage]
 ID=i_gold
 NAME=Cage
 TYPE=t_multi
@@ -346,7 +346,7 @@ COMPONENT=0823,0,-1,0
 COMPONENT=0823,0,1,0
 COMPONENT=0823,1,-1,0
 
-[ITEMDEF m_fountain_brown]
+[MULTIDEF m_fountain_brown]
 ID=019d3
 NAME=Fountain
 TYPE=t_multi
@@ -370,7 +370,7 @@ COMPONENT=019c8,3,1,0
 COMPONENT=019c7,3,2,0
 COMPONENT=019c6,3,3,0
 
-[ITEMDEF m_fountain_white]
+[MULTIDEF m_fountain_white]
 ID=5950
 NAME=Fountain
 TYPE=t_multi
@@ -393,7 +393,7 @@ COMPONENT=5943,2,-1,0,0
 COMPONENT=5942,2,0,0,0
 COMPONENT=5941,2,1,0,0
 
-[ITEMDEF m_pentagram]
+[MULTIDEF m_pentagram]
 ID=0fea
 NAME=Pentagram
 TYPE=t_multi
@@ -410,7 +410,7 @@ COMPONENT=0fec,0,1,0
 COMPONENT=0fed,1,1,0
 COMPONENT=0fee,1,0,0
 
-[ITEMDEF m_blood_pentagram]
+[MULTIDEF m_blood_pentagram]
 ID=01d11
 NAME=Blood Pentagram
 TYPE=t_multi
@@ -453,7 +453,7 @@ COMPONENT=01cf3,0,3
 COMPONENT=01cf2,1,3
 COMPONENT=01cf1,2,3
 
-[ITEMDEF m_catapult_s]
+[MULTIDEF m_catapult_s]
 ID=5705
 NAME=Catapult
 TYPE=t_multi
@@ -473,7 +473,7 @@ COMPONENT=5710,1,1,0,0
 COMPONENT=5731,1,2,0,0
 COMPONENT=5711,1,2,0,0
 
-[ITEMDEF m_serpent_pillar]
+[MULTIDEF m_serpent_pillar]
 ID=9032
 NAME=Serpent Pillar
 TYPE=t_multi
@@ -496,7 +496,7 @@ COMPONENT=9034,1,0,0,0
 COMPONENT=9033,1,1,0,0
 COMPONENT=0233f,-1,0,11,0
 
-[ITEMDEF m_light_house]
+[MULTIDEF m_light_house]
 ID=i_gold
 NAME=Light House
 TYPE=t_multi
@@ -534,7 +534,7 @@ COMPONENT=6826,2,0,0,0
 COMPONENT=6825,2,1,0,0
 COMPONENT=6824,2,2,0,0
 
-[ITEMDEF m_pine_tree]
+[MULTIDEF m_pine_tree]
 ID=i_tree_cedar2
 NAME=Pine Tree
 TYPE=t_multi
@@ -544,7 +544,7 @@ DESCRIPTION=Pine Tree
 MULTIREGION=0,0,0,0
 COMPONENT=3289,0,0,0,0
 
-[ITEMDEF m_yew_tree]
+[MULTIDEF m_yew_tree]
 ID=4803
 NAME=Yew Tree
 TYPE=t_multi
@@ -570,7 +570,7 @@ COMPONENT=4806,3,-3
 COMPONENT=4797,3,-3
 COMPONENT=4807,4,-4
 
-[ITEMDEF m_statue]
+[MULTIDEF m_statue]
 ID=i_statue_stone_lg
 NAME=Statue
 TYPE=t_multi
@@ -581,7 +581,7 @@ MULTIREGION=0,0,0,0
 COMPONENT=5023,-1,0,0,0
 COMPONENT=5024,0,-1,0,0
 
-[ITEMDEF m_altar]
+[MULTIDEF m_altar]
 DEFNAME=m_altar
 ID=01216
 NAME=Altar
@@ -616,7 +616,7 @@ COMPONENT=03081,2,0,0,1,0
 COMPONENT=0307E,2,1,0,1,0
 COMPONENT=0307B,2,2,0,1,0
 
-[ITEMDEF m_telescope]
+[MULTIDEF m_telescope]
 ID=i_gold
 NAME=Telescope
 TYPE=t_multi
@@ -689,7 +689,7 @@ COMPONENT=5232,6,-1,2,0
 COMPONENT=5233,6,0,2,0
 COMPONENT=5234,6,1,2,0
 
-[ITEMDEF m_skull_pile]
+[MULTIDEF m_skull_pile]
 ID=6875
 NAME=Skull Pile
 TYPE=t_multi
@@ -705,7 +705,7 @@ COMPONENT=6872,1,1,0,0
 COMPONENT=6878,2,-1,0,0
 COMPONENT=6879,2,0,0,0
 
-[ITEMDEF m_closed_coffin_e]
+[MULTIDEF m_closed_coffin_e]
 //east west facing
 ID=7288
 NAME=Closed Coffin
@@ -720,7 +720,7 @@ COMPONENT=7291,0,-1,0,0
 COMPONENT=7289,-1,0,0,0
 COMPONENT=7290,-1,-1,0,0
 
-[ITEMDEF m_open_coffin_e]
+[MULTIDEF m_open_coffin_e]
 //east west facing open
 ID=7304
 NAME=Open Coffin
@@ -739,7 +739,7 @@ COMPONENT=7308,-1,-1,0,0
 COMPONENT=7306,-2,0,0,0
 COMPONENT=7307,-2,-1,0,0
 
-[ITEMDEF m_closed_coffin_1_e]
+[MULTIDEF m_closed_coffin_1_e]
 //east west facing
 ID=7268
 NAME=Closed Coffin
@@ -754,7 +754,7 @@ COMPONENT=7265,0,1,0,0
 COMPONENT=7266,-1,1,0,0
 COMPONENT=7267,-1,0,0,0
 
-[ITEMDEF m_open_coffin_1_e]
+[MULTIDEF m_open_coffin_1_e]
 //east west facing open
 ID=7273
 NAME=Open Coffin
@@ -774,7 +774,7 @@ COMPONENT=7277,-1,-1,0,0
 COMPONENT=7275,-2,0,0,0
 COMPONENT=7276,-2,-1,0,0
 
-[ITEMDEF m_closed_coffin_1_s]
+[MULTIDEF m_closed_coffin_1_s]
 //north south facing
 ID=7313
 NAME=Closed Coffin

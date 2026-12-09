@@ -927,7 +927,7 @@ NAME=aquarium
 // Multis //
 ////////////
 
-[ITEMDEF m_aquarium_south]
+[MULTIDEF m_aquarium_south]
 ID=03061
 NAME=Aquarium
 TYPE=t_multi
@@ -937,7 +937,7 @@ DESCRIPTION=Aquarium (south)(multi)
 MULTIREGION=0,0,0,0
 COMPONENT=03060,1,0
 
-[ITEMDEF m_aquarium_east]
+[MULTIDEF m_aquarium_east]
 ID=03063
 NAME=Aquarium
 TYPE=t_multi
@@ -947,7 +947,7 @@ DESCRIPTION=Aquarium (east)(multi)
 MULTIREGION=0,0,0,0
 COMPONENT=03062,0,1
 
-[ITEMDEF m_aquarium_wall_mounted_south]
+[MULTIDEF m_aquarium_wall_mounted_south]
 ID=0a3b5
 NAME=Aquarium
 TYPE=t_multi
@@ -958,7 +958,7 @@ MULTIREGION=0,0,0,0
 COMPONENT=0a3ba,-1,0
 COMPONENT=0a3b0,1,0
 
-[ITEMDEF m_aquarium_wall_mounted_east]
+[MULTIDEF m_aquarium_wall_mounted_east]
 ID=0a3c4
 NAME=Aquarium
 TYPE=t_multi
@@ -969,7 +969,7 @@ MULTIREGION=0,0,0,0
 COMPONENT=0a3c9,0,-1
 COMPONENT=0a3bf,0,1
 
-[ITEMDEF m_aquarium_elegant_large_south]
+[MULTIDEF m_aquarium_elegant_large_south]
 ID=0a3d4
 NAME=Aquarium
 TYPE=t_multi
@@ -981,7 +981,7 @@ COMPONENT=0a3ce,1,0
 COMPONENT=0a3d3,1,-1
 COMPONENT=0a3d5,-1,0
 
-[ITEMDEF m_aquarium_elegant_large_east]
+[MULTIDEF m_aquarium_elegant_large_east]
 ID=0a3dc
 NAME=Aquarium
 TYPE=t_multi

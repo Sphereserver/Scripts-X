@@ -190,7 +190,7 @@ ON=@Create
 NAME=enchanted picnic basket
 DUPEITEM=0a0db
 
-[ITEMDEF m_picnic_blanket_e]
+[MULTIDEF m_picnic_blanket_e]
 ID=0a0cd
 NAME=Blanket
 TYPE=t_multi
@@ -204,7 +204,7 @@ COMPONENT=0a0cc,1,0
 COMPONENT=0a0ce,1,1
 COMPONENT=0a0cf,0,1
 
-[ITEMDEF m_picnic_blanket_s]
+[MULTIDEF m_picnic_blanket_s]
 ID=0a0d3
 NAME=Blanket
 TYPE=t_multi

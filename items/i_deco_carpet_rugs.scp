@@ -2220,7 +2220,7 @@ COMPONENT=09e7a,-1,-1
 COMPONENT=09e7b,-1,-2
 COMPONENT=09e7c,-2,-1
 
-[ITEMDEF m_rug_mage_5x5]
+[MULTIDEF m_rug_mage_5x5]
 ID=0a59e
 NAME=Mage Rug
 TYPE=t_multi
@@ -2251,7 +2251,7 @@ COMPONENT=0a59c,-2,1
 COMPONENT=0a59d,-1,1
 COMPONENT=0a5ab,-2,2
 
-[ITEMDEF m_rug_mage_3x3]
+[MULTIDEF m_rug_mage_3x3]
 ID=0a5d6
 NAME=Mage Rug
 TYPE=t_multi
