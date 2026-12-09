@@ -36,7 +36,7 @@ ON=*m lost*
         DORAND 3
             SAY Why, thou'rt in the city of Britain, of course.
             SAY Thou art in Britain.
-            SAY Thou art in Britain, <SRC.SEX <Mi'Lord/Mi'Lady>.
+            SAY Thou art in Britain, <SRC.SEX Mi'Lord/Mi'Lady>.
         ENDDO
     ELSE
             SAY Eh? Thou'rt right here.

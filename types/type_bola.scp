@@ -110,7 +110,7 @@ tag.inuse
 ON=@ItemEquipTest
 RETURN 1
 
-ON=@ItemUnEquipTest
+ON=@ItemUnEquip
 RETURN 1
 
 ON=@Mount

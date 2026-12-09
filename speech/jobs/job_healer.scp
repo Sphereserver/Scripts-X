@@ -223,13 +223,13 @@ ON=*poison*
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
                 SAY Curing poison is a commonly-practiced skill.
-                SAY I beg thy pardon, <SRC.SEX <Mi'Lord/Mi'Lady>, but thou wilt have to find another to cure thy poisonous ailment.
+                SAY I beg thy pardon, <SRC.SEX Mi'Lord/Mi'Lady>, but thou wilt have to find another to cure thy poisonous ailment.
                 SAY Art thou poisoned? I do wish I could help thee, <SRC.SEX Mi'lord/Mi'lady>, but alas I cannot.
             ENDDO
         ELSE
             DORAND 3
                 SAY Curing poison is a commonly-practiced skill.
-                SAY I beg thy pardon, <SRC.SEX <Mi'Lord/Mi'Lady>, but thou wilt have to find another to cure thy poisonous ailment.
+                SAY I beg thy pardon, <SRC.SEX Mi'Lord/Mi'Lady>, but thou wilt have to find another to cure thy poisonous ailment.
                 SAY Art thou poisoned? I do wish I could help thee, <SRC.SEX Mi'lord/Mi'lady>, but alas I cannot.
             ENDDO
         ENDIF

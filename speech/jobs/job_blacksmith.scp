@@ -472,13 +472,13 @@ ON=*shield*
     ELSE
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
-                SAY I have many shields in stock, <SRC.SEX <Mi'Lord/Mi'Lady>.
+                SAY I have many shields in stock, <SRC.SEX Mi'Lord/Mi'Lady>.
                 SAY I carry kite-shields, heaters, bucklers and many more, <SRC.SEX Mi'lord/Mi'lady>.
                 SAY I'll buy or sell what armor you have or need, friend.
             ENDDO
         ELSE
             DORAND 3
-                SAY I have many shields in stock, <SRC.SEX <Mi'Lord/Mi'Lady>.
+                SAY I have many shields in stock, <SRC.SEX Mi'Lord/Mi'Lady>.
                 SAY I carry kite-shields, heaters, bucklers and many more, <SRC.SEX Mi'lord/Mi'lady>.
                 SAY I'll buy or sell what armor you have or need, friend.
             ENDDO

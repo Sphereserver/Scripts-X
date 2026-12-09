@@ -516,7 +516,7 @@ ON=@CreateLoot
 DEFNAME=c_mantra_effervescent
 NAME=Mantra Effervescent
 SOUND=snd_monster_shimmering1
-i_pet_mantra_effervescent
+ICON=i_pet_mantra_effervescent
 CAN=mt_walk|mt_run|mt_usehands|mt_equip
 
 DAM=4,30

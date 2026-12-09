@@ -217,13 +217,13 @@ ON=sword
     ELSE
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 3
-                SAY I sell swords at a competitive price <SRC.SEX <Mi'Lord/Mi'Lady>.
+                SAY I sell swords at a competitive price <SRC.SEX Mi'Lord/Mi'Lady>.
                 SAY I always try to carry a supply of swords, daggers and axes, <SRC.SEX Mi'lord/Mi'lady>.
                 SAY I have several swords in stock.
             ENDDO
         ELSE
             DORAND 3
-                SAY I sell swords at a competitive price <SRC.SEX <Mi'Lord/Mi'Lady>.
+                SAY I sell swords at a competitive price <SRC.SEX Mi'Lord/Mi'Lady>.
                 SAY I always try to carry a supply of swords, daggers and axes, <SRC.SEX Mi'lord/Mi'lady>.
                 SAY I have several swords in stock.
             ENDDO

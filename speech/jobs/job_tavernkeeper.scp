@@ -149,7 +149,7 @@ ON=beer
                 SAY Twould be an honor to serve thee from my casks, if thou dost deign to drink the brew of one as ill-fortuned as I.
                           SAY May I offer you one of our speciality ales <SRC.SEX Mi'lord/Mi'lady>?  They are the finest in all the lands.
                 SAY I fear my rough brew may not be sufficient for <SRC.SEX Mi'lord's/Mi'lady's> subtle palate. After all, naught I do these days serves well enough.
-                SAY Aye, the finest %0 only for <SRC.SEX <Mi'Lord/Mi'Lady>. If it please thee, carry d of my brewing with thee. I could use the customers, these difficult days.
+                SAY Aye, the finest %0 only for <SRC.SEX Mi'Lord/Mi'Lady>. If it please thee, carry d of my brewing with thee. I could use the customers, these difficult days.
             ENDDO
         ELSE
             DORAND 4

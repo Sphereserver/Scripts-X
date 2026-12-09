@@ -39,11 +39,11 @@ ON=*occupation*
     ELSE
         IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
             DORAND 1
-                SAY I  haven't found suitable work, yet. So I am forced to ask complete strangers, like thyself, <SRC.SEX <Mi'Lord/Mi'Lady>, for assistance in order to get a day's meal! 'Tis horrible! Wouldst thou help? Just a few coins?
+                SAY I  haven't found suitable work, yet. So I am forced to ask complete strangers, like thyself, <SRC.SEX Mi'Lord/Mi'Lady>, for assistance in order to get a day's meal! 'Tis horrible! Wouldst thou help? Just a few coins?
             ENDDO
         ELSE
             DORAND 1
-                SAY I  haven't found suitable work, yet. So I am forced to ask complete strangers, like thyself, <SRC.SEX <Mi'Lord/Mi'Lady>, for assistance in order to get a day's meal! 'Tis horrible! Wouldst thou help? Just a few coins?
+                SAY I  haven't found suitable work, yet. So I am forced to ask complete strangers, like thyself, <SRC.SEX Mi'Lord/Mi'Lady>, for assistance in order to get a day's meal! 'Tis horrible! Wouldst thou help? Just a few coins?
             ENDDO
         ENDIF
     ENDIF
@@ -79,7 +79,7 @@ ON=coin
             ENDDO
         ELSE
             DORAND 2
-                SAY Ahh! That color! That marvelous yellow! Please allow me to partake of that which thou dost seem to have in abundance, <SRC.SEX <Mi'Lord/Mi'Lady>.
+                SAY Ahh! That color! That marvelous yellow! Please allow me to partake of that which thou dost seem to have in abundance, <SRC.SEX Mi'Lord/Mi'Lady>.
                                           SAY I would deeply appreciate some assistance, if thou art able.
             ENDDO
         ENDIF
